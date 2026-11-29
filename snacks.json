@@ -301,6 +301,37 @@
     "desc": "Homemade dips for chips, veggies, and fries.",
     "recipes": [
       {
+        "name": "Classic Cheese Dip",
+        "servings": "6 servings (about 2 cups)",
+        "ingredients": [
+          "8 oz (225 g) white American cheese, from the deli counter, cubed",
+          "½ cup (120 ml) evaporated milk",
+          "½ tsp cornstarch",
+          "¼ tsp garlic powder",
+          "pinch of cayenne pepper (optional)",
+          "1 tbsp pickled jalapeño slices, chopped (optional)"
+        ],
+        "steps": [
+          {
+            "title": "Start the cheese",
+            "text": "Combine the cubed cheese, evaporated milk, and cornstarch in a small saucepan over low heat."
+          },
+          {
+            "title": "Melt smooth",
+            "text": "Stir constantly for 5 to 7 minutes until the cheese is completely melted and the dip is smooth. Do not let it boil."
+          },
+          {
+            "title": "Season",
+            "text": "Stir in the garlic powder and cayenne. Add the jalapeños if using."
+          },
+          {
+            "title": "Serve warm",
+            "text": "Pour into a bowl and serve right away. If it thickens as it cools, stir in a splash of milk over low heat."
+          }
+        ],
+        "notes": "Deli-sliced American cheese melts smoother than packaged singles. Keep it on low heat so it does not turn grainy. This is a standard version; send me yours and I will swap it in."
+      },
+      {
         "name": "Classic Hummus",
         "servings": "8 servings (about 2 cups)",
         "ingredients": [
