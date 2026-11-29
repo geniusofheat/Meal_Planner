@@ -898,8 +898,20 @@
             "text": "Freeze the mozzarella sticks for 1 hour so they hold their shape."
           },
           {
-            "title": "Bread the sticks",
-            "text": "Roll in flour, dip in egg, then coat in breadcrumbs. Dip in the egg and breadcrumbs a second time for a thick coating. Freeze 30 more minutes."
+            "title": "Dredge in flour",
+            "text": "Dredge each mozzarella stick in the flour, shaking off the excess."
+          },
+          {
+            "title": "Dip in egg",
+            "text": "Dip into the beaten eggs, letting the excess drip off."
+          },
+          {
+            "title": "Coat with breadcrumbs",
+            "text": "Press into the breadcrumbs until evenly and completely coated."
+          },
+          {
+            "title": "Bread a second time",
+            "text": "For a thick coating, dip in the egg and then the breadcrumbs a second time. Freeze 30 more minutes."
           },
           {
             "title": "Fry the sticks",
@@ -961,8 +973,20 @@
             "text": "Pat the pickle chips very dry with paper towels."
           },
           {
-            "title": "Bread the pickles",
-            "text": "Mix the flour, garlic powder, and paprika. Dredge the pickles in the flour, dip in the egg, then coat in the panko."
+            "title": "Season the flour",
+            "text": "Mix the flour, garlic powder, and paprika."
+          },
+          {
+            "title": "Dredge in flour",
+            "text": "Dredge the pickles in the seasoned flour, shaking off the excess."
+          },
+          {
+            "title": "Dip in egg",
+            "text": "Dip into the beaten eggs, letting the excess drip off."
+          },
+          {
+            "title": "Coat with panko",
+            "text": "Press into the panko until evenly coated."
           },
           {
             "title": "Fry the pickles",
@@ -997,8 +1021,20 @@
             "text": "Fill each jalapeño half with the cheese mixture and press two halves together."
           },
           {
-            "title": "Bread the poppers",
-            "text": "Roll in flour, dip in egg, then coat in panko. Freeze 20 minutes."
+            "title": "Dredge in flour",
+            "text": "Dredge each popper in the flour, shaking off the excess."
+          },
+          {
+            "title": "Dip in egg",
+            "text": "Dip into the beaten eggs, letting the excess drip off."
+          },
+          {
+            "title": "Coat with panko",
+            "text": "Press into the panko until evenly and completely coated."
+          },
+          {
+            "title": "Freeze the poppers",
+            "text": "Freeze 20 minutes so the coating sets."
           },
           {
             "title": "Fry the poppers",

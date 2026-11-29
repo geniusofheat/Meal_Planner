@@ -830,8 +830,20 @@
             "text": "With wet hands take a handful of risotto and flatten. Place a cube of mozzarella and a spoonful of meat filling in the center. Close the risotto around the filling forming a ball."
           },
           {
-            "title": "Bread and fry",
-            "text": "Roll in flour, dip in egg, coat in breadcrumbs. Deep fry at 350°F for 4–5 minutes until golden all over. Drain on paper towels."
+            "title": "Dredge in flour",
+            "text": "Dredge each rice ball in the flour, shaking off the excess."
+          },
+          {
+            "title": "Dip in egg",
+            "text": "Dip into the beaten eggs, letting the excess drip off."
+          },
+          {
+            "title": "Coat with breadcrumbs",
+            "text": "Press into the breadcrumbs until evenly and completely coated."
+          },
+          {
+            "title": "Fry the arancini",
+            "text": "Deep fry at 350°F for 4–5 minutes until golden all over. Drain on paper towels."
           },
           {
             "title": "Serve",
@@ -2027,8 +2039,20 @@
             "prep": "Pound cutlets very thin. Season flour with salt, pepper, and paprika. Dredge cutlets in seasoned flour, dip in egg, coat in breadcrumbs. Heat butter and oil in a large skillet over medium-high heat. Fry schnitzels 2–3 minutes per side until golden. Do not press down — allow them to float in the fat for crispier results. Drain on paper towels. Serve immediately with lemon wedges and fresh parsley.",
             "steps": [
               {
-                "title": "Pound and bread cutlets",
-                "text": "Pound cutlets very thin. Season flour with salt, pepper, and paprika. Dredge cutlets in seasoned flour, dip in egg, coat in breadcrumbs."
+                "title": "Pound the cutlets",
+                "text": "Pound the cutlets very thin and season with salt and pepper."
+              },
+              {
+                "title": "Dredge in flour",
+                "text": "Season the flour with salt, pepper, and paprika. Dredge each cutlet in the seasoned flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumbs until evenly coated."
               },
               {
                 "title": "Fry the schnitzel",
@@ -2059,8 +2083,16 @@
                 "text": "Pound pork cutlets to even thickness. Score edges to prevent curling. Season with salt and pepper."
               },
               {
-                "title": "Bread the cutlets",
-                "text": "Dredge in flour, dip in egg, coat in panko pressing firmly."
+                "title": "Dredge in flour",
+                "text": "Dredge each cutlet in the flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with panko",
+                "text": "Press into the panko, pressing firmly until evenly and completely coated."
               },
               {
                 "title": "Fry the tonkatsu",
@@ -2329,8 +2361,20 @@
             "prep": "Season pork with salt and pepper. Coat in flour, then egg, then panko-Parmesan mixture pressing firmly. Pan fry in olive oil over medium heat 3–4 minutes per side until deeply golden and cooked through. Drain on wire rack. Serve topped with arugula dressed with lemon and olive oil. Finish with shaved Parmesan.",
             "steps": [
               {
-                "title": "Bread the pork",
-                "text": "Season pork with salt and pepper. Coat in flour, then egg, then panko-Parmesan mixture pressing firmly."
+                "title": "Season the pork",
+                "text": "Season the pork with salt and pepper."
+              },
+              {
+                "title": "Dredge in flour",
+                "text": "Dredge each cutlet in the flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with panko",
+                "text": "Press into the panko-Parmesan mixture, pressing firmly until evenly and completely coated."
               },
               {
                 "title": "Pan fry the cutlets",
@@ -2414,8 +2458,20 @@
             "prep": "Season pork with salt and pepper. Coat in flour, beaten eggs, then breadcrumbs mixed with Parmesan. Pan fry in olive oil over medium heat 3 minutes per side until golden. Drain on a wire rack. Serve topped with arugula and cherry tomatoes tossed in lemon and olive oil. Top with shaved Parmesan.",
             "steps": [
               {
-                "title": "Bread the pork",
-                "text": "Season pork with salt and pepper. Coat in flour, beaten eggs, then breadcrumbs mixed with Parmesan."
+                "title": "Season the pork",
+                "text": "Season the pork with salt and pepper."
+              },
+              {
+                "title": "Dredge in flour",
+                "text": "Dredge each cutlet in the flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumb-Parmesan mixture, pressing firmly until evenly and completely coated."
               },
               {
                 "title": "Pan fry the cutlets",
@@ -5345,8 +5401,16 @@
                 "text": "Roll the boudin into golf-ball-size rounds and chill 20 minutes."
               },
               {
-                "title": "Bread the balls",
-                "text": "Dredge each in the flour, dip in the egg, and coat with breadcrumbs."
+                "title": "Dredge in flour",
+                "text": "Dredge each boudin ball in the flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the egg wash (eggs beaten with the water), letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumbs until evenly and completely coated."
               },
               {
                 "title": "Fry the boudin balls",
@@ -5877,8 +5941,20 @@
             "prep": "Dip each crab in buttermilk, then dredge in flour, back in buttermilk, then in seasoned cornmeal. Press firmly to adhere. Heat 1 inch of oil in a skillet over medium-high heat to 350°F (175°C). Fry crabs 3 minutes per side until golden and crispy. They will splatter — be careful. Drain on a wire rack. Serve immediately with remoulade sauce and lemon.",
             "steps": [
               {
-                "title": "Bread the crabs",
-                "text": "Dip each crab in buttermilk, then dredge in flour, back in buttermilk, then in seasoned cornmeal. Press firmly to adhere."
+                "title": "Soak in buttermilk",
+                "text": "Dip each crab in the buttermilk."
+              },
+              {
+                "title": "Dredge in flour",
+                "text": "Dredge in the flour, shaking off the excess."
+              },
+              {
+                "title": "Dip again in buttermilk",
+                "text": "Dip back into the buttermilk."
+              },
+              {
+                "title": "Coat with cornmeal",
+                "text": "Press firmly into the seasoned cornmeal until completely coated."
               },
               {
                 "title": "Fry the crabs",
@@ -7284,8 +7360,16 @@
                 "text": "Pat oysters dry. Set up breading station: flour, beaten eggs, and seasoned panko."
               },
               {
-                "title": "Bread the oysters",
-                "text": "Coat each oyster in flour, then egg, then panko pressing firmly to adhere."
+                "title": "Dredge in flour",
+                "text": "Dredge each oyster in the flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with panko",
+                "text": "Press into the seasoned panko, pressing firmly until evenly and completely coated."
               },
               {
                 "title": "Fry the oysters",
@@ -7794,8 +7878,16 @@
                 "text": "Pat shrimp dry. Set up three bowls: (1) flour mixed with garlic powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with cayenne if using."
               },
               {
-                "title": "Bread the shrimp",
-                "text": "Dredge shrimp in flour, dip in egg, then coat in breadcrumbs."
+                "title": "Dredge in flour",
+                "text": "Dredge each shrimp in the seasoned flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumbs until evenly and completely coated."
               },
               {
                 "title": "Fry the shrimp",
@@ -7989,8 +8081,16 @@
                 "text": "Set up breading station: seasoned flour, beaten eggs, and coconut mixed with panko."
               },
               {
-                "title": "Coat the shrimp",
-                "text": "Hold each shrimp by the tail. Coat in flour, then egg, then coconut-panko mixture pressing firmly to adhere."
+                "title": "Dredge in flour",
+                "text": "Hold each shrimp by the tail and dredge in the seasoned flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with coconut",
+                "text": "Press into the coconut-panko mixture until completely coated."
               },
               {
                 "title": "Fry the shrimp",
@@ -8190,8 +8290,12 @@
             "prep": "Soak shrimp in buttermilk 15 minutes. Mix flour, cornmeal, and Cajun seasoning. Dredge shrimp in coating. Fry at 350°F (175°C) for 2–3 minutes until golden. Drain. Mix remoulade. Toast hoagie rolls. Spread remoulade on both sides. Fill with fried shrimp, lettuce, tomato, and pickles. Serve immediately.",
             "steps": [
               {
-                "title": "Coat the shrimp",
-                "text": "Soak shrimp in buttermilk 15 minutes. Mix flour, cornmeal, and Cajun seasoning. Dredge shrimp in coating."
+                "title": "Soak the shrimp",
+                "text": "Soak the shrimp in the buttermilk 15 minutes."
+              },
+              {
+                "title": "Dredge in the coating",
+                "text": "Mix the flour, cornmeal, and Cajun seasoning. Lift the shrimp from the buttermilk and dredge in the coating until completely covered."
               },
               {
                 "title": "Fry the shrimp",
@@ -9769,8 +9873,16 @@
                 "text": "Pat chicken dry. Set up three bowls: (1) flour mixed with garlic powder, onion powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with oregano."
               },
               {
-                "title": "Bread the chicken",
-                "text": "Dredge chicken in flour, dip in egg, then coat in breadcrumbs."
+                "title": "Dredge in flour",
+                "text": "Dredge each piece of chicken in the seasoned flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumbs until evenly and completely coated."
               },
               {
                 "title": "Fry the nuggets",
@@ -10000,8 +10112,16 @@
                 "text": "Pound chicken breasts to even thickness. Season with salt, pepper, and Italian seasoning."
               },
               {
-                "title": "Bread the chicken",
-                "text": "Dredge in flour, dip in egg, then coat in breadcrumbs mixed with Parmesan."
+                "title": "Dredge in flour",
+                "text": "Dredge each chicken breast in the flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumb-Parmesan mixture until evenly and completely coated."
               },
               {
                 "title": "Pan fry the chicken",

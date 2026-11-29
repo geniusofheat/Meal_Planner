@@ -9,52 +9,78 @@
         "name": "Chicken Wings",
         "servings": "4 servings",
         "ingredients": [
-          "2 lbs chicken wings",
-          "1 cup hot sauce",
-          "½ cup butter",
-          "salt",
-          "pepper"
+          "2 lbs (900 g) chicken wings, split into drumettes and flats",
+          "1 tsp salt",
+          "1 tsp black pepper",
+          "1 tsp garlic powder",
+          "1 tsp baking powder (aluminum-free)",
+          "3 cups vegetable oil, for frying",
+          "½ cup (120 ml) hot sauce",
+          "½ cup (115 g) unsalted butter, melted"
         ],
-        "prep": "Season wings with salt and pepper and bake or fry until crispy. Melt butter and mix with hot sauce. Toss wings in sauce until fully coated and serve hot.",
         "steps": [
           {
-            "title": "Cook the wings",
-            "text": "Season wings with salt and pepper and bake or fry until crispy."
+            "title": "Dry and season",
+            "text": "Pat the wings very dry with paper towels. Toss with the salt, pepper, garlic powder, and baking powder until evenly coated."
+          },
+          {
+            "title": "Heat the oil",
+            "text": "Heat the oil in a heavy pot to 375°F."
+          },
+          {
+            "title": "Fry the wings",
+            "text": "Fry in small batches for 10 to 12 minutes until deep golden and cooked through (165°F). Drain on a wire rack."
           },
           {
             "title": "Make the sauce",
-            "text": "Melt butter and mix with hot sauce."
+            "text": "Whisk the melted butter and hot sauce together."
           },
           {
             "title": "Toss and serve",
-            "text": "Toss wings in sauce until fully coated and serve hot."
+            "text": "Toss the hot wings in the sauce until fully coated and serve right away with celery and blue cheese or ranch."
           }
-        ]
+        ],
+        "notes": "To bake instead of frying, bake on a rack at 425°F for 45 to 50 minutes, flipping halfway."
       },
       {
         "name": "Chicken Tenders",
         "servings": "4 servings",
         "ingredients": [
-          "1 lb chicken tenders",
-          "1 cup flour",
-          "2 eggs",
-          "1 cup breadcrumbs",
-          "salt",
-          "pepper"
+          "1 lb (450 g) chicken tenders",
+          "1 cup (125 g) all-purpose flour",
+          "1 tsp garlic powder",
+          "1 tsp paprika",
+          "1 tsp salt",
+          "½ tsp black pepper",
+          "2 large eggs",
+          "2 tbsp milk",
+          "1½ cups (160 g) breadcrumbs",
+          "3 cups vegetable oil, for frying"
         ],
-        "prep": "Season chicken. Dredge in flour, dip in beaten eggs, then coat with breadcrumbs. Fry until golden brown and cooked through.",
         "steps": [
           {
             "title": "Season the chicken",
-            "text": "Season chicken."
+            "text": "Pat the tenders dry and season with salt and pepper."
           },
           {
-            "title": "Bread the chicken",
-            "text": "Dredge in flour, dip in beaten eggs, then coat with breadcrumbs."
+            "title": "Set up the breading",
+            "text": "In three shallow dishes, put: (1) the flour mixed with the garlic powder, paprika, and salt, (2) the eggs beaten with the milk, and (3) the breadcrumbs."
+          },
+          {
+            "title": "Dredge in flour",
+            "text": "Dredge each tender in the seasoned flour, shaking off the excess."
+          },
+          {
+            "title": "Dip in egg",
+            "text": "Dip into the egg mixture, letting the excess drip off."
+          },
+          {
+            "title": "Coat with breadcrumbs",
+            "text": "Press into the breadcrumbs until evenly coated. Rest on a rack 10 minutes."
           },
           {
             "title": "Fry the tenders",
-            "text": "Fry until golden brown and cooked through."
+            "text": "Heat the oil to 350°F. Fry in batches 4 to 5 minutes until golden and cooked through (165°F). Drain on a rack and serve hot."
           }
         ]
       },
@@ -62,65 +88,111 @@
         "name": "French Fries",
         "servings": "4 servings",
         "ingredients": [
-          "4 potatoes",
-          "oil for frying",
-          "salt"
+          "2 lbs (900 g) russet potatoes",
+          "6 cups vegetable oil or peanut oil, for frying",
+          "1 to 1½ tsp salt"
         ],
-        "prep": "Cut potatoes into strips. Fry in hot oil until golden and crispy. Drain and season with salt.",
         "steps": [
           {
             "title": "Cut the potatoes",
-            "text": "Cut potatoes into strips."
+            "text": "Peel the potatoes if you like and cut into ¼-inch sticks."
           },
           {
-            "title": "Fry the fries",
-            "text": "Fry in hot oil until golden and crispy."
+            "title": "Soak and dry",
+            "text": "Soak the sticks in cold water for at least 30 minutes to remove starch. Drain and pat completely dry."
+          },
+          {
+            "title": "First fry",
+            "text": "Heat the oil to 325°F. Fry in small batches for 5 to 6 minutes until soft and pale. Drain on a rack."
+          },
+          {
+            "title": "Second fry",
+            "text": "Raise the oil to 375°F. Fry again in batches for 2 to 3 minutes until golden and crisp."
           },
           {
             "title": "Season and serve",
-            "text": "Drain and season with salt."
+            "text": "Drain on paper towels, toss with salt while hot, and serve right away."
           }
-        ]
+        ],
+        "notes": "Frying twice is what makes fries crisp outside and fluffy inside."
       },
       {
-        "name": "Mozzarella Sticks",
+        "name": "Sweet Potato Fries",
         "servings": "4 servings",
         "ingredients": [
-          "12 mozzarella sticks",
-          "1 cup breadcrumbs",
-          "2 eggs",
-          "oil for frying"
+          "2 lbs (900 g) sweet potatoes",
+          "2 tbsp cornstarch",
+          "1 tsp salt",
+          "½ tsp smoked paprika",
+          "½ tsp garlic powder",
+          "3 cups vegetable oil, for frying"
         ],
-        "prep": "Dip mozzarella sticks in egg, then breadcrumbs. Freeze briefly, then fry until golden. Serve with marinara sauce.",
         "steps": [
           {
-            "title": "Coat the cheese",
-            "text": "Dip mozzarella sticks in egg, then breadcrumbs."
+            "title": "Cut the sweet potatoes",
+            "text": "Peel the sweet potatoes and cut into ¼-inch sticks."
           },
           {
-            "title": "Freeze and fry",
-            "text": "Freeze briefly, then fry until golden."
+            "title": "Soak and dry",
+            "text": "Soak in cold water for 30 minutes. Drain and pat completely dry."
           },
           {
-            "title": "Serve",
-            "text": "Serve with marinara sauce."
+            "title": "Coat with cornstarch",
+            "text": "Toss the sticks with the cornstarch until lightly coated."
+          },
+          {
+            "title": "Fry the fries",
+            "text": "Heat the oil to 350°F. Fry in small batches for 4 to 5 minutes until crisp at the edges. Drain on a rack."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Toss with the salt, paprika, and garlic powder while hot. Serve with ranch or a spicy mayonnaise."
           }
-        ]
+        ],
+        "notes": "Sweet potato fries soften as they cool, so serve them right away."
       },
       {
         "name": "Onion Rings",
         "servings": "4 servings",
         "ingredients": [
-          "2 onions",
-          "1 cup flour",
-          "1 cup breadcrumbs",
-          "oil"
+          "2 large sweet onions",
+          "1 cup (125 g) all-purpose flour",
+          "1 tsp salt",
+          "1 tsp paprika",
+          "½ tsp black pepper",
+          "2 large eggs",
+          "½ cup (120 ml) milk",
+          "1½ cups (160 g) panko breadcrumbs",
+          "3 cups vegetable oil, for frying"
         ],
-        "prep": "Slice onions, coat in batter and breadcrumbs, then fry until crispy.",
         "steps": [
           {
-            "title": "Coat and fry",
-            "text": "Slice onions, coat in batter and breadcrumbs, then fry until crispy."
+            "title": "Cut the onions",
+            "text": "Slice the onions ½ inch thick and separate into rings."
+          },
+          {
+            "title": "Set up the breading",
+            "text": "In three shallow dishes, put: (1) the flour mixed with the salt, paprika, and pepper, (2) the eggs beaten with the milk, and (3) the panko."
+          },
+          {
+            "title": "Dredge in flour",
+            "text": "Dredge each ring in the seasoned flour, shaking off the excess."
+          },
+          {
+            "title": "Dip in egg",
+            "text": "Dip into the egg and milk mixture, letting the excess drip off."
+          },
+          {
+            "title": "Coat with panko",
+            "text": "Press into the panko until evenly coated. Rest on a rack 10 minutes."
+          },
+          {
+            "title": "Fry the rings",
+            "text": "Heat the oil to 375°F. Fry in small batches 2 to 3 minutes per side until golden brown."
+          },
+          {
+            "title": "Drain and serve",
+            "text": "Drain on a wire rack and sprinkle with salt while hot."
           }
         ]
       },
@@ -129,14 +201,38 @@
         "servings": "6 servings",
         "ingredients": [
           "6 hot dogs",
-          "cornmeal batter",
-          "oil"
+          "6 wooden sticks",
+          "½ cup (65 g) all-purpose flour, for dredging",
+          "1 cup (125 g) all-purpose flour",
+          "¾ cup (110 g) yellow cornmeal",
+          "2 tbsp sugar",
+          "2 tsp baking powder",
+          "½ tsp salt",
+          "1 large egg",
+          "¾ cup (180 ml) milk",
+          "3 cups vegetable oil, for frying",
+          "mustard and ketchup, for serving"
         ],
-        "prep": "Dip hot dogs in batter and fry until golden brown.",
         "steps": [
           {
-            "title": "Batter and fry",
-            "text": "Dip hot dogs in batter and fry until golden brown."
+            "title": "Prepare the hot dogs",
+            "text": "Pat the hot dogs very dry and push a stick into each one. Dredge in the ½ cup flour so the batter sticks."
+          },
+          {
+            "title": "Make the batter",
+            "text": "Whisk the 1 cup flour, cornmeal, sugar, baking powder, and salt together. Whisk in the egg and milk until smooth. Pour into a tall glass so it is easy to dip."
+          },
+          {
+            "title": "Heat the oil",
+            "text": "Heat the oil in a deep pot to 350°F."
+          },
+          {
+            "title": "Dip the hot dogs",
+            "text": "Dip each hot dog into the batter, turning to coat completely."
+          },
+          {
+            "title": "Fry the corn dogs",
+            "text": "Fry 2 to 3 minutes, turning, until deep golden. Drain on a rack and serve with mustard and ketchup."
           }
         ]
       }

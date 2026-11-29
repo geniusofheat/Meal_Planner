@@ -1110,8 +1110,16 @@
         "prep": "Combine cooled brown rice with edamame, carrots, cucumber, green onions, and cilantro. Whisk dressing ingredients. Toss salad with dressing. Garnish with sesame seeds. Serve at room temperature or chilled.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine cooled brown rice with edamame, carrots, cucumber, green onions, and cilantro. Whisk dressing ingredients. Toss salad with dressing. Garnish with sesame seeds. Serve at room temperature or chilled."
+            "title": "Prepare the salad",
+            "text": "Combine cooled brown rice with edamame, carrots, cucumber, green onions, and cilantro."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing ingredients."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad with dressing. Garnish with sesame seeds. Serve at room temperature or chilled."
           }
         ]
       },
@@ -1755,8 +1763,12 @@
         "prep": "Whisk dressing until sugar dissolves. Combine papaya or cabbage with carrots, mint, and cilantro. Toss with dressing. Top with shrimp and crushed peanuts. Serve immediately.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Whisk dressing until sugar dissolves. Combine papaya or cabbage with carrots, mint, and cilantro. Toss with dressing. Top with shrimp and crushed peanuts. Serve immediately."
+            "title": "Make the dressing",
+            "text": "Whisk dressing until sugar dissolves."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Combine papaya or cabbage with carrots, mint, and cilantro. Toss with dressing. Top with shrimp and crushed peanuts. Serve immediately."
           }
         ]
       },
@@ -1775,8 +1787,16 @@
         "prep": "Combine mango, avocado, red pepper, and red onion gently. Whisk dressing ingredients. Drizzle over salad and toss gently — be careful not to mash the avocado. Add cilantro. Serve immediately.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine mango, avocado, red pepper, and red onion gently. Whisk dressing ingredients. Drizzle over salad and toss gently — be careful not to mash the avocado. Add cilantro. Serve immediately."
+            "title": "Prepare the salad",
+            "text": "Combine mango, avocado, red pepper, and red onion gently."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing ingredients."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Drizzle over salad and toss gently — be careful not to mash the avocado. Add cilantro. Serve immediately."
           }
         ]
       },
@@ -1871,8 +1891,16 @@
         "prep": "Combine edamame, carrots, bell pepper, green onions, and cilantro. Whisk dressing ingredients. Toss salad with dressing. Top with sesame seeds. Serve chilled.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine edamame, carrots, bell pepper, green onions, and cilantro. Whisk dressing ingredients. Toss salad with dressing. Top with sesame seeds. Serve chilled."
+            "title": "Prepare the salad",
+            "text": "Combine edamame, carrots, bell pepper, green onions, and cilantro."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing ingredients."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad with dressing. Top with sesame seeds. Serve chilled."
           }
         ]
       },
@@ -1991,8 +2019,12 @@
         "prep": "Whisk dressing until sugar dissolves. Combine shredded chicken, cabbage, carrots, mint, cilantro, and green onions. Toss with dressing. Top with crushed roasted peanuts. Serve immediately.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Whisk dressing until sugar dissolves. Combine shredded chicken, cabbage, carrots, mint, cilantro, and green onions. Toss with dressing. Top with crushed roasted peanuts. Serve immediately."
+            "title": "Make the dressing",
+            "text": "Whisk dressing until sugar dissolves."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Combine shredded chicken, cabbage, carrots, mint, cilantro, and green onions. Toss with dressing. Top with crushed roasted peanuts. Serve immediately."
           }
         ]
       }
@@ -2065,8 +2097,16 @@
         "prep": "Combine spinach, strawberries, red onion, and walnuts in a large bowl. Whisk dressing ingredients. Toss salad with dressing. Top with crumbled goat cheese. Serve immediately.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine spinach, strawberries, red onion, and walnuts in a large bowl. Whisk dressing ingredients. Toss salad with dressing. Top with crumbled goat cheese. Serve immediately."
+            "title": "Prepare the salad",
+            "text": "Combine spinach, strawberries, red onion, and walnuts in a large bowl."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing ingredients."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad with dressing. Top with crumbled goat cheese. Serve immediately."
           }
         ]
       },
@@ -2110,8 +2150,16 @@
         "prep": "Arrange mixed greens on plates. Top with sliced apples, walnuts, cranberries, and crumbled cheese. Whisk dressing and drizzle over. Serve immediately.",
         "steps": [
           {
-            "title": "Assemble and serve",
-            "text": "Arrange mixed greens on plates. Top with sliced apples, walnuts, cranberries, and crumbled cheese. Whisk dressing and drizzle over. Serve immediately."
+            "title": "Prepare the salad",
+            "text": "Arrange mixed greens on plates. Top with sliced apples, walnuts, cranberries, and crumbled cheese."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and drizzle over."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Serve immediately."
           }
         ]
       },
@@ -2150,8 +2198,16 @@
         "prep": "Arrange arugula on plates. Top with halved figs and crumbled cheese. Scatter candied walnuts over. Whisk dressing and drizzle over. The peppery arugula contrasts beautifully with sweet figs.",
         "steps": [
           {
-            "title": "Assemble and serve",
-            "text": "Arrange arugula on plates. Top with halved figs and crumbled cheese. Scatter candied walnuts over. Whisk dressing and drizzle over. The peppery arugula contrasts beautifully with sweet figs."
+            "title": "Prepare the salad",
+            "text": "Arrange arugula on plates. Top with halved figs and crumbled cheese. Scatter candied walnuts over."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and drizzle over."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "The peppery arugula contrasts beautifully with sweet figs."
           }
         ]
       },
@@ -2170,8 +2226,16 @@
         "prep": "Arrange mixed greens on plates. Layer pear slices, walnuts, gorgonzola, and cranberries over. Whisk dressing and drizzle over. Serve immediately.",
         "steps": [
           {
-            "title": "Assemble and serve",
-            "text": "Arrange mixed greens on plates. Layer pear slices, walnuts, gorgonzola, and cranberries over. Whisk dressing and drizzle over. Serve immediately."
+            "title": "Prepare the salad",
+            "text": "Arrange mixed greens on plates. Layer pear slices, walnuts, gorgonzola, and cranberries over."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and drizzle over."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Serve immediately."
           }
         ]
       },
@@ -2215,8 +2279,16 @@
         "prep": "Arrange watercress on a platter. Layer orange and grapefruit segments with avocado slices. Scatter red onion over. Whisk dressing and drizzle over. Serve immediately.",
         "steps": [
           {
-            "title": "Assemble and serve",
-            "text": "Arrange watercress on a platter. Layer orange and grapefruit segments with avocado slices. Scatter red onion over. Whisk dressing and drizzle over. Serve immediately."
+            "title": "Prepare the salad",
+            "text": "Arrange watercress on a platter. Layer orange and grapefruit segments with avocado slices. Scatter red onion over."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and drizzle over."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Serve immediately."
           }
         ]
       },
@@ -2236,8 +2308,16 @@
         "prep": "Combine spinach and berries in a large bowl. Whisk dressing. Toss salad with dressing. Top with candied pecans and crumbled feta.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine spinach and berries in a large bowl. Whisk dressing. Toss salad with dressing. Top with candied pecans and crumbled feta."
+            "title": "Prepare the salad",
+            "text": "Combine spinach and berries in a large bowl."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad with dressing. Top with candied pecans and crumbled feta."
           }
         ]
       },
@@ -2276,8 +2356,16 @@
         "prep": "Combine greens and grapes. Whisk dressing and toss. Top with gorgonzola and candied pecans. Serve immediately.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine greens and grapes. Whisk dressing and toss. Top with gorgonzola and candied pecans. Serve immediately."
+            "title": "Prepare the salad",
+            "text": "Combine greens and grapes."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and toss."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Top with gorgonzola and candied pecans. Serve immediately."
           }
         ]
       },
@@ -2408,8 +2496,16 @@
         "prep": "Combine black beans, corn, bell pepper, and red onion. Whisk dressing ingredients. Toss salad with dressing. Add avocado and cilantro gently. Serve at room temperature.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine black beans, corn, bell pepper, and red onion. Whisk dressing ingredients. Toss salad with dressing. Add avocado and cilantro gently. Serve at room temperature."
+            "title": "Prepare the salad",
+            "text": "Combine black beans, corn, bell pepper, and red onion."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing ingredients."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad with dressing. Add avocado and cilantro gently. Serve at room temperature."
           }
         ]
       },
@@ -2576,8 +2672,16 @@
         "prep": "Combine hearts of palm, tomatoes, and red onion. Whisk dressing. Toss salad with dressing. Add avocado and cilantro gently. Serve at room temperature.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine hearts of palm, tomatoes, and red onion. Whisk dressing. Toss salad with dressing. Add avocado and cilantro gently. Serve at room temperature."
+            "title": "Prepare the salad",
+            "text": "Combine hearts of palm, tomatoes, and red onion."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad with dressing. Add avocado and cilantro gently. Serve at room temperature."
           }
         ]
       },
@@ -2597,8 +2701,16 @@
         "prep": "Combine cooled quinoa with mango, avocado, bell pepper, and red onion. Whisk dressing. Toss gently. Add cilantro. Serve at room temperature or chilled.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine cooled quinoa with mango, avocado, bell pepper, and red onion. Whisk dressing. Toss gently. Add cilantro. Serve at room temperature or chilled."
+            "title": "Prepare the salad",
+            "text": "Combine cooled quinoa with mango, avocado, bell pepper, and red onion."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss gently. Add cilantro. Serve at room temperature or chilled."
           }
         ]
       },
@@ -2849,8 +2961,12 @@
         "prep": "Blend roasted peppers with walnuts, pomegranate molasses, tomato paste, cumin, and cayenne until thick and slightly chunky. Drizzle with olive oil. Season with salt. Serve as a salad or dip with flatbread.",
         "steps": [
           {
-            "title": "Blend and serve",
-            "text": "Blend roasted peppers with walnuts, pomegranate molasses, tomato paste, cumin, and cayenne until thick and slightly chunky. Drizzle with olive oil. Season with salt. Serve as a salad or dip with flatbread."
+            "title": "Make the dressing",
+            "text": "Blend roasted peppers with walnuts, pomegranate molasses, tomato paste, cumin, and cayenne until thick and slightly chunky."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Drizzle with olive oil. Season with salt. Serve as a salad or dip with flatbread."
           }
         ]
       },
@@ -2900,8 +3016,16 @@
         "prep": "Combine chickpeas, cucumber, tomatoes, onion, olives, and parsley. Whisk dressing and toss. Top with crumbled feta.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine chickpeas, cucumber, tomatoes, onion, olives, and parsley. Whisk dressing and toss. Top with crumbled feta."
+            "title": "Prepare the salad",
+            "text": "Combine chickpeas, cucumber, tomatoes, onion, olives, and parsley."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and toss."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Top with crumbled feta."
           }
         ]
       },
@@ -2970,8 +3094,16 @@
         "prep": "Combine greens, pomegranate seeds, walnuts, feta, and mint. Whisk dressing. Toss salad with dressing. Serve immediately.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine greens, pomegranate seeds, walnuts, feta, and mint. Whisk dressing. Toss salad with dressing. Serve immediately."
+            "title": "Prepare the salad",
+            "text": "Combine greens, pomegranate seeds, walnuts, feta, and mint."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad with dressing. Serve immediately."
           }
         ]
       },
@@ -2990,8 +3122,16 @@
         "prep": "Arrange tomato slices on a platter. Scatter fresh herbs and green onions over. Whisk dressing and drizzle over. Sprinkle sumac. Let sit 5 minutes before serving.",
         "steps": [
           {
-            "title": "Assemble and serve",
-            "text": "Arrange tomato slices on a platter. Scatter fresh herbs and green onions over. Whisk dressing and drizzle over. Sprinkle sumac. Let sit 5 minutes before serving."
+            "title": "Prepare the salad",
+            "text": "Arrange tomato slices on a platter. Scatter fresh herbs and green onions over."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and drizzle over."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Sprinkle sumac. Let sit 5 minutes before serving."
           }
         ]
       },
@@ -3287,8 +3427,16 @@
         "prep": "Arrange greens in bowls. Arrange tuna, eggs, green beans, potatoes, tomatoes, olives, and anchovies over greens. Whisk dressing and drizzle over everything. Serve at room temperature.",
         "steps": [
           {
-            "title": "Assemble and serve",
-            "text": "Arrange greens in bowls. Arrange tuna, eggs, green beans, potatoes, tomatoes, olives, and anchovies over greens. Whisk dressing and drizzle over everything. Serve at room temperature."
+            "title": "Prepare the salad",
+            "text": "Arrange greens in bowls. Arrange tuna, eggs, green beans, potatoes, tomatoes, olives, and anchovies over greens."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing and drizzle over everything."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Serve at room temperature."
           }
         ]
       },
@@ -3399,8 +3547,16 @@
         "prep": "Combine shrimp, avocado, tomatoes, cucumber, and red onion. Whisk dressing. Toss salad gently with dressing. Add cilantro. Serve immediately — avocado browns quickly.",
         "steps": [
           {
-            "title": "Mix and serve",
-            "text": "Combine shrimp, avocado, tomatoes, cucumber, and red onion. Whisk dressing. Toss salad gently with dressing. Add cilantro. Serve immediately — avocado browns quickly."
+            "title": "Prepare the salad",
+            "text": "Combine shrimp, avocado, tomatoes, cucumber, and red onion."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Toss salad gently with dressing. Add cilantro. Serve immediately — avocado browns quickly."
           }
         ]
       },
