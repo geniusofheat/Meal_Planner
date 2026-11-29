@@ -255,7 +255,21 @@
           "3 cups (600 g) sugar",
           "2 tbsp lemon juice"
         ],
-        "prep": "Mash blackberries in a large heavy pot. Add sugar and lemon juice. Bring to a boil over medium-high heat, stirring constantly. Cook until mixture thickens and reaches 220°F, about 20 minutes. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Mash blackberries in a large heavy pot. Add sugar and lemon juice. Bring to a boil over medium-high heat, stirring constantly. Cook until mixture thickens and reaches 220°F, about 20 minutes. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Mash the berries",
+            "text": "Mash blackberries in a large heavy pot. Add sugar and lemon juice."
+          },
+          {
+            "title": "Cook the jam",
+            "text": "Bring to a boil over medium-high heat, stirring constantly. Cook until mixture thickens and reaches 220°F, about 20 minutes."
+          },
+          {
+            "title": "Jar the jam",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       },
       {
         "name": "Blueberry Jam",
@@ -266,7 +280,25 @@
           "3 tbsp lemon juice",
           "1 packet (1.75 oz) powdered pectin"
         ],
-        "prep": "Crush blueberries in a large pot. Stir in lemon juice and pectin. Bring to a full rolling boil. Add all sugar at once and return to a hard boil. Boil 1 minute, stirring constantly. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Crush blueberries in a large pot. Stir in lemon juice and pectin. Bring to a full rolling boil. Add all sugar at once and return to a hard boil. Boil 1 minute, stirring constantly. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Prepare the berries",
+            "text": "Crush blueberries in a large pot. Stir in lemon juice and pectin."
+          },
+          {
+            "title": "Boil with sugar",
+            "text": "Bring to a full rolling boil. Add all sugar at once and return to a hard boil. Boil 1 minute, stirring constantly."
+          },
+          {
+            "title": "Skim the foam",
+            "text": "Skim foam."
+          },
+          {
+            "title": "Jar the jam",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       },
       {
         "name": "Classic Strawberry Jam",
@@ -276,7 +308,25 @@
           "3 cups (600 g) sugar",
           "2 tbsp lemon juice"
         ],
-        "prep": "Combine crushed strawberries, sugar, and lemon juice in a large heavy-bottomed pot. Bring to a boil over medium-high heat, stirring constantly. Continue boiling and stirring until mixture thickens and reaches 220°F on a candy thermometer, about 20 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Combine crushed strawberries, sugar, and lemon juice in a large heavy-bottomed pot. Bring to a boil over medium-high heat, stirring constantly. Continue boiling and stirring until mixture thickens and reaches 220°F on a candy thermometer, about 20 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Combine the ingredients",
+            "text": "Combine crushed strawberries, sugar, and lemon juice in a large heavy-bottomed pot."
+          },
+          {
+            "title": "Cook the jam",
+            "text": "Bring to a boil over medium-high heat, stirring constantly. Continue boiling and stirring until mixture thickens and reaches 220°F on a candy thermometer, about 20 minutes."
+          },
+          {
+            "title": "Skim the foam",
+            "text": "Skim foam."
+          },
+          {
+            "title": "Jar the jam",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       },
       {
         "name": "Plum Jam",
@@ -287,7 +337,25 @@
           "2 tbsp lemon juice",
           "1 tsp cinnamon"
         ],
-        "prep": "Combine plums, sugar, lemon juice, and cinnamon in a heavy pot. Bring to a boil over medium-high heat, stirring often. Cook until thickened and reaching 220°F, about 25 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Combine plums, sugar, lemon juice, and cinnamon in a heavy pot. Bring to a boil over medium-high heat, stirring often. Cook until thickened and reaching 220°F, about 25 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Combine the ingredients",
+            "text": "Combine plums, sugar, lemon juice, and cinnamon in a heavy pot."
+          },
+          {
+            "title": "Cook the jam",
+            "text": "Bring to a boil over medium-high heat, stirring often. Cook until thickened and reaching 220°F, about 25 minutes."
+          },
+          {
+            "title": "Skim the foam",
+            "text": "Skim foam."
+          },
+          {
+            "title": "Jar the jam",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       },
       {
         "name": "Raspberry Jam",
@@ -297,7 +365,21 @@
           "3 cups (600 g) sugar",
           "2 tbsp lemon juice"
         ],
-        "prep": "Combine raspberries, sugar, and lemon juice in a heavy pot. Bring to a boil over medium-high heat, stirring constantly. Cook until thickened and reaching 220°F, about 15 minutes. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Combine raspberries, sugar, and lemon juice in a heavy pot. Bring to a boil over medium-high heat, stirring constantly. Cook until thickened and reaching 220°F, about 15 minutes. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Combine the ingredients",
+            "text": "Combine raspberries, sugar, and lemon juice in a heavy pot."
+          },
+          {
+            "title": "Cook the jam",
+            "text": "Bring to a boil over medium-high heat, stirring constantly. Cook until thickened and reaching 220°F, about 15 minutes."
+          },
+          {
+            "title": "Jar the jam",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       }
     ]
   },
@@ -316,7 +398,25 @@
           "3 cups (600 g) sugar",
           "1 tsp cinnamon"
         ],
-        "prep": "Combine apple juice and pectin in a pot. Bring to a full rolling boil. Add sugar and cinnamon all at once and return to a hard boil. Boil exactly 1 minute, stirring constantly. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Combine apple juice and pectin in a pot. Bring to a full rolling boil. Add sugar and cinnamon all at once and return to a hard boil. Boil exactly 1 minute, stirring constantly. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Boil the juice",
+            "text": "Combine apple juice and pectin in a pot. Bring to a full rolling boil."
+          },
+          {
+            "title": "Add the sugar",
+            "text": "Add sugar and cinnamon all at once and return to a hard boil. Boil exactly 1 minute, stirring constantly."
+          },
+          {
+            "title": "Skim the foam",
+            "text": "Skim foam."
+          },
+          {
+            "title": "Jar the jelly",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       },
       {
         "name": "Grape Jelly",
@@ -326,7 +426,25 @@
           "1 packet (1.75 oz) powdered pectin",
           "3 cups (600 g) sugar"
         ],
-        "prep": "Combine grape juice and pectin in a large pot. Bring to a full rolling boil over high heat, stirring constantly. Add all sugar at once and return to a hard boil. Boil exactly 1 minute, stirring constantly. Skim foam. Pour into sterilized jars and seal. Process in a water bath 10 minutes."
+        "prep": "Combine grape juice and pectin in a large pot. Bring to a full rolling boil over high heat, stirring constantly. Add all sugar at once and return to a hard boil. Boil exactly 1 minute, stirring constantly. Skim foam. Pour into sterilized jars and seal. Process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Boil the juice",
+            "text": "Combine grape juice and pectin in a large pot. Bring to a full rolling boil over high heat, stirring constantly."
+          },
+          {
+            "title": "Add the sugar",
+            "text": "Add all sugar at once and return to a hard boil. Boil exactly 1 minute, stirring constantly."
+          },
+          {
+            "title": "Skim the foam",
+            "text": "Skim foam."
+          },
+          {
+            "title": "Jar the jelly",
+            "text": "Pour into sterilized jars and seal. Process in a water bath 10 minutes."
+          }
+        ]
       }
     ]
   },
@@ -344,7 +462,25 @@
           "2½ cups (500 g) sugar",
           "3 tbsp lemon juice"
         ],
-        "prep": "Combine cherries, sugar, and lemon juice in a heavy pot. Bring to a boil over medium heat, stirring often. Simmer until thickened and syrupy, about 20 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Combine cherries, sugar, and lemon juice in a heavy pot. Bring to a boil over medium heat, stirring often. Simmer until thickened and syrupy, about 20 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Combine the ingredients",
+            "text": "Combine cherries, sugar, and lemon juice in a heavy pot."
+          },
+          {
+            "title": "Cook the preserves",
+            "text": "Bring to a boil over medium heat, stirring often. Simmer until thickened and syrupy, about 20 minutes."
+          },
+          {
+            "title": "Skim the foam",
+            "text": "Skim foam."
+          },
+          {
+            "title": "Jar the preserves",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       },
       {
         "name": "Orange Marmalade",
@@ -355,7 +491,29 @@
           "4 cups (800 g) sugar",
           "3 cups (720 ml) water"
         ],
-        "prep": "Slice oranges and lemon paper thin, removing seeds. Combine fruit and water in a large pot. Simmer uncovered 30 minutes until rind is soft. Add sugar and stir to dissolve. Boil rapidly until mixture reaches 220°F on a candy thermometer, about 25 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Slice oranges and lemon paper thin, removing seeds. Combine fruit and water in a large pot. Simmer uncovered 30 minutes until rind is soft. Add sugar and stir to dissolve. Boil rapidly until mixture reaches 220°F on a candy thermometer, about 25 minutes. Skim foam. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Prepare the fruit",
+            "text": "Slice oranges and lemon paper thin, removing seeds. Combine fruit and water in a large pot."
+          },
+          {
+            "title": "Soften the rind",
+            "text": "Simmer uncovered 30 minutes until rind is soft."
+          },
+          {
+            "title": "Cook with sugar",
+            "text": "Add sugar and stir to dissolve. Boil rapidly until mixture reaches 220°F on a candy thermometer, about 25 minutes."
+          },
+          {
+            "title": "Skim the foam",
+            "text": "Skim foam."
+          },
+          {
+            "title": "Jar the marmalade",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       },
       {
         "name": "Peach Preserves",
@@ -366,7 +524,25 @@
           "2 tbsp lemon juice",
           "1 tsp vanilla extract"
         ],
-        "prep": "Combine peaches, sugar, and lemon juice in a heavy pot. Let sit 30 minutes until juices release. Bring to a boil over medium heat, stirring often. Simmer until thick and glossy, about 30 minutes. Stir in vanilla. Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+        "prep": "Combine peaches, sugar, and lemon juice in a heavy pot. Let sit 30 minutes until juices release. Bring to a boil over medium heat, stirring often. Simmer until thick and glossy, about 30 minutes. Stir in vanilla. Pour into sterilized jars, seal, and process in a water bath 10 minutes.",
+        "steps": [
+          {
+            "title": "Macerate the peaches",
+            "text": "Combine peaches, sugar, and lemon juice in a heavy pot. Let sit 30 minutes until juices release."
+          },
+          {
+            "title": "Cook the preserves",
+            "text": "Bring to a boil over medium heat, stirring often. Simmer until thick and glossy, about 30 minutes."
+          },
+          {
+            "title": "Add the vanilla",
+            "text": "Stir in vanilla."
+          },
+          {
+            "title": "Jar the preserves",
+            "text": "Pour into sterilized jars, seal, and process in a water bath 10 minutes."
+          }
+        ]
       }
     ]
   }

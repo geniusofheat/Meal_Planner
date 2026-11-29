@@ -14,7 +14,29 @@
           "2 tsp freshly cracked black pepper",
           "Salt for pasta water"
         ],
-        "prep": "Bring a large pot of lightly salted water to a boil. Cook pasta until just under al dente — about 2 minutes less than package directions. Toast cracked black pepper in a large dry skillet over medium heat 1 minute. Reserve 1 cup pasta water. Add ¾ cup pasta water to the skillet. Add drained pasta and toss. Remove from heat. Mix cheeses with remaining pasta water into a paste. Add to pasta, tossing vigorously until creamy and silky. Serve immediately."
+        "prep": "Bring a large pot of lightly salted water to a boil. Cook pasta until just under al dente — about 2 minutes less than package directions. Toast cracked black pepper in a large dry skillet over medium heat 1 minute. Reserve 1 cup pasta water. Add ¾ cup pasta water to the skillet. Add drained pasta and toss. Remove from heat. Mix cheeses with remaining pasta water into a paste. Add to pasta, tossing vigorously until creamy and silky. Serve immediately.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Bring a large pot of lightly salted water to a boil. Cook pasta until just under al dente — about 2 minutes less than package directions."
+          },
+          {
+            "title": "Toast the pepper",
+            "text": "Toast cracked black pepper in a large dry skillet over medium heat 1 minute. Reserve 1 cup pasta water. Add ¾ cup pasta water to the skillet."
+          },
+          {
+            "title": "Toss the pasta",
+            "text": "Add drained pasta and toss. Remove from heat."
+          },
+          {
+            "title": "Make the cheese paste",
+            "text": "Mix cheeses with remaining pasta water into a paste. Add to pasta, tossing vigorously until creamy and silky."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "name": "Pasta Carbonara",
@@ -28,7 +50,29 @@
           "Freshly cracked black pepper",
           "Salt for pasta water"
         ],
-        "prep": "Cook pasta in salted water until al dente. While pasta cooks render guanciale in a large skillet over medium heat until crispy. Remove from heat. Whisk egg yolks, whole egg, and cheeses together with a generous amount of black pepper. Reserve 1 cup pasta water. Drain pasta and add to skillet off the heat. Add egg mixture and toss quickly while adding pasta water a splash at a time until sauce is creamy and coats the pasta. Serve immediately."
+        "prep": "Cook pasta in salted water until al dente. While pasta cooks render guanciale in a large skillet over medium heat until crispy. Remove from heat. Whisk egg yolks, whole egg, and cheeses together with a generous amount of black pepper. Reserve 1 cup pasta water. Drain pasta and add to skillet off the heat. Add egg mixture and toss quickly while adding pasta water a splash at a time until sauce is creamy and coats the pasta. Serve immediately.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta in salted water until al dente."
+          },
+          {
+            "title": "Render the guanciale",
+            "text": "While pasta cooks render guanciale in a large skillet over medium heat until crispy. Remove from heat."
+          },
+          {
+            "title": "Make the egg mixture",
+            "text": "Whisk egg yolks, whole egg, and cheeses together with a generous amount of black pepper. Reserve 1 cup pasta water."
+          },
+          {
+            "title": "Toss and combine",
+            "text": "Drain pasta and add to skillet off the heat. Add egg mixture and toss quickly while adding pasta water a splash at a time until sauce is creamy and coats the pasta."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "name": "Spaghetti Bolognese",
@@ -50,7 +94,33 @@
           "Fresh basil",
           "Parmesan for serving"
         ],
-        "prep": "Heat olive oil in a large heavy pot over medium heat. Add pancetta and cook until fat renders. Add onion, celery, and carrot and cook until softened, about 8 minutes. Add garlic and cook 1 minute. Add ground beef and cook until browned. Add wine and cook until evaporated. Add milk and cook until absorbed. Add crushed tomatoes and tomato paste. Season with salt and pepper. Simmer on low heat uncovered at least 2 hours stirring occasionally. Cook pasta according to package. Toss with sauce and serve with Parmesan."
+        "prep": "Heat olive oil in a large heavy pot over medium heat. Add pancetta and cook until fat renders. Add onion, celery, and carrot and cook until softened, about 8 minutes. Add garlic and cook 1 minute. Add ground beef and cook until browned. Add wine and cook until evaporated. Add milk and cook until absorbed. Add crushed tomatoes and tomato paste. Season with salt and pepper. Simmer on low heat uncovered at least 2 hours stirring occasionally. Cook pasta according to package. Toss with sauce and serve with Parmesan.",
+        "steps": [
+          {
+            "title": "Build the base",
+            "text": "Heat olive oil in a large heavy pot over medium heat. Add pancetta and cook until fat renders. Add onion, celery, and carrot and cook until softened, about 8 minutes. Add garlic and cook 1 minute."
+          },
+          {
+            "title": "Brown the beef",
+            "text": "Add ground beef and cook until browned."
+          },
+          {
+            "title": "Add wine and milk",
+            "text": "Add wine and cook until evaporated. Add milk and cook until absorbed."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Add crushed tomatoes and tomato paste. Season with salt and pepper. Simmer on low heat uncovered at least 2 hours stirring occasionally."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta according to package."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss with sauce and serve with Parmesan."
+          }
+        ]
       },
       {
         "name": "Spaghetti Aglio e Olio",
@@ -64,7 +134,25 @@
           "Salt for pasta water",
           "Parmesan for serving (optional)"
         ],
-        "prep": "Cook spaghetti in heavily salted water until al dente. Reserve 1 cup pasta water. While pasta cooks heat olive oil in a large skillet over medium-low heat. Add sliced garlic and red pepper flakes. Cook gently, stirring frequently, until garlic is golden — about 3–4 minutes. Do not burn. Drain pasta and add directly to skillet with ½ cup pasta water. Toss vigorously over medium heat until pasta is coated and sauce is emulsified. Add more pasta water if needed. Toss in parsley and serve."
+        "prep": "Cook spaghetti in heavily salted water until al dente. Reserve 1 cup pasta water. While pasta cooks heat olive oil in a large skillet over medium-low heat. Add sliced garlic and red pepper flakes. Cook gently, stirring frequently, until garlic is golden — about 3–4 minutes. Do not burn. Drain pasta and add directly to skillet with ½ cup pasta water. Toss vigorously over medium heat until pasta is coated and sauce is emulsified. Add more pasta water if needed. Toss in parsley and serve.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook spaghetti in heavily salted water until al dente. Reserve 1 cup pasta water."
+          },
+          {
+            "title": "Infuse the oil",
+            "text": "While pasta cooks heat olive oil in a large skillet over medium-low heat. Add sliced garlic and red pepper flakes. Cook gently, stirring frequently, until garlic is golden — about 3–4 minutes. Do not burn."
+          },
+          {
+            "title": "Toss the pasta",
+            "text": "Drain pasta and add directly to skillet with ½ cup pasta water. Toss vigorously over medium heat until pasta is coated and sauce is emulsified. Add more pasta water if needed."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Toss in parsley and serve."
+          }
+        ]
       },
       {
         "name": "Spaghetti and Meatballs",
@@ -74,7 +162,33 @@
           "Meatballs: 500 g (1 lb) ground beef, ½ cup breadcrumbs, ¼ cup milk, 1 egg, 3 garlic cloves minced, ¼ cup Parmesan, 1 tsp dried oregano, salt and pepper",
           "Sauce: 2 cans (28 oz each) crushed tomatoes, 4 garlic cloves minced, 2 tbsp olive oil, 1 tsp sugar, fresh basil, salt and pepper"
         ],
-        "prep": "Combine all meatball ingredients and mix well. Roll into golf ball sized balls. Brown meatballs in olive oil in a large skillet over medium-high heat on all sides. Remove and set aside. In the same pot make sauce by cooking garlic in olive oil 1 minute. Add crushed tomatoes, sugar, basil, salt and pepper. Simmer 20 minutes. Add meatballs back into sauce and simmer 20 more minutes. Cook spaghetti according to package. Serve meatballs and sauce over spaghetti."
+        "prep": "Combine all meatball ingredients and mix well. Roll into golf ball sized balls. Brown meatballs in olive oil in a large skillet over medium-high heat on all sides. Remove and set aside. In the same pot make sauce by cooking garlic in olive oil 1 minute. Add crushed tomatoes, sugar, basil, salt and pepper. Simmer 20 minutes. Add meatballs back into sauce and simmer 20 more minutes. Cook spaghetti according to package. Serve meatballs and sauce over spaghetti.",
+        "steps": [
+          {
+            "title": "Shape the meatballs",
+            "text": "Combine all meatball ingredients and mix well. Roll into golf ball sized balls."
+          },
+          {
+            "title": "Brown the meatballs",
+            "text": "Brown meatballs in olive oil in a large skillet over medium-high heat on all sides. Remove and set aside."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "In the same pot make sauce by cooking garlic in olive oil 1 minute. Add crushed tomatoes, sugar, basil, salt and pepper. Simmer 20 minutes."
+          },
+          {
+            "title": "Simmer the meatballs",
+            "text": "Add meatballs back into sauce and simmer 20 more minutes."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Cook spaghetti according to package."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve meatballs and sauce over spaghetti."
+          }
+        ]
       },
       {
         "name": "Pasta Puttanesca",
@@ -91,7 +205,21 @@
           "Fresh parsley",
           "Salt and pepper"
         ],
-        "prep": "Cook pasta in salted water until al dente. Heat olive oil in a large skillet over medium heat. Add anchovies and cook until dissolved. Add garlic and red pepper flakes and cook 1 minute. Add crushed tomatoes and simmer 10 minutes. Add olives and capers. Season with salt and pepper. Drain pasta and toss with sauce. Garnish with fresh parsley."
+        "prep": "Cook pasta in salted water until al dente. Heat olive oil in a large skillet over medium heat. Add anchovies and cook until dissolved. Add garlic and red pepper flakes and cook 1 minute. Add crushed tomatoes and simmer 10 minutes. Add olives and capers. Season with salt and pepper. Drain pasta and toss with sauce. Garnish with fresh parsley.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta in salted water until al dente."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil in a large skillet over medium heat. Add anchovies and cook until dissolved. Add garlic and red pepper flakes and cook 1 minute. Add crushed tomatoes and simmer 10 minutes. Add olives and capers. Season with salt and pepper."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Drain pasta and toss with sauce. Garnish with fresh parsley."
+          }
+        ]
       },
       {
         "name": "Pasta Amatriciana",
@@ -107,7 +235,25 @@
           "Salt and black pepper",
           "2 tbsp olive oil"
         ],
-        "prep": "Cook guanciale in olive oil in a large skillet over medium heat until crispy. Add onion and cook until softened. Add red pepper flakes and wine and cook until evaporated. Add crushed tomatoes. Simmer 20 minutes. Season with salt and pepper. Cook pasta until al dente. Reserve ½ cup pasta water. Drain and toss with sauce adding pasta water as needed. Top with grated Pecorino."
+        "prep": "Cook guanciale in olive oil in a large skillet over medium heat until crispy. Add onion and cook until softened. Add red pepper flakes and wine and cook until evaporated. Add crushed tomatoes. Simmer 20 minutes. Season with salt and pepper. Cook pasta until al dente. Reserve ½ cup pasta water. Drain and toss with sauce adding pasta water as needed. Top with grated Pecorino.",
+        "steps": [
+          {
+            "title": "Render the guanciale",
+            "text": "Cook guanciale in olive oil in a large skillet over medium heat until crispy. Add onion and cook until softened. Add red pepper flakes and wine and cook until evaporated."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Add crushed tomatoes. Simmer 20 minutes. Season with salt and pepper."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta until al dente. Reserve ½ cup pasta water."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Drain and toss with sauce adding pasta water as needed. Top with grated Pecorino."
+          }
+        ]
       },
       {
         "name": "Pasta alla Norma",
@@ -123,7 +269,29 @@
           "Salt and pepper",
           "Oil for frying eggplant"
         ],
-        "prep": "Salt eggplant cubes and let sit 30 minutes. Pat dry. Fry in oil until golden and soft. Drain on paper towels. In a separate pan heat 4 tbsp olive oil and cook garlic 1 minute. Add crushed tomatoes, basil, salt and pepper. Simmer 15 minutes. Add fried eggplant. Cook pasta until al dente. Toss with sauce. Top with grated ricotta salata and fresh basil."
+        "prep": "Salt eggplant cubes and let sit 30 minutes. Pat dry. Fry in oil until golden and soft. Drain on paper towels. In a separate pan heat 4 tbsp olive oil and cook garlic 1 minute. Add crushed tomatoes, basil, salt and pepper. Simmer 15 minutes. Add fried eggplant. Cook pasta until al dente. Toss with sauce. Top with grated ricotta salata and fresh basil.",
+        "steps": [
+          {
+            "title": "Salt the eggplant",
+            "text": "Salt eggplant cubes and let sit 30 minutes. Pat dry."
+          },
+          {
+            "title": "Fry the eggplant",
+            "text": "Fry in oil until golden and soft. Drain on paper towels."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "In a separate pan heat 4 tbsp olive oil and cook garlic 1 minute. Add crushed tomatoes, basil, salt and pepper. Simmer 15 minutes. Add fried eggplant."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta until al dente."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss with sauce. Top with grated ricotta salata and fresh basil."
+          }
+        ]
       },
       {
         "name": "Fettuccine Alfredo",
@@ -136,7 +304,25 @@
           "Salt and white pepper",
           "Fresh parsley for garnish"
         ],
-        "prep": "Cook fettuccine in salted water until al dente. While pasta cooks melt butter in a large skillet over medium-low heat. Add heavy cream and simmer gently 5 minutes until slightly thickened. Remove from heat and stir in Parmesan until smooth. Season with salt and white pepper. Drain pasta reserving ½ cup pasta water. Add pasta to sauce and toss, adding pasta water as needed to achieve a silky consistency. Serve immediately."
+        "prep": "Cook fettuccine in salted water until al dente. While pasta cooks melt butter in a large skillet over medium-low heat. Add heavy cream and simmer gently 5 minutes until slightly thickened. Remove from heat and stir in Parmesan until smooth. Season with salt and white pepper. Drain pasta reserving ½ cup pasta water. Add pasta to sauce and toss, adding pasta water as needed to achieve a silky consistency. Serve immediately.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook fettuccine in salted water until al dente."
+          },
+          {
+            "title": "Make the cream sauce",
+            "text": "While pasta cooks melt butter in a large skillet over medium-low heat. Add heavy cream and simmer gently 5 minutes until slightly thickened. Remove from heat and stir in Parmesan until smooth. Season with salt and white pepper."
+          },
+          {
+            "title": "Toss the pasta",
+            "text": "Drain pasta reserving ½ cup pasta water. Add pasta to sauce and toss, adding pasta water as needed to achieve a silky consistency."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "name": "Pasta Primavera",
@@ -152,7 +338,29 @@
           "Salt and pepper",
           "Red pepper flakes"
         ],
-        "prep": "Cook pasta until al dente. Heat olive oil in a large skillet. Sauté all vegetables over medium-high heat until tender-crisp about 5–7 minutes. Add garlic and cook 1 minute. Add heavy cream and bring to a gentle simmer. Toss in drained pasta and Parmesan. Add pasta water as needed for consistency. Season with salt, pepper, and red pepper flakes. Top with fresh basil."
+        "prep": "Cook pasta until al dente. Heat olive oil in a large skillet. Sauté all vegetables over medium-high heat until tender-crisp about 5–7 minutes. Add garlic and cook 1 minute. Add heavy cream and bring to a gentle simmer. Toss in drained pasta and Parmesan. Add pasta water as needed for consistency. Season with salt, pepper, and red pepper flakes. Top with fresh basil.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta until al dente."
+          },
+          {
+            "title": "Sauté the vegetables",
+            "text": "Heat olive oil in a large skillet. Sauté all vegetables over medium-high heat until tender-crisp about 5–7 minutes. Add garlic and cook 1 minute."
+          },
+          {
+            "title": "Make the cream sauce",
+            "text": "Add heavy cream and bring to a gentle simmer."
+          },
+          {
+            "title": "Toss and season",
+            "text": "Toss in drained pasta and Parmesan. Add pasta water as needed for consistency. Season with salt, pepper, and red pepper flakes."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Top with fresh basil."
+          }
+        ]
       },
       {
         "name": "Shrimp Scampi Pasta",
@@ -169,7 +377,25 @@
           "Red pepper flakes",
           "Salt and pepper"
         ],
-        "prep": "Cook linguine until al dente. Heat olive oil and 2 tbsp butter in a large skillet over medium-high heat. Season shrimp with salt, pepper, and red pepper flakes. Add shrimp and cook 1–2 minutes per side until pink. Remove shrimp. Add garlic to same pan and cook 30 seconds. Add white wine and cook until reduced by half. Add remaining butter, lemon juice, and zest. Return shrimp. Toss with drained pasta and parsley."
+        "prep": "Cook linguine until al dente. Heat olive oil and 2 tbsp butter in a large skillet over medium-high heat. Season shrimp with salt, pepper, and red pepper flakes. Add shrimp and cook 1–2 minutes per side until pink. Remove shrimp. Add garlic to same pan and cook 30 seconds. Add white wine and cook until reduced by half. Add remaining butter, lemon juice, and zest. Return shrimp. Toss with drained pasta and parsley.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook linguine until al dente."
+          },
+          {
+            "title": "Sear the shrimp",
+            "text": "Heat olive oil and 2 tbsp butter in a large skillet over medium-high heat. Season shrimp with salt, pepper, and red pepper flakes. Add shrimp and cook 1–2 minutes per side until pink. Remove shrimp."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Add garlic to same pan and cook 30 seconds. Add white wine and cook until reduced by half. Add remaining butter, lemon juice, and zest."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Return shrimp. Toss with drained pasta and parsley."
+          }
+        ]
       },
       {
         "name": "Chicken Alfredo",
@@ -184,7 +410,25 @@
           "Salt, pepper, and Italian seasoning",
           "Olive oil"
         ],
-        "prep": "Season chicken with salt, pepper, and Italian seasoning. Cook in olive oil in a skillet over medium-high heat until cooked through. Slice and set aside. Cook fettuccine until al dente. In same skillet melt butter over medium-low heat. Add garlic and cook 1 minute. Add heavy cream and simmer 5 minutes. Stir in Parmesan until smooth. Toss with drained pasta. Top with sliced chicken and fresh parsley."
+        "prep": "Season chicken with salt, pepper, and Italian seasoning. Cook in olive oil in a skillet over medium-high heat until cooked through. Slice and set aside. Cook fettuccine until al dente. In same skillet melt butter over medium-low heat. Add garlic and cook 1 minute. Add heavy cream and simmer 5 minutes. Stir in Parmesan until smooth. Toss with drained pasta. Top with sliced chicken and fresh parsley.",
+        "steps": [
+          {
+            "title": "Cook the chicken",
+            "text": "Season chicken with salt, pepper, and Italian seasoning. Cook in olive oil in a skillet over medium-high heat until cooked through. Slice and set aside."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Cook fettuccine until al dente."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "In same skillet melt butter over medium-low heat. Add garlic and cook 1 minute. Add heavy cream and simmer 5 minutes. Stir in Parmesan until smooth."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss with drained pasta. Top with sliced chicken and fresh parsley."
+          }
+        ]
       },
       {
         "name": "Pasta e Fagioli",
@@ -203,7 +447,29 @@
           "Salt, pepper, red pepper flakes",
           "Parmesan rind (optional)"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion, celery, and carrot until softened, about 8 minutes. Add garlic and rosemary and cook 1 minute. Add crushed tomatoes and cook 5 minutes. Add broth and beans. Add Parmesan rind if using. Simmer 15 minutes. Add pasta directly to pot and cook until al dente. Season with salt, pepper, and red pepper flakes. Remove rosemary sprig and Parmesan rind. Drizzle with olive oil and serve."
+        "prep": "Heat olive oil in a large pot. Cook onion, celery, and carrot until softened, about 8 minutes. Add garlic and rosemary and cook 1 minute. Add crushed tomatoes and cook 5 minutes. Add broth and beans. Add Parmesan rind if using. Simmer 15 minutes. Add pasta directly to pot and cook until al dente. Season with salt, pepper, and red pepper flakes. Remove rosemary sprig and Parmesan rind. Drizzle with olive oil and serve.",
+        "steps": [
+          {
+            "title": "Build the base",
+            "text": "Heat olive oil in a large pot. Cook onion, celery, and carrot until softened, about 8 minutes. Add garlic and rosemary and cook 1 minute."
+          },
+          {
+            "title": "Add tomatoes and beans",
+            "text": "Add crushed tomatoes and cook 5 minutes. Add broth and beans. Add Parmesan rind if using."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Simmer 15 minutes."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Add pasta directly to pot and cook until al dente. Season with salt, pepper, and red pepper flakes."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Remove rosemary sprig and Parmesan rind. Drizzle with olive oil and serve."
+          }
+        ]
       },
       {
         "name": "Spaghetti alle Vongole",
@@ -218,7 +484,29 @@
           "¼ cup fresh flat-leaf parsley, chopped",
           "Salt and black pepper"
         ],
-        "prep": "Soak clams in cold salted water 30 minutes to purge grit. Cook spaghetti until al dente. Heat olive oil in a large deep skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add wine and bring to a boil. Add clams, cover, and cook until all clams open — about 5–7 minutes. Discard any that do not open. Drain pasta reserving ½ cup pasta water. Add pasta to clam pan and toss vigorously. Add pasta water if needed. Toss in parsley."
+        "prep": "Soak clams in cold salted water 30 minutes to purge grit. Cook spaghetti until al dente. Heat olive oil in a large deep skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add wine and bring to a boil. Add clams, cover, and cook until all clams open — about 5–7 minutes. Discard any that do not open. Drain pasta reserving ½ cup pasta water. Add pasta to clam pan and toss vigorously. Add pasta water if needed. Toss in parsley.",
+        "steps": [
+          {
+            "title": "Soak the clams",
+            "text": "Soak clams in cold salted water 30 minutes to purge grit."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Cook spaghetti until al dente."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil in a large deep skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add wine and bring to a boil."
+          },
+          {
+            "title": "Steam the clams",
+            "text": "Add clams, cover, and cook until all clams open — about 5–7 minutes. Discard any that do not open."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Drain pasta reserving ½ cup pasta water. Add pasta to clam pan and toss vigorously. Add pasta water if needed. Toss in parsley."
+          }
+        ]
       },
       {
         "name": "Orecchiette with Broccoli Rabe",
@@ -233,7 +521,25 @@
           "Pecorino Romano for serving",
           "Salt"
         ],
-        "prep": "Blanch broccoli rabe in salted boiling water 2 minutes. Remove and reserve the water. Add pasta to the same water and cook until al dente. Heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes and cook until golden. Add broccoli rabe and toss. Add cooked sausage if using. Drain pasta and add to skillet with a splash of pasta water. Toss everything together over medium heat. Serve with grated Pecorino."
+        "prep": "Blanch broccoli rabe in salted boiling water 2 minutes. Remove and reserve the water. Add pasta to the same water and cook until al dente. Heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes and cook until golden. Add broccoli rabe and toss. Add cooked sausage if using. Drain pasta and add to skillet with a splash of pasta water. Toss everything together over medium heat. Serve with grated Pecorino.",
+        "steps": [
+          {
+            "title": "Blanch the broccoli rabe",
+            "text": "Blanch broccoli rabe in salted boiling water 2 minutes. Remove and reserve the water."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Add pasta to the same water and cook until al dente."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil in a large skillet over medium heat. Add garlic and red pepper flakes and cook until golden. Add broccoli rabe and toss. Add cooked sausage if using."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Drain pasta and add to skillet with a splash of pasta water. Toss everything together over medium heat. Serve with grated Pecorino."
+          }
+        ]
       },
       {
         "name": "Vodka Pasta",
@@ -250,7 +556,21 @@
           "Fresh basil",
           "Salt and pepper"
         ],
-        "prep": "Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add vodka and cook until mostly evaporated, about 2 minutes. Add crushed tomatoes and simmer 15 minutes. Stir in heavy cream and simmer 5 more minutes. Season with salt and pepper. Cook penne until al dente. Toss with sauce. Finish with Parmesan and fresh basil."
+        "prep": "Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add vodka and cook until mostly evaporated, about 2 minutes. Add crushed tomatoes and simmer 15 minutes. Stir in heavy cream and simmer 5 more minutes. Season with salt and pepper. Cook penne until al dente. Toss with sauce. Finish with Parmesan and fresh basil.",
+        "steps": [
+          {
+            "title": "Make the sauce",
+            "text": "Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add vodka and cook until mostly evaporated, about 2 minutes. Add crushed tomatoes and simmer 15 minutes. Stir in heavy cream and simmer 5 more minutes. Season with salt and pepper."
+          },
+          {
+            "title": "Cook the pasta",
+            "text": "Cook penne until al dente."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss with sauce. Finish with Parmesan and fresh basil."
+          }
+        ]
       }
     ]
   },
@@ -269,7 +589,33 @@
           "Ricotta Layer: 900 g (32 oz) ricotta, 2 eggs, ½ cup Parmesan, salt and pepper",
           "400 g (14 oz) shredded mozzarella"
         ],
-        "prep": "Make meat sauce by browning meats with onion and garlic. Add tomatoes, paste, and herbs. Simmer 30 minutes. Make béchamel by melting butter, whisking in flour, then gradually adding milk, stirring until thick. Mix ricotta with eggs, Parmesan, salt, and pepper. Preheat oven to 375°F (190°C). Layer meat sauce, noodles, ricotta mixture, béchamel, and mozzarella. Repeat layers ending with mozzarella on top. Cover with foil and bake 45 minutes. Uncover and bake 15 more minutes until bubbly and golden."
+        "prep": "Make meat sauce by browning meats with onion and garlic. Add tomatoes, paste, and herbs. Simmer 30 minutes. Make béchamel by melting butter, whisking in flour, then gradually adding milk, stirring until thick. Mix ricotta with eggs, Parmesan, salt, and pepper. Preheat oven to 375°F (190°C). Layer meat sauce, noodles, ricotta mixture, béchamel, and mozzarella. Repeat layers ending with mozzarella on top. Cover with foil and bake 45 minutes. Uncover and bake 15 more minutes until bubbly and golden.",
+        "steps": [
+          {
+            "title": "Make the meat sauce",
+            "text": "Make meat sauce by browning meats with onion and garlic. Add tomatoes, paste, and herbs. Simmer 30 minutes."
+          },
+          {
+            "title": "Make the béchamel",
+            "text": "Make béchamel by melting butter, whisking in flour, then gradually adding milk, stirring until thick."
+          },
+          {
+            "title": "Mix the ricotta",
+            "text": "Mix ricotta with eggs, Parmesan, salt, and pepper."
+          },
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375°F (190°C)."
+          },
+          {
+            "title": "Layer the lasagna",
+            "text": "Layer meat sauce, noodles, ricotta mixture, béchamel, and mozzarella. Repeat layers ending with mozzarella on top."
+          },
+          {
+            "title": "Bake the lasagna",
+            "text": "Cover with foil and bake 45 minutes. Uncover and bake 15 more minutes until bubbly and golden."
+          }
+        ]
       },
       {
         "name": "Baked Ziti",
@@ -287,15 +633,37 @@
           "2 tbsp olive oil",
           "Salt, pepper, Italian seasoning"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook pasta until very al dente. Brown meat with onion and garlic. Add crushed tomatoes and sauce. Season and simmer 15 minutes. Mix ricotta with half the mozzarella and all the Parmesan. In a large baking dish layer half the pasta, half the meat sauce, all the ricotta mixture, remaining pasta, remaining sauce. Top with remaining mozzarella. Bake covered 30 minutes. Uncover and bake 15 more minutes until bubbly."
+        "prep": "Preheat oven to 375°F (190°C). Cook pasta until very al dente. Brown meat with onion and garlic. Add crushed tomatoes and sauce. Season and simmer 15 minutes. Mix ricotta with half the mozzarella and all the Parmesan. In a large baking dish layer half the pasta, half the meat sauce, all the ricotta mixture, remaining pasta, remaining sauce. Top with remaining mozzarella. Bake covered 30 minutes. Uncover and bake 15 more minutes until bubbly.",
+        "steps": [
+          {
+            "title": "Preheat and cook pasta",
+            "text": "Preheat oven to 375°F (190°C). Cook pasta until very al dente."
+          },
+          {
+            "title": "Make the meat sauce",
+            "text": "Brown meat with onion and garlic. Add crushed tomatoes and sauce. Season and simmer 15 minutes."
+          },
+          {
+            "title": "Mix the cheeses",
+            "text": "Mix ricotta with half the mozzarella and all the Parmesan."
+          },
+          {
+            "title": "Assemble the ziti",
+            "text": "In a large baking dish layer half the pasta, half the meat sauce, all the ricotta mixture, remaining pasta, remaining sauce. Top with remaining mozzarella."
+          },
+          {
+            "title": "Bake the ziti",
+            "text": "Bake covered 30 minutes. Uncover and bake 15 more minutes until bubbly."
+          }
+        ]
       },
       {
         "name": "Mac and Cheese",
         "servings": "8 servings",
         "ingredients": [
           "500 g (1 lb) elbow macaroni",
-          "4 tbsp unsalted butter",
-          "¼ cup (30 g) all-purpose flour",
+          "4 tbsp unsalted butter (roux)",
+          "¼ cup (30 g) all-purpose flour (roux)",
           "3 cups (720 ml) whole milk",
           "1 cup (240 ml) heavy cream",
           "3 cups shredded sharp cheddar",
@@ -305,7 +673,29 @@
           "Salt and white pepper",
           "1 cup breadcrumbs mixed with 2 tbsp melted butter for topping"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook macaroni until very al dente. Make sauce: melt butter over medium heat, whisk in flour and cook 1 minute. Gradually whisk in milk and cream until smooth. Cook until thickened. Remove from heat and stir in cheeses, mustard, paprika, salt, and pepper until smooth. Combine sauce with pasta. Pour into a greased baking dish. Top with buttered breadcrumbs. Bake 25–30 minutes until golden and bubbly."
+        "prep": "Preheat oven to 375°F (190°C). Cook macaroni until very al dente. Make sauce: melt butter over medium heat, whisk in flour and cook 1 minute. Gradually whisk in milk and cream until smooth. Cook until thickened. Remove from heat and stir in cheeses, mustard, paprika, salt, and pepper until smooth. Combine sauce with pasta. Pour into a greased baking dish. Top with buttered breadcrumbs. Bake 25–30 minutes until golden and bubbly.",
+        "steps": [
+          {
+            "title": "Preheat and cook pasta",
+            "text": "Preheat oven to 375°F (190°C). Cook macaroni until very al dente."
+          },
+          {
+            "title": "Make the roux",
+            "text": "Make sauce: melt butter over medium heat, whisk in flour and cook 1 minute."
+          },
+          {
+            "title": "Make the cheese sauce",
+            "text": "Gradually whisk in milk and cream until smooth. Cook until thickened. Remove from heat and stir in cheeses, mustard, paprika, salt, and pepper until smooth."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Combine sauce with pasta. Pour into a greased baking dish. Top with buttered breadcrumbs."
+          },
+          {
+            "title": "Bake until golden",
+            "text": "Bake 25–30 minutes until golden and bubbly."
+          }
+        ]
       },
       {
         "name": "Stuffed Shells",
@@ -316,7 +706,25 @@
           "3 cups marinara sauce",
           "1 cup shredded mozzarella for topping"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Mix ricotta filling ingredients together. Spread 1 cup marinara on the bottom of a 9x13 baking dish. Fill each cooked shell with ricotta mixture using a spoon or piping bag. Place filled shells in dish. Pour remaining marinara over shells. Top with shredded mozzarella. Cover with foil and bake 30 minutes. Uncover and bake 10 more minutes until cheese is golden and bubbling."
+        "prep": "Preheat oven to 375°F (190°C). Mix ricotta filling ingredients together. Spread 1 cup marinara on the bottom of a 9x13 baking dish. Fill each cooked shell with ricotta mixture using a spoon or piping bag. Place filled shells in dish. Pour remaining marinara over shells. Top with shredded mozzarella. Cover with foil and bake 30 minutes. Uncover and bake 10 more minutes until cheese is golden and bubbling.",
+        "steps": [
+          {
+            "title": "Prepare the filling",
+            "text": "Preheat oven to 375°F (190°C). Mix ricotta filling ingredients together."
+          },
+          {
+            "title": "Fill the shells",
+            "text": "Spread 1 cup marinara on the bottom of a 9x13 baking dish. Fill each cooked shell with ricotta mixture using a spoon or piping bag. Place filled shells in dish."
+          },
+          {
+            "title": "Add sauce and cheese",
+            "text": "Pour remaining marinara over shells. Top with shredded mozzarella."
+          },
+          {
+            "title": "Bake the shells",
+            "text": "Cover with foil and bake 30 minutes. Uncover and bake 10 more minutes until cheese is golden and bubbling."
+          }
+        ]
       },
       {
         "name": "Baked Mostaccioli",
@@ -333,7 +741,29 @@
           "½ cup Parmesan",
           "Salt, pepper, Italian seasoning"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Brown meats with onion and garlic. Add tomatoes, sauce, and seasoning. Simmer 15 minutes. Mix ricotta with 1 cup mozzarella. In a 9x13 pan layer pasta, meat sauce, ricotta mixture. Repeat. Top with remaining mozzarella and Parmesan. Bake covered 30 minutes. Uncover 15 more minutes until golden and bubbly."
+        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Brown meats with onion and garlic. Add tomatoes, sauce, and seasoning. Simmer 15 minutes. Mix ricotta with 1 cup mozzarella. In a 9x13 pan layer pasta, meat sauce, ricotta mixture. Repeat. Top with remaining mozzarella and Parmesan. Bake covered 30 minutes. Uncover 15 more minutes until golden and bubbly.",
+        "steps": [
+          {
+            "title": "Preheat and cook pasta",
+            "text": "Preheat oven to 375°F (190°C). Cook pasta until al dente."
+          },
+          {
+            "title": "Make the meat sauce",
+            "text": "Brown meats with onion and garlic. Add tomatoes, sauce, and seasoning. Simmer 15 minutes."
+          },
+          {
+            "title": "Mix the ricotta",
+            "text": "Mix ricotta with 1 cup mozzarella."
+          },
+          {
+            "title": "Layer the pasta",
+            "text": "In a 9x13 pan layer pasta, meat sauce, ricotta mixture. Repeat. Top with remaining mozzarella and Parmesan."
+          },
+          {
+            "title": "Bake the mostaccioli",
+            "text": "Bake covered 30 minutes. Uncover 15 more minutes until golden and bubbly."
+          }
+        ]
       },
       {
         "name": "Cannelloni",
@@ -345,7 +775,33 @@
           "2 cups marinara sauce",
           "Mozzarella for topping"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook and season meat filling with garlic and spinach. Mix with ricotta, egg, and Parmesan. Make béchamel. Fill cannelloni tubes with meat mixture. Spread marinara on the bottom of a baking dish. Place filled cannelloni on top. Pour béchamel over everything. Top with mozzarella. Bake covered 30 minutes. Uncover 15 more minutes until golden."
+        "prep": "Preheat oven to 375°F (190°C). Cook and season meat filling with garlic and spinach. Mix with ricotta, egg, and Parmesan. Make béchamel. Fill cannelloni tubes with meat mixture. Spread marinara on the bottom of a baking dish. Place filled cannelloni on top. Pour béchamel over everything. Top with mozzarella. Bake covered 30 minutes. Uncover 15 more minutes until golden.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375°F (190°C)."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Cook and season meat filling with garlic and spinach. Mix with ricotta, egg, and Parmesan."
+          },
+          {
+            "title": "Make the béchamel",
+            "text": "Make béchamel."
+          },
+          {
+            "title": "Fill the cannelloni",
+            "text": "Fill cannelloni tubes with meat mixture."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Spread marinara on the bottom of a baking dish. Place filled cannelloni on top. Pour béchamel over everything. Top with mozzarella."
+          },
+          {
+            "title": "Bake the cannelloni",
+            "text": "Bake covered 30 minutes. Uncover 15 more minutes until golden."
+          }
+        ]
       },
       {
         "name": "Manicotti",
@@ -356,7 +812,25 @@
           "3 cups marinara sauce",
           "Extra mozzarella for topping"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Mix filling ingredients together. Fill manicotti tubes using a piping bag. Spread 1 cup marinara on the bottom of a 9x13 baking dish. Arrange filled manicotti in dish. Pour remaining marinara over top. Sprinkle with extra mozzarella. Cover with foil and bake 35 minutes. Uncover and bake 10 more minutes."
+        "prep": "Preheat oven to 375°F (190°C). Mix filling ingredients together. Fill manicotti tubes using a piping bag. Spread 1 cup marinara on the bottom of a 9x13 baking dish. Arrange filled manicotti in dish. Pour remaining marinara over top. Sprinkle with extra mozzarella. Cover with foil and bake 35 minutes. Uncover and bake 10 more minutes.",
+        "steps": [
+          {
+            "title": "Preheat and make filling",
+            "text": "Preheat oven to 375°F (190°C). Mix filling ingredients together."
+          },
+          {
+            "title": "Fill the manicotti",
+            "text": "Fill manicotti tubes using a piping bag."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Spread 1 cup marinara on the bottom of a 9x13 baking dish. Arrange filled manicotti in dish. Pour remaining marinara over top. Sprinkle with extra mozzarella."
+          },
+          {
+            "title": "Bake the manicotti",
+            "text": "Cover with foil and bake 35 minutes. Uncover and bake 10 more minutes."
+          }
+        ]
       },
       {
         "name": "Pasta al Forno",
@@ -373,7 +847,25 @@
           "½ cup Parmesan",
           "Olive oil, salt, pepper"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook pasta until very al dente. Brown meat with onion and garlic. Add tomatoes, salt, and pepper. Simmer 20 minutes. Toss pasta with sauce. Layer in a greased baking dish with salami, hard boiled eggs, and mozzarella. Top with remaining mozzarella and Parmesan. Bake 30–35 minutes until golden and bubbling."
+        "prep": "Preheat oven to 375°F (190°C). Cook pasta until very al dente. Brown meat with onion and garlic. Add tomatoes, salt, and pepper. Simmer 20 minutes. Toss pasta with sauce. Layer in a greased baking dish with salami, hard boiled eggs, and mozzarella. Top with remaining mozzarella and Parmesan. Bake 30–35 minutes until golden and bubbling.",
+        "steps": [
+          {
+            "title": "Preheat and cook pasta",
+            "text": "Preheat oven to 375°F (190°C). Cook pasta until very al dente."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Brown meat with onion and garlic. Add tomatoes, salt, and pepper. Simmer 20 minutes."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Toss pasta with sauce. Layer in a greased baking dish with salami, hard boiled eggs, and mozzarella. Top with remaining mozzarella and Parmesan."
+          },
+          {
+            "title": "Bake until golden",
+            "text": "Bake 30–35 minutes until golden and bubbling."
+          }
+        ]
       },
       {
         "name": "Spinach and Ricotta Baked Pasta",
@@ -389,7 +881,25 @@
           "2 garlic cloves, minced",
           "Salt, pepper, and nutmeg"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Mix ricotta, spinach, eggs, half the mozzarella, Parmesan, garlic, salt, pepper, and nutmeg. Toss pasta with ricotta mixture and half the marinara. Pour into a greased baking dish. Top with remaining marinara and mozzarella. Bake covered 25 minutes. Uncover 15 more minutes until golden."
+        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Mix ricotta, spinach, eggs, half the mozzarella, Parmesan, garlic, salt, pepper, and nutmeg. Toss pasta with ricotta mixture and half the marinara. Pour into a greased baking dish. Top with remaining marinara and mozzarella. Bake covered 25 minutes. Uncover 15 more minutes until golden.",
+        "steps": [
+          {
+            "title": "Preheat and cook pasta",
+            "text": "Preheat oven to 375°F (190°C). Cook pasta until al dente."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Mix ricotta, spinach, eggs, half the mozzarella, Parmesan, garlic, salt, pepper, and nutmeg."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Toss pasta with ricotta mixture and half the marinara. Pour into a greased baking dish. Top with remaining marinara and mozzarella."
+          },
+          {
+            "title": "Bake the pasta",
+            "text": "Bake covered 25 minutes. Uncover 15 more minutes until golden."
+          }
+        ]
       },
       {
         "name": "Four Cheese Baked Pasta",
@@ -404,7 +914,25 @@
           "Salt, pepper, and nutmeg",
           "Breadcrumbs for topping"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Combine all four cheeses with béchamel sauce. Season with salt, pepper, and nutmeg. Toss with pasta. Pour into a greased baking dish. Top with breadcrumbs. Bake 25–30 minutes until golden and bubbling."
+        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Combine all four cheeses with béchamel sauce. Season with salt, pepper, and nutmeg. Toss with pasta. Pour into a greased baking dish. Top with breadcrumbs. Bake 25–30 minutes until golden and bubbling.",
+        "steps": [
+          {
+            "title": "Preheat and cook pasta",
+            "text": "Preheat oven to 375°F (190°C). Cook pasta until al dente."
+          },
+          {
+            "title": "Make the cheese sauce",
+            "text": "Combine all four cheeses with béchamel sauce. Season with salt, pepper, and nutmeg."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Toss with pasta. Pour into a greased baking dish. Top with breadcrumbs."
+          },
+          {
+            "title": "Bake until golden",
+            "text": "Bake 25–30 minutes until golden and bubbling."
+          }
+        ]
       },
       {
         "name": "Baked Rigatoni with Sausage",
@@ -420,7 +948,25 @@
           "Fresh basil",
           "Olive oil, salt, pepper"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Brown sausage with onion and garlic. Add crushed tomatoes, basil, salt and pepper. Simmer 15 minutes. Toss pasta with sauce. Pour into a greased baking dish. Top with mozzarella and Parmesan. Bake 25–30 minutes until golden and bubbling."
+        "prep": "Preheat oven to 375°F (190°C). Cook pasta until al dente. Brown sausage with onion and garlic. Add crushed tomatoes, basil, salt and pepper. Simmer 15 minutes. Toss pasta with sauce. Pour into a greased baking dish. Top with mozzarella and Parmesan. Bake 25–30 minutes until golden and bubbling.",
+        "steps": [
+          {
+            "title": "Preheat and cook pasta",
+            "text": "Preheat oven to 375°F (190°C). Cook pasta until al dente."
+          },
+          {
+            "title": "Make the sausage sauce",
+            "text": "Brown sausage with onion and garlic. Add crushed tomatoes, basil, salt and pepper. Simmer 15 minutes."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Toss pasta with sauce. Pour into a greased baking dish. Top with mozzarella and Parmesan."
+          },
+          {
+            "title": "Bake until golden",
+            "text": "Bake 25–30 minutes until golden and bubbling."
+          }
+        ]
       },
       {
         "name": "Greek Pastitsio",
@@ -435,7 +981,29 @@
           "½ tsp allspice",
           "Béchamel: 4 tbsp butter, ¼ cup flour, 2 cups milk, 2 eggs, ½ cup Parmesan, salt and nutmeg"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Brown meat with onion and garlic. Add crushed tomatoes, cinnamon, allspice, salt and pepper. Simmer 20 minutes. Cook pasta and toss with half the meat sauce. Layer pasta in a greased baking dish. Top with remaining meat sauce. Make béchamel with eggs and Parmesan and pour over top. Bake 45 minutes until golden."
+        "prep": "Preheat oven to 375°F (190°C). Brown meat with onion and garlic. Add crushed tomatoes, cinnamon, allspice, salt and pepper. Simmer 20 minutes. Cook pasta and toss with half the meat sauce. Layer pasta in a greased baking dish. Top with remaining meat sauce. Make béchamel with eggs and Parmesan and pour over top. Bake 45 minutes until golden.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375°F (190°C)."
+          },
+          {
+            "title": "Make the meat sauce",
+            "text": "Brown meat with onion and garlic. Add crushed tomatoes, cinnamon, allspice, salt and pepper. Simmer 20 minutes."
+          },
+          {
+            "title": "Layer the pasta",
+            "text": "Cook pasta and toss with half the meat sauce. Layer pasta in a greased baking dish. Top with remaining meat sauce."
+          },
+          {
+            "title": "Add the béchamel",
+            "text": "Make béchamel with eggs and Parmesan and pour over top."
+          },
+          {
+            "title": "Bake until golden",
+            "text": "Bake 45 minutes until golden."
+          }
+        ]
       },
       {
         "name": "Tuna Noodle Casserole",
@@ -451,7 +1019,25 @@
           "Salt and pepper",
           "1 cup crushed crackers or breadcrumbs mixed with 2 tbsp butter"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Cook noodles until al dente. Mix cream of mushroom soup, milk, sour cream, tuna, peas, and 1 cup cheddar. Season with salt and pepper. Toss with noodles. Pour into a greased baking dish. Top with remaining cheddar and buttered cracker crumbs. Bake 25–30 minutes until golden and bubbly."
+        "prep": "Preheat oven to 375°F (190°C). Cook noodles until al dente. Mix cream of mushroom soup, milk, sour cream, tuna, peas, and 1 cup cheddar. Season with salt and pepper. Toss with noodles. Pour into a greased baking dish. Top with remaining cheddar and buttered cracker crumbs. Bake 25–30 minutes until golden and bubbly.",
+        "steps": [
+          {
+            "title": "Preheat and cook noodles",
+            "text": "Preheat oven to 375°F (190°C). Cook noodles until al dente."
+          },
+          {
+            "title": "Mix the filling",
+            "text": "Mix cream of mushroom soup, milk, sour cream, tuna, peas, and 1 cup cheddar. Season with salt and pepper."
+          },
+          {
+            "title": "Assemble the casserole",
+            "text": "Toss with noodles. Pour into a greased baking dish. Top with remaining cheddar and buttered cracker crumbs."
+          },
+          {
+            "title": "Bake until golden",
+            "text": "Bake 25–30 minutes until golden and bubbly."
+          }
+        ]
       },
       {
         "name": "Pastitsio with Lamb",
@@ -466,7 +1052,29 @@
           "½ tsp cumin",
           "Béchamel: 4 tbsp butter, ¼ cup flour, 2 cups milk, 2 eggs beaten, ½ cup Kefalotyri or Parmesan, salt and nutmeg"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Brown lamb with onion and garlic. Add tomatoes, cinnamon, and cumin. Simmer 20 minutes. Cook pasta and layer in a greased baking dish. Pour meat sauce over pasta. Make béchamel, stir in eggs and cheese, and pour over top. Bake 40–45 minutes until golden."
+        "prep": "Preheat oven to 375°F (190°C). Brown lamb with onion and garlic. Add tomatoes, cinnamon, and cumin. Simmer 20 minutes. Cook pasta and layer in a greased baking dish. Pour meat sauce over pasta. Make béchamel, stir in eggs and cheese, and pour over top. Bake 40–45 minutes until golden.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375°F (190°C)."
+          },
+          {
+            "title": "Make the meat sauce",
+            "text": "Brown lamb with onion and garlic. Add tomatoes, cinnamon, and cumin. Simmer 20 minutes."
+          },
+          {
+            "title": "Layer the pasta",
+            "text": "Cook pasta and layer in a greased baking dish. Pour meat sauce over pasta."
+          },
+          {
+            "title": "Add the béchamel",
+            "text": "Make béchamel, stir in eggs and cheese, and pour over top."
+          },
+          {
+            "title": "Bake until golden",
+            "text": "Bake 40–45 minutes until golden."
+          }
+        ]
       },
       {
         "name": "Lasagna Rolls",
@@ -477,7 +1085,25 @@
           "3 cups marinara sauce",
           "Extra mozzarella for topping"
         ],
-        "prep": "Preheat oven to 375°F (190°C). Mix filling ingredients. Spread filling on each cooked lasagna noodle and roll up tightly. Pour 1 cup marinara in a baking dish. Place rolls seam side down. Pour remaining marinara over top. Cover with mozzarella. Bake covered 25 minutes. Uncover and bake 10 more minutes until golden."
+        "prep": "Preheat oven to 375°F (190°C). Mix filling ingredients. Spread filling on each cooked lasagna noodle and roll up tightly. Pour 1 cup marinara in a baking dish. Place rolls seam side down. Pour remaining marinara over top. Cover with mozzarella. Bake covered 25 minutes. Uncover and bake 10 more minutes until golden.",
+        "steps": [
+          {
+            "title": "Preheat and make filling",
+            "text": "Preheat oven to 375°F (190°C). Mix filling ingredients."
+          },
+          {
+            "title": "Roll the noodles",
+            "text": "Spread filling on each cooked lasagna noodle and roll up tightly."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Pour 1 cup marinara in a baking dish. Place rolls seam side down. Pour remaining marinara over top. Cover with mozzarella."
+          },
+          {
+            "title": "Bake the rolls",
+            "text": "Bake covered 25 minutes. Uncover and bake 10 more minutes until golden."
+          }
+        ]
       }
     ]
   },
@@ -494,7 +1120,29 @@
           "Filling: 450 g (16 oz) ricotta, 1 cup mozzarella shredded, ½ cup Parmesan, 1 egg, salt and pepper and fresh basil",
           "Sauce: 2 cups marinara or brown butter with sage"
         ],
-        "prep": "Make pasta dough by mounding flour and forming a well. Add eggs, oil, and salt. Mix until dough forms. Knead 10 minutes until smooth and elastic. Rest 30 minutes wrapped. Roll out thin using a pasta machine or rolling pin. Place small mounds of filling 2 inches apart on one sheet. Brush between filling with water. Place second sheet on top and press firmly around filling. Cut into squares with a pastry wheel. Cook in salted boiling water 3–4 minutes until they float and are tender."
+        "prep": "Make pasta dough by mounding flour and forming a well. Add eggs, oil, and salt. Mix until dough forms. Knead 10 minutes until smooth and elastic. Rest 30 minutes wrapped. Roll out thin using a pasta machine or rolling pin. Place small mounds of filling 2 inches apart on one sheet. Brush between filling with water. Place second sheet on top and press firmly around filling. Cut into squares with a pastry wheel. Cook in salted boiling water 3–4 minutes until they float and are tender.",
+        "steps": [
+          {
+            "title": "Make the pasta dough",
+            "text": "Make pasta dough by mounding flour and forming a well. Add eggs, oil, and salt. Mix until dough forms. Knead 10 minutes until smooth and elastic."
+          },
+          {
+            "title": "Rest the dough",
+            "text": "Rest 30 minutes wrapped."
+          },
+          {
+            "title": "Roll the dough",
+            "text": "Roll out thin using a pasta machine or rolling pin."
+          },
+          {
+            "title": "Fill the ravioli",
+            "text": "Place small mounds of filling 2 inches apart on one sheet. Brush between filling with water. Place second sheet on top and press firmly around filling."
+          },
+          {
+            "title": "Cut and cook",
+            "text": "Cut into squares with a pastry wheel. Cook in salted boiling water 3–4 minutes until they float and are tender."
+          }
+        ]
       },
       {
         "name": "Butternut Squash Ravioli",
@@ -504,7 +1152,33 @@
           "Filling: 2 cups roasted butternut squash, mashed, 2 tbsp Parmesan, 1 tbsp ricotta, pinch nutmeg, salt and pepper",
           "Sauce: ½ cup (115 g) butter, 8 fresh sage leaves, ¼ cup Parmesan, black pepper"
         ],
-        "prep": "Make pasta dough and rest. Roast squash at 400°F until tender, scoop out and mash with Parmesan, ricotta, nutmeg, salt and pepper. Roll and fill pasta dough as in cheese ravioli recipe. Cook ravioli in salted boiling water 3–4 minutes. Make brown butter sauce by cooking butter with sage leaves until butter turns golden and nutty. Toss ravioli with brown butter and sage. Top with Parmesan and black pepper."
+        "prep": "Make pasta dough and rest. Roast squash at 400°F until tender, scoop out and mash with Parmesan, ricotta, nutmeg, salt and pepper. Roll and fill pasta dough as in cheese ravioli recipe. Cook ravioli in salted boiling water 3–4 minutes. Make brown butter sauce by cooking butter with sage leaves until butter turns golden and nutty. Toss ravioli with brown butter and sage. Top with Parmesan and black pepper.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Make pasta dough and rest."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Roast squash at 400°F until tender, scoop out and mash with Parmesan, ricotta, nutmeg, salt and pepper."
+          },
+          {
+            "title": "Fill the ravioli",
+            "text": "Roll and fill pasta dough as in cheese ravioli recipe."
+          },
+          {
+            "title": "Cook the ravioli",
+            "text": "Cook ravioli in salted boiling water 3–4 minutes."
+          },
+          {
+            "title": "Make the brown butter",
+            "text": "Make brown butter sauce by cooking butter with sage leaves until butter turns golden and nutty."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss ravioli with brown butter and sage. Top with Parmesan and black pepper."
+          }
+        ]
       },
       {
         "name": "Spinach and Ricotta Ravioli",
@@ -514,7 +1188,29 @@
           "Filling: 450 g (16 oz) ricotta, 300 g (10.5 oz) frozen spinach thawed and squeezed dry, 1 egg, ½ cup Parmesan, pinch nutmeg, salt and pepper",
           "2 cups marinara or brown butter sauce"
         ],
-        "prep": "Make pasta dough and rest 30 minutes. Mix spinach filling ingredients together. Roll dough thin and fill as in cheese ravioli recipe. Cook in salted boiling water 3–4 minutes until tender. Serve with marinara or brown butter."
+        "prep": "Make pasta dough and rest 30 minutes. Mix spinach filling ingredients together. Roll dough thin and fill as in cheese ravioli recipe. Cook in salted boiling water 3–4 minutes until tender. Serve with marinara or brown butter.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Make pasta dough and rest 30 minutes."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Mix spinach filling ingredients together."
+          },
+          {
+            "title": "Fill the ravioli",
+            "text": "Roll dough thin and fill as in cheese ravioli recipe."
+          },
+          {
+            "title": "Cook the ravioli",
+            "text": "Cook in salted boiling water 3–4 minutes until tender."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with marinara or brown butter."
+          }
+        ]
       },
       {
         "name": "Potato Gnocchi",
@@ -526,7 +1222,25 @@
           "1 tsp salt",
           "Sauce of choice — marinara, pesto, or brown butter"
         ],
-        "prep": "Boil potatoes in their skins until fully tender. Peel while hot and rice or mash until completely smooth — no lumps. Spread on a work surface and let steam dry 5 minutes. Make a well and add egg, flour, and salt. Gently fold together until just combined — do not overwork or gnocchi will be tough. Roll into ropes and cut into 1-inch pieces. Press each with a fork if desired. Cook in salted boiling water until they float plus 30 more seconds. Serve with sauce of choice."
+        "prep": "Boil potatoes in their skins until fully tender. Peel while hot and rice or mash until completely smooth — no lumps. Spread on a work surface and let steam dry 5 minutes. Make a well and add egg, flour, and salt. Gently fold together until just combined — do not overwork or gnocchi will be tough. Roll into ropes and cut into 1-inch pieces. Press each with a fork if desired. Cook in salted boiling water until they float plus 30 more seconds. Serve with sauce of choice.",
+        "steps": [
+          {
+            "title": "Prepare the potatoes",
+            "text": "Boil potatoes in their skins until fully tender. Peel while hot and rice or mash until completely smooth — no lumps. Spread on a work surface and let steam dry 5 minutes."
+          },
+          {
+            "title": "Make the dough",
+            "text": "Make a well and add egg, flour, and salt. Gently fold together until just combined — do not overwork or gnocchi will be tough."
+          },
+          {
+            "title": "Shape the gnocchi",
+            "text": "Roll into ropes and cut into 1-inch pieces. Press each with a fork if desired."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in salted boiling water until they float plus 30 more seconds. Serve with sauce of choice."
+          }
+        ]
       },
       {
         "name": "Ricotta Gnocchi",
@@ -540,7 +1254,21 @@
           "Pinch of nutmeg",
           "Brown butter and sage or marinara to serve"
         ],
-        "prep": "Mix ricotta, egg, Parmesan, salt, and nutmeg until combined. Add flour and gently fold until soft dough forms. On a floured surface roll into ropes and cut into 1-inch pieces. Flour lightly and set aside. Cook in salted boiling water until they float plus 30 seconds. Serve immediately with brown butter and sage or marinara sauce."
+        "prep": "Mix ricotta, egg, Parmesan, salt, and nutmeg until combined. Add flour and gently fold until soft dough forms. On a floured surface roll into ropes and cut into 1-inch pieces. Flour lightly and set aside. Cook in salted boiling water until they float plus 30 seconds. Serve immediately with brown butter and sage or marinara sauce.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Mix ricotta, egg, Parmesan, salt, and nutmeg until combined. Add flour and gently fold until soft dough forms."
+          },
+          {
+            "title": "Shape the gnocchi",
+            "text": "On a floured surface roll into ropes and cut into 1-inch pieces. Flour lightly and set aside."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in salted boiling water until they float plus 30 seconds. Serve immediately with brown butter and sage or marinara sauce."
+          }
+        ]
       },
       {
         "name": "Tortellini in Broth",
@@ -551,7 +1279,25 @@
           "6 cups (1.4 L) good quality chicken or beef broth",
           "Extra Parmesan for serving"
         ],
-        "prep": "Make pasta dough and rest 30 minutes. Cook pork until browned. Combine with prosciutto, Parmesan, egg, nutmeg, salt, and pepper. Roll dough thin and cut into small circles about 2 inches diameter. Place a small mound of filling in the center of each. Fold into a half moon, pressing edges. Wrap around your finger and press ends together. Cook in simmering broth 3–4 minutes. Serve in hot broth with Parmesan."
+        "prep": "Make pasta dough and rest 30 minutes. Cook pork until browned. Combine with prosciutto, Parmesan, egg, nutmeg, salt, and pepper. Roll dough thin and cut into small circles about 2 inches diameter. Place a small mound of filling in the center of each. Fold into a half moon, pressing edges. Wrap around your finger and press ends together. Cook in simmering broth 3–4 minutes. Serve in hot broth with Parmesan.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Make pasta dough and rest 30 minutes."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Cook pork until browned. Combine with prosciutto, Parmesan, egg, nutmeg, salt, and pepper."
+          },
+          {
+            "title": "Shape the tortellini",
+            "text": "Roll dough thin and cut into small circles about 2 inches diameter. Place a small mound of filling in the center of each. Fold into a half moon, pressing edges. Wrap around your finger and press ends together."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in simmering broth 3–4 minutes. Serve in hot broth with Parmesan."
+          }
+        ]
       },
       {
         "name": "Homemade Egg Pasta Dough",
@@ -562,7 +1308,21 @@
           "1 tbsp extra virgin olive oil",
           "Pinch of salt"
         ],
-        "prep": "Mound flour on a clean work surface and create a well in the center. Crack eggs into the well. Add olive oil and salt. Using a fork, gently beat the eggs while gradually incorporating flour from the inner wall of the well. Once dough is shaggy, use your hands and knead vigorously 10 minutes until smooth, soft, and elastic. Wrap in plastic wrap and rest at room temperature 30 minutes before rolling."
+        "prep": "Mound flour on a clean work surface and create a well in the center. Crack eggs into the well. Add olive oil and salt. Using a fork, gently beat the eggs while gradually incorporating flour from the inner wall of the well. Once dough is shaggy, use your hands and knead vigorously 10 minutes until smooth, soft, and elastic. Wrap in plastic wrap and rest at room temperature 30 minutes before rolling.",
+        "steps": [
+          {
+            "title": "Form the well",
+            "text": "Mound flour on a clean work surface and create a well in the center. Crack eggs into the well. Add olive oil and salt."
+          },
+          {
+            "title": "Mix the dough",
+            "text": "Using a fork, gently beat the eggs while gradually incorporating flour from the inner wall of the well."
+          },
+          {
+            "title": "Knead and rest",
+            "text": "Once dough is shaggy, use your hands and knead vigorously 10 minutes until smooth, soft, and elastic. Wrap in plastic wrap and rest at room temperature 30 minutes before rolling."
+          }
+        ]
       },
       {
         "name": "Pumpkin Gnocchi",
@@ -576,7 +1336,25 @@
           "Salt and pepper",
           "Sage brown butter to serve"
         ],
-        "prep": "Roast squash at 400°F until tender. Scoop and mash until smooth. Cool completely. Mix with egg, Parmesan, nutmeg, cinnamon, salt and pepper. Add flour gradually until soft dough forms. Roll into ropes and cut into pieces. Cook in salted boiling water until they float. Serve with sage brown butter."
+        "prep": "Roast squash at 400°F until tender. Scoop and mash until smooth. Cool completely. Mix with egg, Parmesan, nutmeg, cinnamon, salt and pepper. Add flour gradually until soft dough forms. Roll into ropes and cut into pieces. Cook in salted boiling water until they float. Serve with sage brown butter.",
+        "steps": [
+          {
+            "title": "Prepare the squash",
+            "text": "Roast squash at 400°F until tender. Scoop and mash until smooth. Cool completely."
+          },
+          {
+            "title": "Make the dough",
+            "text": "Mix with egg, Parmesan, nutmeg, cinnamon, salt and pepper. Add flour gradually until soft dough forms."
+          },
+          {
+            "title": "Shape the gnocchi",
+            "text": "Roll into ropes and cut into pieces."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in salted boiling water until they float. Serve with sage brown butter."
+          }
+        ]
       },
       {
         "name": "Cheese Tortelloni",
@@ -586,7 +1364,25 @@
           "Filling: 450 g (16 oz) ricotta, 1 cup Parmesan, 1 egg, fresh basil, salt, pepper, and nutmeg",
           "2 cups marinara or cream sauce"
         ],
-        "prep": "Make pasta dough and rest. Mix filling ingredients. Roll dough thin and cut into 3-inch squares. Place filling in center. Fold diagonally into a triangle and press edges. Wrap corners around finger and press together forming a ring shape. Cook in salted boiling water 4–5 minutes. Serve with marinara or cream sauce."
+        "prep": "Make pasta dough and rest. Mix filling ingredients. Roll dough thin and cut into 3-inch squares. Place filling in center. Fold diagonally into a triangle and press edges. Wrap corners around finger and press together forming a ring shape. Cook in salted boiling water 4–5 minutes. Serve with marinara or cream sauce.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Make pasta dough and rest."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Mix filling ingredients."
+          },
+          {
+            "title": "Shape the tortelloni",
+            "text": "Roll dough thin and cut into 3-inch squares. Place filling in center. Fold diagonally into a triangle and press edges. Wrap corners around finger and press together forming a ring shape."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in salted boiling water 4–5 minutes. Serve with marinara or cream sauce."
+          }
+        ]
       },
       {
         "name": "Spinach Gnocchi",
@@ -599,7 +1395,21 @@
           "½ cup Parmesan",
           "Salt, pepper, and nutmeg"
         ],
-        "prep": "Mix riced potatoes, spinach, egg, Parmesan, salt, pepper, and nutmeg. Add flour and gently combine until dough forms. Roll into ropes and cut into pieces. Cook in salted boiling water until they float plus 30 seconds. Toss with butter and Parmesan or marinara sauce."
+        "prep": "Mix riced potatoes, spinach, egg, Parmesan, salt, pepper, and nutmeg. Add flour and gently combine until dough forms. Roll into ropes and cut into pieces. Cook in salted boiling water until they float plus 30 seconds. Toss with butter and Parmesan or marinara sauce.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Mix riced potatoes, spinach, egg, Parmesan, salt, pepper, and nutmeg. Add flour and gently combine until dough forms."
+          },
+          {
+            "title": "Shape the gnocchi",
+            "text": "Roll into ropes and cut into pieces."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in salted boiling water until they float plus 30 seconds. Toss with butter and Parmesan or marinara sauce."
+          }
+        ]
       },
       {
         "name": "Lobster Ravioli",
@@ -609,7 +1419,33 @@
           "Filling: 200 g (7 oz) cooked lobster meat chopped, 200 g (7 oz) ricotta, 2 tbsp Parmesan, 1 tbsp fresh chives, salt and pepper",
           "Sauce: 1 cup heavy cream, 2 tbsp butter, 2 shallots minced, ½ cup white wine, fresh tarragon, salt and pepper"
         ],
-        "prep": "Make pasta dough and rest. Mix lobster filling. Roll and fill ravioli as in cheese ravioli recipe. Make sauce by cooking shallots in butter. Add wine and reduce. Add cream and simmer until thickened. Add tarragon, salt, and pepper. Cook ravioli in salted boiling water 3–4 minutes. Serve with cream sauce."
+        "prep": "Make pasta dough and rest. Mix lobster filling. Roll and fill ravioli as in cheese ravioli recipe. Make sauce by cooking shallots in butter. Add wine and reduce. Add cream and simmer until thickened. Add tarragon, salt, and pepper. Cook ravioli in salted boiling water 3–4 minutes. Serve with cream sauce.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Make pasta dough and rest."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Mix lobster filling."
+          },
+          {
+            "title": "Fill the ravioli",
+            "text": "Roll and fill ravioli as in cheese ravioli recipe."
+          },
+          {
+            "title": "Make the cream sauce",
+            "text": "Make sauce by cooking shallots in butter. Add wine and reduce. Add cream and simmer until thickened. Add tarragon, salt, and pepper."
+          },
+          {
+            "title": "Cook the ravioli",
+            "text": "Cook ravioli in salted boiling water 3–4 minutes."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with cream sauce."
+          }
+        ]
       },
       {
         "name": "Meat Ravioli",
@@ -619,7 +1455,25 @@
           "Filling: 300 g (10.5 oz) ground beef, 100 g (3.5 oz) ricotta, ½ cup Parmesan, 1 egg, 2 garlic cloves, fresh parsley, salt and pepper",
           "2 cups Bolognese or marinara sauce"
         ],
-        "prep": "Brown ground beef with garlic. Cool completely. Mix with ricotta, Parmesan, egg, parsley, salt and pepper. Make pasta dough and rest. Roll and fill ravioli. Cook in salted boiling water 4–5 minutes. Serve with Bolognese or marinara."
+        "prep": "Brown ground beef with garlic. Cool completely. Mix with ricotta, Parmesan, egg, parsley, salt and pepper. Make pasta dough and rest. Roll and fill ravioli. Cook in salted boiling water 4–5 minutes. Serve with Bolognese or marinara.",
+        "steps": [
+          {
+            "title": "Make the filling",
+            "text": "Brown ground beef with garlic. Cool completely. Mix with ricotta, Parmesan, egg, parsley, salt and pepper."
+          },
+          {
+            "title": "Make the dough",
+            "text": "Make pasta dough and rest."
+          },
+          {
+            "title": "Fill the ravioli",
+            "text": "Roll and fill ravioli."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in salted boiling water 4–5 minutes. Serve with Bolognese or marinara."
+          }
+        ]
       },
       {
         "name": "Pan Fried Gnocchi",
@@ -633,7 +1487,25 @@
           "Salt and pepper",
           "Parmesan for serving"
         ],
-        "prep": "Make gnocchi as in the potato gnocchi recipe. Cook in boiling salted water until they float. Drain. Heat butter and olive oil in a large skillet over medium-high heat until butter foams. Add gnocchi in a single layer. Cook undisturbed 2–3 minutes until golden and crispy on one side. Flip and cook 2 more minutes. Add garlic and sage and cook 1 minute. Season with salt and pepper. Serve with Parmesan."
+        "prep": "Make gnocchi as in the potato gnocchi recipe. Cook in boiling salted water until they float. Drain. Heat butter and olive oil in a large skillet over medium-high heat until butter foams. Add gnocchi in a single layer. Cook undisturbed 2–3 minutes until golden and crispy on one side. Flip and cook 2 more minutes. Add garlic and sage and cook 1 minute. Season with salt and pepper. Serve with Parmesan.",
+        "steps": [
+          {
+            "title": "Make the gnocchi",
+            "text": "Make gnocchi as in the potato gnocchi recipe."
+          },
+          {
+            "title": "Boil the gnocchi",
+            "text": "Cook in boiling salted water until they float. Drain."
+          },
+          {
+            "title": "Pan fry the gnocchi",
+            "text": "Heat butter and olive oil in a large skillet over medium-high heat until butter foams. Add gnocchi in a single layer. Cook undisturbed 2–3 minutes until golden and crispy on one side. Flip and cook 2 more minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add garlic and sage and cook 1 minute. Season with salt and pepper. Serve with Parmesan."
+          }
+        ]
       },
       {
         "name": "Four Cheese Ravioli",
@@ -643,7 +1515,33 @@
           "Filling: 225 g (8 oz) ricotta, ½ cup mozzarella shredded, ¼ cup Gruyère grated, ¼ cup Parmesan grated, 1 egg, fresh basil, salt and pepper",
           "Brown butter and sage to serve"
         ],
-        "prep": "Make pasta dough and rest. Mix all four cheeses with egg, basil, salt and pepper. Roll and fill ravioli. Cook in salted boiling water 3–4 minutes. Brown butter with sage in a skillet until nutty and golden. Toss ravioli with brown butter and sage. Top with extra Parmesan."
+        "prep": "Make pasta dough and rest. Mix all four cheeses with egg, basil, salt and pepper. Roll and fill ravioli. Cook in salted boiling water 3–4 minutes. Brown butter with sage in a skillet until nutty and golden. Toss ravioli with brown butter and sage. Top with extra Parmesan.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Make pasta dough and rest."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Mix all four cheeses with egg, basil, salt and pepper."
+          },
+          {
+            "title": "Fill the ravioli",
+            "text": "Roll and fill ravioli."
+          },
+          {
+            "title": "Cook the ravioli",
+            "text": "Cook in salted boiling water 3–4 minutes."
+          },
+          {
+            "title": "Make the brown butter",
+            "text": "Brown butter with sage in a skillet until nutty and golden."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss ravioli with brown butter and sage. Top with extra Parmesan."
+          }
+        ]
       },
       {
         "name": "Pierogi",
@@ -653,7 +1551,29 @@
           "Filling: 2 cups mashed potatoes, 1 cup shredded cheddar, 1 onion caramelized, salt and pepper",
           "Topping: Butter, caramelized onions, and sour cream"
         ],
-        "prep": "Make dough by mixing flour, sour cream, egg, and salt until soft dough forms. Rest 30 minutes. Mix potato filling. Roll dough thin and cut into 3-inch circles. Fill each with potato mixture, fold over, and press edges firmly. Cook in salted boiling water 3–4 minutes until they float. Pan fry in butter until golden on both sides. Serve with caramelized onions and sour cream."
+        "prep": "Make dough by mixing flour, sour cream, egg, and salt until soft dough forms. Rest 30 minutes. Mix potato filling. Roll dough thin and cut into 3-inch circles. Fill each with potato mixture, fold over, and press edges firmly. Cook in salted boiling water 3–4 minutes until they float. Pan fry in butter until golden on both sides. Serve with caramelized onions and sour cream.",
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Make dough by mixing flour, sour cream, egg, and salt until soft dough forms. Rest 30 minutes."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Mix potato filling."
+          },
+          {
+            "title": "Shape the pierogi",
+            "text": "Roll dough thin and cut into 3-inch circles. Fill each with potato mixture, fold over, and press edges firmly."
+          },
+          {
+            "title": "Boil the pierogi",
+            "text": "Cook in salted boiling water 3–4 minutes until they float."
+          },
+          {
+            "title": "Pan fry and serve",
+            "text": "Pan fry in butter until golden on both sides. Serve with caramelized onions and sour cream."
+          }
+        ]
       }
     ]
   },
@@ -677,7 +1597,33 @@
           "2 tbsp vegetable oil",
           "Lime wedges and cilantro to serve"
         ],
-        "prep": "Soak rice noodles in warm water 30 minutes until pliable. Drain. Mix all sauce ingredients together. Heat oil in a wok over high heat. Cook shrimp or chicken until cooked through. Push to the side. Add eggs and scramble. Add garlic and noodles and toss. Pour sauce over and stir fry until noodles absorb sauce. Add bean sprouts and green onions. Toss briefly. Serve topped with crushed peanuts, lime wedges, and cilantro."
+        "prep": "Soak rice noodles in warm water 30 minutes until pliable. Drain. Mix all sauce ingredients together. Heat oil in a wok over high heat. Cook shrimp or chicken until cooked through. Push to the side. Add eggs and scramble. Add garlic and noodles and toss. Pour sauce over and stir fry until noodles absorb sauce. Add bean sprouts and green onions. Toss briefly. Serve topped with crushed peanuts, lime wedges, and cilantro.",
+        "steps": [
+          {
+            "title": "Soak the noodles",
+            "text": "Soak rice noodles in warm water 30 minutes until pliable. Drain."
+          },
+          {
+            "title": "Mix the sauce",
+            "text": "Mix all sauce ingredients together."
+          },
+          {
+            "title": "Cook the protein",
+            "text": "Heat oil in a wok over high heat. Cook shrimp or chicken until cooked through. Push to the side."
+          },
+          {
+            "title": "Scramble the eggs",
+            "text": "Add eggs and scramble."
+          },
+          {
+            "title": "Add noodles and sauce",
+            "text": "Add garlic and noodles and toss. Pour sauce over and stir fry until noodles absorb sauce."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add bean sprouts and green onions. Toss briefly. Serve topped with crushed peanuts, lime wedges, and cilantro."
+          }
+        ]
       },
       {
         "name": "Lo Mein",
@@ -691,7 +1637,29 @@
           "Sauce: 3 tbsp soy sauce, 2 tbsp oyster sauce, 1 tbsp sesame oil, 1 tsp sugar, ½ tsp white pepper",
           "2 tbsp vegetable oil"
         ],
-        "prep": "Cook noodles according to package. Drain and toss with 1 tsp sesame oil to prevent sticking. Mix sauce ingredients. Heat oil in a wok over high heat. Cook protein until cooked through. Add garlic and ginger and cook 30 seconds. Add vegetables and stir fry 3 minutes. Add noodles and sauce. Toss everything together over high heat 2 minutes until noodles are heated through and sauce coats everything."
+        "prep": "Cook noodles according to package. Drain and toss with 1 tsp sesame oil to prevent sticking. Mix sauce ingredients. Heat oil in a wok over high heat. Cook protein until cooked through. Add garlic and ginger and cook 30 seconds. Add vegetables and stir fry 3 minutes. Add noodles and sauce. Toss everything together over high heat 2 minutes until noodles are heated through and sauce coats everything.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook noodles according to package. Drain and toss with 1 tsp sesame oil to prevent sticking."
+          },
+          {
+            "title": "Mix the sauce",
+            "text": "Mix sauce ingredients."
+          },
+          {
+            "title": "Stir fry the protein",
+            "text": "Heat oil in a wok over high heat. Cook protein until cooked through."
+          },
+          {
+            "title": "Add aromatics and vegetables",
+            "text": "Add garlic and ginger and cook 30 seconds. Add vegetables and stir fry 3 minutes."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Add noodles and sauce. Toss everything together over high heat 2 minutes until noodles are heated through and sauce coats everything."
+          }
+        ]
       },
       {
         "name": "Ramen",
@@ -701,7 +1669,25 @@
           "Broth: 6 cups chicken broth, 4 tbsp soy sauce, 2 tbsp miso paste, 1 tbsp sesame oil, 2 garlic cloves, 1 tbsp fresh ginger",
           "Toppings: 4 soft boiled eggs halved, chashu pork or chicken, nori sheets, corn, bamboo shoots, green onions, bean sprouts, sesame seeds"
         ],
-        "prep": "Make broth by combining chicken broth, soy sauce, miso, sesame oil, garlic, and ginger in a pot. Simmer 20 minutes. Strain. Cook ramen noodles according to package. Divide noodles into bowls. Pour hot broth over noodles. Top with soft boiled eggs, meat, nori, corn, bamboo shoots, green onions, and bean sprouts. Drizzle with sesame oil."
+        "prep": "Make broth by combining chicken broth, soy sauce, miso, sesame oil, garlic, and ginger in a pot. Simmer 20 minutes. Strain. Cook ramen noodles according to package. Divide noodles into bowls. Pour hot broth over noodles. Top with soft boiled eggs, meat, nori, corn, bamboo shoots, green onions, and bean sprouts. Drizzle with sesame oil.",
+        "steps": [
+          {
+            "title": "Make the broth",
+            "text": "Make broth by combining chicken broth, soy sauce, miso, sesame oil, garlic, and ginger in a pot. Simmer 20 minutes. Strain."
+          },
+          {
+            "title": "Cook the noodles",
+            "text": "Cook ramen noodles according to package. Divide noodles into bowls."
+          },
+          {
+            "title": "Assemble the bowls",
+            "text": "Pour hot broth over noodles. Top with soft boiled eggs, meat, nori, corn, bamboo shoots, green onions, and bean sprouts."
+          },
+          {
+            "title": "Serve",
+            "text": "Drizzle with sesame oil."
+          }
+        ]
       },
       {
         "name": "Udon Noodle Soup",
@@ -714,7 +1700,25 @@
           "1 tbsp sugar",
           "Toppings: tempura, green onions, fish cake, soft boiled egg, nori"
         ],
-        "prep": "Bring broth to a boil. Add soy sauce, mirin, and sugar. Simmer 5 minutes. Cook udon noodles according to package. Divide noodles into bowls. Pour broth over noodles. Add toppings of choice. Serve hot."
+        "prep": "Bring broth to a boil. Add soy sauce, mirin, and sugar. Simmer 5 minutes. Cook udon noodles according to package. Divide noodles into bowls. Pour broth over noodles. Add toppings of choice. Serve hot.",
+        "steps": [
+          {
+            "title": "Make the broth",
+            "text": "Bring broth to a boil. Add soy sauce, mirin, and sugar. Simmer 5 minutes."
+          },
+          {
+            "title": "Cook the noodles",
+            "text": "Cook udon noodles according to package."
+          },
+          {
+            "title": "Assemble the bowls",
+            "text": "Divide noodles into bowls. Pour broth over noodles. Add toppings of choice."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve hot."
+          }
+        ]
       },
       {
         "name": "Cold Soba Noodles",
@@ -724,7 +1728,21 @@
           "Dipping sauce: 1 cup dashi, 4 tbsp soy sauce, 2 tbsp mirin, 1 tbsp sugar",
           "Toppings: green onions, wasabi, grated daikon, sesame seeds, nori strips"
         ],
-        "prep": "Cook soba noodles according to package. Drain and rinse under cold running water until completely cold. Drain well. Make dipping sauce by combining dashi, soy sauce, mirin, and sugar. Heat briefly until sugar dissolves. Cool. Serve cold soba noodles on a bamboo mat or plate with small bowls of dipping sauce and condiments on the side."
+        "prep": "Cook soba noodles according to package. Drain and rinse under cold running water until completely cold. Drain well. Make dipping sauce by combining dashi, soy sauce, mirin, and sugar. Heat briefly until sugar dissolves. Cool. Serve cold soba noodles on a bamboo mat or plate with small bowls of dipping sauce and condiments on the side.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook soba noodles according to package. Drain and rinse under cold running water until completely cold. Drain well."
+          },
+          {
+            "title": "Make the dipping sauce",
+            "text": "Make dipping sauce by combining dashi, soy sauce, mirin, and sugar. Heat briefly until sugar dissolves. Cool."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve cold soba noodles on a bamboo mat or plate with small bowls of dipping sauce and condiments on the side."
+          }
+        ]
       },
       {
         "name": "Beef Chow Mein",
@@ -739,7 +1757,29 @@
           "Sauce: 3 tbsp soy sauce, 2 tbsp oyster sauce, 1 tbsp sesame oil, 1 tsp cornstarch, ½ tsp sugar",
           "2 tbsp vegetable oil"
         ],
-        "prep": "Cook noodles and drain. Marinate beef with 1 tbsp soy sauce and cornstarch 15 minutes. Mix remaining sauce ingredients. Heat oil in a wok over very high heat. Cook beef quickly until browned. Remove. Add garlic and vegetables and stir fry 3 minutes. Add noodles and sauce. Return beef. Toss everything over high heat until heated through and sauce is absorbed."
+        "prep": "Cook noodles and drain. Marinate beef with 1 tbsp soy sauce and cornstarch 15 minutes. Mix remaining sauce ingredients. Heat oil in a wok over very high heat. Cook beef quickly until browned. Remove. Add garlic and vegetables and stir fry 3 minutes. Add noodles and sauce. Return beef. Toss everything over high heat until heated through and sauce is absorbed.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook noodles and drain."
+          },
+          {
+            "title": "Marinate the beef",
+            "text": "Marinate beef with 1 tbsp soy sauce and cornstarch 15 minutes. Mix remaining sauce ingredients."
+          },
+          {
+            "title": "Brown the beef",
+            "text": "Heat oil in a wok over very high heat. Cook beef quickly until browned. Remove."
+          },
+          {
+            "title": "Stir fry the vegetables",
+            "text": "Add garlic and vegetables and stir fry 3 minutes."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Add noodles and sauce. Return beef. Toss everything over high heat until heated through and sauce is absorbed."
+          }
+        ]
       },
       {
         "name": "Japchae Korean Glass Noodles",
@@ -754,7 +1794,29 @@
           "Sauce: 4 tbsp soy sauce, 2 tbsp sesame oil, 1 tbsp sugar",
           "Sesame seeds to garnish"
         ],
-        "prep": "Soak noodles in hot water 30 minutes. Drain and cut into 6-inch lengths. Mix sauce ingredients. Cook beef with garlic and half the sauce. Cook each vegetable separately in a little sesame oil. Cook noodles in boiling water 5 minutes. Drain. Toss noodles with remaining sauce. Combine everything together and toss gently. Garnish with sesame seeds."
+        "prep": "Soak noodles in hot water 30 minutes. Drain and cut into 6-inch lengths. Mix sauce ingredients. Cook beef with garlic and half the sauce. Cook each vegetable separately in a little sesame oil. Cook noodles in boiling water 5 minutes. Drain. Toss noodles with remaining sauce. Combine everything together and toss gently. Garnish with sesame seeds.",
+        "steps": [
+          {
+            "title": "Prepare the noodles",
+            "text": "Soak noodles in hot water 30 minutes. Drain and cut into 6-inch lengths."
+          },
+          {
+            "title": "Mix the sauce",
+            "text": "Mix sauce ingredients."
+          },
+          {
+            "title": "Cook beef and vegetables",
+            "text": "Cook beef with garlic and half the sauce. Cook each vegetable separately in a little sesame oil."
+          },
+          {
+            "title": "Cook the noodles",
+            "text": "Cook noodles in boiling water 5 minutes. Drain."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss noodles with remaining sauce. Combine everything together and toss gently. Garnish with sesame seeds."
+          }
+        ]
       },
       {
         "name": "Sesame Noodles",
@@ -764,7 +1826,25 @@
           "Sauce: 4 tbsp tahini or sesame paste, 3 tbsp soy sauce, 2 tbsp rice vinegar, 1 tbsp sesame oil, 1 tbsp honey, 2 garlic cloves minced, 1 tbsp fresh ginger, 2–3 tbsp hot water to thin",
           "Toppings: cucumber julienned, green onions, sesame seeds, red pepper flakes"
         ],
-        "prep": "Cook noodles according to package. Drain and rinse under cold water. Drain well. Whisk all sauce ingredients together, adding hot water to reach a pourable consistency. Toss noodles with sauce until well coated. Top with cucumber, green onions, sesame seeds, and red pepper flakes. Serve at room temperature or chilled."
+        "prep": "Cook noodles according to package. Drain and rinse under cold water. Drain well. Whisk all sauce ingredients together, adding hot water to reach a pourable consistency. Toss noodles with sauce until well coated. Top with cucumber, green onions, sesame seeds, and red pepper flakes. Serve at room temperature or chilled.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook noodles according to package. Drain and rinse under cold water. Drain well."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Whisk all sauce ingredients together, adding hot water to reach a pourable consistency."
+          },
+          {
+            "title": "Toss and top",
+            "text": "Toss noodles with sauce until well coated. Top with cucumber, green onions, sesame seeds, and red pepper flakes."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve at room temperature or chilled."
+          }
+        ]
       },
       {
         "name": "Pad See Ew",
@@ -778,7 +1858,33 @@
           "Sauce: 3 tbsp oyster sauce, 2 tbsp soy sauce, 1 tbsp dark soy sauce, 1 tsp sugar",
           "2 tbsp vegetable oil"
         ],
-        "prep": "Soak noodles in warm water 30 minutes. Drain. Mix sauce. Heat oil in a wok over very high heat. Cook protein until cooked through. Push to the side. Add eggs and cook until mostly set then scramble together with protein. Add garlic and broccoli and cook 2 minutes. Add noodles and sauce. Toss everything over high heat until noodles absorb sauce and have a slight char."
+        "prep": "Soak noodles in warm water 30 minutes. Drain. Mix sauce. Heat oil in a wok over very high heat. Cook protein until cooked through. Push to the side. Add eggs and cook until mostly set then scramble together with protein. Add garlic and broccoli and cook 2 minutes. Add noodles and sauce. Toss everything over high heat until noodles absorb sauce and have a slight char.",
+        "steps": [
+          {
+            "title": "Soak the noodles",
+            "text": "Soak noodles in warm water 30 minutes. Drain."
+          },
+          {
+            "title": "Mix the sauce",
+            "text": "Mix sauce."
+          },
+          {
+            "title": "Cook the protein",
+            "text": "Heat oil in a wok over very high heat. Cook protein until cooked through. Push to the side."
+          },
+          {
+            "title": "Scramble the eggs",
+            "text": "Add eggs and cook until mostly set then scramble together with protein."
+          },
+          {
+            "title": "Add noodles and sauce",
+            "text": "Add garlic and broccoli and cook 2 minutes. Add noodles and sauce."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Toss everything over high heat until noodles absorb sauce and have a slight char."
+          }
+        ]
       },
       {
         "name": "Shrimp Fried Rice Noodles",
@@ -793,7 +1899,33 @@
           "Sauce: 3 tbsp soy sauce, 1 tbsp fish sauce, 1 tsp sesame oil, 1 tsp sugar",
           "2 tbsp vegetable oil"
         ],
-        "prep": "Soak vermicelli noodles in hot water 10 minutes. Drain. Mix sauce. Heat oil in a wok over high heat. Cook shrimp until pink. Remove. Add eggs and scramble. Add garlic and cook 30 seconds. Add noodles and sauce and stir fry 2 minutes. Return shrimp. Add bean sprouts and green onions. Toss briefly over high heat."
+        "prep": "Soak vermicelli noodles in hot water 10 minutes. Drain. Mix sauce. Heat oil in a wok over high heat. Cook shrimp until pink. Remove. Add eggs and scramble. Add garlic and cook 30 seconds. Add noodles and sauce and stir fry 2 minutes. Return shrimp. Add bean sprouts and green onions. Toss briefly over high heat.",
+        "steps": [
+          {
+            "title": "Soak the noodles",
+            "text": "Soak vermicelli noodles in hot water 10 minutes. Drain."
+          },
+          {
+            "title": "Mix the sauce",
+            "text": "Mix sauce."
+          },
+          {
+            "title": "Cook the shrimp",
+            "text": "Heat oil in a wok over high heat. Cook shrimp until pink. Remove."
+          },
+          {
+            "title": "Scramble the eggs",
+            "text": "Add eggs and scramble. Add garlic and cook 30 seconds."
+          },
+          {
+            "title": "Add noodles and sauce",
+            "text": "Add noodles and sauce and stir fry 2 minutes."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Return shrimp. Add bean sprouts and green onions. Toss briefly over high heat."
+          }
+        ]
       },
       {
         "name": "Dan Dan Noodles",
@@ -806,7 +1938,29 @@
           "Sauce: 4 tbsp tahini, 3 tbsp soy sauce, 2 tbsp chili oil, 1 tbsp rice vinegar, 1 tbsp sesame oil, 1 tsp sugar, 2 garlic cloves",
           "Toppings: green onions, crushed peanuts, chili oil"
         ],
-        "prep": "Cook noodles and drain. Brown pork with garlic and Sichuan pepper. Whisk sauce ingredients together with a splash of pasta water until creamy. Divide sauce into bowls. Top with noodles. Add pork and garnish with green onions, peanuts, and chili oil. Toss before eating."
+        "prep": "Cook noodles and drain. Brown pork with garlic and Sichuan pepper. Whisk sauce ingredients together with a splash of pasta water until creamy. Divide sauce into bowls. Top with noodles. Add pork and garnish with green onions, peanuts, and chili oil. Toss before eating.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook noodles and drain."
+          },
+          {
+            "title": "Brown the pork",
+            "text": "Brown pork with garlic and Sichuan pepper."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Whisk sauce ingredients together with a splash of pasta water until creamy."
+          },
+          {
+            "title": "Assemble the bowls",
+            "text": "Divide sauce into bowls. Top with noodles. Add pork and garnish with green onions, peanuts, and chili oil."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss before eating."
+          }
+        ]
       },
       {
         "name": "Yaki Udon",
@@ -821,7 +1975,29 @@
           "2 tbsp vegetable oil",
           "Bonito flakes and pickled ginger to serve"
         ],
-        "prep": "Cook udon noodles and drain. Mix sauce ingredients. Heat oil in a wok over high heat. Cook pork until golden. Add cabbage and carrots and stir fry 3 minutes. Add noodles and sauce. Toss over high heat 2 minutes until everything is coated. Add green onions. Serve topped with bonito flakes and pickled ginger."
+        "prep": "Cook udon noodles and drain. Mix sauce ingredients. Heat oil in a wok over high heat. Cook pork until golden. Add cabbage and carrots and stir fry 3 minutes. Add noodles and sauce. Toss over high heat 2 minutes until everything is coated. Add green onions. Serve topped with bonito flakes and pickled ginger.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook udon noodles and drain."
+          },
+          {
+            "title": "Mix the sauce",
+            "text": "Mix sauce ingredients."
+          },
+          {
+            "title": "Cook pork and vegetables",
+            "text": "Heat oil in a wok over high heat. Cook pork until golden. Add cabbage and carrots and stir fry 3 minutes."
+          },
+          {
+            "title": "Add noodles and sauce",
+            "text": "Add noodles and sauce. Toss over high heat 2 minutes until everything is coated."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add green onions. Serve topped with bonito flakes and pickled ginger."
+          }
+        ]
       },
       {
         "name": "Cold Ramen Salad",
@@ -835,7 +2011,25 @@
           "Dressing: 4 tbsp soy sauce, 2 tbsp rice vinegar, 1 tbsp sesame oil, 1 tbsp honey, 1 tbsp ginger, 2 garlic cloves",
           "Sesame seeds and crushed peanuts"
         ],
-        "prep": "Cook ramen noodles and rinse under cold water until completely cold. Drain well. Whisk dressing ingredients. Toss cold noodles with dressing. Top with cucumber, chicken, carrots, and green onions. Garnish with sesame seeds and crushed peanuts. Serve chilled."
+        "prep": "Cook ramen noodles and rinse under cold water until completely cold. Drain well. Whisk dressing ingredients. Toss cold noodles with dressing. Top with cucumber, chicken, carrots, and green onions. Garnish with sesame seeds and crushed peanuts. Serve chilled.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook ramen noodles and rinse under cold water until completely cold. Drain well."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk dressing ingredients."
+          },
+          {
+            "title": "Toss and top",
+            "text": "Toss cold noodles with dressing. Top with cucumber, chicken, carrots, and green onions. Garnish with sesame seeds and crushed peanuts."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve chilled."
+          }
+        ]
       }
     ]
   },
@@ -857,7 +2051,21 @@
           "Fresh basil leaves",
           "Salt and black pepper"
         ],
-        "prep": "Heat olive oil in a large saucepan over medium heat. Add garlic and red pepper flakes and cook until golden — about 2 minutes. Add crushed tomatoes, oregano, sugar, salt and pepper. Bring to a simmer. Cook uncovered over medium-low heat 25–30 minutes stirring occasionally until sauce thickens and deepens in color. Remove from heat and stir in fresh basil. Adjust seasoning."
+        "prep": "Heat olive oil in a large saucepan over medium heat. Add garlic and red pepper flakes and cook until golden — about 2 minutes. Add crushed tomatoes, oregano, sugar, salt and pepper. Bring to a simmer. Cook uncovered over medium-low heat 25–30 minutes stirring occasionally until sauce thickens and deepens in color. Remove from heat and stir in fresh basil. Adjust seasoning.",
+        "steps": [
+          {
+            "title": "Infuse the oil",
+            "text": "Heat olive oil in a large saucepan over medium heat. Add garlic and red pepper flakes and cook until golden — about 2 minutes."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Add crushed tomatoes, oregano, sugar, salt and pepper. Bring to a simmer. Cook uncovered over medium-low heat 25–30 minutes stirring occasionally until sauce thickens and deepens in color."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Remove from heat and stir in fresh basil. Adjust seasoning."
+          }
+        ]
       },
       {
         "name": "Bolognese Sauce",
@@ -877,7 +2085,25 @@
           "3 tbsp olive oil",
           "Salt, pepper, and fresh bay leaf"
         ],
-        "prep": "Heat olive oil over medium heat. Cook pancetta until fat renders. Add onion, carrot, and celery and cook 10 minutes until very soft. Add garlic and cook 1 minute. Add ground meats and cook until browned breaking up lumps. Add wine and cook until evaporated. Add milk and cook until absorbed. Add tomatoes, paste, and bay leaf. Simmer on very low heat uncovered 2–3 hours stirring occasionally."
+        "prep": "Heat olive oil over medium heat. Cook pancetta until fat renders. Add onion, carrot, and celery and cook 10 minutes until very soft. Add garlic and cook 1 minute. Add ground meats and cook until browned breaking up lumps. Add wine and cook until evaporated. Add milk and cook until absorbed. Add tomatoes, paste, and bay leaf. Simmer on very low heat uncovered 2–3 hours stirring occasionally.",
+        "steps": [
+          {
+            "title": "Build the base",
+            "text": "Heat olive oil over medium heat. Cook pancetta until fat renders. Add onion, carrot, and celery and cook 10 minutes until very soft. Add garlic and cook 1 minute."
+          },
+          {
+            "title": "Brown the meat",
+            "text": "Add ground meats and cook until browned breaking up lumps."
+          },
+          {
+            "title": "Add wine and milk",
+            "text": "Add wine and cook until evaporated. Add milk and cook until absorbed."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Add tomatoes, paste, and bay leaf. Simmer on very low heat uncovered 2–3 hours stirring occasionally."
+          }
+        ]
       },
       {
         "name": "Classic Pesto",
@@ -892,7 +2118,21 @@
           "¼ tsp black pepper",
           "Juice of ½ lemon"
         ],
-        "prep": "Toast pine nuts in a dry pan until lightly golden — watch carefully. Add basil, garlic, and pine nuts to a food processor. Pulse until roughly chopped. With processor running slowly pour in olive oil until well combined. Transfer to a bowl and stir in Parmesan, lemon juice, salt and pepper. Adjust consistency with more olive oil if needed."
+        "prep": "Toast pine nuts in a dry pan until lightly golden — watch carefully. Add basil, garlic, and pine nuts to a food processor. Pulse until roughly chopped. With processor running slowly pour in olive oil until well combined. Transfer to a bowl and stir in Parmesan, lemon juice, salt and pepper. Adjust consistency with more olive oil if needed.",
+        "steps": [
+          {
+            "title": "Toast the pine nuts",
+            "text": "Toast pine nuts in a dry pan until lightly golden — watch carefully."
+          },
+          {
+            "title": "Process the pesto",
+            "text": "Add basil, garlic, and pine nuts to a food processor. Pulse until roughly chopped. With processor running slowly pour in olive oil until well combined."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Transfer to a bowl and stir in Parmesan, lemon juice, salt and pepper. Adjust consistency with more olive oil if needed."
+          }
+        ]
       },
       {
         "name": "Alfredo Sauce",
@@ -905,7 +2145,21 @@
           "Salt and white pepper",
           "Fresh parsley"
         ],
-        "prep": "Melt butter in a saucepan over medium-low heat. Add garlic and cook 1 minute — do not brown. Add heavy cream and simmer gently 5 minutes until slightly thickened. Remove from heat and stir in Parmesan until fully melted and smooth. Season with salt and white pepper. Use immediately tossed with pasta."
+        "prep": "Melt butter in a saucepan over medium-low heat. Add garlic and cook 1 minute — do not brown. Add heavy cream and simmer gently 5 minutes until slightly thickened. Remove from heat and stir in Parmesan until fully melted and smooth. Season with salt and white pepper. Use immediately tossed with pasta.",
+        "steps": [
+          {
+            "title": "Cook the garlic",
+            "text": "Melt butter in a saucepan over medium-low heat. Add garlic and cook 1 minute — do not brown."
+          },
+          {
+            "title": "Make the cream sauce",
+            "text": "Add heavy cream and simmer gently 5 minutes until slightly thickened. Remove from heat and stir in Parmesan until fully melted and smooth."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and white pepper. Use immediately tossed with pasta."
+          }
+        ]
       },
       {
         "name": "Arrabbiata Sauce",
@@ -918,7 +2172,21 @@
           "Fresh flat-leaf parsley",
           "Salt and black pepper"
         ],
-        "prep": "Heat olive oil in a saucepan over medium heat. Add garlic and red pepper flakes and cook 2 minutes until golden. Add crushed tomatoes, salt, and pepper. Simmer 20–25 minutes until thickened. Stir in fresh parsley. Taste and adjust heat with more red pepper flakes if desired."
+        "prep": "Heat olive oil in a saucepan over medium heat. Add garlic and red pepper flakes and cook 2 minutes until golden. Add crushed tomatoes, salt, and pepper. Simmer 20–25 minutes until thickened. Stir in fresh parsley. Taste and adjust heat with more red pepper flakes if desired.",
+        "steps": [
+          {
+            "title": "Infuse the oil",
+            "text": "Heat olive oil in a saucepan over medium heat. Add garlic and red pepper flakes and cook 2 minutes until golden."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Add crushed tomatoes, salt, and pepper. Simmer 20–25 minutes until thickened."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Stir in fresh parsley. Taste and adjust heat with more red pepper flakes if desired."
+          }
+        ]
       },
       {
         "name": "Vodka Sauce",
@@ -934,7 +2202,25 @@
           "Fresh basil",
           "Salt and pepper"
         ],
-        "prep": "Melt butter in a saucepan over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add vodka and cook until mostly evaporated, about 2 minutes. Add crushed tomatoes and simmer 15 minutes. Stir in cream and simmer 5 more minutes. Stir in Parmesan. Season with salt and pepper. Add fresh basil."
+        "prep": "Melt butter in a saucepan over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add vodka and cook until mostly evaporated, about 2 minutes. Add crushed tomatoes and simmer 15 minutes. Stir in cream and simmer 5 more minutes. Stir in Parmesan. Season with salt and pepper. Add fresh basil.",
+        "steps": [
+          {
+            "title": "Infuse the butter",
+            "text": "Melt butter in a saucepan over medium heat. Add garlic and red pepper flakes and cook 1 minute."
+          },
+          {
+            "title": "Add vodka",
+            "text": "Add vodka and cook until mostly evaporated, about 2 minutes."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Add crushed tomatoes and simmer 15 minutes. Stir in cream and simmer 5 more minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Stir in Parmesan. Season with salt and pepper. Add fresh basil."
+          }
+        ]
       },
       {
         "name": "Sun-Dried Tomato Pesto",
@@ -948,7 +2234,17 @@
           "Fresh basil",
           "Salt, pepper, and red pepper flakes"
         ],
-        "prep": "Add sun-dried tomatoes, garlic, pine nuts, and basil to a food processor. Pulse until finely chopped. With motor running add olive oil until smooth paste forms. Transfer to bowl and stir in Parmesan. Season with salt, pepper, and red pepper flakes."
+        "prep": "Add sun-dried tomatoes, garlic, pine nuts, and basil to a food processor. Pulse until finely chopped. With motor running add olive oil until smooth paste forms. Transfer to bowl and stir in Parmesan. Season with salt, pepper, and red pepper flakes.",
+        "steps": [
+          {
+            "title": "Process the pesto",
+            "text": "Add sun-dried tomatoes, garlic, pine nuts, and basil to a food processor. Pulse until finely chopped. With motor running add olive oil until smooth paste forms."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Transfer to bowl and stir in Parmesan. Season with salt, pepper, and red pepper flakes."
+          }
+        ]
       },
       {
         "name": "Walnut Sauce",
@@ -961,7 +2257,21 @@
           "2 tbsp olive oil",
           "Salt, pepper, and nutmeg"
         ],
-        "prep": "Soak walnuts in warm water 30 minutes if desired for milder flavor. Drain. Blend walnuts, garlic, cream, olive oil, and Parmesan in a food processor until smooth. Season with salt, pepper, and nutmeg. Thin with pasta water as needed when tossing with pasta."
+        "prep": "Soak walnuts in warm water 30 minutes if desired for milder flavor. Drain. Blend walnuts, garlic, cream, olive oil, and Parmesan in a food processor until smooth. Season with salt, pepper, and nutmeg. Thin with pasta water as needed when tossing with pasta.",
+        "steps": [
+          {
+            "title": "Soak the walnuts",
+            "text": "Soak walnuts in warm water 30 minutes if desired for milder flavor. Drain."
+          },
+          {
+            "title": "Blend the sauce",
+            "text": "Blend walnuts, garlic, cream, olive oil, and Parmesan in a food processor until smooth."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, pepper, and nutmeg. Thin with pasta water as needed when tossing with pasta."
+          }
+        ]
       },
       {
         "name": "Crab Sauce",
@@ -977,7 +2287,25 @@
           "Red pepper flakes",
           "Salt and pepper"
         ],
-        "prep": "Heat olive oil and butter in a skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add white wine and reduce by half. Add cream and simmer 5 minutes. Add crab meat and heat through gently. Season with salt, pepper, and fresh herbs."
+        "prep": "Heat olive oil and butter in a skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute. Add white wine and reduce by half. Add cream and simmer 5 minutes. Add crab meat and heat through gently. Season with salt, pepper, and fresh herbs.",
+        "steps": [
+          {
+            "title": "Infuse the oil",
+            "text": "Heat olive oil and butter in a skillet over medium heat. Add garlic and red pepper flakes and cook 1 minute."
+          },
+          {
+            "title": "Reduce the wine",
+            "text": "Add white wine and reduce by half."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Add cream and simmer 5 minutes. Add crab meat and heat through gently."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, pepper, and fresh herbs."
+          }
+        ]
       },
       {
         "name": "Lemon Butter Sauce",
@@ -991,7 +2319,21 @@
           "Fresh parsley",
           "Salt and pepper"
         ],
-        "prep": "Melt butter in a skillet over medium heat. Add garlic and cook 1 minute. Add lemon juice and zest. Add pasta water and simmer 2 minutes. Remove from heat and stir in Parmesan. Season with salt and pepper. Toss with hot cooked pasta."
+        "prep": "Melt butter in a skillet over medium heat. Add garlic and cook 1 minute. Add lemon juice and zest. Add pasta water and simmer 2 minutes. Remove from heat and stir in Parmesan. Season with salt and pepper. Toss with hot cooked pasta.",
+        "steps": [
+          {
+            "title": "Make the sauce",
+            "text": "Melt butter in a skillet over medium heat. Add garlic and cook 1 minute. Add lemon juice and zest. Add pasta water and simmer 2 minutes."
+          },
+          {
+            "title": "Finish the sauce",
+            "text": "Remove from heat and stir in Parmesan. Season with salt and pepper."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss with hot cooked pasta."
+          }
+        ]
       },
       {
         "name": "Roasted Red Pepper Sauce",
@@ -1005,7 +2347,29 @@
           "Fresh basil",
           "Salt and pepper"
         ],
-        "prep": "Roast peppers directly over flame or under broiler until charred on all sides. Place in a covered bowl 15 minutes. Peel, seed, and roughly chop. Blend roasted peppers, garlic, cream, olive oil, paprika, salt and pepper until smooth. Heat in a saucepan over medium heat 5 minutes. Stir in fresh basil. Adjust seasoning."
+        "prep": "Roast peppers directly over flame or under broiler until charred on all sides. Place in a covered bowl 15 minutes. Peel, seed, and roughly chop. Blend roasted peppers, garlic, cream, olive oil, paprika, salt and pepper until smooth. Heat in a saucepan over medium heat 5 minutes. Stir in fresh basil. Adjust seasoning.",
+        "steps": [
+          {
+            "title": "Roast the peppers",
+            "text": "Roast peppers directly over flame or under broiler until charred on all sides. Place in a covered bowl 15 minutes."
+          },
+          {
+            "title": "Peel the peppers",
+            "text": "Peel, seed, and roughly chop."
+          },
+          {
+            "title": "Blend the sauce",
+            "text": "Blend roasted peppers, garlic, cream, olive oil, paprika, salt and pepper until smooth."
+          },
+          {
+            "title": "Heat the sauce",
+            "text": "Heat in a saucepan over medium heat 5 minutes."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Stir in fresh basil. Adjust seasoning."
+          }
+        ]
       },
       {
         "name": "Mushroom Ragu",
@@ -1022,7 +2386,25 @@
           "Salt and pepper",
           "Parmesan for serving"
         ],
-        "prep": "Heat olive oil over medium-high heat. Add mushrooms in a single layer and cook without stirring until golden, about 5 minutes. Add onion and garlic and cook until softened. Add wine and cook until evaporated. Add broth, tomatoes, thyme, and rosemary. Simmer 20 minutes until sauce thickens. Season with salt and pepper. Serve over pasta with Parmesan."
+        "prep": "Heat olive oil over medium-high heat. Add mushrooms in a single layer and cook without stirring until golden, about 5 minutes. Add onion and garlic and cook until softened. Add wine and cook until evaporated. Add broth, tomatoes, thyme, and rosemary. Simmer 20 minutes until sauce thickens. Season with salt and pepper. Serve over pasta with Parmesan.",
+        "steps": [
+          {
+            "title": "Brown the mushrooms",
+            "text": "Heat olive oil over medium-high heat. Add mushrooms in a single layer and cook without stirring until golden, about 5 minutes."
+          },
+          {
+            "title": "Build the ragu",
+            "text": "Add onion and garlic and cook until softened. Add wine and cook until evaporated. Add broth, tomatoes, thyme, and rosemary."
+          },
+          {
+            "title": "Simmer the ragu",
+            "text": "Simmer 20 minutes until sauce thickens."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve over pasta with Parmesan."
+          }
+        ]
       },
       {
         "name": "Carbonara Sauce",
@@ -1035,18 +2417,50 @@
           "Freshly cracked black pepper",
           "½ cup reserved pasta water"
         ],
-        "prep": "Cook guanciale in a large skillet until crispy. Remove from heat. Whisk egg yolks, whole egg, both cheeses, and plenty of black pepper together. Whisk in ¼ cup of pasta water to temper. When pasta is cooked drain reserving more pasta water. Add hot pasta to skillet with guanciale. Remove from heat. Add egg mixture and toss quickly while adding remaining pasta water until sauce is creamy and silky."
+        "prep": "Cook guanciale in a large skillet until crispy. Remove from heat. Whisk egg yolks, whole egg, both cheeses, and plenty of black pepper together. Whisk in ¼ cup of pasta water to temper. When pasta is cooked drain reserving more pasta water. Add hot pasta to skillet with guanciale. Remove from heat. Add egg mixture and toss quickly while adding remaining pasta water until sauce is creamy and silky.",
+        "steps": [
+          {
+            "title": "Cook the guanciale",
+            "text": "Cook guanciale in a large skillet until crispy. Remove from heat."
+          },
+          {
+            "title": "Make the egg mixture",
+            "text": "Whisk egg yolks, whole egg, both cheeses, and plenty of black pepper together. Whisk in ¼ cup of pasta water to temper."
+          },
+          {
+            "title": "Toss with the pasta",
+            "text": "When pasta is cooked drain reserving more pasta water. Add hot pasta to skillet with guanciale. Remove from heat."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add egg mixture and toss quickly while adding remaining pasta water until sauce is creamy and silky."
+          }
+        ]
       },
       {
         "name": "Bechamel Sauce",
         "servings": "2 cups",
         "ingredients": [
-          "4 tbsp (60 g) unsalted butter",
-          "¼ cup (30 g) all-purpose flour",
+          "4 tbsp (60 g) unsalted butter (roux)",
+          "¼ cup (30 g) all-purpose flour (roux)",
           "2 cups (480 ml) whole milk, warmed",
           "Salt, white pepper, and freshly grated nutmeg"
         ],
-        "prep": "Melt butter in a medium saucepan over medium heat. Whisk in flour and cook stirring constantly 1–2 minutes until mixture is smooth and slightly golden — this cooks out the raw flour taste. Gradually whisk in warm milk a little at a time until smooth. Continue cooking over medium heat, stirring constantly, until sauce thickens and coats the back of a spoon — about 5–7 minutes. Season with salt, white pepper, and nutmeg."
+        "prep": "Melt butter in a medium saucepan over medium heat. Whisk in flour and cook stirring constantly 1–2 minutes until mixture is smooth and slightly golden — this cooks out the raw flour taste. Gradually whisk in warm milk a little at a time until smooth. Continue cooking over medium heat, stirring constantly, until sauce thickens and coats the back of a spoon — about 5–7 minutes. Season with salt, white pepper, and nutmeg.",
+        "steps": [
+          {
+            "title": "Make the roux",
+            "text": "Melt butter in a medium saucepan over medium heat. Whisk in flour and cook stirring constantly 1–2 minutes until mixture is smooth and slightly golden — this cooks out the raw flour taste."
+          },
+          {
+            "title": "Add the milk",
+            "text": "Gradually whisk in warm milk a little at a time until smooth. Continue cooking over medium heat, stirring constantly, until sauce thickens and coats the back of a spoon — about 5–7 minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, white pepper, and nutmeg."
+          }
+        ]
       },
       {
         "name": "Pink Sauce",
@@ -1062,7 +2476,25 @@
           "Fresh basil",
           "½ cup Parmesan, grated"
         ],
-        "prep": "Heat olive oil and butter in a saucepan over medium heat. Cook onion until softened. Add garlic and cook 1 minute. Add crushed tomatoes and simmer 15 minutes. Stir in heavy cream and simmer 5 minutes until sauce turns a beautiful pink color. Season with salt, pepper, and red pepper flakes. Stir in Parmesan. Garnish with fresh basil."
+        "prep": "Heat olive oil and butter in a saucepan over medium heat. Cook onion until softened. Add garlic and cook 1 minute. Add crushed tomatoes and simmer 15 minutes. Stir in heavy cream and simmer 5 minutes until sauce turns a beautiful pink color. Season with salt, pepper, and red pepper flakes. Stir in Parmesan. Garnish with fresh basil.",
+        "steps": [
+          {
+            "title": "Cook the base",
+            "text": "Heat olive oil and butter in a saucepan over medium heat. Cook onion until softened. Add garlic and cook 1 minute."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Add crushed tomatoes and simmer 15 minutes."
+          },
+          {
+            "title": "Add the cream",
+            "text": "Stir in heavy cream and simmer 5 minutes until sauce turns a beautiful pink color."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, pepper, and red pepper flakes. Stir in Parmesan. Garnish with fresh basil."
+          }
+        ]
       }
     ]
   }

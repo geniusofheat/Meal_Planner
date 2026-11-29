@@ -15,7 +15,21 @@
           "salt",
           "pepper"
         ],
-        "prep": "Season wings with salt and pepper and bake or fry until crispy. Melt butter and mix with hot sauce. Toss wings in sauce until fully coated and serve hot."
+        "prep": "Season wings with salt and pepper and bake or fry until crispy. Melt butter and mix with hot sauce. Toss wings in sauce until fully coated and serve hot.",
+        "steps": [
+          {
+            "title": "Cook the wings",
+            "text": "Season wings with salt and pepper and bake or fry until crispy."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Melt butter and mix with hot sauce."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss wings in sauce until fully coated and serve hot."
+          }
+        ]
       },
       {
         "name": "Chicken Tenders",
@@ -28,7 +42,21 @@
           "salt",
           "pepper"
         ],
-        "prep": "Season chicken. Dredge in flour, dip in beaten eggs, then coat with breadcrumbs. Fry until golden brown and cooked through."
+        "prep": "Season chicken. Dredge in flour, dip in beaten eggs, then coat with breadcrumbs. Fry until golden brown and cooked through.",
+        "steps": [
+          {
+            "title": "Season the chicken",
+            "text": "Season chicken."
+          },
+          {
+            "title": "Bread the chicken",
+            "text": "Dredge in flour, dip in beaten eggs, then coat with breadcrumbs."
+          },
+          {
+            "title": "Fry the tenders",
+            "text": "Fry until golden brown and cooked through."
+          }
+        ]
       },
       {
         "name": "French Fries",
@@ -38,7 +66,21 @@
           "oil for frying",
           "salt"
         ],
-        "prep": "Cut potatoes into strips. Fry in hot oil until golden and crispy. Drain and season with salt."
+        "prep": "Cut potatoes into strips. Fry in hot oil until golden and crispy. Drain and season with salt.",
+        "steps": [
+          {
+            "title": "Cut the potatoes",
+            "text": "Cut potatoes into strips."
+          },
+          {
+            "title": "Fry the fries",
+            "text": "Fry in hot oil until golden and crispy."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Drain and season with salt."
+          }
+        ]
       },
       {
         "name": "Mozzarella Sticks",
@@ -49,7 +91,21 @@
           "2 eggs",
           "oil for frying"
         ],
-        "prep": "Dip mozzarella sticks in egg, then breadcrumbs. Freeze briefly, then fry until golden. Serve with marinara sauce."
+        "prep": "Dip mozzarella sticks in egg, then breadcrumbs. Freeze briefly, then fry until golden. Serve with marinara sauce.",
+        "steps": [
+          {
+            "title": "Coat the cheese",
+            "text": "Dip mozzarella sticks in egg, then breadcrumbs."
+          },
+          {
+            "title": "Freeze and fry",
+            "text": "Freeze briefly, then fry until golden."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with marinara sauce."
+          }
+        ]
       },
       {
         "name": "Onion Rings",
@@ -60,7 +116,13 @@
           "1 cup breadcrumbs",
           "oil"
         ],
-        "prep": "Slice onions, coat in batter and breadcrumbs, then fry until crispy."
+        "prep": "Slice onions, coat in batter and breadcrumbs, then fry until crispy.",
+        "steps": [
+          {
+            "title": "Coat and fry",
+            "text": "Slice onions, coat in batter and breadcrumbs, then fry until crispy."
+          }
+        ]
       },
       {
         "name": "Corn Dogs",
@@ -70,7 +132,13 @@
           "cornmeal batter",
           "oil"
         ],
-        "prep": "Dip hot dogs in batter and fry until golden brown."
+        "prep": "Dip hot dogs in batter and fry until golden brown.",
+        "steps": [
+          {
+            "title": "Batter and fry",
+            "text": "Dip hot dogs in batter and fry until golden brown."
+          }
+        ]
       }
     ]
   },
@@ -90,7 +158,17 @@
           "cheese",
           "sauce"
         ],
-        "prep": "Fill tortillas with chicken and toppings. Roll tightly and serve."
+        "prep": "Fill tortillas with chicken and toppings. Roll tightly and serve.",
+        "steps": [
+          {
+            "title": "Fill the wraps",
+            "text": "Fill tortillas with chicken and toppings."
+          },
+          {
+            "title": "Roll and serve",
+            "text": "Roll tightly and serve."
+          }
+        ]
       },
       {
         "name": "Tacos",
@@ -102,7 +180,17 @@
           "cheese",
           "salsa"
         ],
-        "prep": "Cook beef with seasoning. Fill shells with beef and toppings."
+        "prep": "Cook beef with seasoning. Fill shells with beef and toppings.",
+        "steps": [
+          {
+            "title": "Cook the beef",
+            "text": "Cook beef with seasoning."
+          },
+          {
+            "title": "Fill the shells",
+            "text": "Fill shells with beef and toppings."
+          }
+        ]
       },
       {
         "name": "Quesadillas",
@@ -112,7 +200,17 @@
           "2 cups cheese",
           "optional meat"
         ],
-        "prep": "Fill tortillas with cheese and cook on skillet until melted. Cut into wedges."
+        "prep": "Fill tortillas with cheese and cook on skillet until melted. Cut into wedges.",
+        "steps": [
+          {
+            "title": "Cook the quesadillas",
+            "text": "Fill tortillas with cheese and cook on skillet until melted."
+          },
+          {
+            "title": "Cut and serve",
+            "text": "Cut into wedges."
+          }
+        ]
       },
       {
         "name": "Nachos",
@@ -124,7 +222,13 @@
           "beans",
           "meat optional"
         ],
-        "prep": "Layer chips with toppings and bake until cheese melts."
+        "prep": "Layer chips with toppings and bake until cheese melts.",
+        "steps": [
+          {
+            "title": "Bake the nachos",
+            "text": "Layer chips with toppings and bake until cheese melts."
+          }
+        ]
       }
     ]
   },
@@ -144,7 +248,13 @@
           "soy sauce",
           "oil"
         ],
-        "prep": "Fill wrappers with mixture, roll tightly, and fry until golden."
+        "prep": "Fill wrappers with mixture, roll tightly, and fry until golden.",
+        "steps": [
+          {
+            "title": "Fill and fry",
+            "text": "Fill wrappers with mixture, roll tightly, and fry until golden."
+          }
+        ]
       },
       {
         "name": "Spring Rolls",
@@ -154,7 +264,17 @@
           "shrimp or veggies",
           "noodles"
         ],
-        "prep": "Soften wrappers, fill with ingredients, and roll. Serve fresh."
+        "prep": "Soften wrappers, fill with ingredients, and roll. Serve fresh.",
+        "steps": [
+          {
+            "title": "Fill and roll",
+            "text": "Soften wrappers, fill with ingredients, and roll."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve fresh."
+          }
+        ]
       }
     ]
   },
@@ -174,7 +294,17 @@
           "salt",
           "pepper"
         ],
-        "prep": "Form small patties and cook on skillet or grill. Place on buns with cheese and desired toppings."
+        "prep": "Form small patties and cook on skillet or grill. Place on buns with cheese and desired toppings.",
+        "steps": [
+          {
+            "title": "Cook the patties",
+            "text": "Form small patties and cook on skillet or grill."
+          },
+          {
+            "title": "Assemble the sliders",
+            "text": "Place on buns with cheese and desired toppings."
+          }
+        ]
       },
       {
         "name": "Pizza Slices",
@@ -185,7 +315,13 @@
           "cheese",
           "toppings"
         ],
-        "prep": "Prepare pizza, bake, and slice into handheld pieces."
+        "prep": "Prepare pizza, bake, and slice into handheld pieces.",
+        "steps": [
+          {
+            "title": "Bake and slice",
+            "text": "Prepare pizza, bake, and slice into handheld pieces."
+          }
+        ]
       }
     ]
   },
@@ -207,7 +343,25 @@
           "pepper",
           "paprika, for garnish"
         ],
-        "prep": "Place eggs in a pot and cover with cold water by 1 inch. Bring to a boil, cover, remove from heat and let sit 12 minutes. Cool in ice water for 5 minutes, then peel. Cut the eggs in half lengthwise and scoop the yolks into a bowl. Mash yolks with mayonnaise, mustard, vinegar, salt and pepper until smooth. Spoon or pipe the filling back into the whites and dust with paprika. Chill until ready to serve."
+        "prep": "Place eggs in a pot and cover with cold water by 1 inch. Bring to a boil, cover, remove from heat and let sit 12 minutes. Cool in ice water for 5 minutes, then peel. Cut the eggs in half lengthwise and scoop the yolks into a bowl. Mash yolks with mayonnaise, mustard, vinegar, salt and pepper until smooth. Spoon or pipe the filling back into the whites and dust with paprika. Chill until ready to serve.",
+        "steps": [
+          {
+            "title": "Boil the eggs",
+            "text": "Place eggs in a pot and cover with cold water by 1 inch. Bring to a boil, cover, remove from heat and let sit 12 minutes."
+          },
+          {
+            "title": "Cool and peel",
+            "text": "Cool in ice water for 5 minutes, then peel."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Cut the eggs in half lengthwise and scoop the yolks into a bowl. Mash yolks with mayonnaise, mustard, vinegar, salt and pepper until smooth."
+          },
+          {
+            "title": "Fill and chill",
+            "text": "Spoon or pipe the filling back into the whites and dust with paprika. Chill until ready to serve."
+          }
+        ]
       }
     ]
   }

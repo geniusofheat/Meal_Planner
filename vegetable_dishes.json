@@ -47,7 +47,17 @@
             "humidity": "Moderate; jar must never retain pooled water",
             "temperature_range": "65–75°F optimal"
           }
-        }
+        },
+        "steps": [
+          {
+            "title": "Soak the beans",
+            "text": "Initial soak activates germination."
+          },
+          {
+            "title": "Keep sprouts moist",
+            "text": "After soak, sprouts must remain moist but never submerged. Proper airflow is required to prevent bacterial growth."
+          }
+        ]
       },
       {
         "id": "sp2",
@@ -82,7 +92,17 @@
             "timing": "2–3 days total",
             "note": "Lentils are best slightly shorter than mung for texture balance"
           }
-        }
+        },
+        "steps": [
+          {
+            "title": "Sprout the lentils",
+            "text": "Lentils sprout quickly due to thin seed coats."
+          },
+          {
+            "title": "Avoid over-soaking",
+            "text": "Over-soaking causes decay and split seeds."
+          }
+        ]
       },
       {
         "id": "sp3",
@@ -116,7 +136,13 @@
             "texture": "Crisp with mild grassy flavor",
             "warning": "Strong odor or sliminess = discard batch"
           }
-        }
+        },
+        "steps": [
+          {
+            "title": "Sprout the alfalfa",
+            "text": "Alfalfa is highly mold-sensitive and requires excellent airflow and low heat conditions."
+          }
+        ]
       },
       {
         "id": "sp4",
@@ -148,7 +174,13 @@
             "ideal": "3–5 day harvest window",
             "note": "Earlier harvest = higher sulforaphane concentration"
           }
-        }
+        },
+        "steps": [
+          {
+            "title": "Sprout the broccoli",
+            "text": "Broccoli sprouts require cooler temperatures to preserve sulforaphane development."
+          }
+        ]
       },
       {
         "id": "sp5",
@@ -181,7 +213,13 @@
             "texture": "Crunchy, bean-like sprout",
             "warning": "Any sour smell indicates fermentation failure"
           }
-        }
+        },
+        "steps": [
+          {
+            "title": "Sprout the chickpeas",
+            "text": "Chickpeas expand significantly and require high drainage capacity."
+          }
+        ]
       }
     ]
   },
@@ -206,7 +244,29 @@
           "1 tsp sugar",
           "Salt, pepper, and paprika to garnish"
         ],
-        "prep": "Boil cubed potatoes in salted water until just fork-tender, about 12 minutes. Drain and cool completely. Hard boil eggs — cover with cold water, bring to boil, cook 10 minutes, transfer to ice water, peel and chop. Whisk mayonnaise, mustard, vinegar, and sugar together. Fold potatoes, eggs, celery, and red onion into dressing. Season generously with salt and pepper. Refrigerate at least 2 hours. Sprinkle paprika over top before serving."
+        "prep": "Boil cubed potatoes in salted water until just fork-tender, about 12 minutes. Drain and cool completely. Hard boil eggs — cover with cold water, bring to boil, cook 10 minutes, transfer to ice water, peel and chop. Whisk mayonnaise, mustard, vinegar, and sugar together. Fold potatoes, eggs, celery, and red onion into dressing. Season generously with salt and pepper. Refrigerate at least 2 hours. Sprinkle paprika over top before serving.",
+        "steps": [
+          {
+            "title": "Boil the potatoes",
+            "text": "Boil cubed potatoes in salted water until just fork-tender, about 12 minutes. Drain and cool completely."
+          },
+          {
+            "title": "Hard boil the eggs",
+            "text": "Hard boil eggs — cover with cold water, bring to boil, cook 10 minutes, transfer to ice water, peel and chop."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk mayonnaise, mustard, vinegar, and sugar together."
+          },
+          {
+            "title": "Combine the salad",
+            "text": "Fold potatoes, eggs, celery, and red onion into dressing. Season generously with salt and pepper."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate at least 2 hours. Sprinkle paprika over top before serving."
+          }
+        ]
       },
       {
         "id": "vs2",
@@ -223,7 +283,29 @@
           "1 tbsp sugar",
           "Salt and pepper"
         ],
-        "prep": "Cut broccoli into small bite-sized florets. Cook bacon until crispy and crumble. Whisk mayonnaise, vinegar, and sugar together. Combine broccoli, bacon, red onion, cranberries, and sunflower seeds in a large bowl. Pour dressing over and toss well. Refrigerate at least 1 hour before serving — the dressing softens the raw broccoli slightly which is ideal."
+        "prep": "Cut broccoli into small bite-sized florets. Cook bacon until crispy and crumble. Whisk mayonnaise, vinegar, and sugar together. Combine broccoli, bacon, red onion, cranberries, and sunflower seeds in a large bowl. Pour dressing over and toss well. Refrigerate at least 1 hour before serving — the dressing softens the raw broccoli slightly which is ideal.",
+        "steps": [
+          {
+            "title": "Prep the broccoli",
+            "text": "Cut broccoli into small bite-sized florets."
+          },
+          {
+            "title": "Cook the bacon",
+            "text": "Cook bacon until crispy and crumble."
+          },
+          {
+            "title": "Make the dressing",
+            "text": "Whisk mayonnaise, vinegar, and sugar together."
+          },
+          {
+            "title": "Toss the salad",
+            "text": "Combine broccoli, bacon, red onion, cranberries, and sunflower seeds in a large bowl. Pour dressing over and toss well."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate at least 1 hour before serving — the dressing softens the raw broccoli slightly which is ideal."
+          }
+        ]
       },
       {
         "id": "vs3",
@@ -240,7 +322,25 @@
           "½ tsp cumin",
           "Salt and pepper"
         ],
-        "prep": "If using fresh corn, cut kernels off the cob and char lightly in a dry skillet over high heat for extra flavor. Cool. Combine corn, avocado, tomatoes, and red onion. Whisk lime juice, olive oil, and cumin together. Toss salad gently with dressing. Add cilantro. Season with salt and pepper. Serve immediately."
+        "prep": "If using fresh corn, cut kernels off the cob and char lightly in a dry skillet over high heat for extra flavor. Cool. Combine corn, avocado, tomatoes, and red onion. Whisk lime juice, olive oil, and cumin together. Toss salad gently with dressing. Add cilantro. Season with salt and pepper. Serve immediately.",
+        "steps": [
+          {
+            "title": "Char the corn",
+            "text": "If using fresh corn, cut kernels off the cob and char lightly in a dry skillet over high heat for extra flavor. Cool."
+          },
+          {
+            "title": "Combine the salad",
+            "text": "Combine corn, avocado, tomatoes, and red onion."
+          },
+          {
+            "title": "Dress the salad",
+            "text": "Whisk lime juice, olive oil, and cumin together. Toss salad gently with dressing. Add cilantro."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve immediately."
+          }
+        ]
       },
       {
         "id": "vs4",
@@ -256,7 +356,21 @@
           "1 tsp dried oregano",
           "Salt and pepper"
         ],
-        "prep": "Slice cucumbers and tomatoes. Combine with red onion and parsley in a bowl. Whisk olive oil, vinegar, and oregano. Pour over vegetables and toss. Season with salt and pepper. Let sit 10 minutes at room temperature before serving so the vegetables release their juices into the dressing."
+        "prep": "Slice cucumbers and tomatoes. Combine with red onion and parsley in a bowl. Whisk olive oil, vinegar, and oregano. Pour over vegetables and toss. Season with salt and pepper. Let sit 10 minutes at room temperature before serving so the vegetables release their juices into the dressing.",
+        "steps": [
+          {
+            "title": "Combine the vegetables",
+            "text": "Slice cucumbers and tomatoes. Combine with red onion and parsley in a bowl."
+          },
+          {
+            "title": "Dress the salad",
+            "text": "Whisk olive oil, vinegar, and oregano. Pour over vegetables and toss."
+          },
+          {
+            "title": "Season and rest",
+            "text": "Season with salt and pepper. Let sit 10 minutes at room temperature before serving so the vegetables release their juices into the dressing."
+          }
+        ]
       }
     ]
   },
@@ -278,7 +392,33 @@
           "¼ tsp black pepper",
           "1½ cups French fried onions, divided"
         ],
-        "prep": "Preheat oven to 350°F. Blanch green beans in salted boiling water 5 minutes. Drain and set aside. Whisk cream of mushroom soup, milk, soy sauce, and pepper together in a large bowl. Fold in green beans and 1 cup of the fried onions. Pour into a 9x13 baking dish. Bake 25 minutes until bubbly. Remove from oven, top with remaining fried onions, and bake an additional 5 minutes until onions are golden and crispy. Serve immediately."
+        "prep": "Preheat oven to 350°F. Blanch green beans in salted boiling water 5 minutes. Drain and set aside. Whisk cream of mushroom soup, milk, soy sauce, and pepper together in a large bowl. Fold in green beans and 1 cup of the fried onions. Pour into a 9x13 baking dish. Bake 25 minutes until bubbly. Remove from oven, top with remaining fried onions, and bake an additional 5 minutes until onions are golden and crispy. Serve immediately.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 350°F."
+          },
+          {
+            "title": "Blanch the beans",
+            "text": "Blanch green beans in salted boiling water 5 minutes. Drain and set aside."
+          },
+          {
+            "title": "Mix the casserole",
+            "text": "Whisk cream of mushroom soup, milk, soy sauce, and pepper together in a large bowl. Fold in green beans and 1 cup of the fried onions. Pour into a 9x13 baking dish."
+          },
+          {
+            "title": "Bake the casserole",
+            "text": "Bake 25 minutes until bubbly."
+          },
+          {
+            "title": "Top and finish",
+            "text": "Remove from oven, top with remaining fried onions, and bake an additional 5 minutes until onions are golden and crispy."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "id": "cas2",
@@ -293,7 +433,29 @@
           "2 eggs, beaten",
           "1 cup cheddar cheese, shredded"
         ],
-        "prep": "Preheat oven to 350°F. Grease a 9x13 baking dish. Combine both cans of corn, creamed corn, muffin mix, sour cream, melted butter, and eggs. Pour into baking dish. Bake 45 minutes until set and lightly golden. Remove from oven, top with shredded cheddar, and bake 5 more minutes until cheese melts. Let sit 10 minutes before serving."
+        "prep": "Preheat oven to 350°F. Grease a 9x13 baking dish. Combine both cans of corn, creamed corn, muffin mix, sour cream, melted butter, and eggs. Pour into baking dish. Bake 45 minutes until set and lightly golden. Remove from oven, top with shredded cheddar, and bake 5 more minutes until cheese melts. Let sit 10 minutes before serving.",
+        "steps": [
+          {
+            "title": "Preheat and prep",
+            "text": "Preheat oven to 350°F. Grease a 9x13 baking dish."
+          },
+          {
+            "title": "Mix the batter",
+            "text": "Combine both cans of corn, creamed corn, muffin mix, sour cream, melted butter, and eggs."
+          },
+          {
+            "title": "Bake the casserole",
+            "text": "Pour into baking dish. Bake 45 minutes until set and lightly golden."
+          },
+          {
+            "title": "Top with cheese",
+            "text": "Remove from oven, top with shredded cheddar, and bake 5 more minutes until cheese melts."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let sit 10 minutes before serving."
+          }
+        ]
       },
       {
         "id": "cas3",
@@ -309,7 +471,29 @@
           "4 tbsp butter, melted",
           "Salt and pepper"
         ],
-        "prep": "Preheat oven to 350°F. Boil squash and onion in salted water until tender, about 8 minutes. Drain very well and mash slightly. Mix with sour cream, cream of chicken soup, and half the cheese. Season with salt and pepper. Pour into greased baking dish. Top with remaining cheese. Combine crushed crackers with melted butter and sprinkle over top. Bake 30 minutes until golden and bubbly."
+        "prep": "Preheat oven to 350°F. Boil squash and onion in salted water until tender, about 8 minutes. Drain very well and mash slightly. Mix with sour cream, cream of chicken soup, and half the cheese. Season with salt and pepper. Pour into greased baking dish. Top with remaining cheese. Combine crushed crackers with melted butter and sprinkle over top. Bake 30 minutes until golden and bubbly.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 350°F."
+          },
+          {
+            "title": "Boil the squash",
+            "text": "Boil squash and onion in salted water until tender, about 8 minutes. Drain very well and mash slightly."
+          },
+          {
+            "title": "Mix the filling",
+            "text": "Mix with sour cream, cream of chicken soup, and half the cheese. Season with salt and pepper."
+          },
+          {
+            "title": "Assemble the casserole",
+            "text": "Pour into greased baking dish. Top with remaining cheese. Combine crushed crackers with melted butter and sprinkle over top."
+          },
+          {
+            "title": "Bake the casserole",
+            "text": "Bake 30 minutes until golden and bubbly."
+          }
+        ]
       },
       {
         "id": "cas4",
@@ -326,7 +510,29 @@
           "4 tbsp butter, melted",
           "Salt and pepper"
         ],
-        "prep": "Preheat oven to 350°F. Steam broccoli until just tender. Chop into small pieces. Mix cream of mushroom soup, mayonnaise, eggs, cheddar, and onion. Fold in broccoli. Season with salt and pepper. Pour into greased baking dish. Combine crushed crackers with melted butter and spread over top. Bake 30–35 minutes until golden brown and bubbling around the edges."
+        "prep": "Preheat oven to 350°F. Steam broccoli until just tender. Chop into small pieces. Mix cream of mushroom soup, mayonnaise, eggs, cheddar, and onion. Fold in broccoli. Season with salt and pepper. Pour into greased baking dish. Combine crushed crackers with melted butter and spread over top. Bake 30–35 minutes until golden brown and bubbling around the edges.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 350°F."
+          },
+          {
+            "title": "Steam the broccoli",
+            "text": "Steam broccoli until just tender. Chop into small pieces."
+          },
+          {
+            "title": "Mix the filling",
+            "text": "Mix cream of mushroom soup, mayonnaise, eggs, cheddar, and onion. Fold in broccoli. Season with salt and pepper."
+          },
+          {
+            "title": "Assemble the casserole",
+            "text": "Pour into greased baking dish. Combine crushed crackers with melted butter and spread over top."
+          },
+          {
+            "title": "Bake the casserole",
+            "text": "Bake 30–35 minutes until golden brown and bubbling around the edges."
+          }
+        ]
       },
       {
         "id": "cas5",
@@ -341,7 +547,29 @@
           "1 tsp vanilla extract",
           "Topping: 1 cup brown sugar, ⅓ cup flour, ⅓ cup butter, 1 cup pecans, chopped"
         ],
-        "prep": "Preheat oven to 350°F. Combine mashed sweet potatoes with sugar, eggs, milk, melted butter, and vanilla until smooth. Pour into greased baking dish. Make topping by mixing brown sugar, flour, softened butter, and pecans until crumbly. Spread topping evenly over sweet potato mixture. Bake 30 minutes until topping is golden brown and set. Serve as a side dish — it is sweet enough to double as dessert."
+        "prep": "Preheat oven to 350°F. Combine mashed sweet potatoes with sugar, eggs, milk, melted butter, and vanilla until smooth. Pour into greased baking dish. Make topping by mixing brown sugar, flour, softened butter, and pecans until crumbly. Spread topping evenly over sweet potato mixture. Bake 30 minutes until topping is golden brown and set. Serve as a side dish — it is sweet enough to double as dessert.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 350°F."
+          },
+          {
+            "title": "Mix the filling",
+            "text": "Combine mashed sweet potatoes with sugar, eggs, milk, melted butter, and vanilla until smooth. Pour into greased baking dish."
+          },
+          {
+            "title": "Make the topping",
+            "text": "Make topping by mixing brown sugar, flour, softened butter, and pecans until crumbly. Spread topping evenly over sweet potato mixture."
+          },
+          {
+            "title": "Bake the casserole",
+            "text": "Bake 30 minutes until topping is golden brown and set."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve as a side dish — it is sweet enough to double as dessert."
+          }
+        ]
       }
     ]
   },
@@ -363,7 +591,25 @@
           "¼ cup Parmesan, grated",
           "Salt and red pepper flakes"
         ],
-        "prep": "Preheat oven to 425°F. Toss broccoli florets with olive oil, sliced garlic, salt, and red pepper flakes. Spread in a single layer on a baking sheet — do not crowd or they will steam instead of roast. Roast 20–25 minutes until edges are crispy and caramelized. Remove from oven and immediately squeeze lemon juice over. Top with lemon zest and Parmesan. The high heat is key to getting crispy edges."
+        "prep": "Preheat oven to 425°F. Toss broccoli florets with olive oil, sliced garlic, salt, and red pepper flakes. Spread in a single layer on a baking sheet — do not crowd or they will steam instead of roast. Roast 20–25 minutes until edges are crispy and caramelized. Remove from oven and immediately squeeze lemon juice over. Top with lemon zest and Parmesan. The high heat is key to getting crispy edges.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 425°F."
+          },
+          {
+            "title": "Season the broccoli",
+            "text": "Toss broccoli florets with olive oil, sliced garlic, salt, and red pepper flakes. Spread in a single layer on a baking sheet — do not crowd or they will steam instead of roast."
+          },
+          {
+            "title": "Roast the broccoli",
+            "text": "Roast 20–25 minutes until edges are crispy and caramelized."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Remove from oven and immediately squeeze lemon juice over. Top with lemon zest and Parmesan. The high heat is key to getting crispy edges."
+          }
+        ]
       },
       {
         "id": "rv2",
@@ -378,7 +624,29 @@
           "Salt and pepper",
           "Fresh parsley to garnish"
         ],
-        "prep": "Preheat oven to 400°F. Whisk melted butter, honey, garlic, and thyme together. Toss carrots with honey butter mixture. Spread in a single layer on a baking sheet. Season with salt and pepper. Roast 25–30 minutes, turning once halfway through, until caramelized and tender. Garnish with fresh parsley. The honey creates a beautiful glaze as it caramelizes in the oven."
+        "prep": "Preheat oven to 400°F. Whisk melted butter, honey, garlic, and thyme together. Toss carrots with honey butter mixture. Spread in a single layer on a baking sheet. Season with salt and pepper. Roast 25–30 minutes, turning once halfway through, until caramelized and tender. Garnish with fresh parsley. The honey creates a beautiful glaze as it caramelizes in the oven.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 400°F."
+          },
+          {
+            "title": "Make the honey butter",
+            "text": "Whisk melted butter, honey, garlic, and thyme together."
+          },
+          {
+            "title": "Toss the carrots",
+            "text": "Toss carrots with honey butter mixture. Spread in a single layer on a baking sheet. Season with salt and pepper."
+          },
+          {
+            "title": "Roast the carrots",
+            "text": "Roast 25–30 minutes, turning once halfway through, until caramelized and tender."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with fresh parsley. The honey creates a beautiful glaze as it caramelizes in the oven."
+          }
+        ]
       },
       {
         "id": "rv3",
@@ -392,7 +660,25 @@
           "2 tbsp balsamic vinegar",
           "Salt and pepper"
         ],
-        "prep": "Preheat oven to 400°F. Toss halved Brussels sprouts with olive oil, garlic, salt, and pepper. Scatter bacon pieces over. Spread on a baking sheet cut-side down for maximum caramelization. Roast 25–30 minutes until sprouts are golden brown and crispy on the edges and bacon is cooked. Drizzle balsamic vinegar over immediately after removing from oven. The key is cut-side down contact with the hot pan."
+        "prep": "Preheat oven to 400°F. Toss halved Brussels sprouts with olive oil, garlic, salt, and pepper. Scatter bacon pieces over. Spread on a baking sheet cut-side down for maximum caramelization. Roast 25–30 minutes until sprouts are golden brown and crispy on the edges and bacon is cooked. Drizzle balsamic vinegar over immediately after removing from oven. The key is cut-side down contact with the hot pan.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 400°F."
+          },
+          {
+            "title": "Season the sprouts",
+            "text": "Toss halved Brussels sprouts with olive oil, garlic, salt, and pepper. Scatter bacon pieces over. Spread on a baking sheet cut-side down for maximum caramelization."
+          },
+          {
+            "title": "Roast the sprouts",
+            "text": "Roast 25–30 minutes until sprouts are golden brown and crispy on the edges and bacon is cooked."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Drizzle balsamic vinegar over immediately after removing from oven. The key is cut-side down contact with the hot pan."
+          }
+        ]
       },
       {
         "id": "rv4",
@@ -410,7 +696,21 @@
           "4 garlic cloves, minced",
           "Salt and pepper"
         ],
-        "prep": "Preheat oven to 425°F. Cut all vegetables into similar sized pieces so they cook evenly. Toss with olive oil, Italian seasoning, garlic, salt, and pepper. Spread in a single layer across two baking sheets — do not crowd. Roast 25–30 minutes, stirring once halfway, until vegetables are tender and caramelized at the edges. Add cherry tomatoes in the last 10 minutes only as they cook faster."
+        "prep": "Preheat oven to 425°F. Cut all vegetables into similar sized pieces so they cook evenly. Toss with olive oil, Italian seasoning, garlic, salt, and pepper. Spread in a single layer across two baking sheets — do not crowd. Roast 25–30 minutes, stirring once halfway, until vegetables are tender and caramelized at the edges. Add cherry tomatoes in the last 10 minutes only as they cook faster.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 425°F."
+          },
+          {
+            "title": "Prep the vegetables",
+            "text": "Cut all vegetables into similar sized pieces so they cook evenly. Toss with olive oil, Italian seasoning, garlic, salt, and pepper."
+          },
+          {
+            "title": "Roast the vegetables",
+            "text": "Spread in a single layer across two baking sheets — do not crowd. Roast 25–30 minutes, stirring once halfway, until vegetables are tender and caramelized at the edges. Add cherry tomatoes in the last 10 minutes only as they cook faster."
+          }
+        ]
       },
       {
         "id": "rv5",
@@ -428,7 +728,29 @@
           "Salt and pepper",
           "Fresh cilantro to garnish"
         ],
-        "prep": "Preheat oven to 425°F. Combine olive oil with turmeric, cumin, paprika, cayenne, and garlic. Toss cauliflower florets with spiced oil until evenly coated. Spread on a baking sheet in a single layer. Season with salt and pepper. Roast 25–30 minutes until deeply golden and crispy on the edges, turning once halfway. Squeeze lemon juice over and garnish with cilantro."
+        "prep": "Preheat oven to 425°F. Combine olive oil with turmeric, cumin, paprika, cayenne, and garlic. Toss cauliflower florets with spiced oil until evenly coated. Spread on a baking sheet in a single layer. Season with salt and pepper. Roast 25–30 minutes until deeply golden and crispy on the edges, turning once halfway. Squeeze lemon juice over and garnish with cilantro.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 425°F."
+          },
+          {
+            "title": "Make the spiced oil",
+            "text": "Combine olive oil with turmeric, cumin, paprika, cayenne, and garlic."
+          },
+          {
+            "title": "Season the cauliflower",
+            "text": "Toss cauliflower florets with spiced oil until evenly coated. Spread on a baking sheet in a single layer. Season with salt and pepper."
+          },
+          {
+            "title": "Roast the cauliflower",
+            "text": "Roast 25–30 minutes until deeply golden and crispy on the edges, turning once halfway."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Squeeze lemon juice over and garnish with cilantro."
+          }
+        ]
       }
     ]
   },
@@ -451,7 +773,25 @@
           "Salt and black pepper",
           "Lemon wedges to serve"
         ],
-        "prep": "Blanch green beans in boiling salted water 3 minutes. Drain and immediately plunge into ice water to stop cooking. Drain well and pat dry — this is important or they will steam instead of fry. Melt butter in a large skillet over high heat. Add garlic and red pepper flakes — cook 30 seconds until fragrant. Add green beans and toss constantly 3–4 minutes until lightly blistered. Add soy sauce and toss. Season with salt and pepper. Serve with lemon wedges."
+        "prep": "Blanch green beans in boiling salted water 3 minutes. Drain and immediately plunge into ice water to stop cooking. Drain well and pat dry — this is important or they will steam instead of fry. Melt butter in a large skillet over high heat. Add garlic and red pepper flakes — cook 30 seconds until fragrant. Add green beans and toss constantly 3–4 minutes until lightly blistered. Add soy sauce and toss. Season with salt and pepper. Serve with lemon wedges.",
+        "steps": [
+          {
+            "title": "Blanch the beans",
+            "text": "Blanch green beans in boiling salted water 3 minutes. Drain and immediately plunge into ice water to stop cooking. Drain well and pat dry — this is important or they will steam instead of fry."
+          },
+          {
+            "title": "Sauté the garlic",
+            "text": "Melt butter in a large skillet over high heat. Add garlic and red pepper flakes — cook 30 seconds until fragrant."
+          },
+          {
+            "title": "Sauté the beans",
+            "text": "Add green beans and toss constantly 3–4 minutes until lightly blistered."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add soy sauce and toss. Season with salt and pepper. Serve with lemon wedges."
+          }
+        ]
       },
       {
         "id": "sf2",
@@ -467,7 +807,29 @@
           "2 tbsp vegetable oil",
           "Sesame seeds to garnish"
         ],
-        "prep": "Heat vegetable oil in a wok or large skillet over very high heat until smoking. Add garlic and ginger — stir 30 seconds. Add bok choy cut-side down and press gently. Let sit undisturbed 1 minute to get color. Toss and cook another 2 minutes. Add soy sauce and oyster sauce. Toss to coat. Remove from heat and drizzle sesame oil over. Garnish with sesame seeds. High heat is essential — this should cook fast."
+        "prep": "Heat vegetable oil in a wok or large skillet over very high heat until smoking. Add garlic and ginger — stir 30 seconds. Add bok choy cut-side down and press gently. Let sit undisturbed 1 minute to get color. Toss and cook another 2 minutes. Add soy sauce and oyster sauce. Toss to coat. Remove from heat and drizzle sesame oil over. Garnish with sesame seeds. High heat is essential — this should cook fast.",
+        "steps": [
+          {
+            "title": "Heat the wok",
+            "text": "Heat vegetable oil in a wok or large skillet over very high heat until smoking."
+          },
+          {
+            "title": "Sear the bok choy",
+            "text": "Add garlic and ginger — stir 30 seconds. Add bok choy cut-side down and press gently. Let sit undisturbed 1 minute to get color."
+          },
+          {
+            "title": "Stir-fry the bok choy",
+            "text": "Toss and cook another 2 minutes."
+          },
+          {
+            "title": "Add the sauces",
+            "text": "Add soy sauce and oyster sauce. Toss to coat."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Remove from heat and drizzle sesame oil over. Garnish with sesame seeds. High heat is essential — this should cook fast."
+          }
+        ]
       },
       {
         "id": "sf3",
@@ -484,7 +846,25 @@
           "2 tbsp vegetable oil",
           "Sesame seeds"
         ],
-        "prep": "Heat oil in a wok over very high heat. Add green beans in a single layer — do not stir for 2 minutes to blister the skins. Toss and cook another 2 minutes until blistered all over. Push beans to one side. Add garlic and ginger to the empty side — cook 30 seconds. Add soy sauce, chili garlic sauce, sugar, and vinegar. Toss everything together and cook 1 more minute. Top with sesame seeds."
+        "prep": "Heat oil in a wok over very high heat. Add green beans in a single layer — do not stir for 2 minutes to blister the skins. Toss and cook another 2 minutes until blistered all over. Push beans to one side. Add garlic and ginger to the empty side — cook 30 seconds. Add soy sauce, chili garlic sauce, sugar, and vinegar. Toss everything together and cook 1 more minute. Top with sesame seeds.",
+        "steps": [
+          {
+            "title": "Blister the beans",
+            "text": "Heat oil in a wok over very high heat. Add green beans in a single layer — do not stir for 2 minutes to blister the skins. Toss and cook another 2 minutes until blistered all over."
+          },
+          {
+            "title": "Cook the aromatics",
+            "text": "Push beans to one side. Add garlic and ginger to the empty side — cook 30 seconds."
+          },
+          {
+            "title": "Add the sauce",
+            "text": "Add soy sauce, chili garlic sauce, sugar, and vinegar. Toss everything together and cook 1 more minute."
+          },
+          {
+            "title": "Serve",
+            "text": "Top with sesame seeds."
+          }
+        ]
       },
       {
         "id": "sf4",
@@ -500,7 +880,25 @@
           "Salt and pepper",
           "Red pepper flakes"
         ],
-        "prep": "Cook bacon pieces in a large skillet over medium-high heat until crispy. Remove bacon but leave drippings. Add onion to the drippings and cook 3 minutes. Add garlic — cook 30 seconds. Increase heat to high. Add cabbage in batches and toss. Cook 5–7 minutes until cabbage is tender with slightly caramelized edges. Add vinegar and sugar — toss well. Return bacon to pan. Season with salt, pepper, and red pepper flakes."
+        "prep": "Cook bacon pieces in a large skillet over medium-high heat until crispy. Remove bacon but leave drippings. Add onion to the drippings and cook 3 minutes. Add garlic — cook 30 seconds. Increase heat to high. Add cabbage in batches and toss. Cook 5–7 minutes until cabbage is tender with slightly caramelized edges. Add vinegar and sugar — toss well. Return bacon to pan. Season with salt, pepper, and red pepper flakes.",
+        "steps": [
+          {
+            "title": "Cook the bacon",
+            "text": "Cook bacon pieces in a large skillet over medium-high heat until crispy. Remove bacon but leave drippings."
+          },
+          {
+            "title": "Sauté the aromatics",
+            "text": "Add onion to the drippings and cook 3 minutes. Add garlic — cook 30 seconds."
+          },
+          {
+            "title": "Cook the cabbage",
+            "text": "Increase heat to high. Add cabbage in batches and toss. Cook 5–7 minutes until cabbage is tender with slightly caramelized edges."
+          },
+          {
+            "title": "Season and finish",
+            "text": "Add vinegar and sugar — toss well. Return bacon to pan. Season with salt, pepper, and red pepper flakes."
+          }
+        ]
       },
       {
         "id": "sf5",
@@ -516,7 +914,25 @@
           "1 tsp cornstarch mixed with 2 tbsp water",
           "Sesame seeds"
         ],
-        "prep": "Heat oil in a wok over very high heat until smoking. Add garlic and ginger — stir 20 seconds. Add snow peas all at once and toss constantly over high heat for 2 minutes — they should stay bright green and slightly crisp. Add soy sauce and cornstarch mixture. Toss quickly until the sauce thickens and coats the snow peas, about 30 seconds. Remove from heat and drizzle sesame oil over. Top with sesame seeds. Do not overcook — crisp texture is key."
+        "prep": "Heat oil in a wok over very high heat until smoking. Add garlic and ginger — stir 20 seconds. Add snow peas all at once and toss constantly over high heat for 2 minutes — they should stay bright green and slightly crisp. Add soy sauce and cornstarch mixture. Toss quickly until the sauce thickens and coats the snow peas, about 30 seconds. Remove from heat and drizzle sesame oil over. Top with sesame seeds. Do not overcook — crisp texture is key.",
+        "steps": [
+          {
+            "title": "Heat the wok",
+            "text": "Heat oil in a wok over very high heat until smoking. Add garlic and ginger — stir 20 seconds."
+          },
+          {
+            "title": "Stir-fry the snow peas",
+            "text": "Add snow peas all at once and toss constantly over high heat for 2 minutes — they should stay bright green and slightly crisp."
+          },
+          {
+            "title": "Thicken the sauce",
+            "text": "Add soy sauce and cornstarch mixture. Toss quickly until the sauce thickens and coats the snow peas, about 30 seconds."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Remove from heat and drizzle sesame oil over. Top with sesame seeds. Do not overcook — crisp texture is key."
+          }
+        ]
       }
     ]
   },
@@ -539,7 +955,25 @@
           "Salt and pepper",
           "Lime wedges to serve"
         ],
-        "prep": "Soak corn in husks in cold water 30 minutes — this prevents husks from burning. Heat grill to medium-high. Mix butter with garlic, parsley, and paprika to make garlic herb butter. Place corn on grill with husks on. Grill 15–20 minutes turning every 5 minutes until husks are charred and corn is cooked. Carefully peel back husks and brush generously with garlic herb butter. Season with salt and pepper. Serve with lime wedges."
+        "prep": "Soak corn in husks in cold water 30 minutes — this prevents husks from burning. Heat grill to medium-high. Mix butter with garlic, parsley, and paprika to make garlic herb butter. Place corn on grill with husks on. Grill 15–20 minutes turning every 5 minutes until husks are charred and corn is cooked. Carefully peel back husks and brush generously with garlic herb butter. Season with salt and pepper. Serve with lime wedges.",
+        "steps": [
+          {
+            "title": "Soak the corn",
+            "text": "Soak corn in husks in cold water 30 minutes — this prevents husks from burning."
+          },
+          {
+            "title": "Make the herb butter",
+            "text": "Heat grill to medium-high. Mix butter with garlic, parsley, and paprika to make garlic herb butter."
+          },
+          {
+            "title": "Grill the corn",
+            "text": "Place corn on grill with husks on. Grill 15–20 minutes turning every 5 minutes until husks are charred and corn is cooked."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Carefully peel back husks and brush generously with garlic herb butter. Season with salt and pepper. Serve with lime wedges."
+          }
+        ]
       },
       {
         "id": "gv2",
@@ -555,7 +989,25 @@
           "Salt and pepper",
           "Parmesan shavings to serve"
         ],
-        "prep": "Slice zucchini lengthwise into ¼-inch thick planks. Whisk olive oil, garlic, thyme, rosemary, salt, and pepper. Brush both sides of zucchini planks with herb oil. Heat grill to medium-high and oil the grates. Grill zucchini 3–4 minutes per side until grill marks form and zucchini is tender but not mushy. Transfer to a platter and immediately squeeze lemon juice over. Top with Parmesan shavings."
+        "prep": "Slice zucchini lengthwise into ¼-inch thick planks. Whisk olive oil, garlic, thyme, rosemary, salt, and pepper. Brush both sides of zucchini planks with herb oil. Heat grill to medium-high and oil the grates. Grill zucchini 3–4 minutes per side until grill marks form and zucchini is tender but not mushy. Transfer to a platter and immediately squeeze lemon juice over. Top with Parmesan shavings.",
+        "steps": [
+          {
+            "title": "Slice the zucchini",
+            "text": "Slice zucchini lengthwise into ¼-inch thick planks."
+          },
+          {
+            "title": "Make the herb oil",
+            "text": "Whisk olive oil, garlic, thyme, rosemary, salt, and pepper. Brush both sides of zucchini planks with herb oil."
+          },
+          {
+            "title": "Grill the zucchini",
+            "text": "Heat grill to medium-high and oil the grates. Grill zucchini 3–4 minutes per side until grill marks form and zucchini is tender but not mushy."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Transfer to a platter and immediately squeeze lemon juice over. Top with Parmesan shavings."
+          }
+        ]
       },
       {
         "id": "gv3",
@@ -571,7 +1023,25 @@
           "Salt and pepper",
           "Fresh parsley to garnish"
         ],
-        "prep": "Wipe mushroom caps clean with a damp cloth. Whisk olive oil, garlic, balsamic, thyme, and soy sauce. Brush both sides of mushrooms generously with marinade. Let sit 15 minutes. Heat grill to medium-high. Grill mushrooms gill-side up 4–5 minutes, flip, then cook another 4–5 minutes. The mushrooms will release liquid — this is normal. Season with salt and pepper. Garnish with fresh parsley. Serve as a side or in a burger bun as a meat-free main."
+        "prep": "Wipe mushroom caps clean with a damp cloth. Whisk olive oil, garlic, balsamic, thyme, and soy sauce. Brush both sides of mushrooms generously with marinade. Let sit 15 minutes. Heat grill to medium-high. Grill mushrooms gill-side up 4–5 minutes, flip, then cook another 4–5 minutes. The mushrooms will release liquid — this is normal. Season with salt and pepper. Garnish with fresh parsley. Serve as a side or in a burger bun as a meat-free main.",
+        "steps": [
+          {
+            "title": "Make the marinade",
+            "text": "Wipe mushroom caps clean with a damp cloth. Whisk olive oil, garlic, balsamic, thyme, and soy sauce."
+          },
+          {
+            "title": "Marinate the mushrooms",
+            "text": "Brush both sides of mushrooms generously with marinade. Let sit 15 minutes."
+          },
+          {
+            "title": "Grill the mushrooms",
+            "text": "Heat grill to medium-high. Grill mushrooms gill-side up 4–5 minutes, flip, then cook another 4–5 minutes. The mushrooms will release liquid — this is normal."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Garnish with fresh parsley. Serve as a side or in a burger bun as a meat-free main."
+          }
+        ]
       },
       {
         "id": "gv4",
@@ -586,7 +1056,21 @@
           "Salt and pepper",
           "Red pepper flakes"
         ],
-        "prep": "Snap or cut the woody ends off asparagus. Toss with olive oil, garlic, salt, pepper, and red pepper flakes. Heat grill to high. Lay asparagus perpendicular to the grates so they do not fall through. Grill 2–4 minutes per side depending on thickness — they should be tender with good char marks but still have a slight bite. Transfer to a platter. Squeeze lemon juice over and top with lemon zest and Parmesan."
+        "prep": "Snap or cut the woody ends off asparagus. Toss with olive oil, garlic, salt, pepper, and red pepper flakes. Heat grill to high. Lay asparagus perpendicular to the grates so they do not fall through. Grill 2–4 minutes per side depending on thickness — they should be tender with good char marks but still have a slight bite. Transfer to a platter. Squeeze lemon juice over and top with lemon zest and Parmesan.",
+        "steps": [
+          {
+            "title": "Prep the asparagus",
+            "text": "Snap or cut the woody ends off asparagus. Toss with olive oil, garlic, salt, pepper, and red pepper flakes."
+          },
+          {
+            "title": "Grill the asparagus",
+            "text": "Heat grill to high. Lay asparagus perpendicular to the grates so they do not fall through. Grill 2–4 minutes per side depending on thickness — they should be tender with good char marks but still have a slight bite."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Transfer to a platter. Squeeze lemon juice over and top with lemon zest and Parmesan."
+          }
+        ]
       },
       {
         "id": "gv5",
@@ -606,7 +1090,21 @@
           "Salt and pepper",
           "Fresh basil to garnish"
         ],
-        "prep": "Combine olive oil, balsamic, garlic, and Italian seasoning. Toss all vegetables with marinade and season with salt and pepper. Let sit 15 minutes. Heat grill to medium-high. Grill each vegetable by size — peppers and eggplant 4–5 minutes per side, zucchini and onions 3–4 minutes per side, mushrooms 3 minutes per side. Arrange on a large platter. Drizzle any remaining marinade over. Garnish with fresh basil."
+        "prep": "Combine olive oil, balsamic, garlic, and Italian seasoning. Toss all vegetables with marinade and season with salt and pepper. Let sit 15 minutes. Heat grill to medium-high. Grill each vegetable by size — peppers and eggplant 4–5 minutes per side, zucchini and onions 3–4 minutes per side, mushrooms 3 minutes per side. Arrange on a large platter. Drizzle any remaining marinade over. Garnish with fresh basil.",
+        "steps": [
+          {
+            "title": "Marinate the vegetables",
+            "text": "Combine olive oil, balsamic, garlic, and Italian seasoning. Toss all vegetables with marinade and season with salt and pepper. Let sit 15 minutes."
+          },
+          {
+            "title": "Grill the vegetables",
+            "text": "Heat grill to medium-high. Grill each vegetable by size — peppers and eggplant 4–5 minutes per side, zucchini and onions 3–4 minutes per side, mushrooms 3 minutes per side."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Arrange on a large platter. Drizzle any remaining marinade over. Garnish with fresh basil."
+          }
+        ]
       }
     ]
   }

@@ -19,7 +19,33 @@
           "2–3 tbsp reserved chickpea liquid or cold water",
           "Smoked paprika and chopped parsley for garnish"
         ],
-        "prep": "In a food processor, combine tahini and lemon juice and process for about 1 minute until whipped and creamy — this step is key to smooth hummus. Add the olive oil, minced garlic, cumin, and salt. Process another 30 seconds. Add the drained chickpeas to the food processor. Process for about 2 minutes, pausing to scrape down the sides. With the processor running, drizzle in the reserved chickpea liquid or cold water one tablespoon at a time until the hummus is very smooth and light in texture. Taste and adjust with more lemon juice, salt, or cumin. Transfer to a shallow serving bowl. Swirl the top with the back of a spoon and drizzle generously with olive oil. Dust with smoked paprika and garnish with fresh parsley. Serve with warm pita bread, raw vegetables, or crackers. Store covered in the refrigerator up to 5 days."
+        "prep": "In a food processor, combine tahini and lemon juice and process for about 1 minute until whipped and creamy — this step is key to smooth hummus. Add the olive oil, minced garlic, cumin, and salt. Process another 30 seconds. Add the drained chickpeas to the food processor. Process for about 2 minutes, pausing to scrape down the sides. With the processor running, drizzle in the reserved chickpea liquid or cold water one tablespoon at a time until the hummus is very smooth and light in texture. Taste and adjust with more lemon juice, salt, or cumin. Transfer to a shallow serving bowl. Swirl the top with the back of a spoon and drizzle generously with olive oil. Dust with smoked paprika and garnish with fresh parsley. Serve with warm pita bread, raw vegetables, or crackers. Store covered in the refrigerator up to 5 days.",
+        "steps": [
+          {
+            "title": "Whip the tahini",
+            "text": "In a food processor, combine tahini and lemon juice and process for about 1 minute until whipped and creamy — this step is key to smooth hummus."
+          },
+          {
+            "title": "Add the seasonings",
+            "text": "Add the olive oil, minced garlic, cumin, and salt. Process another 30 seconds."
+          },
+          {
+            "title": "Process the chickpeas",
+            "text": "Add the drained chickpeas to the food processor. Process for about 2 minutes, pausing to scrape down the sides. With the processor running, drizzle in the reserved chickpea liquid or cold water one tablespoon at a time until the hummus is very smooth and light in texture."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust with more lemon juice, salt, or cumin."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Transfer to a shallow serving bowl. Swirl the top with the back of a spoon and drizzle generously with olive oil. Dust with smoked paprika and garnish with fresh parsley. Serve with warm pita bread, raw vegetables, or crackers."
+          },
+          {
+            "title": "Store the hummus",
+            "text": "Store covered in the refrigerator up to 5 days."
+          }
+        ]
       },
       {
         "name": "Mayonnaise Chili Dip for Fries",
@@ -35,7 +61,25 @@
           "¼ tsp cayenne pepper — adjust to your heat preference",
           "Salt and black pepper to taste"
         ],
-        "prep": "Combine mayonnaise, sriracha, sweet chili sauce, garlic powder, onion powder, lemon juice, smoked paprika, and cayenne in a bowl. Whisk everything together until completely smooth and evenly combined. Taste and adjust — add more sriracha for heat, more sweet chili for sweetness, or more lemon for brightness. Season with salt and pepper. Cover and refrigerate at least 30 minutes before serving — the resting time allows the flavors to meld and deepen. This dip is thick, creamy, spicy, and slightly sweet. It is the ultimate dipping sauce for hot crispy french fries, onion rings, sweet potato fries, and chicken strips. Keeps refrigerated in an airtight container up to 2 weeks."
+        "prep": "Combine mayonnaise, sriracha, sweet chili sauce, garlic powder, onion powder, lemon juice, smoked paprika, and cayenne in a bowl. Whisk everything together until completely smooth and evenly combined. Taste and adjust — add more sriracha for heat, more sweet chili for sweetness, or more lemon for brightness. Season with salt and pepper. Cover and refrigerate at least 30 minutes before serving — the resting time allows the flavors to meld and deepen. This dip is thick, creamy, spicy, and slightly sweet. It is the ultimate dipping sauce for hot crispy french fries, onion rings, sweet potato fries, and chicken strips. Keeps refrigerated in an airtight container up to 2 weeks.",
+        "steps": [
+          {
+            "title": "Mix the dip",
+            "text": "Combine mayonnaise, sriracha, sweet chili sauce, garlic powder, onion powder, lemon juice, smoked paprika, and cayenne in a bowl. Whisk everything together until completely smooth and evenly combined."
+          },
+          {
+            "title": "Taste and season",
+            "text": "Taste and adjust — add more sriracha for heat, more sweet chili for sweetness, or more lemon for brightness. Season with salt and pepper."
+          },
+          {
+            "title": "Chill the dip",
+            "text": "Cover and refrigerate at least 30 minutes before serving — the resting time allows the flavors to meld and deepen."
+          },
+          {
+            "title": "Serve",
+            "text": "This dip is thick, creamy, spicy, and slightly sweet. It is the ultimate dipping sauce for hot crispy french fries, onion rings, sweet potato fries, and chicken strips. Keeps refrigerated in an airtight container up to 2 weeks."
+          }
+        ]
       },
       {
         "name": "Spinach Artichoke Dip",
@@ -52,7 +96,29 @@
           "½ tsp garlic powder",
           "Salt and black pepper to taste"
         ],
-        "prep": "Preheat oven to 375°F (190°C). The most important step is removing all excess moisture — squeeze the thawed spinach repeatedly in a clean kitchen towel until completely dry, or your dip will be watery. In a large bowl combine the softened cream cheese, sour cream, mayonnaise, most of the Parmesan, minced garlic, and garlic powder. Stir until smooth and well combined. Fold in the drained and chopped artichoke hearts and dried spinach. Season generously with salt and pepper. Transfer the mixture into a baking dish or oven-safe skillet. Smooth the top and sprinkle remaining Parmesan and all of the mozzarella over the surface. Bake 20 to 25 minutes until the edges are bubbling and the cheese on top is golden. Rest 5 minutes before serving. Serve hot with tortilla chips, toasted baguette slices, pita chips, or crackers."
+        "prep": "Preheat oven to 375°F (190°C). The most important step is removing all excess moisture — squeeze the thawed spinach repeatedly in a clean kitchen towel until completely dry, or your dip will be watery. In a large bowl combine the softened cream cheese, sour cream, mayonnaise, most of the Parmesan, minced garlic, and garlic powder. Stir until smooth and well combined. Fold in the drained and chopped artichoke hearts and dried spinach. Season generously with salt and pepper. Transfer the mixture into a baking dish or oven-safe skillet. Smooth the top and sprinkle remaining Parmesan and all of the mozzarella over the surface. Bake 20 to 25 minutes until the edges are bubbling and the cheese on top is golden. Rest 5 minutes before serving. Serve hot with tortilla chips, toasted baguette slices, pita chips, or crackers.",
+        "steps": [
+          {
+            "title": "Preheat and dry spinach",
+            "text": "Preheat oven to 375°F (190°C). The most important step is removing all excess moisture — squeeze the thawed spinach repeatedly in a clean kitchen towel until completely dry, or your dip will be watery."
+          },
+          {
+            "title": "Mix the dip",
+            "text": "In a large bowl combine the softened cream cheese, sour cream, mayonnaise, most of the Parmesan, minced garlic, and garlic powder. Stir until smooth and well combined. Fold in the drained and chopped artichoke hearts and dried spinach. Season generously with salt and pepper."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Transfer the mixture into a baking dish or oven-safe skillet. Smooth the top and sprinkle remaining Parmesan and all of the mozzarella over the surface."
+          },
+          {
+            "title": "Bake the dip",
+            "text": "Bake 20 to 25 minutes until the edges are bubbling and the cheese on top is golden. Rest 5 minutes before serving."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve hot with tortilla chips, toasted baguette slices, pita chips, or crackers."
+          }
+        ]
       },
       {
         "name": "Buffalo Chicken Dip",
@@ -67,7 +133,29 @@
           "3 green onions, sliced for garnish",
           "Salt and pepper to taste"
         ],
-        "prep": "Preheat oven to 350°F (175°C). In a large bowl combine the softened cream cheese, buffalo sauce, sour cream, and ranch dressing. Mix until smooth. Stir in the shredded chicken and 1 cup of the shredded cheese. Season with salt and pepper if needed. Spread the mixture evenly into a baking dish. Top with the remaining shredded cheese. Bake 20 to 25 minutes until the dip is hot throughout, the edges are bubbling, and the cheese on top is melted and golden in spots. Remove from oven and let cool 5 minutes. Garnish with sliced green onions. Serve hot with tortilla chips, celery sticks, crackers, or toasted baguette slices. This dip can also be made ahead and refrigerated unbaked — just add 5 to 10 minutes to the baking time."
+        "prep": "Preheat oven to 350°F (175°C). In a large bowl combine the softened cream cheese, buffalo sauce, sour cream, and ranch dressing. Mix until smooth. Stir in the shredded chicken and 1 cup of the shredded cheese. Season with salt and pepper if needed. Spread the mixture evenly into a baking dish. Top with the remaining shredded cheese. Bake 20 to 25 minutes until the dip is hot throughout, the edges are bubbling, and the cheese on top is melted and golden in spots. Remove from oven and let cool 5 minutes. Garnish with sliced green onions. Serve hot with tortilla chips, celery sticks, crackers, or toasted baguette slices. This dip can also be made ahead and refrigerated unbaked — just add 5 to 10 minutes to the baking time.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 350°F (175°C)."
+          },
+          {
+            "title": "Mix the dip",
+            "text": "In a large bowl combine the softened cream cheese, buffalo sauce, sour cream, and ranch dressing. Mix until smooth. Stir in the shredded chicken and 1 cup of the shredded cheese. Season with salt and pepper if needed."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Spread the mixture evenly into a baking dish. Top with the remaining shredded cheese."
+          },
+          {
+            "title": "Bake the dip",
+            "text": "Bake 20 to 25 minutes until the dip is hot throughout, the edges are bubbling, and the cheese on top is melted and golden in spots. Remove from oven and let cool 5 minutes."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with sliced green onions. Serve hot with tortilla chips, celery sticks, crackers, or toasted baguette slices. This dip can also be made ahead and refrigerated unbaked — just add 5 to 10 minutes to the baking time."
+          }
+        ]
       },
       {
         "name": "Fresh Guacamole",
@@ -83,7 +171,29 @@
           "½ tsp kosher salt, plus more to taste",
           "Pinch of cumin"
         ],
-        "prep": "Halve the avocados, remove the pits, and scoop the flesh into a bowl. Add the lime juice immediately — this prevents browning. Use a fork to mash the avocado to your preferred texture, whether chunky or smooth. Fold in the finely diced red onion, tomato, jalapeño, cilantro, and garlic. Add the salt and a pinch of cumin. Stir gently to combine. Taste carefully and adjust — add more lime juice for brightness, more jalapeño for heat, or more salt as needed. For the best guacamole, taste and adjust until every element is in balance. Press a piece of plastic wrap directly against the surface of the guacamole before refrigerating to minimize browning. Serve with tortilla chips, tacos, burritos, or alongside grilled meats."
+        "prep": "Halve the avocados, remove the pits, and scoop the flesh into a bowl. Add the lime juice immediately — this prevents browning. Use a fork to mash the avocado to your preferred texture, whether chunky or smooth. Fold in the finely diced red onion, tomato, jalapeño, cilantro, and garlic. Add the salt and a pinch of cumin. Stir gently to combine. Taste carefully and adjust — add more lime juice for brightness, more jalapeño for heat, or more salt as needed. For the best guacamole, taste and adjust until every element is in balance. Press a piece of plastic wrap directly against the surface of the guacamole before refrigerating to minimize browning. Serve with tortilla chips, tacos, burritos, or alongside grilled meats.",
+        "steps": [
+          {
+            "title": "Mash the avocado",
+            "text": "Halve the avocados, remove the pits, and scoop the flesh into a bowl. Add the lime juice immediately — this prevents browning. Use a fork to mash the avocado to your preferred texture, whether chunky or smooth."
+          },
+          {
+            "title": "Add the mix-ins",
+            "text": "Fold in the finely diced red onion, tomato, jalapeño, cilantro, and garlic. Add the salt and a pinch of cumin. Stir gently to combine."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste carefully and adjust — add more lime juice for brightness, more jalapeño for heat, or more salt as needed. For the best guacamole, taste and adjust until every element is in balance."
+          },
+          {
+            "title": "Store the guacamole",
+            "text": "Press a piece of plastic wrap directly against the surface of the guacamole before refrigerating to minimize browning."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with tortilla chips, tacos, burritos, or alongside grilled meats."
+          }
+        ]
       },
       {
         "name": "Queso Dip",
@@ -98,7 +208,29 @@
           "½ tsp cumin",
           "Fresh cilantro and sliced jalapeños for garnish"
         ],
-        "prep": "Cook the ground chorizo in a skillet over medium heat, breaking it up with a spoon until browned and cooked through. Drain excess fat and set aside. In a medium saucepan over low heat, combine the cubed Velveeta, Ro-Tel tomatoes with their juices, and milk. Stir frequently with a rubber spatula as the cheese melts to prevent scorching on the bottom. Once the cheese is fully melted and smooth, stir in the cooked chorizo, diced jalapeño, garlic powder, and cumin. Continue stirring over low heat until everything is heated through and fully combined. Taste and adjust salt and spice level. Transfer to a serving bowl or keep warm in a slow cooker set to warm. Garnish with fresh cilantro and jalapeño slices. Serve with tortilla chips, warm soft pretzels, or raw vegetables."
+        "prep": "Cook the ground chorizo in a skillet over medium heat, breaking it up with a spoon until browned and cooked through. Drain excess fat and set aside. In a medium saucepan over low heat, combine the cubed Velveeta, Ro-Tel tomatoes with their juices, and milk. Stir frequently with a rubber spatula as the cheese melts to prevent scorching on the bottom. Once the cheese is fully melted and smooth, stir in the cooked chorizo, diced jalapeño, garlic powder, and cumin. Continue stirring over low heat until everything is heated through and fully combined. Taste and adjust salt and spice level. Transfer to a serving bowl or keep warm in a slow cooker set to warm. Garnish with fresh cilantro and jalapeño slices. Serve with tortilla chips, warm soft pretzels, or raw vegetables.",
+        "steps": [
+          {
+            "title": "Brown the chorizo",
+            "text": "Cook the ground chorizo in a skillet over medium heat, breaking it up with a spoon until browned and cooked through. Drain excess fat and set aside."
+          },
+          {
+            "title": "Melt the cheese",
+            "text": "In a medium saucepan over low heat, combine the cubed Velveeta, Ro-Tel tomatoes with their juices, and milk. Stir frequently with a rubber spatula as the cheese melts to prevent scorching on the bottom."
+          },
+          {
+            "title": "Combine the queso",
+            "text": "Once the cheese is fully melted and smooth, stir in the cooked chorizo, diced jalapeño, garlic powder, and cumin. Continue stirring over low heat until everything is heated through and fully combined."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust salt and spice level."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Transfer to a serving bowl or keep warm in a slow cooker set to warm. Garnish with fresh cilantro and jalapeño slices. Serve with tortilla chips, warm soft pretzels, or raw vegetables."
+          }
+        ]
       },
       {
         "name": "Classic French Onion Dip",
@@ -116,7 +248,29 @@
           "Salt and black pepper to taste",
           "Fresh chives for garnish"
         ],
-        "prep": "Caramelizing the onions is the soul of this dip and cannot be rushed. Melt butter with olive oil in a large skillet over medium-low heat. Add the sliced onions and sugar. Cook slowly, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are deeply golden brown, very soft, and sweet. Lower the heat if they start to burn. Season with salt and remove from heat. Let the onions cool completely — this is important before mixing into the dairy. Combine the cooled caramelized onions with sour cream, softened cream cheese, mayonnaise, garlic powder, and onion powder. Stir until fully combined. Season with salt and black pepper. Refrigerate at least 1 hour before serving, or overnight for best flavor. Garnish with fresh chives. Serve with potato chips, bagel chips, pretzels, or raw vegetables."
+        "prep": "Caramelizing the onions is the soul of this dip and cannot be rushed. Melt butter with olive oil in a large skillet over medium-low heat. Add the sliced onions and sugar. Cook slowly, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are deeply golden brown, very soft, and sweet. Lower the heat if they start to burn. Season with salt and remove from heat. Let the onions cool completely — this is important before mixing into the dairy. Combine the cooled caramelized onions with sour cream, softened cream cheese, mayonnaise, garlic powder, and onion powder. Stir until fully combined. Season with salt and black pepper. Refrigerate at least 1 hour before serving, or overnight for best flavor. Garnish with fresh chives. Serve with potato chips, bagel chips, pretzels, or raw vegetables.",
+        "steps": [
+          {
+            "title": "Caramelize the onions",
+            "text": "Caramelizing the onions is the soul of this dip and cannot be rushed. Melt butter with olive oil in a large skillet over medium-low heat. Add the sliced onions and sugar. Cook slowly, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are deeply golden brown, very soft, and sweet. Lower the heat if they start to burn. Season with salt and remove from heat."
+          },
+          {
+            "title": "Cool the onions",
+            "text": "Let the onions cool completely — this is important before mixing into the dairy."
+          },
+          {
+            "title": "Mix the dip",
+            "text": "Combine the cooled caramelized onions with sour cream, softened cream cheese, mayonnaise, garlic powder, and onion powder. Stir until fully combined. Season with salt and black pepper."
+          },
+          {
+            "title": "Chill the dip",
+            "text": "Refrigerate at least 1 hour before serving, or overnight for best flavor."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with fresh chives. Serve with potato chips, bagel chips, pretzels, or raw vegetables."
+          }
+        ]
       },
       {
         "name": "Tzatziki",
@@ -131,7 +285,25 @@
           "½ tsp lemon zest",
           "Salt and white pepper to taste"
         ],
-        "prep": "Grate the cucumber on the coarse side of a box grater. Place the grated cucumber into a clean kitchen towel or several layers of paper towels and squeeze firmly and repeatedly until as much liquid as possible has been removed — skipping this step will make the tzatziki watery and thin. In a bowl combine the Greek yogurt, drained cucumber, grated garlic, fresh dill, olive oil, lemon juice, and lemon zest. Stir everything together until fully combined. Season generously with salt and white pepper. Cover and refrigerate at least 1 to 2 hours before serving — the flavors develop significantly during this resting time. Before serving drizzle with a little extra olive oil and a pinch of dried dill. Serve cold as a dip for warm pita bread, grilled meats, kebabs, falafel, and fresh vegetable crudités."
+        "prep": "Grate the cucumber on the coarse side of a box grater. Place the grated cucumber into a clean kitchen towel or several layers of paper towels and squeeze firmly and repeatedly until as much liquid as possible has been removed — skipping this step will make the tzatziki watery and thin. In a bowl combine the Greek yogurt, drained cucumber, grated garlic, fresh dill, olive oil, lemon juice, and lemon zest. Stir everything together until fully combined. Season generously with salt and white pepper. Cover and refrigerate at least 1 to 2 hours before serving — the flavors develop significantly during this resting time. Before serving drizzle with a little extra olive oil and a pinch of dried dill. Serve cold as a dip for warm pita bread, grilled meats, kebabs, falafel, and fresh vegetable crudités.",
+        "steps": [
+          {
+            "title": "Drain the cucumber",
+            "text": "Grate the cucumber on the coarse side of a box grater. Place the grated cucumber into a clean kitchen towel or several layers of paper towels and squeeze firmly and repeatedly until as much liquid as possible has been removed — skipping this step will make the tzatziki watery and thin."
+          },
+          {
+            "title": "Mix the tzatziki",
+            "text": "In a bowl combine the Greek yogurt, drained cucumber, grated garlic, fresh dill, olive oil, lemon juice, and lemon zest. Stir everything together until fully combined. Season generously with salt and white pepper."
+          },
+          {
+            "title": "Chill the tzatziki",
+            "text": "Cover and refrigerate at least 1 to 2 hours before serving — the flavors develop significantly during this resting time."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Before serving drizzle with a little extra olive oil and a pinch of dried dill. Serve cold as a dip for warm pita bread, grilled meats, kebabs, falafel, and fresh vegetable crudités."
+          }
+        ]
       },
       {
         "name": "Seven Layer Dip",
@@ -146,7 +318,37 @@
           "Layer 7 — 4 green onions, sliced, and 1 Roma tomato, diced",
           "Tortilla chips for serving"
         ],
-        "prep": "Use a large, shallow dish — a 9x13 baking dish or a clear glass trifle bowl works perfectly so all the layers are visible from the side. Spread the refried beans evenly across the bottom of the dish as the first layer. Mix the sour cream with the taco seasoning until fully combined and spread it evenly over the bean layer. Spread the fresh guacamole over the sour cream layer, taking care not to mix the layers. Drain as much liquid as possible from the salsa before spreading it over the guacamole to keep the layers distinct and prevent sogginess. Sprinkle the shredded cheese evenly over the salsa layer. Scatter the sliced black olives over the cheese. Top with the sliced green onions and diced tomatoes as the final layer. Cover tightly with plastic wrap and refrigerate at least 1 hour before serving for the layers to set. Serve cold with tortilla chips."
+        "prep": "Use a large, shallow dish — a 9x13 baking dish or a clear glass trifle bowl works perfectly so all the layers are visible from the side. Spread the refried beans evenly across the bottom of the dish as the first layer. Mix the sour cream with the taco seasoning until fully combined and spread it evenly over the bean layer. Spread the fresh guacamole over the sour cream layer, taking care not to mix the layers. Drain as much liquid as possible from the salsa before spreading it over the guacamole to keep the layers distinct and prevent sogginess. Sprinkle the shredded cheese evenly over the salsa layer. Scatter the sliced black olives over the cheese. Top with the sliced green onions and diced tomatoes as the final layer. Cover tightly with plastic wrap and refrigerate at least 1 hour before serving for the layers to set. Serve cold with tortilla chips.",
+        "steps": [
+          {
+            "title": "Prepare the dish",
+            "text": "Use a large, shallow dish — a 9x13 baking dish or a clear glass trifle bowl works perfectly so all the layers are visible from the side."
+          },
+          {
+            "title": "Layer the beans",
+            "text": "Spread the refried beans evenly across the bottom of the dish as the first layer."
+          },
+          {
+            "title": "Add the sour cream",
+            "text": "Mix the sour cream with the taco seasoning until fully combined and spread it evenly over the bean layer."
+          },
+          {
+            "title": "Add the guacamole",
+            "text": "Spread the fresh guacamole over the sour cream layer, taking care not to mix the layers."
+          },
+          {
+            "title": "Add the salsa",
+            "text": "Drain as much liquid as possible from the salsa before spreading it over the guacamole to keep the layers distinct and prevent sogginess."
+          },
+          {
+            "title": "Add the toppings",
+            "text": "Sprinkle the shredded cheese evenly over the salsa layer. Scatter the sliced black olives over the cheese. Top with the sliced green onions and diced tomatoes as the final layer."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Cover tightly with plastic wrap and refrigerate at least 1 hour before serving for the layers to set. Serve cold with tortilla chips."
+          }
+        ]
       },
       {
         "name": "Pimento Cheese Dip",
@@ -162,7 +364,33 @@
           "¼ tsp cayenne pepper",
           "Salt and black pepper to taste"
         ],
-        "prep": "The most important step is grating the cheddar yourself from a block — pre-shredded cheese contains anti-caking agents that create a grainy, dry dip. In a large bowl beat the softened cream cheese with a fork until smooth. Add the mayonnaise and stir until fully combined and creamy. Fold in the freshly grated cheddar and the drained, chopped pimento peppers. Add the garlic powder, onion powder, smoked paprika, and cayenne. Stir until everything is well incorporated. Season with salt and black pepper. Taste and adjust — add more cayenne for heat or more mayonnaise for a creamier consistency. Cover and refrigerate at least 1 hour before serving for the flavors to develop. Serve with crackers, sliced baguette, celery sticks, or as a spread on sandwiches and burgers."
+        "prep": "The most important step is grating the cheddar yourself from a block — pre-shredded cheese contains anti-caking agents that create a grainy, dry dip. In a large bowl beat the softened cream cheese with a fork until smooth. Add the mayonnaise and stir until fully combined and creamy. Fold in the freshly grated cheddar and the drained, chopped pimento peppers. Add the garlic powder, onion powder, smoked paprika, and cayenne. Stir until everything is well incorporated. Season with salt and black pepper. Taste and adjust — add more cayenne for heat or more mayonnaise for a creamier consistency. Cover and refrigerate at least 1 hour before serving for the flavors to develop. Serve with crackers, sliced baguette, celery sticks, or as a spread on sandwiches and burgers.",
+        "steps": [
+          {
+            "title": "Grate the cheddar",
+            "text": "The most important step is grating the cheddar yourself from a block — pre-shredded cheese contains anti-caking agents that create a grainy, dry dip."
+          },
+          {
+            "title": "Mix the base",
+            "text": "In a large bowl beat the softened cream cheese with a fork until smooth. Add the mayonnaise and stir until fully combined and creamy."
+          },
+          {
+            "title": "Fold in the cheese",
+            "text": "Fold in the freshly grated cheddar and the drained, chopped pimento peppers."
+          },
+          {
+            "title": "Season the dip",
+            "text": "Add the garlic powder, onion powder, smoked paprika, and cayenne. Stir until everything is well incorporated. Season with salt and black pepper."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust — add more cayenne for heat or more mayonnaise for a creamier consistency."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Cover and refrigerate at least 1 hour before serving for the flavors to develop. Serve with crackers, sliced baguette, celery sticks, or as a spread on sandwiches and burgers."
+          }
+        ]
       }
     ]
   },
@@ -187,7 +415,33 @@
           "Salt to taste",
           "Fresh parsley, chopped for garnish"
         ],
-        "prep": "Melt butter in a small saucepan over medium-low heat. Add the minced garlic and cook slowly, stirring frequently, for 3 to 4 minutes until soft, fragrant, and just barely golden — do not let it brown or it will turn bitter. Pour in the heavy cream and stir to combine. Bring to a gentle simmer and cook 2 to 3 minutes until the cream has reduced slightly. Remove the pan from the heat. Add the freshly grated Parmesan in two additions, stirring after each until fully melted and smooth. Stir in the lemon juice, Italian seasoning, garlic powder, and black pepper. Season with salt to taste. The sauce will thicken as it cools — if it becomes too thick, whisk in a small splash of warm cream. Garnish with fresh parsley. Serve warm as a dipping sauce for chicken wings, breadsticks, pizza, and soft pretzels, or toss with pasta and grilled chicken."
+        "prep": "Melt butter in a small saucepan over medium-low heat. Add the minced garlic and cook slowly, stirring frequently, for 3 to 4 minutes until soft, fragrant, and just barely golden — do not let it brown or it will turn bitter. Pour in the heavy cream and stir to combine. Bring to a gentle simmer and cook 2 to 3 minutes until the cream has reduced slightly. Remove the pan from the heat. Add the freshly grated Parmesan in two additions, stirring after each until fully melted and smooth. Stir in the lemon juice, Italian seasoning, garlic powder, and black pepper. Season with salt to taste. The sauce will thicken as it cools — if it becomes too thick, whisk in a small splash of warm cream. Garnish with fresh parsley. Serve warm as a dipping sauce for chicken wings, breadsticks, pizza, and soft pretzels, or toss with pasta and grilled chicken.",
+        "steps": [
+          {
+            "title": "Cook the garlic",
+            "text": "Melt butter in a small saucepan over medium-low heat. Add the minced garlic and cook slowly, stirring frequently, for 3 to 4 minutes until soft, fragrant, and just barely golden — do not let it brown or it will turn bitter."
+          },
+          {
+            "title": "Simmer the cream",
+            "text": "Pour in the heavy cream and stir to combine. Bring to a gentle simmer and cook 2 to 3 minutes until the cream has reduced slightly."
+          },
+          {
+            "title": "Melt in the Parmesan",
+            "text": "Remove the pan from the heat. Add the freshly grated Parmesan in two additions, stirring after each until fully melted and smooth."
+          },
+          {
+            "title": "Season the sauce",
+            "text": "Stir in the lemon juice, Italian seasoning, garlic powder, and black pepper. Season with salt to taste."
+          },
+          {
+            "title": "Adjust the texture",
+            "text": "The sauce will thicken as it cools — if it becomes too thick, whisk in a small splash of warm cream."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with fresh parsley. Serve warm as a dipping sauce for chicken wings, breadsticks, pizza, and soft pretzels, or toss with pasta and grilled chicken."
+          }
+        ]
       },
       {
         "name": "Classic Cocktail Sauce",
@@ -201,7 +455,25 @@
           "¼ tsp garlic powder",
           "Salt and black pepper to taste"
         ],
-        "prep": "Combine ketchup, horseradish, lemon juice, Worcestershire sauce, hot sauce, and garlic powder in a bowl. Stir together until fully combined. Taste and adjust — add more horseradish for extra heat and sharpness, more lemon juice for brightness, or more hot sauce for a spicier kick. The horseradish is the backbone of this sauce so do not be shy with it. Season lightly with salt and black pepper. Cover and refrigerate at least 30 minutes before serving — the resting time is important as the flavors sharpen and come together significantly as the sauce chills. Keeps in an airtight container in the refrigerator up to 2 weeks. Serve cold alongside chilled shrimp cocktail, crab claws, oysters, and fried seafood."
+        "prep": "Combine ketchup, horseradish, lemon juice, Worcestershire sauce, hot sauce, and garlic powder in a bowl. Stir together until fully combined. Taste and adjust — add more horseradish for extra heat and sharpness, more lemon juice for brightness, or more hot sauce for a spicier kick. The horseradish is the backbone of this sauce so do not be shy with it. Season lightly with salt and black pepper. Cover and refrigerate at least 30 minutes before serving — the resting time is important as the flavors sharpen and come together significantly as the sauce chills. Keeps in an airtight container in the refrigerator up to 2 weeks. Serve cold alongside chilled shrimp cocktail, crab claws, oysters, and fried seafood.",
+        "steps": [
+          {
+            "title": "Mix the sauce",
+            "text": "Combine ketchup, horseradish, lemon juice, Worcestershire sauce, hot sauce, and garlic powder in a bowl. Stir together until fully combined."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust — add more horseradish for extra heat and sharpness, more lemon juice for brightness, or more hot sauce for a spicier kick. The horseradish is the backbone of this sauce so do not be shy with it. Season lightly with salt and black pepper."
+          },
+          {
+            "title": "Chill the sauce",
+            "text": "Cover and refrigerate at least 30 minutes before serving — the resting time is important as the flavors sharpen and come together significantly as the sauce chills. Keeps in an airtight container in the refrigerator up to 2 weeks."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve cold alongside chilled shrimp cocktail, crab claws, oysters, and fried seafood."
+          }
+        ]
       },
       {
         "name": "Tartar Sauce",
@@ -215,7 +487,17 @@
           "1 tsp fresh parsley, chopped",
           "Salt and pepper to taste"
         ],
-        "prep": "In a bowl, combine mayonnaise, chopped pickles, capers, lemon juice, mustard, and parsley. Mix until smooth. Season with salt and pepper to taste. Chill for at least 30 minutes before serving."
+        "prep": "In a bowl, combine mayonnaise, chopped pickles, capers, lemon juice, mustard, and parsley. Mix until smooth. Season with salt and pepper to taste. Chill for at least 30 minutes before serving.",
+        "steps": [
+          {
+            "title": "Mix the sauce",
+            "text": "In a bowl, combine mayonnaise, chopped pickles, capers, lemon juice, mustard, and parsley. Mix until smooth."
+          },
+          {
+            "title": "Season and chill",
+            "text": "Season with salt and pepper to taste. Chill for at least 30 minutes before serving."
+          }
+        ]
       },
       {
         "name": "Classic Homemade BBQ Sauce",
@@ -233,7 +515,25 @@
           "¼ tsp cayenne pepper",
           "Salt to taste"
         ],
-        "prep": "Combine all ingredients in a medium saucepan over medium heat. Whisk together until fully combined and smooth. Bring to a gentle simmer, stirring frequently. Reduce heat to low and simmer uncovered 15 to 20 minutes, stirring occasionally, until the sauce has thickened slightly and the flavors have melded into a deep, rich taste. Taste and adjust — add more brown sugar for sweetness, more vinegar for tang, or more cayenne for heat. The sauce will continue to thicken as it cools. Allow to cool before transferring to a jar or squeeze bottle. Refrigerate up to 3 weeks. Use as a basting sauce for ribs, chicken, and burgers on the grill, as a dipping sauce for fries and chicken tenders, or as a sandwich condiment."
+        "prep": "Combine all ingredients in a medium saucepan over medium heat. Whisk together until fully combined and smooth. Bring to a gentle simmer, stirring frequently. Reduce heat to low and simmer uncovered 15 to 20 minutes, stirring occasionally, until the sauce has thickened slightly and the flavors have melded into a deep, rich taste. Taste and adjust — add more brown sugar for sweetness, more vinegar for tang, or more cayenne for heat. The sauce will continue to thicken as it cools. Allow to cool before transferring to a jar or squeeze bottle. Refrigerate up to 3 weeks. Use as a basting sauce for ribs, chicken, and burgers on the grill, as a dipping sauce for fries and chicken tenders, or as a sandwich condiment.",
+        "steps": [
+          {
+            "title": "Combine the ingredients",
+            "text": "Combine all ingredients in a medium saucepan over medium heat. Whisk together until fully combined and smooth."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Bring to a gentle simmer, stirring frequently. Reduce heat to low and simmer uncovered 15 to 20 minutes, stirring occasionally, until the sauce has thickened slightly and the flavors have melded into a deep, rich taste."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust — add more brown sugar for sweetness, more vinegar for tang, or more cayenne for heat. The sauce will continue to thicken as it cools."
+          },
+          {
+            "title": "Cool and store",
+            "text": "Allow to cool before transferring to a jar or squeeze bottle. Refrigerate up to 3 weeks. Use as a basting sauce for ribs, chicken, and burgers on the grill, as a dipping sauce for fries and chicken tenders, or as a sandwich condiment."
+          }
+        ]
       },
       {
         "name": "Homemade Teriyaki Sauce",
@@ -249,7 +549,25 @@
           "1½ tsp cornstarch mixed with 2 tbsp cold water",
           "Sesame seeds to finish, optional"
         ],
-        "prep": "Combine soy sauce, mirin, brown sugar, honey, minced garlic, grated ginger, and sesame oil in a small saucepan over medium heat. Whisk together and bring to a gentle simmer. Stir the cornstarch and cold water together in a separate small bowl until completely smooth with no lumps. Once the sauce is simmering, slowly pour in the cornstarch slurry while whisking constantly. Continue to cook 2 to 3 minutes, stirring, until the sauce thickens and becomes glossy. Remove from heat. The sauce thickens further as it cools. Use immediately as a glaze for grilled chicken, salmon, or beef. To use as a marinade, omit the cornstarch and marinate proteins for at least 30 minutes. Store in a sealed jar in the refrigerator up to 2 weeks."
+        "prep": "Combine soy sauce, mirin, brown sugar, honey, minced garlic, grated ginger, and sesame oil in a small saucepan over medium heat. Whisk together and bring to a gentle simmer. Stir the cornstarch and cold water together in a separate small bowl until completely smooth with no lumps. Once the sauce is simmering, slowly pour in the cornstarch slurry while whisking constantly. Continue to cook 2 to 3 minutes, stirring, until the sauce thickens and becomes glossy. Remove from heat. The sauce thickens further as it cools. Use immediately as a glaze for grilled chicken, salmon, or beef. To use as a marinade, omit the cornstarch and marinate proteins for at least 30 minutes. Store in a sealed jar in the refrigerator up to 2 weeks.",
+        "steps": [
+          {
+            "title": "Simmer the sauce",
+            "text": "Combine soy sauce, mirin, brown sugar, honey, minced garlic, grated ginger, and sesame oil in a small saucepan over medium heat. Whisk together and bring to a gentle simmer."
+          },
+          {
+            "title": "Make the slurry",
+            "text": "Stir the cornstarch and cold water together in a separate small bowl until completely smooth with no lumps."
+          },
+          {
+            "title": "Thicken the sauce",
+            "text": "Once the sauce is simmering, slowly pour in the cornstarch slurry while whisking constantly. Continue to cook 2 to 3 minutes, stirring, until the sauce thickens and becomes glossy."
+          },
+          {
+            "title": "Cool and serve",
+            "text": "Remove from heat. The sauce thickens further as it cools. Use immediately as a glaze for grilled chicken, salmon, or beef. To use as a marinade, omit the cornstarch and marinate proteins for at least 30 minutes. Store in a sealed jar in the refrigerator up to 2 weeks."
+          }
+        ]
       },
       {
         "name": "Classic Marinara Sauce",
@@ -264,7 +582,33 @@
           "Kosher salt to taste",
           "Large handful of fresh basil leaves"
         ],
-        "prep": "Pour the canned tomatoes into a large bowl and crush them by hand, squeezing each tomato through your fingers until broken down into a chunky mixture. Set aside. Heat olive oil in a large, wide skillet or saucepan over medium heat. Add the sliced garlic and cook, stirring frequently, until golden and fragrant — about 3 to 4 minutes. Watch carefully as garlic burns quickly. Add the red pepper flakes and stir 30 seconds. Pour in the crushed tomatoes carefully as the mixture may splatter. Add oregano, sugar, and a generous pinch of salt. Bring to a simmer. Cook uncovered over medium-low heat 25 to 30 minutes, stirring occasionally, until the sauce has thickened and the raw tomato flavor has transformed into something deep and sweet. Remove from heat and tear the fresh basil leaves directly into the sauce. Stir to combine. Taste and adjust salt. Use over pasta, pizza, meatballs, or as a dipping sauce for bread and mozzarella sticks."
+        "prep": "Pour the canned tomatoes into a large bowl and crush them by hand, squeezing each tomato through your fingers until broken down into a chunky mixture. Set aside. Heat olive oil in a large, wide skillet or saucepan over medium heat. Add the sliced garlic and cook, stirring frequently, until golden and fragrant — about 3 to 4 minutes. Watch carefully as garlic burns quickly. Add the red pepper flakes and stir 30 seconds. Pour in the crushed tomatoes carefully as the mixture may splatter. Add oregano, sugar, and a generous pinch of salt. Bring to a simmer. Cook uncovered over medium-low heat 25 to 30 minutes, stirring occasionally, until the sauce has thickened and the raw tomato flavor has transformed into something deep and sweet. Remove from heat and tear the fresh basil leaves directly into the sauce. Stir to combine. Taste and adjust salt. Use over pasta, pizza, meatballs, or as a dipping sauce for bread and mozzarella sticks.",
+        "steps": [
+          {
+            "title": "Crush the tomatoes",
+            "text": "Pour the canned tomatoes into a large bowl and crush them by hand, squeezing each tomato through your fingers until broken down into a chunky mixture. Set aside."
+          },
+          {
+            "title": "Sauté the garlic",
+            "text": "Heat olive oil in a large, wide skillet or saucepan over medium heat. Add the sliced garlic and cook, stirring frequently, until golden and fragrant — about 3 to 4 minutes. Watch carefully as garlic burns quickly. Add the red pepper flakes and stir 30 seconds."
+          },
+          {
+            "title": "Add the tomatoes",
+            "text": "Pour in the crushed tomatoes carefully as the mixture may splatter. Add oregano, sugar, and a generous pinch of salt."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Bring to a simmer. Cook uncovered over medium-low heat 25 to 30 minutes, stirring occasionally, until the sauce has thickened and the raw tomato flavor has transformed into something deep and sweet."
+          },
+          {
+            "title": "Add the basil",
+            "text": "Remove from heat and tear the fresh basil leaves directly into the sauce. Stir to combine."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Taste and adjust salt. Use over pasta, pizza, meatballs, or as a dipping sauce for bread and mozzarella sticks."
+          }
+        ]
       },
       {
         "name": "Creamy Alfredo Sauce",
@@ -279,7 +623,29 @@
           "Salt to taste",
           "Fresh parsley to garnish"
         ],
-        "prep": "The key to Alfredo sauce that does not break is using freshly grated Parmesan and adding it off the heat. Melt butter in a saucepan over medium heat. Add the minced garlic and cook 1 to 2 minutes until fragrant — do not brown the garlic. Pour in the heavy cream and bring to a gentle simmer, stirring. Reduce heat to low and simmer 3 to 5 minutes until the cream has reduced slightly and thickened. Remove the pan from the heat completely. Add the freshly grated Parmesan in three separate additions, stirring after each addition until completely melted before adding more. Season with white pepper, nutmeg, and salt. Toss immediately with hot, freshly cooked fettuccine or pasta — the pasta water clinging to the noodles helps the sauce coat everything perfectly. Serve garnished with extra Parmesan and fresh parsley."
+        "prep": "The key to Alfredo sauce that does not break is using freshly grated Parmesan and adding it off the heat. Melt butter in a saucepan over medium heat. Add the minced garlic and cook 1 to 2 minutes until fragrant — do not brown the garlic. Pour in the heavy cream and bring to a gentle simmer, stirring. Reduce heat to low and simmer 3 to 5 minutes until the cream has reduced slightly and thickened. Remove the pan from the heat completely. Add the freshly grated Parmesan in three separate additions, stirring after each addition until completely melted before adding more. Season with white pepper, nutmeg, and salt. Toss immediately with hot, freshly cooked fettuccine or pasta — the pasta water clinging to the noodles helps the sauce coat everything perfectly. Serve garnished with extra Parmesan and fresh parsley.",
+        "steps": [
+          {
+            "title": "Cook the garlic",
+            "text": "The key to Alfredo sauce that does not break is using freshly grated Parmesan and adding it off the heat. Melt butter in a saucepan over medium heat. Add the minced garlic and cook 1 to 2 minutes until fragrant — do not brown the garlic."
+          },
+          {
+            "title": "Simmer the cream",
+            "text": "Pour in the heavy cream and bring to a gentle simmer, stirring. Reduce heat to low and simmer 3 to 5 minutes until the cream has reduced slightly and thickened."
+          },
+          {
+            "title": "Melt in the Parmesan",
+            "text": "Remove the pan from the heat completely. Add the freshly grated Parmesan in three separate additions, stirring after each addition until completely melted before adding more."
+          },
+          {
+            "title": "Season the sauce",
+            "text": "Season with white pepper, nutmeg, and salt."
+          },
+          {
+            "title": "Toss and serve",
+            "text": "Toss immediately with hot, freshly cooked fettuccine or pasta — the pasta water clinging to the noodles helps the sauce coat everything perfectly. Serve garnished with extra Parmesan and fresh parsley."
+          }
+        ]
       },
       {
         "name": "Hollandaise Sauce",
@@ -292,7 +658,29 @@
           "Pinch of cayenne pepper",
           "Salt and white pepper to taste"
         ],
-        "prep": "Hollandaise is a classic French emulsion sauce — whisking constantly is the secret to success. Fill a small saucepan with 1 inch of water and bring to a gentle simmer. In a heatproof bowl that fits over the saucepan without touching the water, whisk the egg yolks, cold water, and lemon juice together vigorously until the mixture is pale, thick, and has doubled in volume — about 3 to 4 minutes. Place the bowl over the simmering water. Continue whisking constantly, moving the bowl on and off the heat if needed, until the yolks thicken and hold ribbons when the whisk is lifted. Remove from heat. Very slowly drizzle the warm melted butter into the yolks drop by drop at first while whisking constantly, then in a thin steady stream as the sauce emulsifies and thickens. Season with cayenne, salt, white pepper, and more lemon juice to taste. Serve immediately over eggs Benedict, asparagus, grilled fish, or roasted vegetables. If sauce is too thick, whisk in a teaspoon of warm water."
+        "prep": "Hollandaise is a classic French emulsion sauce — whisking constantly is the secret to success. Fill a small saucepan with 1 inch of water and bring to a gentle simmer. In a heatproof bowl that fits over the saucepan without touching the water, whisk the egg yolks, cold water, and lemon juice together vigorously until the mixture is pale, thick, and has doubled in volume — about 3 to 4 minutes. Place the bowl over the simmering water. Continue whisking constantly, moving the bowl on and off the heat if needed, until the yolks thicken and hold ribbons when the whisk is lifted. Remove from heat. Very slowly drizzle the warm melted butter into the yolks drop by drop at first while whisking constantly, then in a thin steady stream as the sauce emulsifies and thickens. Season with cayenne, salt, white pepper, and more lemon juice to taste. Serve immediately over eggs Benedict, asparagus, grilled fish, or roasted vegetables. If sauce is too thick, whisk in a teaspoon of warm water.",
+        "steps": [
+          {
+            "title": "Set up the double boiler",
+            "text": "Hollandaise is a classic French emulsion sauce — whisking constantly is the secret to success. Fill a small saucepan with 1 inch of water and bring to a gentle simmer."
+          },
+          {
+            "title": "Whisk the yolks",
+            "text": "In a heatproof bowl that fits over the saucepan without touching the water, whisk the egg yolks, cold water, and lemon juice together vigorously until the mixture is pale, thick, and has doubled in volume — about 3 to 4 minutes. Place the bowl over the simmering water."
+          },
+          {
+            "title": "Cook the yolks",
+            "text": "Continue whisking constantly, moving the bowl on and off the heat if needed, until the yolks thicken and hold ribbons when the whisk is lifted."
+          },
+          {
+            "title": "Add the butter",
+            "text": "Remove from heat. Very slowly drizzle the warm melted butter into the yolks drop by drop at first while whisking constantly, then in a thin steady stream as the sauce emulsifies and thickens."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with cayenne, salt, white pepper, and more lemon juice to taste. Serve immediately over eggs Benedict, asparagus, grilled fish, or roasted vegetables. If sauce is too thick, whisk in a teaspoon of warm water."
+          }
+        ]
       },
       {
         "name": "Chimichurri Sauce",
@@ -308,7 +696,29 @@
           "½ tsp salt",
           "¼ tsp black pepper"
         ],
-        "prep": "Finely chop the parsley, cilantro if using, and garlic by hand for the best texture — a food processor will over-process the herbs and make the sauce too smooth and pasty. Alternatively, pulse very briefly in a food processor just until roughly chopped. Combine the chopped herbs and garlic in a bowl. Add olive oil, red wine vinegar, dried oregano, red pepper flakes, salt, and black pepper. Stir well to combine. Taste and adjust — add more vinegar for tang, more pepper flakes for heat, or more salt as needed. Let the chimichurri rest at room temperature for at least 30 minutes before serving so the flavors can develop and meld. Do not refrigerate before the first use — cold dulls the fresh herb flavor. Serve as a sauce for grilled steak, chicken, pork, shrimp, or roasted vegetables. Store covered at room temperature for up to 2 days or refrigerate for up to a week."
+        "prep": "Finely chop the parsley, cilantro if using, and garlic by hand for the best texture — a food processor will over-process the herbs and make the sauce too smooth and pasty. Alternatively, pulse very briefly in a food processor just until roughly chopped. Combine the chopped herbs and garlic in a bowl. Add olive oil, red wine vinegar, dried oregano, red pepper flakes, salt, and black pepper. Stir well to combine. Taste and adjust — add more vinegar for tang, more pepper flakes for heat, or more salt as needed. Let the chimichurri rest at room temperature for at least 30 minutes before serving so the flavors can develop and meld. Do not refrigerate before the first use — cold dulls the fresh herb flavor. Serve as a sauce for grilled steak, chicken, pork, shrimp, or roasted vegetables. Store covered at room temperature for up to 2 days or refrigerate for up to a week.",
+        "steps": [
+          {
+            "title": "Chop the herbs",
+            "text": "Finely chop the parsley, cilantro if using, and garlic by hand for the best texture — a food processor will over-process the herbs and make the sauce too smooth and pasty. Alternatively, pulse very briefly in a food processor just until roughly chopped."
+          },
+          {
+            "title": "Mix the sauce",
+            "text": "Combine the chopped herbs and garlic in a bowl. Add olive oil, red wine vinegar, dried oregano, red pepper flakes, salt, and black pepper. Stir well to combine."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust — add more vinegar for tang, more pepper flakes for heat, or more salt as needed."
+          },
+          {
+            "title": "Rest the sauce",
+            "text": "Let the chimichurri rest at room temperature for at least 30 minutes before serving so the flavors can develop and meld. Do not refrigerate before the first use — cold dulls the fresh herb flavor."
+          },
+          {
+            "title": "Serve and store",
+            "text": "Serve as a sauce for grilled steak, chicken, pork, shrimp, or roasted vegetables. Store covered at room temperature for up to 2 days or refrigerate for up to a week."
+          }
+        ]
       },
       {
         "name": "Classic Basil Pesto",
@@ -323,7 +733,29 @@
           "½ tsp salt",
           "¼ tsp black pepper"
         ],
-        "prep": "Toast pine nuts in a dry skillet over medium heat for 3 to 4 minutes, shaking the pan often, until golden and fragrant. Watch closely — they burn quickly. Let them cool. In a food processor, combine the basil leaves, toasted pine nuts, and garlic cloves. Pulse several times until the mixture is roughly chopped. Add the grated Parmesan, lemon juice, salt, and pepper. Pulse again. With the food processor running, slowly stream in the olive oil until the pesto reaches your preferred consistency — some prefer it smooth while others like it more rustic and textured. Taste and adjust salt, lemon, or Parmesan. If not using immediately, press plastic wrap directly against the surface of the pesto or drizzle a thin layer of olive oil on top to prevent browning. Toss with hot pasta, spread on sandwiches, stir into soups, or use as a sauce for pizza and grilled chicken. Refrigerate up to 5 days or freeze up to 3 months."
+        "prep": "Toast pine nuts in a dry skillet over medium heat for 3 to 4 minutes, shaking the pan often, until golden and fragrant. Watch closely — they burn quickly. Let them cool. In a food processor, combine the basil leaves, toasted pine nuts, and garlic cloves. Pulse several times until the mixture is roughly chopped. Add the grated Parmesan, lemon juice, salt, and pepper. Pulse again. With the food processor running, slowly stream in the olive oil until the pesto reaches your preferred consistency — some prefer it smooth while others like it more rustic and textured. Taste and adjust salt, lemon, or Parmesan. If not using immediately, press plastic wrap directly against the surface of the pesto or drizzle a thin layer of olive oil on top to prevent browning. Toss with hot pasta, spread on sandwiches, stir into soups, or use as a sauce for pizza and grilled chicken. Refrigerate up to 5 days or freeze up to 3 months.",
+        "steps": [
+          {
+            "title": "Toast the pine nuts",
+            "text": "Toast pine nuts in a dry skillet over medium heat for 3 to 4 minutes, shaking the pan often, until golden and fragrant. Watch closely — they burn quickly. Let them cool."
+          },
+          {
+            "title": "Process the pesto",
+            "text": "In a food processor, combine the basil leaves, toasted pine nuts, and garlic cloves. Pulse several times until the mixture is roughly chopped. Add the grated Parmesan, lemon juice, salt, and pepper. Pulse again."
+          },
+          {
+            "title": "Add the oil",
+            "text": "With the food processor running, slowly stream in the olive oil until the pesto reaches your preferred consistency — some prefer it smooth while others like it more rustic and textured."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust salt, lemon, or Parmesan."
+          },
+          {
+            "title": "Store and serve",
+            "text": "If not using immediately, press plastic wrap directly against the surface of the pesto or drizzle a thin layer of olive oil on top to prevent browning. Toss with hot pasta, spread on sandwiches, stir into soups, or use as a sauce for pizza and grilled chicken. Refrigerate up to 5 days or freeze up to 3 months."
+          }
+        ]
       },
       {
         "name": "Honey Mustard Sauce",
@@ -337,7 +769,25 @@
           "½ tsp garlic powder",
           "Salt and black pepper to taste"
         ],
-        "prep": "Combine all ingredients in a bowl and whisk together until completely smooth and creamy. Taste and adjust — add more honey for a sweeter sauce, more Dijon for sharpness and heat, or more vinegar for tanginess. Season lightly with salt and black pepper. Cover and refrigerate at least 30 minutes before serving — this rest time is important for the flavors to meld and develop into a balanced sauce. Keeps in an airtight container in the refrigerator up to 2 weeks. Use as a dipping sauce for chicken tenders, nuggets, and pretzels, as a sandwich spread, or as a salad dressing thinned with a little water or extra vinegar."
+        "prep": "Combine all ingredients in a bowl and whisk together until completely smooth and creamy. Taste and adjust — add more honey for a sweeter sauce, more Dijon for sharpness and heat, or more vinegar for tanginess. Season lightly with salt and black pepper. Cover and refrigerate at least 30 minutes before serving — this rest time is important for the flavors to meld and develop into a balanced sauce. Keeps in an airtight container in the refrigerator up to 2 weeks. Use as a dipping sauce for chicken tenders, nuggets, and pretzels, as a sandwich spread, or as a salad dressing thinned with a little water or extra vinegar.",
+        "steps": [
+          {
+            "title": "Whisk the sauce",
+            "text": "Combine all ingredients in a bowl and whisk together until completely smooth and creamy."
+          },
+          {
+            "title": "Taste and season",
+            "text": "Taste and adjust — add more honey for a sweeter sauce, more Dijon for sharpness and heat, or more vinegar for tanginess. Season lightly with salt and black pepper."
+          },
+          {
+            "title": "Chill the sauce",
+            "text": "Cover and refrigerate at least 30 minutes before serving — this rest time is important for the flavors to meld and develop into a balanced sauce. Keeps in an airtight container in the refrigerator up to 2 weeks."
+          },
+          {
+            "title": "Serve",
+            "text": "Use as a dipping sauce for chicken tenders, nuggets, and pretzels, as a sandwich spread, or as a salad dressing thinned with a little water or extra vinegar."
+          }
+        ]
       },
       {
         "name": "Classic Buffalo Sauce",
@@ -351,7 +801,25 @@
           "Pinch of cayenne pepper for extra heat, optional",
           "Salt to taste"
         ],
-        "prep": "Melt the butter in a small saucepan over medium-low heat. Do not allow it to boil or it will separate. Once fully melted, remove the pan from the heat and let it cool for about 1 minute. Add the Frank's RedHot sauce, white vinegar, Worcestershire sauce, garlic powder, and cayenne if using. Whisk vigorously until the sauce is completely emulsified, glossy, and smooth — the butter and hot sauce should be fully incorporated with no separation. Taste and season with salt and more cayenne if desired. Use immediately or store in a sealed jar in the refrigerator up to 2 weeks. To reheat, warm gently over low heat and whisk again. Toss with crispy fried or baked chicken wings straight from the oven, use as a dipping sauce for celery and carrots, or drizzle over wraps and pizzas."
+        "prep": "Melt the butter in a small saucepan over medium-low heat. Do not allow it to boil or it will separate. Once fully melted, remove the pan from the heat and let it cool for about 1 minute. Add the Frank's RedHot sauce, white vinegar, Worcestershire sauce, garlic powder, and cayenne if using. Whisk vigorously until the sauce is completely emulsified, glossy, and smooth — the butter and hot sauce should be fully incorporated with no separation. Taste and season with salt and more cayenne if desired. Use immediately or store in a sealed jar in the refrigerator up to 2 weeks. To reheat, warm gently over low heat and whisk again. Toss with crispy fried or baked chicken wings straight from the oven, use as a dipping sauce for celery and carrots, or drizzle over wraps and pizzas.",
+        "steps": [
+          {
+            "title": "Melt the butter",
+            "text": "Melt the butter in a small saucepan over medium-low heat. Do not allow it to boil or it will separate. Once fully melted, remove the pan from the heat and let it cool for about 1 minute."
+          },
+          {
+            "title": "Whisk the sauce",
+            "text": "Add the Frank's RedHot sauce, white vinegar, Worcestershire sauce, garlic powder, and cayenne if using. Whisk vigorously until the sauce is completely emulsified, glossy, and smooth — the butter and hot sauce should be fully incorporated with no separation."
+          },
+          {
+            "title": "Season the sauce",
+            "text": "Taste and season with salt and more cayenne if desired."
+          },
+          {
+            "title": "Store and serve",
+            "text": "Use immediately or store in a sealed jar in the refrigerator up to 2 weeks. To reheat, warm gently over low heat and whisk again. Toss with crispy fried or baked chicken wings straight from the oven, use as a dipping sauce for celery and carrots, or drizzle over wraps and pizzas."
+          }
+        ]
       },
       {
         "name": "Sweet and Sour Sauce",
@@ -365,7 +833,29 @@
           "½ tsp garlic powder",
           "1½ tbsp cornstarch mixed with 2 tbsp cold water"
         ],
-        "prep": "Combine pineapple juice, rice wine vinegar, sugar, ketchup, soy sauce, and garlic powder in a small saucepan. Whisk together until the sugar has dissolved. Place over medium heat and bring to a gentle simmer while stirring. In a separate small bowl, stir the cornstarch and cold water together until completely smooth with no lumps. Slowly pour the cornstarch slurry into the simmering sauce while whisking constantly. Cook 2 to 3 more minutes, stirring, until the sauce thickens and becomes translucent and glossy. Remove from heat. The sauce will thicken further as it cools — if it becomes too thick, thin it with a small splash of pineapple juice. Serve warm or at room temperature as a dipping sauce for egg rolls, spring rolls, fried wontons, chicken nuggets, and pork dumplings. Store in a sealed jar in the refrigerator up to 2 weeks."
+        "prep": "Combine pineapple juice, rice wine vinegar, sugar, ketchup, soy sauce, and garlic powder in a small saucepan. Whisk together until the sugar has dissolved. Place over medium heat and bring to a gentle simmer while stirring. In a separate small bowl, stir the cornstarch and cold water together until completely smooth with no lumps. Slowly pour the cornstarch slurry into the simmering sauce while whisking constantly. Cook 2 to 3 more minutes, stirring, until the sauce thickens and becomes translucent and glossy. Remove from heat. The sauce will thicken further as it cools — if it becomes too thick, thin it with a small splash of pineapple juice. Serve warm or at room temperature as a dipping sauce for egg rolls, spring rolls, fried wontons, chicken nuggets, and pork dumplings. Store in a sealed jar in the refrigerator up to 2 weeks.",
+        "steps": [
+          {
+            "title": "Mix the sauce",
+            "text": "Combine pineapple juice, rice wine vinegar, sugar, ketchup, soy sauce, and garlic powder in a small saucepan. Whisk together until the sugar has dissolved."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Place over medium heat and bring to a gentle simmer while stirring."
+          },
+          {
+            "title": "Make the slurry",
+            "text": "In a separate small bowl, stir the cornstarch and cold water together until completely smooth with no lumps."
+          },
+          {
+            "title": "Thicken the sauce",
+            "text": "Slowly pour the cornstarch slurry into the simmering sauce while whisking constantly. Cook 2 to 3 more minutes, stirring, until the sauce thickens and becomes translucent and glossy."
+          },
+          {
+            "title": "Cool and serve",
+            "text": "Remove from heat. The sauce will thicken further as it cools — if it becomes too thick, thin it with a small splash of pineapple juice. Serve warm or at room temperature as a dipping sauce for egg rolls, spring rolls, fried wontons, chicken nuggets, and pork dumplings. Store in a sealed jar in the refrigerator up to 2 weeks."
+          }
+        ]
       }
     ]
   },
@@ -526,7 +1016,29 @@
           "1 tsp fresh thyme leaves",
           "Salt and black pepper to taste"
         ],
-        "prep": "Heat olive oil and butter in a large skillet over medium-high heat. Add the mushrooms and onion in a single layer — do not stir for the first 3 minutes so the mushrooms can caramelize on the bottom. This browning step is critical for developing deep, rich flavor and a beautiful dark color in the finished gravy. Stir and continue cooking 7 to 8 minutes total until the mushrooms are deeply golden and any liquid they release has fully evaporated. Add the garlic and cook 1 more minute. Sprinkle the flour over the mushrooms and stir to coat evenly. Cook 2 minutes. Slowly pour in the warm beef stock while whisking, scraping up all the browned bits from the bottom of the pan — those bits are pure flavor. Add Worcestershire sauce and thyme. Bring to a simmer and cook 5 minutes, stirring, until the gravy is thick and glossy. Season with salt and pepper. Serve over mashed potatoes, steak, pork chops, chicken, schnitzel, or roasted vegetables."
+        "prep": "Heat olive oil and butter in a large skillet over medium-high heat. Add the mushrooms and onion in a single layer — do not stir for the first 3 minutes so the mushrooms can caramelize on the bottom. This browning step is critical for developing deep, rich flavor and a beautiful dark color in the finished gravy. Stir and continue cooking 7 to 8 minutes total until the mushrooms are deeply golden and any liquid they release has fully evaporated. Add the garlic and cook 1 more minute. Sprinkle the flour over the mushrooms and stir to coat evenly. Cook 2 minutes. Slowly pour in the warm beef stock while whisking, scraping up all the browned bits from the bottom of the pan — those bits are pure flavor. Add Worcestershire sauce and thyme. Bring to a simmer and cook 5 minutes, stirring, until the gravy is thick and glossy. Season with salt and pepper. Serve over mashed potatoes, steak, pork chops, chicken, schnitzel, or roasted vegetables.",
+        "steps": [
+          {
+            "title": "Brown the mushrooms",
+            "text": "Heat olive oil and butter in a large skillet over medium-high heat. Add the mushrooms and onion in a single layer — do not stir for the first 3 minutes so the mushrooms can caramelize on the bottom. This browning step is critical for developing deep, rich flavor and a beautiful dark color in the finished gravy. Stir and continue cooking 7 to 8 minutes total until the mushrooms are deeply golden and any liquid they release has fully evaporated."
+          },
+          {
+            "title": "Cook the garlic and flour",
+            "text": "Add the garlic and cook 1 more minute. Sprinkle the flour over the mushrooms and stir to coat evenly. Cook 2 minutes."
+          },
+          {
+            "title": "Add the stock",
+            "text": "Slowly pour in the warm beef stock while whisking, scraping up all the browned bits from the bottom of the pan — those bits are pure flavor. Add Worcestershire sauce and thyme."
+          },
+          {
+            "title": "Simmer the gravy",
+            "text": "Bring to a simmer and cook 5 minutes, stirring, until the gravy is thick and glossy."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve over mashed potatoes, steak, pork chops, chicken, schnitzel, or roasted vegetables."
+          }
+        ]
       },
       {
         "name": "Chicken Gravy",
@@ -579,7 +1091,33 @@
           "1 tsp fresh thyme leaves",
           "Salt and black pepper to taste"
         ],
-        "prep": "Caramelizing the onions slowly is what makes this gravy extraordinary and it cannot be rushed. Melt butter with olive oil in a large heavy skillet over medium-low heat. Add the sliced onions and sugar. Cook, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are completely collapsed, very sweet, deeply golden brown, and reduced to a fraction of their original volume. Increase heat to medium. Add the flour and stir to coat the onions. Cook 2 minutes. Pour in the red wine and stir, scraping up any bits from the bottom of the pan. Cook 2 minutes until the wine is mostly absorbed. Slowly pour in the warm beef stock while stirring. Add fresh thyme. Simmer 5 to 8 minutes until the gravy is thick, rich, and glossy. Season with salt and black pepper. Serve over bangers and mash, roast beef, lamb, pork sausages, or thick-cut steaks."
+        "prep": "Caramelizing the onions slowly is what makes this gravy extraordinary and it cannot be rushed. Melt butter with olive oil in a large heavy skillet over medium-low heat. Add the sliced onions and sugar. Cook, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are completely collapsed, very sweet, deeply golden brown, and reduced to a fraction of their original volume. Increase heat to medium. Add the flour and stir to coat the onions. Cook 2 minutes. Pour in the red wine and stir, scraping up any bits from the bottom of the pan. Cook 2 minutes until the wine is mostly absorbed. Slowly pour in the warm beef stock while stirring. Add fresh thyme. Simmer 5 to 8 minutes until the gravy is thick, rich, and glossy. Season with salt and black pepper. Serve over bangers and mash, roast beef, lamb, pork sausages, or thick-cut steaks.",
+        "steps": [
+          {
+            "title": "Caramelize the onions",
+            "text": "Caramelizing the onions slowly is what makes this gravy extraordinary and it cannot be rushed. Melt butter with olive oil in a large heavy skillet over medium-low heat. Add the sliced onions and sugar. Cook, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are completely collapsed, very sweet, deeply golden brown, and reduced to a fraction of their original volume."
+          },
+          {
+            "title": "Cook the flour",
+            "text": "Increase heat to medium. Add the flour and stir to coat the onions. Cook 2 minutes."
+          },
+          {
+            "title": "Deglaze with wine",
+            "text": "Pour in the red wine and stir, scraping up any bits from the bottom of the pan. Cook 2 minutes until the wine is mostly absorbed."
+          },
+          {
+            "title": "Add the stock",
+            "text": "Slowly pour in the warm beef stock while stirring. Add fresh thyme."
+          },
+          {
+            "title": "Simmer the gravy",
+            "text": "Simmer 5 to 8 minutes until the gravy is thick, rich, and glossy."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and black pepper. Serve over bangers and mash, roast beef, lamb, pork sausages, or thick-cut steaks."
+          }
+        ]
       },
       {
         "name": "Peppercorn Cream Gravy",
@@ -595,7 +1133,33 @@
           "1 tsp Dijon mustard",
           "Salt to taste"
         ],
-        "prep": "Crack the peppercorns using the flat bottom of a heavy skillet or pan — you want rough, coarse pieces with varying sizes, not a fine powder. The cracked pepper is the star of this sauce and needs to be coarse enough to provide texture and bursts of heat. Melt butter in a skillet over medium heat. Add the shallots and cook 2 to 3 minutes until soft. Add the garlic and cracked peppercorns and cook 1 more minute, stirring. Add the cognac — the alcohol may flame briefly, which is normal. Stir and cook until the cognac has reduced by half. Pour in the beef stock and simmer 3 minutes until reduced by half. Add the heavy cream and Dijon mustard. Simmer over medium-low heat 5 to 7 minutes, stirring, until the sauce has thickened enough to coat the back of a spoon. Taste and adjust salt. The sauce should be rich, creamy, and boldly peppery. Serve immediately over pan-seared steaks, roasted chicken, or pork tenderloin."
+        "prep": "Crack the peppercorns using the flat bottom of a heavy skillet or pan — you want rough, coarse pieces with varying sizes, not a fine powder. The cracked pepper is the star of this sauce and needs to be coarse enough to provide texture and bursts of heat. Melt butter in a skillet over medium heat. Add the shallots and cook 2 to 3 minutes until soft. Add the garlic and cracked peppercorns and cook 1 more minute, stirring. Add the cognac — the alcohol may flame briefly, which is normal. Stir and cook until the cognac has reduced by half. Pour in the beef stock and simmer 3 minutes until reduced by half. Add the heavy cream and Dijon mustard. Simmer over medium-low heat 5 to 7 minutes, stirring, until the sauce has thickened enough to coat the back of a spoon. Taste and adjust salt. The sauce should be rich, creamy, and boldly peppery. Serve immediately over pan-seared steaks, roasted chicken, or pork tenderloin.",
+        "steps": [
+          {
+            "title": "Crack the peppercorns",
+            "text": "Crack the peppercorns using the flat bottom of a heavy skillet or pan — you want rough, coarse pieces with varying sizes, not a fine powder. The cracked pepper is the star of this sauce and needs to be coarse enough to provide texture and bursts of heat."
+          },
+          {
+            "title": "Sauté the shallots",
+            "text": "Melt butter in a skillet over medium heat. Add the shallots and cook 2 to 3 minutes until soft. Add the garlic and cracked peppercorns and cook 1 more minute, stirring."
+          },
+          {
+            "title": "Reduce the cognac",
+            "text": "Add the cognac — the alcohol may flame briefly, which is normal. Stir and cook until the cognac has reduced by half."
+          },
+          {
+            "title": "Reduce the stock",
+            "text": "Pour in the beef stock and simmer 3 minutes until reduced by half."
+          },
+          {
+            "title": "Add the cream",
+            "text": "Add the heavy cream and Dijon mustard. Simmer over medium-low heat 5 to 7 minutes, stirring, until the sauce has thickened enough to coat the back of a spoon."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Taste and adjust salt. The sauce should be rich, creamy, and boldly peppery. Serve immediately over pan-seared steaks, roasted chicken, or pork tenderloin."
+          }
+        ]
       },
       {
         "name": "Red Eye Gravy",
@@ -607,7 +1171,29 @@
           "1 tsp brown sugar, optional",
           "Black pepper to taste"
         ],
-        "prep": "Red eye gravy is a traditional Southern gravy made simply from ham drippings and black coffee — it has a thin, almost broth-like consistency and a bold, smoky, bitter-sweet flavor that is unique and unlike any other gravy. Cook the country ham slices in a skillet over medium-high heat until browned and slightly crispy on both sides, about 3 to 4 minutes per side. Remove the ham and set aside. Do not discard the drippings in the pan — they are the entire flavor base of the gravy. Return the skillet to medium heat. Pour in the brewed black coffee and water. Scrape up all the browned ham bits from the bottom of the pan — this is where the flavor lives. Add brown sugar if desired to balance the bitterness. Simmer 3 to 5 minutes until the gravy is slightly reduced and concentrated. Season with black pepper. This gravy will remain thin and is not thickened with flour. Serve immediately poured over country ham, biscuits, or grits."
+        "prep": "Red eye gravy is a traditional Southern gravy made simply from ham drippings and black coffee — it has a thin, almost broth-like consistency and a bold, smoky, bitter-sweet flavor that is unique and unlike any other gravy. Cook the country ham slices in a skillet over medium-high heat until browned and slightly crispy on both sides, about 3 to 4 minutes per side. Remove the ham and set aside. Do not discard the drippings in the pan — they are the entire flavor base of the gravy. Return the skillet to medium heat. Pour in the brewed black coffee and water. Scrape up all the browned ham bits from the bottom of the pan — this is where the flavor lives. Add brown sugar if desired to balance the bitterness. Simmer 3 to 5 minutes until the gravy is slightly reduced and concentrated. Season with black pepper. This gravy will remain thin and is not thickened with flour. Serve immediately poured over country ham, biscuits, or grits.",
+        "steps": [
+          {
+            "title": "Cook the ham",
+            "text": "Red eye gravy is a traditional Southern gravy made simply from ham drippings and black coffee — it has a thin, almost broth-like consistency and a bold, smoky, bitter-sweet flavor that is unique and unlike any other gravy. Cook the country ham slices in a skillet over medium-high heat until browned and slightly crispy on both sides, about 3 to 4 minutes per side."
+          },
+          {
+            "title": "Save the drippings",
+            "text": "Remove the ham and set aside. Do not discard the drippings in the pan — they are the entire flavor base of the gravy."
+          },
+          {
+            "title": "Add the coffee",
+            "text": "Return the skillet to medium heat. Pour in the brewed black coffee and water. Scrape up all the browned ham bits from the bottom of the pan — this is where the flavor lives."
+          },
+          {
+            "title": "Simmer the gravy",
+            "text": "Add brown sugar if desired to balance the bitterness. Simmer 3 to 5 minutes until the gravy is slightly reduced and concentrated."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with black pepper. This gravy will remain thin and is not thickened with flour. Serve immediately poured over country ham, biscuits, or grits."
+          }
+        ]
       },
       {
         "name": "Classic Giblet Gravy",

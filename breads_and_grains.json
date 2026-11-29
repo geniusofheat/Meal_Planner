@@ -16,7 +16,33 @@
           "1 ½ tsp salt",
           "2 tbsp melted butter"
         ],
-        "prep": "Dissolve yeast in warm water with sugar. Let sit 5–10 minutes. In a large bowl, combine flour and salt. Add yeast mixture and butter. Knead 8–10 minutes until smooth. Let rise 1 hour until doubled. Punch down, shape into loaf, place in greased pan, let rise 30 minutes. Bake at 375°F for 30–35 minutes."
+        "prep": "Dissolve yeast in warm water with sugar. Let sit 5–10 minutes. In a large bowl, combine flour and salt. Add yeast mixture and butter. Knead 8–10 minutes until smooth. Let rise 1 hour until doubled. Punch down, shape into loaf, place in greased pan, let rise 30 minutes. Bake at 375°F for 30–35 minutes.",
+        "steps": [
+          {
+            "title": "Proof the yeast",
+            "text": "Dissolve yeast in warm water with sugar. Let sit 5–10 minutes."
+          },
+          {
+            "title": "Mix the dough",
+            "text": "In a large bowl, combine flour and salt. Add yeast mixture and butter."
+          },
+          {
+            "title": "Knead the dough",
+            "text": "Knead 8–10 minutes until smooth."
+          },
+          {
+            "title": "Let the dough rise",
+            "text": "Let rise 1 hour until doubled."
+          },
+          {
+            "title": "Shape the loaf",
+            "text": "Punch down, shape into loaf, place in greased pan, let rise 30 minutes."
+          },
+          {
+            "title": "Bake the loaf",
+            "text": "Bake at 375°F for 30–35 minutes."
+          }
+        ]
       },
       {
         "name": "Cornbread",
@@ -31,7 +57,21 @@
           "2 eggs",
           "¼ cup melted butter"
         ],
-        "prep": "Preheat oven to 400°F. In a bowl, combine cornmeal, flour, sugar, baking powder, and salt. In another bowl, whisk milk, eggs, and butter. Stir wet into dry until just combined. Pour into greased 8-inch pan. Bake 20–25 minutes until golden."
+        "prep": "Preheat oven to 400°F. In a bowl, combine cornmeal, flour, sugar, baking powder, and salt. In another bowl, whisk milk, eggs, and butter. Stir wet into dry until just combined. Pour into greased 8-inch pan. Bake 20–25 minutes until golden.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 400°F."
+          },
+          {
+            "title": "Mix the batter",
+            "text": "In a bowl, combine cornmeal, flour, sugar, baking powder, and salt. In another bowl, whisk milk, eggs, and butter. Stir wet into dry until just combined."
+          },
+          {
+            "title": "Bake the cornbread",
+            "text": "Pour into greased 8-inch pan. Bake 20–25 minutes until golden."
+          }
+        ]
       },
       {
         "name": "Multigrain Rolls",
@@ -47,7 +87,29 @@
           "1 tsp salt",
           "2 tbsp olive oil"
         ],
-        "prep": "Dissolve yeast in warm water with honey. In a large bowl, combine flours, oats, seeds, and salt. Add yeast mixture and olive oil, knead until smooth. Let rise 1 hour until doubled. Shape into rolls, place on greased baking sheet, let rise 30 minutes. Bake at 375°F for 20–25 minutes."
+        "prep": "Dissolve yeast in warm water with honey. In a large bowl, combine flours, oats, seeds, and salt. Add yeast mixture and olive oil, knead until smooth. Let rise 1 hour until doubled. Shape into rolls, place on greased baking sheet, let rise 30 minutes. Bake at 375°F for 20–25 minutes.",
+        "steps": [
+          {
+            "title": "Proof the yeast",
+            "text": "Dissolve yeast in warm water with honey."
+          },
+          {
+            "title": "Mix and knead",
+            "text": "In a large bowl, combine flours, oats, seeds, and salt. Add yeast mixture and olive oil, knead until smooth."
+          },
+          {
+            "title": "Let the dough rise",
+            "text": "Let rise 1 hour until doubled."
+          },
+          {
+            "title": "Shape the rolls",
+            "text": "Shape into rolls, place on greased baking sheet, let rise 30 minutes."
+          },
+          {
+            "title": "Bake the rolls",
+            "text": "Bake at 375°F for 20–25 minutes."
+          }
+        ]
       },
       {
         "name": "Oatmeal Bread",
@@ -61,7 +123,29 @@
           "2 tbsp butter",
           "1 ½ tsp salt"
         ],
-        "prep": "Dissolve yeast in warm water with brown sugar. Mix in oats, flour, butter, and salt. Knead 8–10 minutes until elastic. Let rise 1 hour until doubled. Shape into loaf, place in greased pan, let rise 30 minutes. Bake at 375°F for 35–40 minutes."
+        "prep": "Dissolve yeast in warm water with brown sugar. Mix in oats, flour, butter, and salt. Knead 8–10 minutes until elastic. Let rise 1 hour until doubled. Shape into loaf, place in greased pan, let rise 30 minutes. Bake at 375°F for 35–40 minutes.",
+        "steps": [
+          {
+            "title": "Proof the yeast",
+            "text": "Dissolve yeast in warm water with brown sugar."
+          },
+          {
+            "title": "Mix and knead",
+            "text": "Mix in oats, flour, butter, and salt. Knead 8–10 minutes until elastic."
+          },
+          {
+            "title": "Let the dough rise",
+            "text": "Let rise 1 hour until doubled."
+          },
+          {
+            "title": "Shape the loaf",
+            "text": "Shape into loaf, place in greased pan, let rise 30 minutes."
+          },
+          {
+            "title": "Bake the loaf",
+            "text": "Bake at 375°F for 35–40 minutes."
+          }
+        ]
       },
       {
         "name": "Sourdough Bread",
@@ -72,7 +156,33 @@
           "3 ½ cups all-purpose flour",
           "1 ½ tsp salt"
         ],
-        "prep": "Mix starter and water in a large bowl. Add flour and salt, stir until combined. Knead 8–10 minutes until smooth. Cover and let rise 4–6 hours until doubled. Shape into loaf, place on parchment, let rise 1 hour. Preheat oven to 450°F with Dutch oven inside. Bake covered 30 minutes, then uncovered 10–15 minutes until crusty."
+        "prep": "Mix starter and water in a large bowl. Add flour and salt, stir until combined. Knead 8–10 minutes until smooth. Cover and let rise 4–6 hours until doubled. Shape into loaf, place on parchment, let rise 1 hour. Preheat oven to 450°F with Dutch oven inside. Bake covered 30 minutes, then uncovered 10–15 minutes until crusty.",
+        "steps": [
+          {
+            "title": "Mix the dough",
+            "text": "Mix starter and water in a large bowl. Add flour and salt, stir until combined."
+          },
+          {
+            "title": "Knead the dough",
+            "text": "Knead 8–10 minutes until smooth."
+          },
+          {
+            "title": "Let the dough rise",
+            "text": "Cover and let rise 4–6 hours until doubled."
+          },
+          {
+            "title": "Shape the loaf",
+            "text": "Shape into loaf, place on parchment, let rise 1 hour."
+          },
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 450°F with Dutch oven inside."
+          },
+          {
+            "title": "Bake the loaf",
+            "text": "Bake covered 30 minutes, then uncovered 10–15 minutes until crusty."
+          }
+        ]
       },
       {
         "name": "Whole Wheat Sandwich Bread",
@@ -86,7 +196,29 @@
           "1 ½ tsp salt",
           "2 tbsp olive oil"
         ],
-        "prep": "Dissolve yeast and honey in warm water. In a bowl, combine flours and salt. Add yeast mixture and olive oil, knead 8–10 minutes. Let rise 1 hour until doubled. Shape into loaf, place in greased pan, let rise 30 minutes. Bake at 375°F for 30–35 minutes."
+        "prep": "Dissolve yeast and honey in warm water. In a bowl, combine flours and salt. Add yeast mixture and olive oil, knead 8–10 minutes. Let rise 1 hour until doubled. Shape into loaf, place in greased pan, let rise 30 minutes. Bake at 375°F for 30–35 minutes.",
+        "steps": [
+          {
+            "title": "Proof the yeast",
+            "text": "Dissolve yeast and honey in warm water."
+          },
+          {
+            "title": "Mix and knead",
+            "text": "In a bowl, combine flours and salt. Add yeast mixture and olive oil, knead 8–10 minutes."
+          },
+          {
+            "title": "Let the dough rise",
+            "text": "Let rise 1 hour until doubled."
+          },
+          {
+            "title": "Shape the loaf",
+            "text": "Shape into loaf, place in greased pan, let rise 30 minutes."
+          },
+          {
+            "title": "Bake the loaf",
+            "text": "Bake at 375°F for 30–35 minutes."
+          }
+        ]
       }
     ]
   },
@@ -107,7 +239,21 @@
           "½ tsp salt",
           "¼ tsp black pepper"
         ],
-        "prep": "Heat olive oil in a saucepan over medium heat. Sauté onion until translucent. Add barley and stir to coat. Pour in broth, bring to a boil, reduce heat, cover, and simmer 30–35 minutes until barley is tender. Season with salt and pepper before serving."
+        "prep": "Heat olive oil in a saucepan over medium heat. Sauté onion until translucent. Add barley and stir to coat. Pour in broth, bring to a boil, reduce heat, cover, and simmer 30–35 minutes until barley is tender. Season with salt and pepper before serving.",
+        "steps": [
+          {
+            "title": "Sauté the onion",
+            "text": "Heat olive oil in a saucepan over medium heat. Sauté onion until translucent."
+          },
+          {
+            "title": "Simmer the barley",
+            "text": "Add barley and stir to coat. Pour in broth, bring to a boil, reduce heat, cover, and simmer 30–35 minutes until barley is tender."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper before serving."
+          }
+        ]
       },
       {
         "name": "Quinoa Pilaf",
@@ -121,7 +267,21 @@
           "½ tsp salt",
           "¼ tsp black pepper"
         ],
-        "prep": "Heat olive oil in a saucepan over medium heat. Sauté onion and garlic until fragrant. Add quinoa and stir to coat. Pour in broth, bring to a boil, reduce heat, cover, and simmer 15 minutes until liquid is absorbed. Fluff with a fork and season with salt and pepper."
+        "prep": "Heat olive oil in a saucepan over medium heat. Sauté onion and garlic until fragrant. Add quinoa and stir to coat. Pour in broth, bring to a boil, reduce heat, cover, and simmer 15 minutes until liquid is absorbed. Fluff with a fork and season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Sauté the aromatics",
+            "text": "Heat olive oil in a saucepan over medium heat. Sauté onion and garlic until fragrant."
+          },
+          {
+            "title": "Simmer the quinoa",
+            "text": "Add quinoa and stir to coat. Pour in broth, bring to a boil, reduce heat, cover, and simmer 15 minutes until liquid is absorbed."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Fluff with a fork and season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Quinoa Salad",
@@ -137,7 +297,29 @@
           "Dressing: 3 tbsp olive oil, 2 tbsp lemon juice, 1 tsp cumin, salt and pepper",
           "Optional: feta cheese"
         ],
-        "prep": "Rinse quinoa well. Combine with water or broth in a saucepan. Bring to a boil, reduce heat, cover, and cook 15 minutes until all liquid is absorbed. Fluff with a fork and spread on a baking sheet to cool. Combine cooled quinoa with chickpeas, cucumber, tomatoes, and red onion. Whisk dressing ingredients and pour over. Toss well. Stir in parsley and feta if using."
+        "prep": "Rinse quinoa well. Combine with water or broth in a saucepan. Bring to a boil, reduce heat, cover, and cook 15 minutes until all liquid is absorbed. Fluff with a fork and spread on a baking sheet to cool. Combine cooled quinoa with chickpeas, cucumber, tomatoes, and red onion. Whisk dressing ingredients and pour over. Toss well. Stir in parsley and feta if using.",
+        "steps": [
+          {
+            "title": "Cook the quinoa",
+            "text": "Rinse quinoa well. Combine with water or broth in a saucepan. Bring to a boil, reduce heat, cover, and cook 15 minutes until all liquid is absorbed."
+          },
+          {
+            "title": "Cool the quinoa",
+            "text": "Fluff with a fork and spread on a baking sheet to cool."
+          },
+          {
+            "title": "Assemble the salad",
+            "text": "Combine cooled quinoa with chickpeas, cucumber, tomatoes, and red onion."
+          },
+          {
+            "title": "Dress the salad",
+            "text": "Whisk dressing ingredients and pour over. Toss well."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Stir in parsley and feta if using."
+          }
+        ]
       },
       {
         "name": "Couscous with Vegetables",
@@ -154,7 +336,21 @@
           "Juice of 1 lemon",
           "Salt and pepper"
         ],
-        "prep": "Place couscous in a large bowl. Pour boiling broth over couscous. Add 1 tbsp olive oil and salt. Cover tightly with plastic wrap and let steam 5 minutes. Fluff with a fork. Sauté zucchini, pepper, and garlic in remaining olive oil until tender. Add cherry tomatoes and cook 2 minutes. Combine couscous with vegetables, fresh herbs, and lemon juice. Season with salt and pepper."
+        "prep": "Place couscous in a large bowl. Pour boiling broth over couscous. Add 1 tbsp olive oil and salt. Cover tightly with plastic wrap and let steam 5 minutes. Fluff with a fork. Sauté zucchini, pepper, and garlic in remaining olive oil until tender. Add cherry tomatoes and cook 2 minutes. Combine couscous with vegetables, fresh herbs, and lemon juice. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Steam the couscous",
+            "text": "Place couscous in a large bowl. Pour boiling broth over couscous. Add 1 tbsp olive oil and salt. Cover tightly with plastic wrap and let steam 5 minutes. Fluff with a fork."
+          },
+          {
+            "title": "Sauté the vegetables",
+            "text": "Sauté zucchini, pepper, and garlic in remaining olive oil until tender. Add cherry tomatoes and cook 2 minutes."
+          },
+          {
+            "title": "Combine and season",
+            "text": "Combine couscous with vegetables, fresh herbs, and lemon juice. Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Creamy Polenta",
@@ -167,7 +363,25 @@
           "½ cup Parmesan, grated",
           "Salt and white pepper"
         ],
-        "prep": "Bring water or broth to a boil in a heavy saucepan. Add salt. Gradually whisk in cornmeal in a steady stream to avoid lumps. Reduce heat to low and cook stirring frequently with a wooden spoon until polenta is very thick and pulls away from the sides of the pot — about 30–40 minutes. Remove from heat and stir in butter, Parmesan, and milk until smooth and creamy. Season with salt and white pepper."
+        "prep": "Bring water or broth to a boil in a heavy saucepan. Add salt. Gradually whisk in cornmeal in a steady stream to avoid lumps. Reduce heat to low and cook stirring frequently with a wooden spoon until polenta is very thick and pulls away from the sides of the pot — about 30–40 minutes. Remove from heat and stir in butter, Parmesan, and milk until smooth and creamy. Season with salt and white pepper.",
+        "steps": [
+          {
+            "title": "Add the cornmeal",
+            "text": "Bring water or broth to a boil in a heavy saucepan. Add salt. Gradually whisk in cornmeal in a steady stream to avoid lumps."
+          },
+          {
+            "title": "Cook the polenta",
+            "text": "Reduce heat to low and cook stirring frequently with a wooden spoon until polenta is very thick and pulls away from the sides of the pot — about 30–40 minutes."
+          },
+          {
+            "title": "Finish the polenta",
+            "text": "Remove from heat and stir in butter, Parmesan, and milk until smooth and creamy."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and white pepper."
+          }
+        ]
       },
       {
         "name": "Pilaf",
@@ -182,7 +396,29 @@
           "Salt and white pepper",
           "Fresh parsley"
         ],
-        "prep": "Melt butter in a heavy saucepan over medium heat. Add onion and cook until translucent. Add garlic and rice and stir to coat in butter. Cook 2 minutes until rice is lightly toasted. Add chicken broth and bay leaf. Bring to a boil. Cover tightly and reduce heat to the lowest setting. Cook 18 minutes without lifting the lid. Remove from heat and let stand 5 minutes. Remove bay leaf. Fluff with a fork and stir in fresh parsley."
+        "prep": "Melt butter in a heavy saucepan over medium heat. Add onion and cook until translucent. Add garlic and rice and stir to coat in butter. Cook 2 minutes until rice is lightly toasted. Add chicken broth and bay leaf. Bring to a boil. Cover tightly and reduce heat to the lowest setting. Cook 18 minutes without lifting the lid. Remove from heat and let stand 5 minutes. Remove bay leaf. Fluff with a fork and stir in fresh parsley.",
+        "steps": [
+          {
+            "title": "Sauté the aromatics",
+            "text": "Melt butter in a heavy saucepan over medium heat. Add onion and cook until translucent."
+          },
+          {
+            "title": "Toast the rice",
+            "text": "Add garlic and rice and stir to coat in butter. Cook 2 minutes until rice is lightly toasted."
+          },
+          {
+            "title": "Simmer the rice",
+            "text": "Add chicken broth and bay leaf. Bring to a boil. Cover tightly and reduce heat to the lowest setting. Cook 18 minutes without lifting the lid."
+          },
+          {
+            "title": "Rest the rice",
+            "text": "Remove from heat and let stand 5 minutes. Remove bay leaf."
+          },
+          {
+            "title": "Fluff and serve",
+            "text": "Fluff with a fork and stir in fresh parsley."
+          }
+        ]
       },
       {
         "name": "Creamy Mushroom Polenta",
@@ -198,7 +434,21 @@
           "Fresh thyme",
           "Salt and pepper"
         ],
-        "prep": "Make polenta by boiling broth and gradually whisking in cornmeal. Cook on low heat 30–40 minutes stirring frequently until thick. Stir in butter, Parmesan, and milk. Season with salt and pepper. Meanwhile sauté mushrooms in butter over high heat until golden. Add garlic and thyme. Season. Serve creamy polenta in bowls topped with sautéed mushrooms."
+        "prep": "Make polenta by boiling broth and gradually whisking in cornmeal. Cook on low heat 30–40 minutes stirring frequently until thick. Stir in butter, Parmesan, and milk. Season with salt and pepper. Meanwhile sauté mushrooms in butter over high heat until golden. Add garlic and thyme. Season. Serve creamy polenta in bowls topped with sautéed mushrooms.",
+        "steps": [
+          {
+            "title": "Make the polenta",
+            "text": "Make polenta by boiling broth and gradually whisking in cornmeal. Cook on low heat 30–40 minutes stirring frequently until thick. Stir in butter, Parmesan, and milk. Season with salt and pepper."
+          },
+          {
+            "title": "Sauté the mushrooms",
+            "text": "Meanwhile sauté mushrooms in butter over high heat until golden. Add garlic and thyme. Season."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve creamy polenta in bowls topped with sautéed mushrooms."
+          }
+        ]
       },
       {
         "name": "Farro Salad",
@@ -212,7 +462,25 @@
           "¼ cup pine nuts, toasted",
           "Dressing: 3 tbsp olive oil, 2 tbsp lemon juice, 1 tsp Dijon mustard, salt and pepper"
         ],
-        "prep": "Rinse farro. Cook in salted water or broth 25–30 minutes until tender but still chewy. Drain and spread to cool. Whisk dressing ingredients. Toss cooled farro with arugula, cherry tomatoes, and dressing. Top with shaved Parmesan and toasted pine nuts."
+        "prep": "Rinse farro. Cook in salted water or broth 25–30 minutes until tender but still chewy. Drain and spread to cool. Whisk dressing ingredients. Toss cooled farro with arugula, cherry tomatoes, and dressing. Top with shaved Parmesan and toasted pine nuts.",
+        "steps": [
+          {
+            "title": "Cook the farro",
+            "text": "Rinse farro. Cook in salted water or broth 25–30 minutes until tender but still chewy."
+          },
+          {
+            "title": "Cool the farro",
+            "text": "Drain and spread to cool."
+          },
+          {
+            "title": "Dress the salad",
+            "text": "Whisk dressing ingredients. Toss cooled farro with arugula, cherry tomatoes, and dressing."
+          },
+          {
+            "title": "Top and serve",
+            "text": "Top with shaved Parmesan and toasted pine nuts."
+          }
+        ]
       },
       {
         "name": "Bulgur Wheat Tabbouleh",
@@ -228,7 +496,25 @@
           "¼ cup (60 ml) extra virgin olive oil",
           "Salt and pepper"
         ],
-        "prep": "Pour boiling water over bulgur in a bowl. Cover and let stand 20 minutes until all water is absorbed and bulgur is tender. Fluff with a fork. Cool completely. Combine cooled bulgur with parsley, mint, tomatoes, and green onions. Dress with lemon juice, olive oil, salt, and pepper. Toss well. Taste and adjust seasoning. Refrigerate 30 minutes before serving for flavors to develop."
+        "prep": "Pour boiling water over bulgur in a bowl. Cover and let stand 20 minutes until all water is absorbed and bulgur is tender. Fluff with a fork. Cool completely. Combine cooled bulgur with parsley, mint, tomatoes, and green onions. Dress with lemon juice, olive oil, salt, and pepper. Toss well. Taste and adjust seasoning. Refrigerate 30 minutes before serving for flavors to develop.",
+        "steps": [
+          {
+            "title": "Soak the bulgur",
+            "text": "Pour boiling water over bulgur in a bowl. Cover and let stand 20 minutes until all water is absorbed and bulgur is tender. Fluff with a fork."
+          },
+          {
+            "title": "Cool the bulgur",
+            "text": "Cool completely."
+          },
+          {
+            "title": "Combine the salad",
+            "text": "Combine cooled bulgur with parsley, mint, tomatoes, and green onions. Dress with lemon juice, olive oil, salt, and pepper. Toss well."
+          },
+          {
+            "title": "Season and chill",
+            "text": "Taste and adjust seasoning. Refrigerate 30 minutes before serving for flavors to develop."
+          }
+        ]
       }
     ]
   },
@@ -248,7 +534,25 @@
           "1 tbsp butter or oil",
           "½ tsp salt"
         ],
-        "prep": "Rinse rice until water runs clear. Melt butter in a pot over medium heat and toast rice 1–2 minutes. Add curry powder and stir briefly. Add water and salt. Bring to a boil, cover, reduce heat to low, and simmer 15–18 minutes. Let sit 5 minutes, fluff and serve."
+        "prep": "Rinse rice until water runs clear. Melt butter in a pot over medium heat and toast rice 1–2 minutes. Add curry powder and stir briefly. Add water and salt. Bring to a boil, cover, reduce heat to low, and simmer 15–18 minutes. Let sit 5 minutes, fluff and serve.",
+        "steps": [
+          {
+            "title": "Toast the rice",
+            "text": "Rinse rice until water runs clear. Melt butter in a pot over medium heat and toast rice 1–2 minutes."
+          },
+          {
+            "title": "Add the curry",
+            "text": "Add curry powder and stir briefly. Add water and salt."
+          },
+          {
+            "title": "Simmer the rice",
+            "text": "Bring to a boil, cover, reduce heat to low, and simmer 15–18 minutes."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let sit 5 minutes, fluff and serve."
+          }
+        ]
       },
       {
         "name": "Spanish Rice",
@@ -264,7 +568,25 @@
           "1 tsp chili powder",
           "½ tsp salt"
         ],
-        "prep": "Heat oil in a skillet over medium heat. Toast rice until lightly golden. Add onion and garlic and cook until softened. Stir in tomato sauce, broth, and spices. Bring to a boil, cover, reduce heat, and simmer 18–20 minutes until liquid is absorbed. Fluff and serve."
+        "prep": "Heat oil in a skillet over medium heat. Toast rice until lightly golden. Add onion and garlic and cook until softened. Stir in tomato sauce, broth, and spices. Bring to a boil, cover, reduce heat, and simmer 18–20 minutes until liquid is absorbed. Fluff and serve.",
+        "steps": [
+          {
+            "title": "Toast the rice",
+            "text": "Heat oil in a skillet over medium heat. Toast rice until lightly golden."
+          },
+          {
+            "title": "Cook the aromatics",
+            "text": "Add onion and garlic and cook until softened."
+          },
+          {
+            "title": "Simmer the rice",
+            "text": "Stir in tomato sauce, broth, and spices. Bring to a boil, cover, reduce heat, and simmer 18–20 minutes until liquid is absorbed."
+          },
+          {
+            "title": "Fluff and serve",
+            "text": "Fluff and serve."
+          }
+        ]
       },
       {
         "name": "Fried Rice",
@@ -278,7 +600,25 @@
           "2 green onions chopped",
           "1 tsp sesame oil"
         ],
-        "prep": "Heat oil in a wok over medium-high heat. Scramble eggs and set aside. Add vegetables and cook 2–3 minutes. Add rice and stir-fry, breaking clumps. Stir in soy sauce and sesame oil. Add eggs back and toss. Garnish with green onions."
+        "prep": "Heat oil in a wok over medium-high heat. Scramble eggs and set aside. Add vegetables and cook 2–3 minutes. Add rice and stir-fry, breaking clumps. Stir in soy sauce and sesame oil. Add eggs back and toss. Garnish with green onions.",
+        "steps": [
+          {
+            "title": "Scramble the eggs",
+            "text": "Heat oil in a wok over medium-high heat. Scramble eggs and set aside."
+          },
+          {
+            "title": "Cook the vegetables",
+            "text": "Add vegetables and cook 2–3 minutes."
+          },
+          {
+            "title": "Fry the rice",
+            "text": "Add rice and stir-fry, breaking clumps."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Stir in soy sauce and sesame oil. Add eggs back and toss. Garnish with green onions."
+          }
+        ]
       },
       {
         "name": "Chicken Biryani",
@@ -295,7 +635,25 @@
           "3 tbsp oil",
           "Salt"
         ],
-        "prep": "Cook rice 70% done and set aside. In a pot heat oil and fry onions until golden. Add chicken, spices, yogurt, and tomatoes. Cook until chicken is done. Layer rice over chicken, cover, and cook on low heat 15–20 minutes. Mix gently before serving."
+        "prep": "Cook rice 70% done and set aside. In a pot heat oil and fry onions until golden. Add chicken, spices, yogurt, and tomatoes. Cook until chicken is done. Layer rice over chicken, cover, and cook on low heat 15–20 minutes. Mix gently before serving.",
+        "steps": [
+          {
+            "title": "Parboil the rice",
+            "text": "Cook rice 70% done and set aside."
+          },
+          {
+            "title": "Cook the chicken",
+            "text": "In a pot heat oil and fry onions until golden. Add chicken, spices, yogurt, and tomatoes. Cook until chicken is done."
+          },
+          {
+            "title": "Layer and steam",
+            "text": "Layer rice over chicken, cover, and cook on low heat 15–20 minutes."
+          },
+          {
+            "title": "Serve",
+            "text": "Mix gently before serving."
+          }
+        ]
       },
       {
         "name": "Jasmine Coconut Rice",
@@ -307,7 +665,21 @@
           "1 tbsp sugar",
           "½ tsp salt"
         ],
-        "prep": "Rinse rice. Combine all ingredients in a pot. Bring to a boil, cover, and reduce heat. Simmer 15 minutes. Let sit 5 minutes, fluff and serve."
+        "prep": "Rinse rice. Combine all ingredients in a pot. Bring to a boil, cover, and reduce heat. Simmer 15 minutes. Let sit 5 minutes, fluff and serve.",
+        "steps": [
+          {
+            "title": "Combine the ingredients",
+            "text": "Rinse rice. Combine all ingredients in a pot."
+          },
+          {
+            "title": "Simmer the rice",
+            "text": "Bring to a boil, cover, and reduce heat. Simmer 15 minutes."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let sit 5 minutes, fluff and serve."
+          }
+        ]
       },
       {
         "name": "Rice Pilaf",
@@ -319,7 +691,25 @@
           "2 tbsp butter",
           "½ tsp salt"
         ],
-        "prep": "Melt butter in a pot and sauté onion until soft. Add rice and toast lightly. Add broth and salt. Bring to a boil, cover, and simmer 15–18 minutes. Rest 5 minutes and fluff."
+        "prep": "Melt butter in a pot and sauté onion until soft. Add rice and toast lightly. Add broth and salt. Bring to a boil, cover, and simmer 15–18 minutes. Rest 5 minutes and fluff.",
+        "steps": [
+          {
+            "title": "Sauté the onion",
+            "text": "Melt butter in a pot and sauté onion until soft."
+          },
+          {
+            "title": "Toast the rice",
+            "text": "Add rice and toast lightly."
+          },
+          {
+            "title": "Simmer the rice",
+            "text": "Add broth and salt. Bring to a boil, cover, and simmer 15–18 minutes."
+          },
+          {
+            "title": "Rest and fluff",
+            "text": "Rest 5 minutes and fluff."
+          }
+        ]
       },
       {
         "name": "Mexican Cilantro Lime Rice",
@@ -332,7 +722,25 @@
           "1 tbsp oil",
           "½ tsp salt"
         ],
-        "prep": "Cook rice with water, oil, and salt. Once done, let sit 5 minutes. Stir in cilantro and lime juice. Fluff and serve."
+        "prep": "Cook rice with water, oil, and salt. Once done, let sit 5 minutes. Stir in cilantro and lime juice. Fluff and serve.",
+        "steps": [
+          {
+            "title": "Cook the rice",
+            "text": "Cook rice with water, oil, and salt."
+          },
+          {
+            "title": "Rest the rice",
+            "text": "Once done, let sit 5 minutes."
+          },
+          {
+            "title": "Add cilantro and lime",
+            "text": "Stir in cilantro and lime juice."
+          },
+          {
+            "title": "Fluff and serve",
+            "text": "Fluff and serve."
+          }
+        ]
       },
       {
         "name": "Garlic Butter Rice",
@@ -344,7 +752,25 @@
           "2 tbsp butter",
           "½ tsp salt"
         ],
-        "prep": "Melt butter and sauté garlic until fragrant. Add rice and toast lightly. Add broth and salt. Bring to boil, cover, and simmer 15–18 minutes. Rest and fluff."
+        "prep": "Melt butter and sauté garlic until fragrant. Add rice and toast lightly. Add broth and salt. Bring to boil, cover, and simmer 15–18 minutes. Rest and fluff.",
+        "steps": [
+          {
+            "title": "Sauté the garlic",
+            "text": "Melt butter and sauté garlic until fragrant."
+          },
+          {
+            "title": "Toast the rice",
+            "text": "Add rice and toast lightly."
+          },
+          {
+            "title": "Simmer the rice",
+            "text": "Add broth and salt. Bring to boil, cover, and simmer 15–18 minutes."
+          },
+          {
+            "title": "Rest and fluff",
+            "text": "Rest and fluff."
+          }
+        ]
       },
       {
         "name": "Egg Fried Rice",
@@ -357,7 +783,25 @@
           "2 green onions",
           "Salt and pepper"
         ],
-        "prep": "Heat oil in a pan. Scramble eggs and set aside. Add rice and stir-fry. Add soy sauce, salt, and pepper. Mix in eggs and green onions. Serve hot."
+        "prep": "Heat oil in a pan. Scramble eggs and set aside. Add rice and stir-fry. Add soy sauce, salt, and pepper. Mix in eggs and green onions. Serve hot.",
+        "steps": [
+          {
+            "title": "Scramble the eggs",
+            "text": "Heat oil in a pan. Scramble eggs and set aside."
+          },
+          {
+            "title": "Fry the rice",
+            "text": "Add rice and stir-fry."
+          },
+          {
+            "title": "Season and finish",
+            "text": "Add soy sauce, salt, and pepper. Mix in eggs and green onions."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve hot."
+          }
+        ]
       },
       {
         "name": "Simple Steamed White Rice",
@@ -367,7 +811,21 @@
           "2 cups water",
           "½ tsp salt"
         ],
-        "prep": "Rinse rice until water runs clear. Add rice, water, and salt to a pot. Bring to a boil, cover, and reduce heat. Simmer 15–18 minutes. Let sit 5 minutes and fluff before serving."
+        "prep": "Rinse rice until water runs clear. Add rice, water, and salt to a pot. Bring to a boil, cover, and reduce heat. Simmer 15–18 minutes. Let sit 5 minutes and fluff before serving.",
+        "steps": [
+          {
+            "title": "Rinse the rice",
+            "text": "Rinse rice until water runs clear."
+          },
+          {
+            "title": "Simmer the rice",
+            "text": "Add rice, water, and salt to a pot. Bring to a boil, cover, and reduce heat. Simmer 15–18 minutes."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let sit 5 minutes and fluff before serving."
+          }
+        ]
       },
       {
         "name": "Classic Risotto",
@@ -384,7 +842,37 @@
           "Salt and white pepper",
           "Fresh parsley"
         ],
-        "prep": "Keep broth warm in a separate pot. Heat olive oil and 1 tbsp butter in a large heavy skillet over medium heat. Cook onion until translucent. Add garlic and rice and stir to coat — toast 2 minutes until rice turns slightly translucent at edges. Add wine and stir until absorbed. Add warm broth one ladle at a time, stirring constantly and waiting until each addition is fully absorbed before adding the next — about 18–20 minutes total. Remove from heat and stir in remaining butter and Parmesan vigorously until creamy. Season with salt and white pepper."
+        "prep": "Keep broth warm in a separate pot. Heat olive oil and 1 tbsp butter in a large heavy skillet over medium heat. Cook onion until translucent. Add garlic and rice and stir to coat — toast 2 minutes until rice turns slightly translucent at edges. Add wine and stir until absorbed. Add warm broth one ladle at a time, stirring constantly and waiting until each addition is fully absorbed before adding the next — about 18–20 minutes total. Remove from heat and stir in remaining butter and Parmesan vigorously until creamy. Season with salt and white pepper.",
+        "steps": [
+          {
+            "title": "Warm the broth",
+            "text": "Keep broth warm in a separate pot."
+          },
+          {
+            "title": "Sauté the aromatics",
+            "text": "Heat olive oil and 1 tbsp butter in a large heavy skillet over medium heat. Cook onion until translucent."
+          },
+          {
+            "title": "Toast the rice",
+            "text": "Add garlic and rice and stir to coat — toast 2 minutes until rice turns slightly translucent at edges."
+          },
+          {
+            "title": "Add the wine",
+            "text": "Add wine and stir until absorbed."
+          },
+          {
+            "title": "Add the broth",
+            "text": "Add warm broth one ladle at a time, stirring constantly and waiting until each addition is fully absorbed before adding the next — about 18–20 minutes total."
+          },
+          {
+            "title": "Finish the risotto",
+            "text": "Remove from heat and stir in remaining butter and Parmesan vigorously until creamy."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and white pepper."
+          }
+        ]
       },
       {
         "name": "Mushroom Risotto",
@@ -402,7 +890,33 @@
           "Fresh thyme",
           "Salt and pepper"
         ],
-        "prep": "Sauté mushrooms in 1 tbsp butter and olive oil over high heat until golden. Season with salt and thyme. Remove and set aside. In the same pan heat remaining butter and olive oil over medium heat. Cook onion until soft. Add garlic and rice and toast 2 minutes. Add wine and stir until absorbed. Add warm broth one ladle at a time, stirring constantly until each is absorbed — about 18–20 minutes. Stir in mushrooms, Parmesan, and butter. Season with salt and pepper."
+        "prep": "Sauté mushrooms in 1 tbsp butter and olive oil over high heat until golden. Season with salt and thyme. Remove and set aside. In the same pan heat remaining butter and olive oil over medium heat. Cook onion until soft. Add garlic and rice and toast 2 minutes. Add wine and stir until absorbed. Add warm broth one ladle at a time, stirring constantly until each is absorbed — about 18–20 minutes. Stir in mushrooms, Parmesan, and butter. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Sauté the mushrooms",
+            "text": "Sauté mushrooms in 1 tbsp butter and olive oil over high heat until golden. Season with salt and thyme. Remove and set aside."
+          },
+          {
+            "title": "Cook the aromatics",
+            "text": "In the same pan heat remaining butter and olive oil over medium heat. Cook onion until soft."
+          },
+          {
+            "title": "Toast the rice",
+            "text": "Add garlic and rice and toast 2 minutes."
+          },
+          {
+            "title": "Add the wine",
+            "text": "Add wine and stir until absorbed."
+          },
+          {
+            "title": "Add the broth",
+            "text": "Add warm broth one ladle at a time, stirring constantly until each is absorbed — about 18–20 minutes."
+          },
+          {
+            "title": "Finish the risotto",
+            "text": "Stir in mushrooms, Parmesan, and butter. Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Chicken Fried Rice",
@@ -420,7 +934,29 @@
           "2 tbsp vegetable oil",
           "Salt and pepper"
         ],
-        "prep": "Heat vegetable oil in a wok over very high heat. Cook chicken until golden and cooked through. Push to the side. Add eggs and scramble. Add garlic and cook 30 seconds. Add cold rice, breaking up clumps, and stir fry 3 minutes until rice is heated through and slightly crispy. Add peas and carrots. Add soy sauce, oyster sauce, and sesame oil. Toss everything together. Add green onions. Drizzle with sesame oil."
+        "prep": "Heat vegetable oil in a wok over very high heat. Cook chicken until golden and cooked through. Push to the side. Add eggs and scramble. Add garlic and cook 30 seconds. Add cold rice, breaking up clumps, and stir fry 3 minutes until rice is heated through and slightly crispy. Add peas and carrots. Add soy sauce, oyster sauce, and sesame oil. Toss everything together. Add green onions. Drizzle with sesame oil.",
+        "steps": [
+          {
+            "title": "Cook the chicken",
+            "text": "Heat vegetable oil in a wok over very high heat. Cook chicken until golden and cooked through. Push to the side."
+          },
+          {
+            "title": "Scramble the eggs",
+            "text": "Add eggs and scramble."
+          },
+          {
+            "title": "Fry the rice",
+            "text": "Add garlic and cook 30 seconds. Add cold rice, breaking up clumps, and stir fry 3 minutes until rice is heated through and slightly crispy."
+          },
+          {
+            "title": "Add vegetables and sauces",
+            "text": "Add peas and carrots. Add soy sauce, oyster sauce, and sesame oil. Toss everything together."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Add green onions. Drizzle with sesame oil."
+          }
+        ]
       },
       {
         "name": "Saffron Rice",
@@ -434,7 +970,29 @@
           "1 tsp salt",
           "Pistachios and dried cranberries for garnish (optional)"
         ],
-        "prep": "Soak rice in cold water 30 minutes. Drain. Melt butter in a heavy saucepan over medium heat. Cook onion until soft. Add rice and stir to coat. Add water, saffron with its soaking liquid, and salt. Bring to a boil. Cover tightly and reduce to lowest heat. Cook 18 minutes. Remove from heat and let steam 5 minutes. Fluff and garnish with pistachios and cranberries if desired."
+        "prep": "Soak rice in cold water 30 minutes. Drain. Melt butter in a heavy saucepan over medium heat. Cook onion until soft. Add rice and stir to coat. Add water, saffron with its soaking liquid, and salt. Bring to a boil. Cover tightly and reduce to lowest heat. Cook 18 minutes. Remove from heat and let steam 5 minutes. Fluff and garnish with pistachios and cranberries if desired.",
+        "steps": [
+          {
+            "title": "Soak the rice",
+            "text": "Soak rice in cold water 30 minutes. Drain."
+          },
+          {
+            "title": "Sauté the onion",
+            "text": "Melt butter in a heavy saucepan over medium heat. Cook onion until soft."
+          },
+          {
+            "title": "Cook the rice",
+            "text": "Add rice and stir to coat. Add water, saffron with its soaking liquid, and salt. Bring to a boil. Cover tightly and reduce to lowest heat. Cook 18 minutes."
+          },
+          {
+            "title": "Steam the rice",
+            "text": "Remove from heat and let steam 5 minutes."
+          },
+          {
+            "title": "Fluff and garnish",
+            "text": "Fluff and garnish with pistachios and cranberries if desired."
+          }
+        ]
       },
       {
         "name": "Paella",
@@ -454,7 +1012,41 @@
           "4 tbsp olive oil",
           "Fresh parsley and lemon wedges"
         ],
-        "prep": "Heat olive oil in a large paella pan or wide skillet over medium-high heat. Season chicken and cook until golden on all sides. Remove. Add chorizo and cook 2 minutes. Add onion, pepper, and garlic and cook until soft. Add tomatoes and paprika and cook 3 minutes. Add rice and stir to coat 2 minutes. Add warm broth and saffron. Return chicken. Bring to a boil. Reduce heat and cook uncovered 15 minutes without stirring. Add shrimp on top and cook 5 more minutes until shrimp are pink and rice has absorbed liquid. Let rest 5 minutes. Garnish with parsley and lemon."
+        "prep": "Heat olive oil in a large paella pan or wide skillet over medium-high heat. Season chicken and cook until golden on all sides. Remove. Add chorizo and cook 2 minutes. Add onion, pepper, and garlic and cook until soft. Add tomatoes and paprika and cook 3 minutes. Add rice and stir to coat 2 minutes. Add warm broth and saffron. Return chicken. Bring to a boil. Reduce heat and cook uncovered 15 minutes without stirring. Add shrimp on top and cook 5 more minutes until shrimp are pink and rice has absorbed liquid. Let rest 5 minutes. Garnish with parsley and lemon.",
+        "steps": [
+          {
+            "title": "Brown the chicken",
+            "text": "Heat olive oil in a large paella pan or wide skillet over medium-high heat. Season chicken and cook until golden on all sides. Remove."
+          },
+          {
+            "title": "Cook the chorizo",
+            "text": "Add chorizo and cook 2 minutes."
+          },
+          {
+            "title": "Build the sofrito",
+            "text": "Add onion, pepper, and garlic and cook until soft. Add tomatoes and paprika and cook 3 minutes."
+          },
+          {
+            "title": "Toast the rice",
+            "text": "Add rice and stir to coat 2 minutes."
+          },
+          {
+            "title": "Add the broth",
+            "text": "Add warm broth and saffron. Return chicken. Bring to a boil."
+          },
+          {
+            "title": "Simmer the paella",
+            "text": "Reduce heat and cook uncovered 15 minutes without stirring."
+          },
+          {
+            "title": "Add the shrimp",
+            "text": "Add shrimp on top and cook 5 more minutes until shrimp are pink and rice has absorbed liquid."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let rest 5 minutes. Garnish with parsley and lemon."
+          }
+        ]
       },
       {
         "name": "Vegetable Fried Rice",
@@ -472,7 +1064,29 @@
           "2 tbsp vegetable oil",
           "Green onions for garnish"
         ],
-        "prep": "Heat oil in a wok over very high heat. Add onion and garlic and stir fry 2 minutes. Add eggs and scramble. Add cold rice and break up clumps. Stir fry 3 minutes until heated through and slightly crispy. Add peas, carrots, and corn. Add soy sauce, oyster sauce, and sesame oil. Toss everything together. Garnish with green onions."
+        "prep": "Heat oil in a wok over very high heat. Add onion and garlic and stir fry 2 minutes. Add eggs and scramble. Add cold rice and break up clumps. Stir fry 3 minutes until heated through and slightly crispy. Add peas, carrots, and corn. Add soy sauce, oyster sauce, and sesame oil. Toss everything together. Garnish with green onions.",
+        "steps": [
+          {
+            "title": "Stir-fry the aromatics",
+            "text": "Heat oil in a wok over very high heat. Add onion and garlic and stir fry 2 minutes."
+          },
+          {
+            "title": "Scramble the eggs",
+            "text": "Add eggs and scramble."
+          },
+          {
+            "title": "Fry the rice",
+            "text": "Add cold rice and break up clumps. Stir fry 3 minutes until heated through and slightly crispy."
+          },
+          {
+            "title": "Add vegetables and sauces",
+            "text": "Add peas, carrots, and corn. Add soy sauce, oyster sauce, and sesame oil. Toss everything together."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with green onions."
+          }
+        ]
       },
       {
         "name": "Mujaddara Lentils and Rice",
@@ -488,7 +1102,25 @@
           "4 tbsp olive oil",
           "Plain yogurt and fresh mint to serve"
         ],
-        "prep": "Caramelize onions in olive oil over medium heat for 30–40 minutes stirring occasionally until deep golden and sweet. Remove half the onions. Add lentils and water to the pot. Cook 15 minutes. Add rice, cumin, allspice, salt, and pepper. Cover and cook on low heat 18–20 minutes until rice and lentils are tender. Serve topped with remaining caramelized onions and plain yogurt."
+        "prep": "Caramelize onions in olive oil over medium heat for 30–40 minutes stirring occasionally until deep golden and sweet. Remove half the onions. Add lentils and water to the pot. Cook 15 minutes. Add rice, cumin, allspice, salt, and pepper. Cover and cook on low heat 18–20 minutes until rice and lentils are tender. Serve topped with remaining caramelized onions and plain yogurt.",
+        "steps": [
+          {
+            "title": "Caramelize the onions",
+            "text": "Caramelize onions in olive oil over medium heat for 30–40 minutes stirring occasionally until deep golden and sweet. Remove half the onions."
+          },
+          {
+            "title": "Cook the lentils",
+            "text": "Add lentils and water to the pot. Cook 15 minutes."
+          },
+          {
+            "title": "Add the rice",
+            "text": "Add rice, cumin, allspice, salt, and pepper. Cover and cook on low heat 18–20 minutes until rice and lentils are tender."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve topped with remaining caramelized onions and plain yogurt."
+          }
+        ]
       },
       {
         "name": "Sushi Rice",
@@ -498,7 +1130,29 @@
           "2½ cups (600 ml) water",
           "Sushi Vinegar: 4 tbsp rice vinegar, 2 tbsp sugar, 1 tsp salt"
         ],
-        "prep": "Rinse rice in cold water until water runs clear — about 5–7 rinses. This removes excess starch. Soak rinsed rice in cold water 30 minutes. Drain. Cook rice with 2½ cups water in a heavy pot. Bring to a boil. Reduce to the lowest heat. Cover tightly and cook 15 minutes. Remove from heat and steam covered 10 more minutes without lifting the lid. Mix vinegar, sugar, and salt until dissolved. Spread hot rice in a large shallow bowl. Pour vinegar mixture over and fold gently using a wooden paddle while fanning to cool — this gives sushi rice its shine and prevents it from getting sticky."
+        "prep": "Rinse rice in cold water until water runs clear — about 5–7 rinses. This removes excess starch. Soak rinsed rice in cold water 30 minutes. Drain. Cook rice with 2½ cups water in a heavy pot. Bring to a boil. Reduce to the lowest heat. Cover tightly and cook 15 minutes. Remove from heat and steam covered 10 more minutes without lifting the lid. Mix vinegar, sugar, and salt until dissolved. Spread hot rice in a large shallow bowl. Pour vinegar mixture over and fold gently using a wooden paddle while fanning to cool — this gives sushi rice its shine and prevents it from getting sticky.",
+        "steps": [
+          {
+            "title": "Rinse the rice",
+            "text": "Rinse rice in cold water until water runs clear — about 5–7 rinses. This removes excess starch."
+          },
+          {
+            "title": "Soak the rice",
+            "text": "Soak rinsed rice in cold water 30 minutes. Drain."
+          },
+          {
+            "title": "Cook the rice",
+            "text": "Cook rice with 2½ cups water in a heavy pot. Bring to a boil. Reduce to the lowest heat. Cover tightly and cook 15 minutes. Remove from heat and steam covered 10 more minutes without lifting the lid."
+          },
+          {
+            "title": "Season the vinegar",
+            "text": "Mix vinegar, sugar, and salt until dissolved."
+          },
+          {
+            "title": "Dress the rice",
+            "text": "Spread hot rice in a large shallow bowl. Pour vinegar mixture over and fold gently using a wooden paddle while fanning to cool — this gives sushi rice its shine and prevents it from getting sticky."
+          }
+        ]
       }
     ]
   }

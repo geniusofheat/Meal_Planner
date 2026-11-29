@@ -19,7 +19,21 @@
           "8 corn tortillas",
           "Shredded cabbage, avocado, salsa, sour cream, cilantro, lime"
         ],
-        "prep": "Heat olive oil in a skillet. Cook onion until soft. Add garlic and spices and cook 1 minute. Add black beans and a splash of water. Cook 5 minutes mashing some beans. Season with salt. Fill warm tortillas with bean mixture and toppings."
+        "prep": "Heat olive oil in a skillet. Cook onion until soft. Add garlic and spices and cook 1 minute. Add black beans and a splash of water. Cook 5 minutes mashing some beans. Season with salt. Fill warm tortillas with bean mixture and toppings.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Heat olive oil in a skillet. Cook onion until soft. Add garlic and spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add black beans and a splash of water. Cook 5 minutes mashing some beans."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt. Fill warm tortillas with bean mixture and toppings."
+          }
+        ]
       },
       {
         "name": "Black Beans and Rice",
@@ -37,7 +51,21 @@
           "Salt and pepper",
           "Fresh cilantro and lime"
         ],
-        "prep": "Heat olive oil in a skillet. Cook onion and bell pepper until soft. Add garlic, cumin, and oregano. Add black beans and broth. Simmer 10 minutes until sauce thickens. Season with salt and pepper. Serve over steamed white rice with cilantro and lime."
+        "prep": "Heat olive oil in a skillet. Cook onion and bell pepper until soft. Add garlic, cumin, and oregano. Add black beans and broth. Simmer 10 minutes until sauce thickens. Season with salt and pepper. Serve over steamed white rice with cilantro and lime.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a skillet. Cook onion and bell pepper until soft. Add garlic, cumin, and oregano."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add black beans and broth. Simmer 10 minutes until sauce thickens."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve over steamed white rice with cilantro and lime."
+          }
+        ]
       },
       {
         "name": "Black Bean Burgers",
@@ -54,7 +82,25 @@
           "Salt and pepper",
           "Burger buns and toppings"
         ],
-        "prep": "Mash black beans leaving some chunks for texture. Mix with breadcrumbs, egg, garlic, spices, and cilantro. Season with salt and pepper. Form into 4 patties. Refrigerate 30 minutes. Cook in a well-oiled skillet over medium heat 4 minutes per side. Serve on buns with desired toppings."
+        "prep": "Mash black beans leaving some chunks for texture. Mix with breadcrumbs, egg, garlic, spices, and cilantro. Season with salt and pepper. Form into 4 patties. Refrigerate 30 minutes. Cook in a well-oiled skillet over medium heat 4 minutes per side. Serve on buns with desired toppings.",
+        "steps": [
+          {
+            "title": "Mix the patty mixture",
+            "text": "Mash black beans leaving some chunks for texture. Mix with breadcrumbs, egg, garlic, spices, and cilantro. Season with salt and pepper."
+          },
+          {
+            "title": "Form and chill",
+            "text": "Form into 4 patties. Refrigerate 30 minutes."
+          },
+          {
+            "title": "Cook the patties",
+            "text": "Cook in a well-oiled skillet over medium heat 4 minutes per side."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve on buns with desired toppings."
+          }
+        ]
       },
       {
         "name": "Cuban Black Beans",
@@ -73,7 +119,25 @@
           "Salt and pepper",
           "White rice to serve"
         ],
-        "prep": "Cook soaked beans in fresh water with bay leaves until tender — about 1–1.5 hours. In a skillet cook onion, bell pepper, and garlic in olive oil until soft. Add cumin and oregano. Add a cup of cooked beans and mash. Return everything to the pot. Add vinegar and sugar. Simmer 20 minutes. Season with salt and pepper. Serve over white rice."
+        "prep": "Cook soaked beans in fresh water with bay leaves until tender — about 1–1.5 hours. In a skillet cook onion, bell pepper, and garlic in olive oil until soft. Add cumin and oregano. Add a cup of cooked beans and mash. Return everything to the pot. Add vinegar and sugar. Simmer 20 minutes. Season with salt and pepper. Serve over white rice.",
+        "steps": [
+          {
+            "title": "Cook the beans",
+            "text": "Cook soaked beans in fresh water with bay leaves until tender — about 1–1.5 hours."
+          },
+          {
+            "title": "Saute the aromatics",
+            "text": "In a skillet cook onion, bell pepper, and garlic in olive oil until soft. Add cumin and oregano."
+          },
+          {
+            "title": "Combine and simmer",
+            "text": "Add a cup of cooked beans and mash. Return everything to the pot. Add vinegar and sugar. Simmer 20 minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve over white rice."
+          }
+        ]
       },
       {
         "name": "Black Bean Enchiladas",
@@ -89,7 +153,25 @@
           "1 tsp chili powder",
           "Sour cream, avocado, and cilantro to serve"
         ],
-        "prep": "Preheat oven to 375F. Cook onion and garlic in oil. Add beans and spices. Cook 5 minutes. Dip tortillas in enchilada sauce. Fill with bean mixture and cheese. Roll up and place seam side down in a baking dish. Pour remaining sauce and cheese on top. Bake 20–25 minutes until bubbly."
+        "prep": "Preheat oven to 375F. Cook onion and garlic in oil. Add beans and spices. Cook 5 minutes. Dip tortillas in enchilada sauce. Fill with bean mixture and cheese. Roll up and place seam side down in a baking dish. Pour remaining sauce and cheese on top. Bake 20–25 minutes until bubbly.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375F."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Cook onion and garlic in oil. Add beans and spices. Cook 5 minutes."
+          },
+          {
+            "title": "Assemble the enchiladas",
+            "text": "Dip tortillas in enchilada sauce. Fill with bean mixture and cheese. Roll up and place seam side down in a baking dish. Pour remaining sauce and cheese on top."
+          },
+          {
+            "title": "Bake",
+            "text": "Bake 20–25 minutes until bubbly."
+          }
+        ]
       },
       {
         "name": "Black Bean Dip",
@@ -106,7 +188,17 @@
           "Tortilla chips to serve",
           "Sour cream, jalapeños, cilantro"
         ],
-        "prep": "Blend black beans, garlic, lime juice, olive oil, cumin, paprika, and cayenne until smooth. Add a splash of water to reach desired consistency. Season with salt and pepper. Transfer to a serving bowl. Drizzle with olive oil. Top with sour cream, jalapeños, and cilantro. Serve with tortilla chips."
+        "prep": "Blend black beans, garlic, lime juice, olive oil, cumin, paprika, and cayenne until smooth. Add a splash of water to reach desired consistency. Season with salt and pepper. Transfer to a serving bowl. Drizzle with olive oil. Top with sour cream, jalapeños, and cilantro. Serve with tortilla chips.",
+        "steps": [
+          {
+            "title": "Blend the dip",
+            "text": "Blend black beans, garlic, lime juice, olive oil, cumin, paprika, and cayenne until smooth. Add a splash of water to reach desired consistency. Season with salt and pepper."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Transfer to a serving bowl. Drizzle with olive oil. Top with sour cream, jalapeños, and cilantro. Serve with tortilla chips."
+          }
+        ]
       },
       {
         "name": "Black Bean Stuffed Peppers",
@@ -123,7 +215,25 @@
           "1½ cups shredded cheese",
           "Salt and pepper"
         ],
-        "prep": "Preheat oven to 375F. Cook onion and garlic in oil. Add beans, rice, corn, and spices. Season with salt and pepper. Fill peppers with bean mixture. Top with shredded cheese. Place in a baking dish with ¼ cup water. Cover and bake 30 minutes. Uncover and bake 15 more minutes until cheese is golden."
+        "prep": "Preheat oven to 375F. Cook onion and garlic in oil. Add beans, rice, corn, and spices. Season with salt and pepper. Fill peppers with bean mixture. Top with shredded cheese. Place in a baking dish with ¼ cup water. Cover and bake 30 minutes. Uncover and bake 15 more minutes until cheese is golden.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375F."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Cook onion and garlic in oil. Add beans, rice, corn, and spices. Season with salt and pepper."
+          },
+          {
+            "title": "Stuff the peppers",
+            "text": "Fill peppers with bean mixture. Top with shredded cheese. Place in a baking dish with ¼ cup water."
+          },
+          {
+            "title": "Bake the peppers",
+            "text": "Cover and bake 30 minutes. Uncover and bake 15 more minutes until cheese is golden."
+          }
+        ]
       },
       {
         "name": "Black Bean Shakshuka",
@@ -141,7 +251,21 @@
           "3 tbsp olive oil",
           "Fresh cilantro and feta to serve"
         ],
-        "prep": "Heat olive oil in a large skillet. Cook onion, jalapeño, and garlic until soft. Add spices. Add tomatoes and beans. Simmer 10 minutes. Make 4 wells in the sauce. Crack an egg into each well. Cover and cook 6–8 minutes until whites are set but yolks are still runny. Top with crumbled feta and fresh cilantro."
+        "prep": "Heat olive oil in a large skillet. Cook onion, jalapeño, and garlic until soft. Add spices. Add tomatoes and beans. Simmer 10 minutes. Make 4 wells in the sauce. Crack an egg into each well. Cover and cook 6–8 minutes until whites are set but yolks are still runny. Top with crumbled feta and fresh cilantro.",
+        "steps": [
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil in a large skillet. Cook onion, jalapeño, and garlic until soft. Add spices. Add tomatoes and beans. Simmer 10 minutes."
+          },
+          {
+            "title": "Cook the eggs",
+            "text": "Make 4 wells in the sauce. Crack an egg into each well. Cover and cook 6–8 minutes until whites are set but yolks are still runny."
+          },
+          {
+            "title": "Top and serve",
+            "text": "Top with crumbled feta and fresh cilantro."
+          }
+        ]
       },
       {
         "name": "Black Bean Pasta",
@@ -157,7 +281,25 @@
           "Salt and pepper",
           "Parmesan to serve"
         ],
-        "prep": "Cook pasta until al dente. Reserve 1 cup pasta water. Heat olive oil in a skillet. Cook garlic and red pepper flakes 1 minute. Add tomatoes and beans. Simmer 5 minutes. Toss in drained pasta with a splash of pasta water. Add basil. Season with salt and pepper. Serve with Parmesan."
+        "prep": "Cook pasta until al dente. Reserve 1 cup pasta water. Heat olive oil in a skillet. Cook garlic and red pepper flakes 1 minute. Add tomatoes and beans. Simmer 5 minutes. Toss in drained pasta with a splash of pasta water. Add basil. Season with salt and pepper. Serve with Parmesan.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta until al dente. Reserve 1 cup pasta water."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil in a skillet. Cook garlic and red pepper flakes 1 minute. Add tomatoes and beans. Simmer 5 minutes."
+          },
+          {
+            "title": "Toss the pasta",
+            "text": "Toss in drained pasta with a splash of pasta water. Add basil. Season with salt and pepper."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with Parmesan."
+          }
+        ]
       },
       {
         "name": "Frijoles Negros",
@@ -174,7 +316,25 @@
           "Salt",
           "Sofrito: ½ onion diced, ½ bell pepper diced, 4 garlic cloves, tomato paste"
         ],
-        "prep": "Cook soaked beans with onion halves, garlic, bay leaves, and bell pepper in fresh water until tender — 1–1.5 hours. Make sofrito by cooking diced onion, bell pepper, and garlic in olive oil until soft. Add tomato paste and cook 2 minutes. Stir sofrito into beans. Add cumin and oregano. Simmer 20 minutes. Season with salt."
+        "prep": "Cook soaked beans with onion halves, garlic, bay leaves, and bell pepper in fresh water until tender — 1–1.5 hours. Make sofrito by cooking diced onion, bell pepper, and garlic in olive oil until soft. Add tomato paste and cook 2 minutes. Stir sofrito into beans. Add cumin and oregano. Simmer 20 minutes. Season with salt.",
+        "steps": [
+          {
+            "title": "Cook the beans",
+            "text": "Cook soaked beans with onion halves, garlic, bay leaves, and bell pepper in fresh water until tender — 1–1.5 hours."
+          },
+          {
+            "title": "Make the sofrito",
+            "text": "Make sofrito by cooking diced onion, bell pepper, and garlic in olive oil until soft. Add tomato paste and cook 2 minutes."
+          },
+          {
+            "title": "Combine and simmer",
+            "text": "Stir sofrito into beans. Add cumin and oregano. Simmer 20 minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt."
+          }
+        ]
       },
       {
         "name": "Black Bean Breakfast Bowl",
@@ -190,7 +350,21 @@
           "Salt and pepper",
           "Hot sauce and cilantro to serve"
         ],
-        "prep": "Season black beans with cumin, salt, and pepper. Warm in a skillet. Fry or scramble eggs in a separate pan. Layer beans in bowls. Top with eggs, avocado, cherry tomatoes, salsa, and shredded cheese. Add hot sauce and fresh cilantro."
+        "prep": "Season black beans with cumin, salt, and pepper. Warm in a skillet. Fry or scramble eggs in a separate pan. Layer beans in bowls. Top with eggs, avocado, cherry tomatoes, salsa, and shredded cheese. Add hot sauce and fresh cilantro.",
+        "steps": [
+          {
+            "title": "Warm the beans",
+            "text": "Season black beans with cumin, salt, and pepper. Warm in a skillet."
+          },
+          {
+            "title": "Cook the eggs",
+            "text": "Fry or scramble eggs in a separate pan."
+          },
+          {
+            "title": "Assemble the bowls",
+            "text": "Layer beans in bowls. Top with eggs, avocado, cherry tomatoes, salsa, and shredded cheese. Add hot sauce and fresh cilantro."
+          }
+        ]
       },
       {
         "name": "Black Bean Quesadillas",
@@ -206,7 +380,21 @@
           "Salt and pepper",
           "Salsa and sour cream to serve"
         ],
-        "prep": "Mix mashed beans with jalapeño, onion, cilantro, cumin, salt, and pepper. Spread bean mixture on half of each tortilla. Top with shredded cheese. Fold tortillas over. Cook in a dry skillet over medium heat 2–3 minutes per side until golden and cheese is melted. Slice and serve with salsa and sour cream."
+        "prep": "Mix mashed beans with jalapeño, onion, cilantro, cumin, salt, and pepper. Spread bean mixture on half of each tortilla. Top with shredded cheese. Fold tortillas over. Cook in a dry skillet over medium heat 2–3 minutes per side until golden and cheese is melted. Slice and serve with salsa and sour cream.",
+        "steps": [
+          {
+            "title": "Make the filling",
+            "text": "Mix mashed beans with jalapeño, onion, cilantro, cumin, salt, and pepper."
+          },
+          {
+            "title": "Assemble the quesadillas",
+            "text": "Spread bean mixture on half of each tortilla. Top with shredded cheese. Fold tortillas over."
+          },
+          {
+            "title": "Cook and serve",
+            "text": "Cook in a dry skillet over medium heat 2–3 minutes per side until golden and cheese is melted. Slice and serve with salsa and sour cream."
+          }
+        ]
       }
     ]
   },
@@ -236,7 +424,25 @@
           "Salt",
           "Basmati rice or naan to serve"
         ],
-        "prep": "Heat oil in a large pot. Cook onion until deeply golden — about 15 minutes. Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute. Add tomatoes and simmer 10 minutes. Add chickpeas and simmer 20 minutes until sauce thickens. Add lemon juice. Season with salt. Garnish with cilantro."
+        "prep": "Heat oil in a large pot. Cook onion until deeply golden — about 15 minutes. Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute. Add tomatoes and simmer 10 minutes. Add chickpeas and simmer 20 minutes until sauce thickens. Add lemon juice. Season with salt. Garnish with cilantro.",
+        "steps": [
+          {
+            "title": "Brown the onion",
+            "text": "Heat oil in a large pot. Cook onion until deeply golden — about 15 minutes."
+          },
+          {
+            "title": "Toast the aromatics and spices",
+            "text": "Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the curry",
+            "text": "Add tomatoes and simmer 10 minutes. Add chickpeas and simmer 20 minutes until sauce thickens."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add lemon juice. Season with salt. Garnish with cilantro."
+          }
+        ]
       },
       {
         "name": "Roasted Chickpeas",
@@ -250,7 +456,21 @@
           "½ tsp cayenne",
           "Salt"
         ],
-        "prep": "Preheat oven to 425F. Dry chickpeas very thoroughly — moisture prevents crispiness. Spread on a baking sheet. Drizzle with olive oil and all spices. Toss well. Roast 30–40 minutes shaking pan every 10 minutes until deeply golden and very crispy. Cool on the pan — they crisp more as they cool."
+        "prep": "Preheat oven to 425F. Dry chickpeas very thoroughly — moisture prevents crispiness. Spread on a baking sheet. Drizzle with olive oil and all spices. Toss well. Roast 30–40 minutes shaking pan every 10 minutes until deeply golden and very crispy. Cool on the pan — they crisp more as they cool.",
+        "steps": [
+          {
+            "title": "Prep the chickpeas",
+            "text": "Preheat oven to 425F. Dry chickpeas very thoroughly — moisture prevents crispiness. Spread on a baking sheet."
+          },
+          {
+            "title": "Season the chickpeas",
+            "text": "Drizzle with olive oil and all spices. Toss well."
+          },
+          {
+            "title": "Roast and cool",
+            "text": "Roast 30–40 minutes shaking pan every 10 minutes until deeply golden and very crispy. Cool on the pan — they crisp more as they cool."
+          }
+        ]
       },
       {
         "name": "Chickpea Curry",
@@ -269,7 +489,25 @@
           "Salt",
           "Fresh cilantro and rice to serve"
         ],
-        "prep": "Cook onion in oil until golden. Add garlic and ginger and cook 2 minutes. Add curry powder, garam masala, and turmeric and cook 1 minute. Add tomatoes and simmer 10 minutes. Add coconut milk and chickpeas. Simmer 20 minutes until sauce is thick. Season with salt. Garnish with cilantro."
+        "prep": "Cook onion in oil until golden. Add garlic and ginger and cook 2 minutes. Add curry powder, garam masala, and turmeric and cook 1 minute. Add tomatoes and simmer 10 minutes. Add coconut milk and chickpeas. Simmer 20 minutes until sauce is thick. Season with salt. Garnish with cilantro.",
+        "steps": [
+          {
+            "title": "Brown the onion",
+            "text": "Cook onion in oil until golden."
+          },
+          {
+            "title": "Toast the aromatics and spices",
+            "text": "Add garlic and ginger and cook 2 minutes. Add curry powder, garam masala, and turmeric and cook 1 minute."
+          },
+          {
+            "title": "Simmer the curry",
+            "text": "Add tomatoes and simmer 10 minutes. Add coconut milk and chickpeas. Simmer 20 minutes until sauce is thick."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt. Garnish with cilantro."
+          }
+        ]
       },
       {
         "name": "Falafel",
@@ -288,7 +526,25 @@
           "Oil for frying",
           "Pita, tahini, and salad to serve"
         ],
-        "prep": "Process chickpeas, onion, garlic, herbs, and spices in a food processor until a coarse mixture forms — do not blend smooth. Add baking powder and flour. Season with salt. Refrigerate 1 hour. Shape into balls or discs. Deep fry at 350F for 3–4 minutes until golden and crispy. Drain on paper towels. Serve in pita with tahini sauce and fresh salad."
+        "prep": "Process chickpeas, onion, garlic, herbs, and spices in a food processor until a coarse mixture forms — do not blend smooth. Add baking powder and flour. Season with salt. Refrigerate 1 hour. Shape into balls or discs. Deep fry at 350F for 3–4 minutes until golden and crispy. Drain on paper towels. Serve in pita with tahini sauce and fresh salad.",
+        "steps": [
+          {
+            "title": "Make the falafel mix",
+            "text": "Process chickpeas, onion, garlic, herbs, and spices in a food processor until a coarse mixture forms — do not blend smooth. Add baking powder and flour. Season with salt."
+          },
+          {
+            "title": "Chill and shape",
+            "text": "Refrigerate 1 hour. Shape into balls or discs."
+          },
+          {
+            "title": "Fry the falafel",
+            "text": "Deep fry at 350F for 3–4 minutes until golden and crispy. Drain on paper towels."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve in pita with tahini sauce and fresh salad."
+          }
+        ]
       },
       {
         "name": "Chickpea and Spinach Stew",
@@ -306,7 +562,25 @@
           "Salt and pepper",
           "Crusty bread to serve"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion until soft. Add garlic and all spices and cook 1 minute. Add tomatoes and simmer 10 minutes. Add chickpeas and simmer 15 minutes. Add spinach and stir until wilted. Season with salt and pepper."
+        "prep": "Heat olive oil in a large pot. Cook onion until soft. Add garlic and all spices and cook 1 minute. Add tomatoes and simmer 10 minutes. Add chickpeas and simmer 15 minutes. Add spinach and stir until wilted. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Heat olive oil in a large pot. Cook onion until soft. Add garlic and all spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes and simmer 10 minutes. Add chickpeas and simmer 15 minutes."
+          },
+          {
+            "title": "Wilt the spinach",
+            "text": "Add spinach and stir until wilted."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Chickpea Tikka Masala",
@@ -326,7 +600,29 @@
           "Salt",
           "Fresh cilantro and naan to serve"
         ],
-        "prep": "Cook onion in butter until golden. Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute. Add tomatoes and simmer 15 minutes. Blend sauce until smooth. Return to pan. Add cream and simmer 5 minutes. Add chickpeas and simmer 10 more minutes. Season with salt."
+        "prep": "Cook onion in butter until golden. Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute. Add tomatoes and simmer 15 minutes. Blend sauce until smooth. Return to pan. Add cream and simmer 5 minutes. Add chickpeas and simmer 10 more minutes. Season with salt.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion in butter until golden. Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Add tomatoes and simmer 15 minutes."
+          },
+          {
+            "title": "Blend the sauce",
+            "text": "Blend sauce until smooth. Return to pan."
+          },
+          {
+            "title": "Add cream and chickpeas",
+            "text": "Add cream and simmer 5 minutes. Add chickpeas and simmer 10 more minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt."
+          }
+        ]
       },
       {
         "name": "Aquafaba Meringues",
@@ -337,7 +633,29 @@
           "½ tsp cream of tartar",
           "1 tsp vanilla extract"
         ],
-        "prep": "Preheat oven to 225F. Add cream of tartar to aquafaba. Beat with an electric mixer on medium until soft peaks form — about 5 minutes. Increase to high and gradually add sugar one tablespoon at a time. Continue beating until stiff glossy peaks form — about 10 minutes. Add vanilla. Pipe onto parchment-lined baking sheets. Bake 1.5–2 hours until dry and crisp."
+        "prep": "Preheat oven to 225F. Add cream of tartar to aquafaba. Beat with an electric mixer on medium until soft peaks form — about 5 minutes. Increase to high and gradually add sugar one tablespoon at a time. Continue beating until stiff glossy peaks form — about 10 minutes. Add vanilla. Pipe onto parchment-lined baking sheets. Bake 1.5–2 hours until dry and crisp.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 225F."
+          },
+          {
+            "title": "Whip the aquafaba",
+            "text": "Add cream of tartar to aquafaba. Beat with an electric mixer on medium until soft peaks form — about 5 minutes."
+          },
+          {
+            "title": "Add the sugar",
+            "text": "Increase to high and gradually add sugar one tablespoon at a time. Continue beating until stiff glossy peaks form — about 10 minutes."
+          },
+          {
+            "title": "Flavor and pipe",
+            "text": "Add vanilla. Pipe onto parchment-lined baking sheets."
+          },
+          {
+            "title": "Bake the meringues",
+            "text": "Bake 1.5–2 hours until dry and crisp."
+          }
+        ]
       },
       {
         "name": "Moroccan Chickpea Tagine",
@@ -358,7 +676,25 @@
           "Cilantro and toasted almonds",
           "Couscous to serve"
         ],
-        "prep": "Heat olive oil in a tagine or Dutch oven. Cook onion until golden. Add garlic and spices and cook 1 minute. Add tomatoes, broth, chickpeas, apricots, and raisins. Cover and simmer 30 minutes until sauce is thick and fragrant. Season with salt and pepper. Garnish with cilantro and toasted almonds. Serve over couscous."
+        "prep": "Heat olive oil in a tagine or Dutch oven. Cook onion until golden. Add garlic and spices and cook 1 minute. Add tomatoes, broth, chickpeas, apricots, and raisins. Cover and simmer 30 minutes until sauce is thick and fragrant. Season with salt and pepper. Garnish with cilantro and toasted almonds. Serve over couscous.",
+        "steps": [
+          {
+            "title": "Saute the onion",
+            "text": "Heat olive oil in a tagine or Dutch oven. Cook onion until golden."
+          },
+          {
+            "title": "Add spices",
+            "text": "Add garlic and spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the tagine",
+            "text": "Add tomatoes, broth, chickpeas, apricots, and raisins. Cover and simmer 30 minutes until sauce is thick and fragrant."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Garnish with cilantro and toasted almonds. Serve over couscous."
+          }
+        ]
       },
       {
         "name": "Chickpea Soup",
@@ -377,7 +713,25 @@
           "Fresh parsley",
           "Salt and pepper"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and spices and cook 1 minute. Add tomatoes, broth, and chickpeas. Simmer 25 minutes. Mash some chickpeas for a thicker texture. Season with salt and pepper."
+        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and spices and cook 1 minute. Add tomatoes, broth, and chickpeas. Simmer 25 minutes. Mash some chickpeas for a thicker texture. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft."
+          },
+          {
+            "title": "Add spices",
+            "text": "Add garlic and spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add tomatoes, broth, and chickpeas. Simmer 25 minutes. Mash some chickpeas for a thicker texture."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Chickpea Shawarma Bowl",
@@ -389,7 +743,17 @@
           "2 cups cooked rice or quinoa",
           "Hummus, tzatziki, cucumber, tomatoes, pickled onion, fresh parsley"
         ],
-        "prep": "Toss chickpeas with shawarma spices and olive oil. Roast at 425F for 25–30 minutes until crispy. Assemble bowls with rice or quinoa. Top with roasted chickpeas, hummus, tzatziki, diced cucumber, tomatoes, pickled onion, and fresh parsley."
+        "prep": "Toss chickpeas with shawarma spices and olive oil. Roast at 425F for 25–30 minutes until crispy. Assemble bowls with rice or quinoa. Top with roasted chickpeas, hummus, tzatziki, diced cucumber, tomatoes, pickled onion, and fresh parsley.",
+        "steps": [
+          {
+            "title": "Roast the chickpeas",
+            "text": "Toss chickpeas with shawarma spices and olive oil. Roast at 425F for 25–30 minutes until crispy."
+          },
+          {
+            "title": "Assemble the bowls",
+            "text": "Assemble bowls with rice or quinoa. Top with roasted chickpeas, hummus, tzatziki, diced cucumber, tomatoes, pickled onion, and fresh parsley."
+          }
+        ]
       },
       {
         "name": "Chickpea Fritters",
@@ -407,7 +771,25 @@
           "Oil for frying",
           "Yogurt dipping sauce to serve"
         ],
-        "prep": "Mash chickpeas until mostly smooth with some texture. Mix with flour, egg, onion, garlic, parsley, cumin, paprika, salt, and pepper. Form into patties. Heat oil in a skillet over medium heat. Cook fritters 3 minutes per side until golden and cooked through. Serve with garlic yogurt sauce."
+        "prep": "Mash chickpeas until mostly smooth with some texture. Mix with flour, egg, onion, garlic, parsley, cumin, paprika, salt, and pepper. Form into patties. Heat oil in a skillet over medium heat. Cook fritters 3 minutes per side until golden and cooked through. Serve with garlic yogurt sauce.",
+        "steps": [
+          {
+            "title": "Make the fritter mix",
+            "text": "Mash chickpeas until mostly smooth with some texture. Mix with flour, egg, onion, garlic, parsley, cumin, paprika, salt, and pepper."
+          },
+          {
+            "title": "Form the patties",
+            "text": "Form into patties."
+          },
+          {
+            "title": "Fry the fritters",
+            "text": "Heat oil in a skillet over medium heat. Cook fritters 3 minutes per side until golden and cooked through."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with garlic yogurt sauce."
+          }
+        ]
       },
       {
         "name": "Chickpea Pasta",
@@ -423,7 +805,25 @@
           "Salt and pepper",
           "Parmesan to serve"
         ],
-        "prep": "Cook pasta until al dente. Reserve 1 cup pasta water. Heat olive oil in a large skillet. Cook garlic and red pepper flakes 1 minute. Add tomatoes and chickpeas. Simmer 10 minutes. Add drained pasta and toss with a splash of pasta water. Add basil. Season and serve with Parmesan."
+        "prep": "Cook pasta until al dente. Reserve 1 cup pasta water. Heat olive oil in a large skillet. Cook garlic and red pepper flakes 1 minute. Add tomatoes and chickpeas. Simmer 10 minutes. Add drained pasta and toss with a splash of pasta water. Add basil. Season and serve with Parmesan.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta until al dente. Reserve 1 cup pasta water."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil in a large skillet. Cook garlic and red pepper flakes 1 minute. Add tomatoes and chickpeas. Simmer 10 minutes."
+          },
+          {
+            "title": "Toss the pasta",
+            "text": "Add drained pasta and toss with a splash of pasta water. Add basil."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season and serve with Parmesan."
+          }
+        ]
       },
       {
         "name": "Chickpea Stew with Roasted Vegetables",
@@ -442,7 +842,29 @@
           "Salt and pepper",
           "Fresh parsley"
         ],
-        "prep": "Roast zucchini, bell pepper, and tomatoes at 400F with olive oil, salt, and pepper for 25 minutes. Cook onion and garlic in olive oil in a large pot. Add smoked paprika and cumin. Add broth and chickpeas. Simmer 15 minutes. Add roasted vegetables and simmer 5 more minutes. Season with salt and pepper."
+        "prep": "Roast zucchini, bell pepper, and tomatoes at 400F with olive oil, salt, and pepper for 25 minutes. Cook onion and garlic in olive oil in a large pot. Add smoked paprika and cumin. Add broth and chickpeas. Simmer 15 minutes. Add roasted vegetables and simmer 5 more minutes. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Roast the vegetables",
+            "text": "Roast zucchini, bell pepper, and tomatoes at 400F with olive oil, salt, and pepper for 25 minutes."
+          },
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and garlic in olive oil in a large pot. Add smoked paprika and cumin."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add broth and chickpeas. Simmer 15 minutes."
+          },
+          {
+            "title": "Add roasted vegetables",
+            "text": "Add roasted vegetables and simmer 5 more minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       }
     ]
   },
@@ -470,7 +892,25 @@
           "Salt and pepper",
           "Fresh parsley to garnish"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion and carrots until soft. Add garlic and all spices and cook 1 minute. Add lentils, tomatoes, and broth. Bring to a boil. Reduce heat and simmer 25–30 minutes until lentils have completely dissolved and soup is thick. Add lemon juice. Season with salt and pepper."
+        "prep": "Heat olive oil in a large pot. Cook onion and carrots until soft. Add garlic and all spices and cook 1 minute. Add lentils, tomatoes, and broth. Bring to a boil. Reduce heat and simmer 25–30 minutes until lentils have completely dissolved and soup is thick. Add lemon juice. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a large pot. Cook onion and carrots until soft."
+          },
+          {
+            "title": "Add spices",
+            "text": "Add garlic and all spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add lentils, tomatoes, and broth. Bring to a boil. Reduce heat and simmer 25–30 minutes until lentils have completely dissolved and soup is thick."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add lemon juice. Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Red Lentil Dhal",
@@ -491,7 +931,29 @@
           "Basmati rice and naan to serve",
           "Tadka: oil, mustard seeds, curry leaves, dried red chilies"
         ],
-        "prep": "Cook onion in oil until golden. Add garlic and ginger and cook 2 minutes. Add curry powder, turmeric, cumin, and cayenne and cook 1 minute. Add tomatoes and simmer 5 minutes. Add lentils and coconut milk. Simmer 20–25 minutes until lentils dissolve and dhal is thick. Make tadka by frying mustard seeds, curry leaves, and dried chilies in hot oil until they pop. Pour over dhal. Season with salt."
+        "prep": "Cook onion in oil until golden. Add garlic and ginger and cook 2 minutes. Add curry powder, turmeric, cumin, and cayenne and cook 1 minute. Add tomatoes and simmer 5 minutes. Add lentils and coconut milk. Simmer 20–25 minutes until lentils dissolve and dhal is thick. Make tadka by frying mustard seeds, curry leaves, and dried chilies in hot oil until they pop. Pour over dhal. Season with salt.",
+        "steps": [
+          {
+            "title": "Brown the onion",
+            "text": "Cook onion in oil until golden."
+          },
+          {
+            "title": "Toast the aromatics and spices",
+            "text": "Add garlic and ginger and cook 2 minutes. Add curry powder, turmeric, cumin, and cayenne and cook 1 minute."
+          },
+          {
+            "title": "Simmer the dhal",
+            "text": "Add tomatoes and simmer 5 minutes. Add lentils and coconut milk. Simmer 20–25 minutes until lentils dissolve and dhal is thick."
+          },
+          {
+            "title": "Make the tadka",
+            "text": "Make tadka by frying mustard seeds, curry leaves, and dried chilies in hot oil until they pop. Pour over dhal."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt."
+          }
+        ]
       },
       {
         "name": "French Lentil Salad",
@@ -504,7 +966,21 @@
           "¼ cup fresh parsley, chopped",
           "Dressing: 3 tbsp olive oil, 2 tbsp red wine vinegar, 1 tbsp Dijon mustard, 1 garlic clove, salt and pepper"
         ],
-        "prep": "Cook lentils in salted water 20–25 minutes until tender but still holding shape. Drain and cool. Combine with carrots, celery, onion, and parsley. Whisk dressing and toss well. Let sit 15 minutes before serving."
+        "prep": "Cook lentils in salted water 20–25 minutes until tender but still holding shape. Drain and cool. Combine with carrots, celery, onion, and parsley. Whisk dressing and toss well. Let sit 15 minutes before serving.",
+        "steps": [
+          {
+            "title": "Cook the lentils",
+            "text": "Cook lentils in salted water 20–25 minutes until tender but still holding shape. Drain and cool."
+          },
+          {
+            "title": "Combine the salad",
+            "text": "Combine with carrots, celery, onion, and parsley. Whisk dressing and toss well."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let sit 15 minutes before serving."
+          }
+        ]
       },
       {
         "name": "Lentil Bolognese",
@@ -522,7 +998,25 @@
           "Salt and pepper",
           "Pasta and Parmesan to serve"
         ],
-        "prep": "Cook onion, carrots, and celery in olive oil until very soft — 15 minutes. Add garlic and Italian seasoning. Add wine and reduce. Add tomatoes and lentils. Simmer 20 minutes until sauce is thick. Season with salt and pepper. Serve over spaghetti with Parmesan."
+        "prep": "Cook onion, carrots, and celery in olive oil until very soft — 15 minutes. Add garlic and Italian seasoning. Add wine and reduce. Add tomatoes and lentils. Simmer 20 minutes until sauce is thick. Season with salt and pepper. Serve over spaghetti with Parmesan.",
+        "steps": [
+          {
+            "title": "Soften the vegetables",
+            "text": "Cook onion, carrots, and celery in olive oil until very soft — 15 minutes."
+          },
+          {
+            "title": "Add aromatics and wine",
+            "text": "Add garlic and Italian seasoning. Add wine and reduce."
+          },
+          {
+            "title": "Simmer the sauce",
+            "text": "Add tomatoes and lentils. Simmer 20 minutes until sauce is thick."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve over spaghetti with Parmesan."
+          }
+        ]
       },
       {
         "name": "Mujaddara",
@@ -537,7 +1031,25 @@
           "Salt and pepper",
           "Greek yogurt and fresh herbs to serve"
         ],
-        "prep": "Caramelize onions in olive oil over medium-low heat for 30–40 minutes until deeply golden and sweet. Reserve half for garnish. Add cumin and cinnamon to remaining onions. Cook lentils in salted water 15 minutes until just tender. Drain. Cook rice. Combine lentils and rice. Season with salt and pepper. Top with caramelized onions. Serve with yogurt and fresh herbs."
+        "prep": "Caramelize onions in olive oil over medium-low heat for 30–40 minutes until deeply golden and sweet. Reserve half for garnish. Add cumin and cinnamon to remaining onions. Cook lentils in salted water 15 minutes until just tender. Drain. Cook rice. Combine lentils and rice. Season with salt and pepper. Top with caramelized onions. Serve with yogurt and fresh herbs.",
+        "steps": [
+          {
+            "title": "Caramelize the onions",
+            "text": "Caramelize onions in olive oil over medium-low heat for 30–40 minutes until deeply golden and sweet. Reserve half for garnish. Add cumin and cinnamon to remaining onions."
+          },
+          {
+            "title": "Cook the lentils",
+            "text": "Cook lentils in salted water 15 minutes until just tender. Drain."
+          },
+          {
+            "title": "Cook the rice",
+            "text": "Cook rice."
+          },
+          {
+            "title": "Combine and serve",
+            "text": "Combine lentils and rice. Season with salt and pepper. Top with caramelized onions. Serve with yogurt and fresh herbs."
+          }
+        ]
       },
       {
         "name": "Lentil Tacos",
@@ -553,7 +1065,25 @@
           "8 corn tortillas",
           "Shredded cabbage, avocado, salsa, lime, cilantro"
         ],
-        "prep": "Cook onion and garlic in oil until soft. Add spices. Add cooked lentils and broth. Cook 5–8 minutes until mixture thickens. Season with salt. Mash lightly. Warm tortillas. Fill with lentil mixture and desired toppings."
+        "prep": "Cook onion and garlic in oil until soft. Add spices. Add cooked lentils and broth. Cook 5–8 minutes until mixture thickens. Season with salt. Mash lightly. Warm tortillas. Fill with lentil mixture and desired toppings.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and garlic in oil until soft. Add spices."
+          },
+          {
+            "title": "Simmer the lentils",
+            "text": "Add cooked lentils and broth. Cook 5–8 minutes until mixture thickens."
+          },
+          {
+            "title": "Season and mash",
+            "text": "Season with salt. Mash lightly."
+          },
+          {
+            "title": "Assemble the tacos",
+            "text": "Warm tortillas. Fill with lentil mixture and desired toppings."
+          }
+        ]
       },
       {
         "name": "Lentil Burgers",
@@ -571,7 +1101,21 @@
           "Oil for frying",
           "Burger buns and toppings"
         ],
-        "prep": "Mash lentils thoroughly leaving some texture. Mix with breadcrumbs, egg, garlic, onion, spices, and parsley. Season with salt and pepper. Form into 4 patties. Refrigerate 30 minutes. Cook in well-oiled skillet over medium heat 4 minutes per side until golden."
+        "prep": "Mash lentils thoroughly leaving some texture. Mix with breadcrumbs, egg, garlic, onion, spices, and parsley. Season with salt and pepper. Form into 4 patties. Refrigerate 30 minutes. Cook in well-oiled skillet over medium heat 4 minutes per side until golden.",
+        "steps": [
+          {
+            "title": "Mix the patty mixture",
+            "text": "Mash lentils thoroughly leaving some texture. Mix with breadcrumbs, egg, garlic, onion, spices, and parsley. Season with salt and pepper."
+          },
+          {
+            "title": "Form and chill",
+            "text": "Form into 4 patties. Refrigerate 30 minutes."
+          },
+          {
+            "title": "Cook the patties",
+            "text": "Cook in well-oiled skillet over medium heat 4 minutes per side until golden."
+          }
+        ]
       },
       {
         "name": "Lentil and Sweet Potato Stew",
@@ -591,7 +1135,21 @@
           "Salt",
           "Cilantro to garnish"
         ],
-        "prep": "Cook onion in oil until soft. Add garlic, ginger, curry powder, and turmeric. Add sweet potatoes and stir to coat. Add lentils, broth, and coconut milk. Simmer 20–25 minutes until lentils dissolve and sweet potato is very tender. Add lime juice. Season with salt."
+        "prep": "Cook onion in oil until soft. Add garlic, ginger, curry powder, and turmeric. Add sweet potatoes and stir to coat. Add lentils, broth, and coconut milk. Simmer 20–25 minutes until lentils dissolve and sweet potato is very tender. Add lime juice. Season with salt.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion in oil until soft. Add garlic, ginger, curry powder, and turmeric."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add sweet potatoes and stir to coat. Add lentils, broth, and coconut milk. Simmer 20–25 minutes until lentils dissolve and sweet potato is very tender."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add lime juice. Season with salt."
+          }
+        ]
       },
       {
         "name": "Lentil Stuffed Peppers",
@@ -607,7 +1165,25 @@
           "1½ cups shredded mozzarella",
           "Salt and pepper"
         ],
-        "prep": "Preheat oven to 375F. Cook onion and garlic. Add tomatoes, lentils, rice, and Italian seasoning. Season with salt and pepper. Cut tops off peppers and remove seeds. Fill with lentil mixture. Top with mozzarella. Place in a baking dish with ¼ cup water. Cover and bake 30 minutes. Uncover and bake 15 more minutes."
+        "prep": "Preheat oven to 375F. Cook onion and garlic. Add tomatoes, lentils, rice, and Italian seasoning. Season with salt and pepper. Cut tops off peppers and remove seeds. Fill with lentil mixture. Top with mozzarella. Place in a baking dish with ¼ cup water. Cover and bake 30 minutes. Uncover and bake 15 more minutes.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375F."
+          },
+          {
+            "title": "Make the filling",
+            "text": "Cook onion and garlic. Add tomatoes, lentils, rice, and Italian seasoning. Season with salt and pepper."
+          },
+          {
+            "title": "Stuff the peppers",
+            "text": "Cut tops off peppers and remove seeds. Fill with lentil mixture. Top with mozzarella."
+          },
+          {
+            "title": "Bake the peppers",
+            "text": "Place in a baking dish with ¼ cup water. Cover and bake 30 minutes. Uncover and bake 15 more minutes."
+          }
+        ]
       },
       {
         "name": "Lentil Shepherd's Pie",
@@ -624,7 +1200,21 @@
           "1 tbsp Worcestershire sauce",
           "Mashed potato topping: 1kg potatoes, 4 tbsp butter, ½ cup cream, salt and pepper"
         ],
-        "prep": "Cook onion, carrots, and celery until soft. Add garlic and tomato paste. Add broth, Worcestershire, and lentils. Simmer 15 minutes until thick. Add peas. Transfer to a baking dish. Top with creamy mashed potatoes. Rough up surface with a fork. Bake at 375F for 25–30 minutes until golden."
+        "prep": "Cook onion, carrots, and celery until soft. Add garlic and tomato paste. Add broth, Worcestershire, and lentils. Simmer 15 minutes until thick. Add peas. Transfer to a baking dish. Top with creamy mashed potatoes. Rough up surface with a fork. Bake at 375F for 25–30 minutes until golden.",
+        "steps": [
+          {
+            "title": "Make the filling",
+            "text": "Cook onion, carrots, and celery until soft. Add garlic and tomato paste. Add broth, Worcestershire, and lentils. Simmer 15 minutes until thick."
+          },
+          {
+            "title": "Assemble the pie",
+            "text": "Add peas. Transfer to a baking dish. Top with creamy mashed potatoes. Rough up surface with a fork."
+          },
+          {
+            "title": "Bake the pie",
+            "text": "Bake at 375F for 25–30 minutes until golden."
+          }
+        ]
       },
       {
         "name": "Lentil and Vegetable Curry",
@@ -644,7 +1234,25 @@
           "Salt",
           "Rice to serve"
         ],
-        "prep": "Cook onion in oil until golden. Add garlic, ginger, curry powder, and turmeric and cook 1 minute. Add tomatoes, coconut milk, lentils, and sweet potato. Simmer 20–25 minutes until lentils dissolve and sweet potato is tender. Add spinach and stir until wilted. Season with salt."
+        "prep": "Cook onion in oil until golden. Add garlic, ginger, curry powder, and turmeric and cook 1 minute. Add tomatoes, coconut milk, lentils, and sweet potato. Simmer 20–25 minutes until lentils dissolve and sweet potato is tender. Add spinach and stir until wilted. Season with salt.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion in oil until golden. Add garlic, ginger, curry powder, and turmeric and cook 1 minute."
+          },
+          {
+            "title": "Simmer the curry",
+            "text": "Add tomatoes, coconut milk, lentils, and sweet potato. Simmer 20–25 minutes until lentils dissolve and sweet potato is tender."
+          },
+          {
+            "title": "Wilt the spinach",
+            "text": "Add spinach and stir until wilted."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt."
+          }
+        ]
       },
       {
         "name": "Beluga Lentil Salad",
@@ -658,7 +1266,21 @@
           "100g feta, crumbled",
           "Dressing: 3 tbsp olive oil, 2 tbsp lemon juice, 1 tsp Dijon, 1 tsp honey, salt and pepper"
         ],
-        "prep": "Cook beluga lentils in salted water 20–25 minutes until tender. Drain and cool. Combine with tomatoes, red onion, cucumber, and herbs. Whisk dressing and toss. Top with crumbled feta."
+        "prep": "Cook beluga lentils in salted water 20–25 minutes until tender. Drain and cool. Combine with tomatoes, red onion, cucumber, and herbs. Whisk dressing and toss. Top with crumbled feta.",
+        "steps": [
+          {
+            "title": "Cook the lentils",
+            "text": "Cook beluga lentils in salted water 20–25 minutes until tender. Drain and cool."
+          },
+          {
+            "title": "Combine the salad",
+            "text": "Combine with tomatoes, red onion, cucumber, and herbs. Whisk dressing and toss."
+          },
+          {
+            "title": "Top and serve",
+            "text": "Top with crumbled feta."
+          }
+        ]
       }
     ]
   },
@@ -684,7 +1306,25 @@
           "Salt, pepper, and red pepper flakes",
           "Parmesan and crusty bread"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and herbs and cook 1 minute. Add broth and beans. Simmer 20 minutes. Mash some beans for a thicker texture. Add greens and stir until wilted. Season with salt, pepper, and red pepper flakes."
+        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and herbs and cook 1 minute. Add broth and beans. Simmer 20 minutes. Mash some beans for a thicker texture. Add greens and stir until wilted. Season with salt, pepper, and red pepper flakes.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add garlic and herbs and cook 1 minute. Add broth and beans. Simmer 20 minutes."
+          },
+          {
+            "title": "Add greens",
+            "text": "Mash some beans for a thicker texture. Add greens and stir until wilted."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, pepper, and red pepper flakes."
+          }
+        ]
       },
       {
         "name": "White Bean Dip",
@@ -700,7 +1340,21 @@
           "Olive oil, paprika, and parsley to garnish",
           "Pita and vegetables to serve"
         ],
-        "prep": "Blend beans, garlic, lemon juice, tahini, and cumin until very smooth. Add olive oil and blend again. Season with salt and pepper. Add a splash of water if needed. Transfer to a bowl. Drizzle with olive oil and sprinkle with paprika and parsley."
+        "prep": "Blend beans, garlic, lemon juice, tahini, and cumin until very smooth. Add olive oil and blend again. Season with salt and pepper. Add a splash of water if needed. Transfer to a bowl. Drizzle with olive oil and sprinkle with paprika and parsley.",
+        "steps": [
+          {
+            "title": "Blend the dip",
+            "text": "Blend beans, garlic, lemon juice, tahini, and cumin until very smooth. Add olive oil and blend again."
+          },
+          {
+            "title": "Season and adjust",
+            "text": "Season with salt and pepper. Add a splash of water if needed."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Transfer to a bowl. Drizzle with olive oil and sprinkle with paprika and parsley."
+          }
+        ]
       },
       {
         "name": "Tuscan White Beans",
@@ -716,7 +1370,25 @@
           "Salt, pepper, and red pepper flakes",
           "Crusty bread to serve"
         ],
-        "prep": "Heat olive oil in a large skillet over medium heat. Add garlic and cook until just golden. Add sage and rosemary. Add cherry tomatoes and cook until they burst. Add beans and broth. Simmer 10 minutes. Add spinach and stir until wilted. Season with salt, pepper, and red pepper flakes. Serve with crusty bread."
+        "prep": "Heat olive oil in a large skillet over medium heat. Add garlic and cook until just golden. Add sage and rosemary. Add cherry tomatoes and cook until they burst. Add beans and broth. Simmer 10 minutes. Add spinach and stir until wilted. Season with salt, pepper, and red pepper flakes. Serve with crusty bread.",
+        "steps": [
+          {
+            "title": "Saute the garlic and herbs",
+            "text": "Heat olive oil in a large skillet over medium heat. Add garlic and cook until just golden. Add sage and rosemary."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add cherry tomatoes and cook until they burst. Add beans and broth. Simmer 10 minutes."
+          },
+          {
+            "title": "Wilt the spinach",
+            "text": "Add spinach and stir until wilted."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, pepper, and red pepper flakes. Serve with crusty bread."
+          }
+        ]
       },
       {
         "name": "White Bean and Kale Soup",
@@ -733,7 +1405,33 @@
           "Fresh thyme and rosemary",
           "Salt, pepper, and red pepper flakes"
         ],
-        "prep": "Brown sausage in olive oil. Remove. Cook onion and garlic in same pot. Add tomatoes, broth, and herbs. Simmer 15 minutes. Add beans and sausage. Simmer 15 more minutes. Add kale and cook until wilted. Season with salt, pepper, and red pepper flakes."
+        "prep": "Brown sausage in olive oil. Remove. Cook onion and garlic in same pot. Add tomatoes, broth, and herbs. Simmer 15 minutes. Add beans and sausage. Simmer 15 more minutes. Add kale and cook until wilted. Season with salt, pepper, and red pepper flakes.",
+        "steps": [
+          {
+            "title": "Brown the sausage",
+            "text": "Brown sausage in olive oil. Remove."
+          },
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and garlic in same pot."
+          },
+          {
+            "title": "Simmer the broth",
+            "text": "Add tomatoes, broth, and herbs. Simmer 15 minutes."
+          },
+          {
+            "title": "Add beans and sausage",
+            "text": "Add beans and sausage. Simmer 15 more minutes."
+          },
+          {
+            "title": "Wilt the kale",
+            "text": "Add kale and cook until wilted."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, pepper, and red pepper flakes."
+          }
+        ]
       },
       {
         "name": "White Bean Shakshuka",
@@ -750,7 +1448,21 @@
           "3 tbsp olive oil",
           "Fresh parsley and feta to serve"
         ],
-        "prep": "Heat olive oil in a large skillet. Cook onion and garlic until soft. Add spices and cook 1 minute. Add tomatoes and beans. Simmer 10 minutes until slightly thickened. Make 4 wells in the sauce. Crack an egg into each well. Cover and cook 6–8 minutes until whites are set but yolks are still runny. Top with crumbled feta and fresh parsley."
+        "prep": "Heat olive oil in a large skillet. Cook onion and garlic until soft. Add spices and cook 1 minute. Add tomatoes and beans. Simmer 10 minutes until slightly thickened. Make 4 wells in the sauce. Crack an egg into each well. Cover and cook 6–8 minutes until whites are set but yolks are still runny. Top with crumbled feta and fresh parsley.",
+        "steps": [
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil in a large skillet. Cook onion and garlic until soft. Add spices and cook 1 minute. Add tomatoes and beans. Simmer 10 minutes until slightly thickened."
+          },
+          {
+            "title": "Cook the eggs",
+            "text": "Make 4 wells in the sauce. Crack an egg into each well. Cover and cook 6–8 minutes until whites are set but yolks are still runny."
+          },
+          {
+            "title": "Top and serve",
+            "text": "Top with crumbled feta and fresh parsley."
+          }
+        ]
       },
       {
         "name": "White Bean and Tuna Salad",
@@ -766,7 +1478,21 @@
           "2 tbsp lemon juice",
           "Salt and pepper"
         ],
-        "prep": "Combine beans, tuna, red onion, olives, capers, and parsley. Dress with olive oil and lemon juice. Toss gently. Season with salt and pepper. Serve at room temperature with crusty bread."
+        "prep": "Combine beans, tuna, red onion, olives, capers, and parsley. Dress with olive oil and lemon juice. Toss gently. Season with salt and pepper. Serve at room temperature with crusty bread.",
+        "steps": [
+          {
+            "title": "Combine the salad",
+            "text": "Combine beans, tuna, red onion, olives, capers, and parsley."
+          },
+          {
+            "title": "Dress and toss",
+            "text": "Dress with olive oil and lemon juice. Toss gently."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve at room temperature with crusty bread."
+          }
+        ]
       },
       {
         "name": "Navy Bean Soup with Ham",
@@ -783,7 +1509,25 @@
           "Salt and pepper",
           "Fresh parsley"
         ],
-        "prep": "Cook soaked navy beans with ham hock, onion, carrots, celery, garlic, broth, and bay leaves. Simmer covered 1.5–2 hours until beans are very tender. Remove ham hock and shred meat. Return meat to soup. Remove bay leaves. Mash some beans for a thicker texture. Season with salt and pepper."
+        "prep": "Cook soaked navy beans with ham hock, onion, carrots, celery, garlic, broth, and bay leaves. Simmer covered 1.5–2 hours until beans are very tender. Remove ham hock and shred meat. Return meat to soup. Remove bay leaves. Mash some beans for a thicker texture. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Simmer the soup",
+            "text": "Cook soaked navy beans with ham hock, onion, carrots, celery, garlic, broth, and bay leaves. Simmer covered 1.5–2 hours until beans are very tender."
+          },
+          {
+            "title": "Shred the ham",
+            "text": "Remove ham hock and shred meat. Return meat to soup."
+          },
+          {
+            "title": "Finish the soup",
+            "text": "Remove bay leaves. Mash some beans for a thicker texture."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Boston Baked Beans",
@@ -798,7 +1542,25 @@
           "1 tbsp Worcestershire sauce",
           "Salt and pepper"
         ],
-        "prep": "Cook soaked beans in fresh water until almost tender — about 45 minutes. Drain. Layer salt pork, onion, and beans in a large bean pot or Dutch oven. Mix molasses, brown sugar, mustard, Worcestershire, salt, and enough hot water to cover. Pour over beans. Cover and bake at 300F for 6 hours. Check every hour and add water as needed. Uncover for last hour to develop a dark caramelized crust."
+        "prep": "Cook soaked beans in fresh water until almost tender — about 45 minutes. Drain. Layer salt pork, onion, and beans in a large bean pot or Dutch oven. Mix molasses, brown sugar, mustard, Worcestershire, salt, and enough hot water to cover. Pour over beans. Cover and bake at 300F for 6 hours. Check every hour and add water as needed. Uncover for last hour to develop a dark caramelized crust.",
+        "steps": [
+          {
+            "title": "Parboil the beans",
+            "text": "Cook soaked beans in fresh water until almost tender — about 45 minutes. Drain."
+          },
+          {
+            "title": "Assemble the pot",
+            "text": "Layer salt pork, onion, and beans in a large bean pot or Dutch oven. Mix molasses, brown sugar, mustard, Worcestershire, salt, and enough hot water to cover. Pour over beans."
+          },
+          {
+            "title": "Bake the beans",
+            "text": "Cover and bake at 300F for 6 hours. Check every hour and add water as needed."
+          },
+          {
+            "title": "Brown the top",
+            "text": "Uncover for last hour to develop a dark caramelized crust."
+          }
+        ]
       },
       {
         "name": "White Bean Cassoulet",
@@ -815,7 +1577,33 @@
           "Bouquet garni",
           "Breadcrumbs for topping"
         ],
-        "prep": "Cook soaked beans until almost tender. Brown sausages, bacon, and duck confit in a Dutch oven. Cook onion and garlic. Layer everything — beans, meats, tomatoes, broth, and bouquet garni — in a large casserole. Bake covered at 325F for 2 hours. Uncover, top with breadcrumbs, and bake 30 more minutes until crust is golden."
+        "prep": "Cook soaked beans until almost tender. Brown sausages, bacon, and duck confit in a Dutch oven. Cook onion and garlic. Layer everything — beans, meats, tomatoes, broth, and bouquet garni — in a large casserole. Bake covered at 325F for 2 hours. Uncover, top with breadcrumbs, and bake 30 more minutes until crust is golden.",
+        "steps": [
+          {
+            "title": "Cook the beans",
+            "text": "Cook soaked beans until almost tender."
+          },
+          {
+            "title": "Brown the meats",
+            "text": "Brown sausages, bacon, and duck confit in a Dutch oven."
+          },
+          {
+            "title": "Cook the aromatics",
+            "text": "Cook onion and garlic."
+          },
+          {
+            "title": "Assemble the casserole",
+            "text": "Layer everything — beans, meats, tomatoes, broth, and bouquet garni — in a large casserole."
+          },
+          {
+            "title": "Bake the cassoulet",
+            "text": "Bake covered at 325F for 2 hours."
+          },
+          {
+            "title": "Add the crust",
+            "text": "Uncover, top with breadcrumbs, and bake 30 more minutes until crust is golden."
+          }
+        ]
       },
       {
         "name": "Gigante Beans in Tomato Sauce",
@@ -831,7 +1619,29 @@
           "Salt, pepper, and red pepper flakes",
           "Feta cheese to serve"
         ],
-        "prep": "Preheat oven to 375F. Cook onion and garlic in olive oil until soft. Add tomatoes, sugar, salt, and red pepper flakes. Simmer 10 minutes. Add beans. Transfer to a baking dish. Bake uncovered 45 minutes until sauce is thick and beans are caramelized on top. Top with crumbled feta and fresh parsley."
+        "prep": "Preheat oven to 375F. Cook onion and garlic in olive oil until soft. Add tomatoes, sugar, salt, and red pepper flakes. Simmer 10 minutes. Add beans. Transfer to a baking dish. Bake uncovered 45 minutes until sauce is thick and beans are caramelized on top. Top with crumbled feta and fresh parsley.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 375F."
+          },
+          {
+            "title": "Make the tomato sauce",
+            "text": "Cook onion and garlic in olive oil until soft. Add tomatoes, sugar, salt, and red pepper flakes. Simmer 10 minutes."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Add beans. Transfer to a baking dish."
+          },
+          {
+            "title": "Bake the beans",
+            "text": "Bake uncovered 45 minutes until sauce is thick and beans are caramelized on top."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Top with crumbled feta and fresh parsley."
+          }
+        ]
       },
       {
         "name": "Great Northern Bean Stew",
@@ -848,7 +1658,25 @@
           "3 tbsp olive oil",
           "Salt and pepper"
         ],
-        "prep": "Cook sausage in olive oil until browned. Remove. Cook onion, carrots, and garlic. Add Italian seasoning. Add tomatoes, broth, beans, and sausage. Simmer 25 minutes until thick and flavorful. Season with salt and pepper."
+        "prep": "Cook sausage in olive oil until browned. Remove. Cook onion, carrots, and garlic. Add Italian seasoning. Add tomatoes, broth, beans, and sausage. Simmer 25 minutes until thick and flavorful. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Brown the sausage",
+            "text": "Cook sausage in olive oil until browned. Remove."
+          },
+          {
+            "title": "Saute the vegetables",
+            "text": "Cook onion, carrots, and garlic. Add Italian seasoning."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes, broth, beans, and sausage. Simmer 25 minutes until thick and flavorful."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "White Bean and Roasted Garlic Spread",
@@ -862,7 +1690,21 @@
           "Salt and pepper",
           "Crostini and vegetables to serve"
         ],
-        "prep": "Roast garlic heads at 400F for 45 minutes until very soft. Squeeze out cloves. Blend beans and roasted garlic until smooth. Add olive oil and lemon juice. Stir in rosemary. Season with salt and pepper. Spread on crostini or serve as a dip."
+        "prep": "Roast garlic heads at 400F for 45 minutes until very soft. Squeeze out cloves. Blend beans and roasted garlic until smooth. Add olive oil and lemon juice. Stir in rosemary. Season with salt and pepper. Spread on crostini or serve as a dip.",
+        "steps": [
+          {
+            "title": "Roast the garlic",
+            "text": "Roast garlic heads at 400F for 45 minutes until very soft. Squeeze out cloves."
+          },
+          {
+            "title": "Blend the spread",
+            "text": "Blend beans and roasted garlic until smooth. Add olive oil and lemon juice. Stir in rosemary."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Spread on crostini or serve as a dip."
+          }
+        ]
       },
       {
         "name": "White Bean Hummus",
@@ -877,7 +1719,25 @@
           "Salt and pepper",
           "Olive oil and paprika to garnish"
         ],
-        "prep": "Roast garlic at 400F until soft. Squeeze out cloves. Blend beans, roasted garlic, lemon juice, tahini, and cumin until very smooth. Drizzle in olive oil while blending. Season with salt and pepper. Add a splash of cold water for creamier texture. Transfer to a bowl and drizzle with olive oil."
+        "prep": "Roast garlic at 400F until soft. Squeeze out cloves. Blend beans, roasted garlic, lemon juice, tahini, and cumin until very smooth. Drizzle in olive oil while blending. Season with salt and pepper. Add a splash of cold water for creamier texture. Transfer to a bowl and drizzle with olive oil.",
+        "steps": [
+          {
+            "title": "Roast the garlic",
+            "text": "Roast garlic at 400F until soft. Squeeze out cloves."
+          },
+          {
+            "title": "Blend the hummus",
+            "text": "Blend beans, roasted garlic, lemon juice, tahini, and cumin until very smooth. Drizzle in olive oil while blending."
+          },
+          {
+            "title": "Season and adjust",
+            "text": "Season with salt and pepper. Add a splash of cold water for creamier texture."
+          },
+          {
+            "title": "Serve",
+            "text": "Transfer to a bowl and drizzle with olive oil."
+          }
+        ]
       }
     ]
   },
@@ -904,7 +1764,33 @@
           "Salt and pepper",
           "Steamed white rice, green onions and hot sauce"
         ],
-        "prep": "Cook soaked beans in fresh water until almost tender — about 1 hour. In a large pot cook sausage until browned. Remove. Cook onion, celery, and bell pepper in sausage fat until soft. Add garlic, thyme, paprika, and Cajun seasoning. Add beans with their cooking liquid and bay leaves. Simmer 1 hour. Mash some beans against the side for a creamy thick texture. Add sausage back. Season with salt and pepper. Serve over white rice."
+        "prep": "Cook soaked beans in fresh water until almost tender — about 1 hour. In a large pot cook sausage until browned. Remove. Cook onion, celery, and bell pepper in sausage fat until soft. Add garlic, thyme, paprika, and Cajun seasoning. Add beans with their cooking liquid and bay leaves. Simmer 1 hour. Mash some beans against the side for a creamy thick texture. Add sausage back. Season with salt and pepper. Serve over white rice.",
+        "steps": [
+          {
+            "title": "Cook the beans",
+            "text": "Cook soaked beans in fresh water until almost tender — about 1 hour."
+          },
+          {
+            "title": "Brown the sausage",
+            "text": "In a large pot cook sausage until browned. Remove."
+          },
+          {
+            "title": "Saute the vegetables",
+            "text": "Cook onion, celery, and bell pepper in sausage fat until soft. Add garlic, thyme, paprika, and Cajun seasoning."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add beans with their cooking liquid and bay leaves. Simmer 1 hour. Mash some beans against the side for a creamy thick texture."
+          },
+          {
+            "title": "Finish the dish",
+            "text": "Add sausage back. Season with salt and pepper."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over white rice."
+          }
+        ]
       },
       {
         "name": "Red Bean Burgers",
@@ -920,7 +1806,25 @@
           "Salt and pepper",
           "Burger buns and toppings"
         ],
-        "prep": "Mash beans leaving some chunks. Mix with blended oats, egg, garlic, onion, smoked paprika, and cumin. Season with salt and pepper. Form into 4 patties. Refrigerate 30 minutes. Cook in a well-oiled skillet over medium heat 4 minutes per side. Serve on buns."
+        "prep": "Mash beans leaving some chunks. Mix with blended oats, egg, garlic, onion, smoked paprika, and cumin. Season with salt and pepper. Form into 4 patties. Refrigerate 30 minutes. Cook in a well-oiled skillet over medium heat 4 minutes per side. Serve on buns.",
+        "steps": [
+          {
+            "title": "Mix the patty mixture",
+            "text": "Mash beans leaving some chunks. Mix with blended oats, egg, garlic, onion, smoked paprika, and cumin. Season with salt and pepper."
+          },
+          {
+            "title": "Form and chill",
+            "text": "Form into 4 patties. Refrigerate 30 minutes."
+          },
+          {
+            "title": "Cook the patties",
+            "text": "Cook in a well-oiled skillet over medium heat 4 minutes per side."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve on buns."
+          }
+        ]
       },
       {
         "name": "Red Bean Paste",
@@ -931,7 +1835,25 @@
           "2 tbsp vegetable oil",
           "Pinch of salt"
         ],
-        "prep": "Cook soaked beans in fresh water until very soft — about 1.5 hours. Drain reserving some liquid. Mash or blend until smooth. Transfer to a non-stick pan over medium heat. Add sugar, oil, and salt. Cook stirring constantly until mixture thickens and pulls away from the sides — about 20–25 minutes. Cool completely. Use as a filling for mochi, buns, pancakes, and Asian pastries."
+        "prep": "Cook soaked beans in fresh water until very soft — about 1.5 hours. Drain reserving some liquid. Mash or blend until smooth. Transfer to a non-stick pan over medium heat. Add sugar, oil, and salt. Cook stirring constantly until mixture thickens and pulls away from the sides — about 20–25 minutes. Cool completely. Use as a filling for mochi, buns, pancakes, and Asian pastries.",
+        "steps": [
+          {
+            "title": "Cook the beans",
+            "text": "Cook soaked beans in fresh water until very soft — about 1.5 hours. Drain reserving some liquid."
+          },
+          {
+            "title": "Mash the beans",
+            "text": "Mash or blend until smooth."
+          },
+          {
+            "title": "Cook the paste",
+            "text": "Transfer to a non-stick pan over medium heat. Add sugar, oil, and salt. Cook stirring constantly until mixture thickens and pulls away from the sides — about 20–25 minutes."
+          },
+          {
+            "title": "Cool and use",
+            "text": "Cool completely. Use as a filling for mochi, buns, pancakes, and Asian pastries."
+          }
+        ]
       },
       {
         "name": "Haitian Red Bean Stew",
@@ -950,7 +1872,21 @@
           "Salt and pepper",
           "White rice to serve"
         ],
-        "prep": "Cook onion, bell pepper, and garlic in oil until soft. Add thyme, paprika, and cloves. Add tomatoes, broth, and beans. Simmer 25 minutes until sauce is thick and flavorful. Season with salt and pepper. Serve over white rice."
+        "prep": "Cook onion, bell pepper, and garlic in oil until soft. Add thyme, paprika, and cloves. Add tomatoes, broth, and beans. Simmer 25 minutes until sauce is thick and flavorful. Season with salt and pepper. Serve over white rice.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion, bell pepper, and garlic in oil until soft. Add thyme, paprika, and cloves."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes, broth, and beans. Simmer 25 minutes until sauce is thick and flavorful."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve over white rice."
+          }
+        ]
       },
       {
         "name": "Red Bean and Rice Soup",
@@ -969,7 +1905,21 @@
           "2 tbsp oil",
           "Salt and pepper"
         ],
-        "prep": "Cook onion, celery, and bell pepper in oil until soft. Add garlic and spices. Add broth, beans, and rice. Simmer 20 minutes until rice is cooked and soup has thickened. Season with salt, pepper, and Cajun seasoning."
+        "prep": "Cook onion, celery, and bell pepper in oil until soft. Add garlic and spices. Add broth, beans, and rice. Simmer 20 minutes until rice is cooked and soup has thickened. Season with salt, pepper, and Cajun seasoning.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Cook onion, celery, and bell pepper in oil until soft. Add garlic and spices."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add broth, beans, and rice. Simmer 20 minutes until rice is cooked and soup has thickened."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, pepper, and Cajun seasoning."
+          }
+        ]
       },
       {
         "name": "Red Beans with Coconut Milk",
@@ -987,7 +1937,25 @@
           "Salt",
           "Rice to serve"
         ],
-        "prep": "Cook onion in oil until golden. Add garlic, ginger, curry powder, turmeric, and cayenne and cook 1 minute. Add beans and coconut milk. Simmer 20 minutes until sauce thickens. Season with salt. Serve over steamed rice."
+        "prep": "Cook onion in oil until golden. Add garlic, ginger, curry powder, turmeric, and cayenne and cook 1 minute. Add beans and coconut milk. Simmer 20 minutes until sauce thickens. Season with salt. Serve over steamed rice.",
+        "steps": [
+          {
+            "title": "Brown the onion",
+            "text": "Cook onion in oil until golden."
+          },
+          {
+            "title": "Toast the spices",
+            "text": "Add garlic, ginger, curry powder, turmeric, and cayenne and cook 1 minute."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add beans and coconut milk. Simmer 20 minutes until sauce thickens."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt. Serve over steamed rice."
+          }
+        ]
       },
       {
         "name": "Red Bean Coconut Dessert Soup",
@@ -1000,7 +1968,21 @@
           "1 pandan leaf or vanilla extract",
           "Pinch of salt"
         ],
-        "prep": "Combine beans, water, coconut milk, sugar, and pandan leaf in a pot. Bring to a gentle simmer. Cook 15 minutes. Remove pandan leaf. Add salt. Adjust sweetness to taste. Serve warm or chilled."
+        "prep": "Combine beans, water, coconut milk, sugar, and pandan leaf in a pot. Bring to a gentle simmer. Cook 15 minutes. Remove pandan leaf. Add salt. Adjust sweetness to taste. Serve warm or chilled.",
+        "steps": [
+          {
+            "title": "Simmer the beans",
+            "text": "Combine beans, water, coconut milk, sugar, and pandan leaf in a pot. Bring to a gentle simmer. Cook 15 minutes."
+          },
+          {
+            "title": "Season and adjust",
+            "text": "Remove pandan leaf. Add salt. Adjust sweetness to taste."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve warm or chilled."
+          }
+        ]
       }
     ]
   },
@@ -1027,7 +2009,25 @@
           "2 tbsp olive oil",
           "Salt and pepper"
         ],
-        "prep": "Brown ground beef and drain excess fat. Add onion, bell pepper, and garlic and cook until soft. Add all spices and cook 1 minute. Add tomatoes and kidney beans. Simmer 30–40 minutes until thick. Season with salt and pepper."
+        "prep": "Brown ground beef and drain excess fat. Add onion, bell pepper, and garlic and cook until soft. Add all spices and cook 1 minute. Add tomatoes and kidney beans. Simmer 30–40 minutes until thick. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Brown the beef",
+            "text": "Brown ground beef and drain excess fat."
+          },
+          {
+            "title": "Saute the vegetables",
+            "text": "Add onion, bell pepper, and garlic and cook until soft. Add all spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the chili",
+            "text": "Add tomatoes and kidney beans. Simmer 30–40 minutes until thick."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Rajma",
@@ -1047,7 +2047,29 @@
           "Salt",
           "Basmati rice and fresh cilantro to serve"
         ],
-        "prep": "Cook onion in oil until deeply golden — about 15 minutes. Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute. Add tomatoes and simmer 15 minutes. Add kidney beans and a cup of water. Simmer 20 minutes until sauce is very thick. Season with salt. Serve over basmati rice."
+        "prep": "Cook onion in oil until deeply golden — about 15 minutes. Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute. Add tomatoes and simmer 15 minutes. Add kidney beans and a cup of water. Simmer 20 minutes until sauce is very thick. Season with salt. Serve over basmati rice.",
+        "steps": [
+          {
+            "title": "Brown the onion",
+            "text": "Cook onion in oil until deeply golden — about 15 minutes."
+          },
+          {
+            "title": "Toast the aromatics and spices",
+            "text": "Add garlic and ginger and cook 2 minutes. Add all spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the tomatoes",
+            "text": "Add tomatoes and simmer 15 minutes."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add kidney beans and a cup of water. Simmer 20 minutes until sauce is very thick."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt. Serve over basmati rice."
+          }
+        ]
       },
       {
         "name": "Kidney Bean Soup",
@@ -1065,7 +2087,21 @@
           "Salt, pepper, and red pepper flakes",
           "Parmesan and crusty bread to serve"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and Italian seasoning and cook 1 minute. Add tomatoes, broth, and beans. Simmer 25 minutes. Mash some beans for a thicker texture. Season with salt, pepper, and red pepper flakes."
+        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and Italian seasoning and cook 1 minute. Add tomatoes, broth, and beans. Simmer 25 minutes. Mash some beans for a thicker texture. Season with salt, pepper, and red pepper flakes.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add garlic and Italian seasoning and cook 1 minute. Add tomatoes, broth, and beans. Simmer 25 minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Mash some beans for a thicker texture. Season with salt, pepper, and red pepper flakes."
+          }
+        ]
       },
       {
         "name": "Three Bean Salad",
@@ -1079,7 +2115,21 @@
           "¼ cup fresh parsley",
           "Dressing: ¼ cup olive oil, 3 tbsp apple cider vinegar, 2 tbsp sugar, 1 tsp Dijon, salt and pepper"
         ],
-        "prep": "Combine all beans, red onion, celery, and parsley. Whisk dressing until sugar dissolves. Toss salad with dressing. Refrigerate at least 1 hour. Toss again before serving."
+        "prep": "Combine all beans, red onion, celery, and parsley. Whisk dressing until sugar dissolves. Toss salad with dressing. Refrigerate at least 1 hour. Toss again before serving.",
+        "steps": [
+          {
+            "title": "Combine the salad",
+            "text": "Combine all beans, red onion, celery, and parsley."
+          },
+          {
+            "title": "Dress the salad",
+            "text": "Whisk dressing until sugar dissolves. Toss salad with dressing."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate at least 1 hour. Toss again before serving."
+          }
+        ]
       },
       {
         "name": "Kidney Bean Stew",
@@ -1097,7 +2147,25 @@
           "2 tbsp olive oil",
           "Salt and pepper"
         ],
-        "prep": "Brown sausage in a large pot. Remove. Cook onion, carrots, and garlic until soft. Add spices. Add tomatoes, broth, beans, and sausage. Simmer 25 minutes until sauce thickens. Season with salt and pepper."
+        "prep": "Brown sausage in a large pot. Remove. Cook onion, carrots, and garlic until soft. Add spices. Add tomatoes, broth, beans, and sausage. Simmer 25 minutes until sauce thickens. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Brown the sausage",
+            "text": "Brown sausage in a large pot. Remove."
+          },
+          {
+            "title": "Saute the vegetables",
+            "text": "Cook onion, carrots, and garlic until soft. Add spices."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes, broth, beans, and sausage. Simmer 25 minutes until sauce thickens."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Kidney Bean Salad",
@@ -1109,7 +2177,21 @@
           "¼ cup fresh parsley, chopped",
           "Dressing: 3 tbsp olive oil, 2 tbsp red wine vinegar, 1 tsp Dijon mustard, 1 tsp honey, salt and pepper"
         ],
-        "prep": "Combine kidney beans, red onion, celery, and parsley. Whisk dressing ingredients. Toss salad with dressing. Let sit 30 minutes before serving for flavors to develop."
+        "prep": "Combine kidney beans, red onion, celery, and parsley. Whisk dressing ingredients. Toss salad with dressing. Let sit 30 minutes before serving for flavors to develop.",
+        "steps": [
+          {
+            "title": "Combine the salad",
+            "text": "Combine kidney beans, red onion, celery, and parsley."
+          },
+          {
+            "title": "Dress the salad",
+            "text": "Whisk dressing ingredients. Toss salad with dressing."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let sit 30 minutes before serving for flavors to develop."
+          }
+        ]
       },
       {
         "name": "Kidney Bean Pasta",
@@ -1125,7 +2207,25 @@
           "Salt and pepper",
           "Parmesan to serve"
         ],
-        "prep": "Cook pasta until al dente. Reserve 1 cup pasta water. Heat olive oil. Cook garlic and red pepper flakes. Add tomatoes and simmer 10 minutes. Add beans and simmer 5 minutes. Toss with pasta and pasta water as needed. Add basil. Season with salt and pepper."
+        "prep": "Cook pasta until al dente. Reserve 1 cup pasta water. Heat olive oil. Cook garlic and red pepper flakes. Add tomatoes and simmer 10 minutes. Add beans and simmer 5 minutes. Toss with pasta and pasta water as needed. Add basil. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Cook the pasta",
+            "text": "Cook pasta until al dente. Reserve 1 cup pasta water."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Heat olive oil. Cook garlic and red pepper flakes. Add tomatoes and simmer 10 minutes. Add beans and simmer 5 minutes."
+          },
+          {
+            "title": "Toss the pasta",
+            "text": "Toss with pasta and pasta water as needed. Add basil."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Kidney Bean Dhal",
@@ -1143,7 +2243,29 @@
           "Salt",
           "Basmati rice and naan to serve"
         ],
-        "prep": "Cook onion until golden. Add garlic and ginger and cook 2 minutes. Add spices. Add tomatoes and simmer 10 minutes. Add kidney beans and a splash of water. Simmer 20 minutes until very thick. Make tadka by frying cumin seeds, mustard seeds, and dried chilies in ghee until fragrant. Pour over the dhal. Season with salt."
+        "prep": "Cook onion until golden. Add garlic and ginger and cook 2 minutes. Add spices. Add tomatoes and simmer 10 minutes. Add kidney beans and a splash of water. Simmer 20 minutes until very thick. Make tadka by frying cumin seeds, mustard seeds, and dried chilies in ghee until fragrant. Pour over the dhal. Season with salt.",
+        "steps": [
+          {
+            "title": "Brown the onion",
+            "text": "Cook onion until golden."
+          },
+          {
+            "title": "Toast the aromatics and spices",
+            "text": "Add garlic and ginger and cook 2 minutes. Add spices."
+          },
+          {
+            "title": "Simmer the dhal",
+            "text": "Add tomatoes and simmer 10 minutes. Add kidney beans and a splash of water. Simmer 20 minutes until very thick."
+          },
+          {
+            "title": "Make the tadka",
+            "text": "Make tadka by frying cumin seeds, mustard seeds, and dried chilies in ghee until fragrant. Pour over the dhal."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt."
+          }
+        ]
       }
     ]
   },
@@ -1162,7 +2284,17 @@
           "1 tsp sesame oil (optional)",
           "Optional: garlic, chili flakes, furikake"
         ],
-        "prep": "Bring a large pot of well-salted water to a boil. Add frozen edamame pods. Cook 4–5 minutes until tender. Drain. Immediately toss with coarse sea salt. Serve hot or at room temperature. To eat squeeze pods and pop beans into your mouth."
+        "prep": "Bring a large pot of well-salted water to a boil. Add frozen edamame pods. Cook 4–5 minutes until tender. Drain. Immediately toss with coarse sea salt. Serve hot or at room temperature. To eat squeeze pods and pop beans into your mouth.",
+        "steps": [
+          {
+            "title": "Boil the edamame",
+            "text": "Bring a large pot of well-salted water to a boil. Add frozen edamame pods. Cook 4–5 minutes until tender. Drain."
+          },
+          {
+            "title": "Salt and serve",
+            "text": "Immediately toss with coarse sea salt. Serve hot or at room temperature. To eat squeeze pods and pop beans into your mouth."
+          }
+        ]
       },
       {
         "name": "Edamame Hummus",
@@ -1178,7 +2310,17 @@
           "Sesame seeds and edamame to garnish",
           "Pita and vegetables to serve"
         ],
-        "prep": "Blend edamame, garlic, lemon juice, tahini, and cumin until smooth. Add olive oil and blend again. Add cold water a tablespoon at a time until creamy. Season with salt and pepper. Garnish with sesame seeds and a few edamame beans."
+        "prep": "Blend edamame, garlic, lemon juice, tahini, and cumin until smooth. Add olive oil and blend again. Add cold water a tablespoon at a time until creamy. Season with salt and pepper. Garnish with sesame seeds and a few edamame beans.",
+        "steps": [
+          {
+            "title": "Blend the hummus",
+            "text": "Blend edamame, garlic, lemon juice, tahini, and cumin until smooth. Add olive oil and blend again. Add cold water a tablespoon at a time until creamy."
+          },
+          {
+            "title": "Season and garnish",
+            "text": "Season with salt and pepper. Garnish with sesame seeds and a few edamame beans."
+          }
+        ]
       },
       {
         "name": "Edamame Fried Rice",
@@ -1195,7 +2337,25 @@
           "1 tsp sesame oil",
           "2 tbsp vegetable oil"
         ],
-        "prep": "Heat vegetable oil in a wok over very high heat. Scramble eggs and set aside. Add garlic and cook 30 seconds. Add cold rice and press into the pan. Stir fry 3 minutes until slightly crispy. Add edamame and corn. Add soy sauce, oyster sauce, and sesame oil. Return eggs and toss everything together. Add green onions. Serve immediately."
+        "prep": "Heat vegetable oil in a wok over very high heat. Scramble eggs and set aside. Add garlic and cook 30 seconds. Add cold rice and press into the pan. Stir fry 3 minutes until slightly crispy. Add edamame and corn. Add soy sauce, oyster sauce, and sesame oil. Return eggs and toss everything together. Add green onions. Serve immediately.",
+        "steps": [
+          {
+            "title": "Scramble the eggs",
+            "text": "Heat vegetable oil in a wok over very high heat. Scramble eggs and set aside."
+          },
+          {
+            "title": "Fry the rice",
+            "text": "Add garlic and cook 30 seconds. Add cold rice and press into the pan. Stir fry 3 minutes until slightly crispy."
+          },
+          {
+            "title": "Add edamame and sauces",
+            "text": "Add edamame and corn. Add soy sauce, oyster sauce, and sesame oil. Return eggs and toss everything together."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add green onions. Serve immediately."
+          }
+        ]
       },
       {
         "name": "Edamame Guacamole",
@@ -1211,7 +2371,21 @@
           "Salt and pepper",
           "Tortilla chips to serve"
         ],
-        "prep": "Blend edamame until smooth. Mash avocados in a bowl leaving some texture. Mix in edamame, lime juice, garlic, jalapeño, and red onion. Add cilantro. Season with salt and pepper. Serve immediately with tortilla chips."
+        "prep": "Blend edamame until smooth. Mash avocados in a bowl leaving some texture. Mix in edamame, lime juice, garlic, jalapeño, and red onion. Add cilantro. Season with salt and pepper. Serve immediately with tortilla chips.",
+        "steps": [
+          {
+            "title": "Prep the edamame and avocado",
+            "text": "Blend edamame until smooth. Mash avocados in a bowl leaving some texture."
+          },
+          {
+            "title": "Mix the guacamole",
+            "text": "Mix in edamame, lime juice, garlic, jalapeño, and red onion. Add cilantro. Season with salt and pepper."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately with tortilla chips."
+          }
+        ]
       },
       {
         "name": "Spicy Edamame",
@@ -1225,7 +2399,25 @@
           "1 tbsp butter",
           "Sesame seeds and green onions"
         ],
-        "prep": "Cook edamame pods in boiling salted water 4–5 minutes. Drain. In a skillet melt butter and cook garlic 1 minute. Add soy sauce, chili paste, and sesame oil. Add edamame and toss to coat. Cook 2 minutes until sauce caramelizes slightly. Transfer to a bowl. Top with sesame seeds and green onions."
+        "prep": "Cook edamame pods in boiling salted water 4–5 minutes. Drain. In a skillet melt butter and cook garlic 1 minute. Add soy sauce, chili paste, and sesame oil. Add edamame and toss to coat. Cook 2 minutes until sauce caramelizes slightly. Transfer to a bowl. Top with sesame seeds and green onions.",
+        "steps": [
+          {
+            "title": "Boil the edamame",
+            "text": "Cook edamame pods in boiling salted water 4–5 minutes. Drain."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "In a skillet melt butter and cook garlic 1 minute. Add soy sauce, chili paste, and sesame oil."
+          },
+          {
+            "title": "Toss the edamame",
+            "text": "Add edamame and toss to coat. Cook 2 minutes until sauce caramelizes slightly."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Transfer to a bowl. Top with sesame seeds and green onions."
+          }
+        ]
       },
       {
         "name": "Cold Edamame Noodle Salad",
@@ -1240,7 +2432,21 @@
           "Dressing: 3 tbsp soy sauce, 2 tbsp sesame oil, 2 tbsp rice vinegar, 1 tbsp honey, 1 tbsp ginger",
           "Sesame seeds"
         ],
-        "prep": "Cook soba noodles and rinse under cold water until completely cold. Drain well. Combine with carrots, edamame, cucumber, green onions, and cilantro. Whisk dressing and toss. Top with sesame seeds. Serve chilled."
+        "prep": "Cook soba noodles and rinse under cold water until completely cold. Drain well. Combine with carrots, edamame, cucumber, green onions, and cilantro. Whisk dressing and toss. Top with sesame seeds. Serve chilled.",
+        "steps": [
+          {
+            "title": "Cook the noodles",
+            "text": "Cook soba noodles and rinse under cold water until completely cold. Drain well."
+          },
+          {
+            "title": "Combine the salad",
+            "text": "Combine with carrots, edamame, cucumber, green onions, and cilantro."
+          },
+          {
+            "title": "Dress and serve",
+            "text": "Whisk dressing and toss. Top with sesame seeds. Serve chilled."
+          }
+        ]
       },
       {
         "name": "Edamame Rice Bowl",
@@ -1255,7 +2461,21 @@
           "Nori strips",
           "Sauce: soy sauce, rice vinegar, sesame oil, honey"
         ],
-        "prep": "Divide sushi rice into bowls. Arrange edamame, avocado, carrots, and cucumber in sections over rice. Drizzle sauce over. Top with sesame seeds and nori strips. Serve immediately."
+        "prep": "Divide sushi rice into bowls. Arrange edamame, avocado, carrots, and cucumber in sections over rice. Drizzle sauce over. Top with sesame seeds and nori strips. Serve immediately.",
+        "steps": [
+          {
+            "title": "Assemble the bowls",
+            "text": "Divide sushi rice into bowls. Arrange edamame, avocado, carrots, and cucumber in sections over rice."
+          },
+          {
+            "title": "Dress and garnish",
+            "text": "Drizzle sauce over. Top with sesame seeds and nori strips."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "name": "Edamame and Tofu Stir Fry",
@@ -1270,7 +2490,25 @@
           "2 tbsp oil",
           "Rice to serve"
         ],
-        "prep": "Press tofu dry. Pan fry in oil over high heat until golden on all sides. Remove. Stir fry bok choy until wilted. Add edamame, garlic, and ginger. Return tofu. Pour sauce over and toss until thickened. Serve over steamed rice."
+        "prep": "Press tofu dry. Pan fry in oil over high heat until golden on all sides. Remove. Stir fry bok choy until wilted. Add edamame, garlic, and ginger. Return tofu. Pour sauce over and toss until thickened. Serve over steamed rice.",
+        "steps": [
+          {
+            "title": "Fry the tofu",
+            "text": "Press tofu dry. Pan fry in oil over high heat until golden on all sides. Remove."
+          },
+          {
+            "title": "Stir fry the vegetables",
+            "text": "Stir fry bok choy until wilted. Add edamame, garlic, and ginger."
+          },
+          {
+            "title": "Add tofu and sauce",
+            "text": "Return tofu. Pour sauce over and toss until thickened."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over steamed rice."
+          }
+        ]
       },
       {
         "name": "Edamame Soup",
@@ -1288,7 +2526,25 @@
           "Salt and pepper",
           "Sesame oil and edamame to garnish"
         ],
-        "prep": "Cook onion in olive oil until soft. Add garlic, ginger, and cumin and cook 1 minute. Add edamame and broth. Simmer 10 minutes. Blend until very smooth. Add coconut milk and lime juice. Season with salt and pepper. Garnish with a drizzle of sesame oil and reserved edamame."
+        "prep": "Cook onion in olive oil until soft. Add garlic, ginger, and cumin and cook 1 minute. Add edamame and broth. Simmer 10 minutes. Blend until very smooth. Add coconut milk and lime juice. Season with salt and pepper. Garnish with a drizzle of sesame oil and reserved edamame.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion in olive oil until soft. Add garlic, ginger, and cumin and cook 1 minute."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add edamame and broth. Simmer 10 minutes."
+          },
+          {
+            "title": "Blend the soup",
+            "text": "Blend until very smooth."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add coconut milk and lime juice. Season with salt and pepper. Garnish with a drizzle of sesame oil and reserved edamame."
+          }
+        ]
       },
       {
         "name": "Edamame Avocado Toast",
@@ -1302,7 +2558,21 @@
           "Everything bagel seasoning",
           "Microgreens to garnish"
         ],
-        "prep": "Mash avocado with lime juice, salt, and pepper. Blend edamame until roughly mashed. Spread avocado on toasted sourdough. Top with edamame mash. Season with salt, red pepper flakes, and everything bagel seasoning. Garnish with microgreens."
+        "prep": "Mash avocado with lime juice, salt, and pepper. Blend edamame until roughly mashed. Spread avocado on toasted sourdough. Top with edamame mash. Season with salt, red pepper flakes, and everything bagel seasoning. Garnish with microgreens.",
+        "steps": [
+          {
+            "title": "Make the toppings",
+            "text": "Mash avocado with lime juice, salt, and pepper. Blend edamame until roughly mashed."
+          },
+          {
+            "title": "Assemble the toast",
+            "text": "Spread avocado on toasted sourdough. Top with edamame mash."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt, red pepper flakes, and everything bagel seasoning. Garnish with microgreens."
+          }
+        ]
       }
     ]
   },
@@ -1326,7 +2596,29 @@
           "2 tbsp oil",
           "Sesame seeds and rice to serve"
         ],
-        "prep": "Whisk sauce ingredients. Pan fry tempeh in oil over medium-high heat until golden on all sides. Remove. Add vegetables and stir fry 3–4 minutes. Add garlic and ginger and cook 30 seconds. Return tempeh. Pour sauce over and toss until everything is coated and sauce thickens. Serve over rice."
+        "prep": "Whisk sauce ingredients. Pan fry tempeh in oil over medium-high heat until golden on all sides. Remove. Add vegetables and stir fry 3–4 minutes. Add garlic and ginger and cook 30 seconds. Return tempeh. Pour sauce over and toss until everything is coated and sauce thickens. Serve over rice.",
+        "steps": [
+          {
+            "title": "Make the sauce",
+            "text": "Whisk sauce ingredients."
+          },
+          {
+            "title": "Fry the tempeh",
+            "text": "Pan fry tempeh in oil over medium-high heat until golden on all sides. Remove."
+          },
+          {
+            "title": "Stir fry the vegetables",
+            "text": "Add vegetables and stir fry 3–4 minutes. Add garlic and ginger and cook 30 seconds."
+          },
+          {
+            "title": "Add tempeh and sauce",
+            "text": "Return tempeh. Pour sauce over and toss until everything is coated and sauce thickens."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over rice."
+          }
+        ]
       },
       {
         "name": "Soy Milk",
@@ -1338,7 +2630,25 @@
           "Pinch of salt",
           "Vanilla extract (optional)"
         ],
-        "prep": "Drain soaked soybeans. Blend with 4 cups fresh water until very smooth. Strain through a nut milk bag or fine cheesecloth — squeeze firmly to extract all liquid. Pour strained milk into a pot. Bring to a boil over medium heat stirring frequently. Reduce heat and simmer 10–15 minutes. Add sugar, salt, and vanilla if using. Cool and refrigerate."
+        "prep": "Drain soaked soybeans. Blend with 4 cups fresh water until very smooth. Strain through a nut milk bag or fine cheesecloth — squeeze firmly to extract all liquid. Pour strained milk into a pot. Bring to a boil over medium heat stirring frequently. Reduce heat and simmer 10–15 minutes. Add sugar, salt, and vanilla if using. Cool and refrigerate.",
+        "steps": [
+          {
+            "title": "Blend the soybeans",
+            "text": "Drain soaked soybeans. Blend with 4 cups fresh water until very smooth."
+          },
+          {
+            "title": "Strain the milk",
+            "text": "Strain through a nut milk bag or fine cheesecloth — squeeze firmly to extract all liquid."
+          },
+          {
+            "title": "Simmer the milk",
+            "text": "Pour strained milk into a pot. Bring to a boil over medium heat stirring frequently. Reduce heat and simmer 10–15 minutes."
+          },
+          {
+            "title": "Sweeten and chill",
+            "text": "Add sugar, salt, and vanilla if using. Cool and refrigerate."
+          }
+        ]
       },
       {
         "name": "Soybean Stew",
@@ -1356,7 +2666,21 @@
           "Salt and pepper",
           "Fresh parsley"
         ],
-        "prep": "Cook onion and carrots in olive oil until soft. Add garlic and spices and cook 1 minute. Add tomatoes, broth, and cooked soybeans. Simmer 25 minutes until flavors meld. Season with salt and pepper. Garnish with parsley."
+        "prep": "Cook onion and carrots in olive oil until soft. Add garlic and spices and cook 1 minute. Add tomatoes, broth, and cooked soybeans. Simmer 25 minutes until flavors meld. Season with salt and pepper. Garnish with parsley.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and carrots in olive oil until soft. Add garlic and spices and cook 1 minute."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes, broth, and cooked soybeans. Simmer 25 minutes until flavors meld."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Garnish with parsley."
+          }
+        ]
       },
       {
         "name": "Doenjang Jjigae with Edamame",
@@ -1372,7 +2696,25 @@
           "1 jalapeño, sliced",
           "2 green onions"
         ],
-        "prep": "Bring broth to a boil. Dissolve doenjang in a ladle of broth and stir into pot. Add onion, zucchini, mushrooms, and jalapeño. Simmer 10 minutes. Add tofu and edamame and simmer 5 more minutes. Add green onions. Serve with steamed rice."
+        "prep": "Bring broth to a boil. Dissolve doenjang in a ladle of broth and stir into pot. Add onion, zucchini, mushrooms, and jalapeño. Simmer 10 minutes. Add tofu and edamame and simmer 5 more minutes. Add green onions. Serve with steamed rice.",
+        "steps": [
+          {
+            "title": "Make the broth base",
+            "text": "Bring broth to a boil. Dissolve doenjang in a ladle of broth and stir into pot."
+          },
+          {
+            "title": "Add vegetables",
+            "text": "Add onion, zucchini, mushrooms, and jalapeño. Simmer 10 minutes."
+          },
+          {
+            "title": "Add tofu and edamame",
+            "text": "Add tofu and edamame and simmer 5 more minutes."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add green onions. Serve with steamed rice."
+          }
+        ]
       }
     ]
   },
@@ -1397,7 +2739,21 @@
           "Salt and pepper",
           "Fresh parsley to garnish"
         ],
-        "prep": "Combine split peas, ham hock, onion, carrots, celery, garlic, broth, and bay leaves in a large pot. Bring to a boil. Skim any foam. Reduce heat and simmer covered 1–1.5 hours until peas completely dissolve and soup is very thick. Remove ham hock and shred meat. Return meat to soup. Remove bay leaves. Season with salt and pepper. Garnish with parsley."
+        "prep": "Combine split peas, ham hock, onion, carrots, celery, garlic, broth, and bay leaves in a large pot. Bring to a boil. Skim any foam. Reduce heat and simmer covered 1–1.5 hours until peas completely dissolve and soup is very thick. Remove ham hock and shred meat. Return meat to soup. Remove bay leaves. Season with salt and pepper. Garnish with parsley.",
+        "steps": [
+          {
+            "title": "Simmer the soup",
+            "text": "Combine split peas, ham hock, onion, carrots, celery, garlic, broth, and bay leaves in a large pot. Bring to a boil. Skim any foam. Reduce heat and simmer covered 1–1.5 hours until peas completely dissolve and soup is very thick."
+          },
+          {
+            "title": "Shred the ham",
+            "text": "Remove ham hock and shred meat. Return meat to soup."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Remove bay leaves. Season with salt and pepper. Garnish with parsley."
+          }
+        ]
       },
       {
         "name": "Yellow Split Pea Dhal",
@@ -1417,7 +2773,25 @@
           "Tadka: ghee, mustard seeds, curry leaves, dried red chilies",
           "Rice and naan to serve"
         ],
-        "prep": "Rinse split peas and cook in water with turmeric until very soft and dissolved — about 30 minutes. In a separate pan cook onion in oil until golden. Add garlic, ginger, and remaining spices. Add tomatoes and simmer 10 minutes. Combine with cooked peas. Make tadka and pour over dhal. Season with salt."
+        "prep": "Rinse split peas and cook in water with turmeric until very soft and dissolved — about 30 minutes. In a separate pan cook onion in oil until golden. Add garlic, ginger, and remaining spices. Add tomatoes and simmer 10 minutes. Combine with cooked peas. Make tadka and pour over dhal. Season with salt.",
+        "steps": [
+          {
+            "title": "Cook the split peas",
+            "text": "Rinse split peas and cook in water with turmeric until very soft and dissolved — about 30 minutes."
+          },
+          {
+            "title": "Make the onion base",
+            "text": "In a separate pan cook onion in oil until golden. Add garlic, ginger, and remaining spices. Add tomatoes and simmer 10 minutes."
+          },
+          {
+            "title": "Combine and finish",
+            "text": "Combine with cooked peas. Make tadka and pour over dhal."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt."
+          }
+        ]
       },
       {
         "name": "Green Split Pea Soup",
@@ -1436,7 +2810,21 @@
           "Salt and pepper",
           "Croutons and fresh mint to serve"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic, cumin, and paprika. Add split peas and broth. Bring to a boil. Reduce heat and simmer 1 hour until peas dissolve. Add lemon juice. Season with salt and pepper."
+        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic, cumin, and paprika. Add split peas and broth. Bring to a boil. Reduce heat and simmer 1 hour until peas dissolve. Add lemon juice. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add garlic, cumin, and paprika. Add split peas and broth. Bring to a boil. Reduce heat and simmer 1 hour until peas dissolve."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add lemon juice. Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Pea and Ham Soup",
@@ -1452,7 +2840,21 @@
           "Bay leaves and thyme",
           "Salt and pepper"
         ],
-        "prep": "Combine all ingredients in a large pot. Bring to a boil. Skim foam. Reduce heat and simmer covered 2 hours until peas completely dissolve. Remove ham hock. Pull off meat and shred. Return meat to soup. Remove bay leaves. Season with salt and pepper."
+        "prep": "Combine all ingredients in a large pot. Bring to a boil. Skim foam. Reduce heat and simmer covered 2 hours until peas completely dissolve. Remove ham hock. Pull off meat and shred. Return meat to soup. Remove bay leaves. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Simmer the soup",
+            "text": "Combine all ingredients in a large pot. Bring to a boil. Skim foam. Reduce heat and simmer covered 2 hours until peas completely dissolve."
+          },
+          {
+            "title": "Shred the ham",
+            "text": "Remove ham hock. Pull off meat and shred. Return meat to soup."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Remove bay leaves. Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Split Pea and Sausage Soup",
@@ -1468,7 +2870,25 @@
           "Bay leaves and thyme",
           "Salt and pepper"
         ],
-        "prep": "Brown sausage in a large pot. Remove. Cook onion, carrots, celery, and garlic. Add split peas, broth, bay leaves, and thyme. Simmer 1 hour until peas dissolve. Return sausage. Season with salt and pepper. Remove bay leaves."
+        "prep": "Brown sausage in a large pot. Remove. Cook onion, carrots, celery, and garlic. Add split peas, broth, bay leaves, and thyme. Simmer 1 hour until peas dissolve. Return sausage. Season with salt and pepper. Remove bay leaves.",
+        "steps": [
+          {
+            "title": "Brown the sausage",
+            "text": "Brown sausage in a large pot. Remove."
+          },
+          {
+            "title": "Saute the vegetables",
+            "text": "Cook onion, carrots, celery, and garlic."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add split peas, broth, bay leaves, and thyme. Simmer 1 hour until peas dissolve."
+          },
+          {
+            "title": "Add sausage and season",
+            "text": "Return sausage. Season with salt and pepper. Remove bay leaves."
+          }
+        ]
       },
       {
         "name": "Split Pea Fritters",
@@ -1485,7 +2905,21 @@
           "Oil for shallow frying",
           "Yogurt dipping sauce"
         ],
-        "prep": "Blend soaked split peas with onion, garlic, and spices until a coarse paste forms. Add cilantro. Season with salt and pepper. Shape into small patties. Shallow fry in oil over medium heat 3 minutes per side until golden and cooked through. Serve with garlic yogurt sauce."
+        "prep": "Blend soaked split peas with onion, garlic, and spices until a coarse paste forms. Add cilantro. Season with salt and pepper. Shape into small patties. Shallow fry in oil over medium heat 3 minutes per side until golden and cooked through. Serve with garlic yogurt sauce.",
+        "steps": [
+          {
+            "title": "Make the fritter paste",
+            "text": "Blend soaked split peas with onion, garlic, and spices until a coarse paste forms. Add cilantro. Season with salt and pepper."
+          },
+          {
+            "title": "Shape and fry",
+            "text": "Shape into small patties. Shallow fry in oil over medium heat 3 minutes per side until golden and cooked through."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with garlic yogurt sauce."
+          }
+        ]
       }
     ]
   },
@@ -1505,7 +2939,25 @@
           "Salt and pepper",
           "Fresh mint (optional)"
         ],
-        "prep": "Drain and rinse soaked peas thoroughly. Place in a pot with fresh water. Bring to a boil. Reduce heat and simmer 20–30 minutes until peas are completely soft and starting to break down. Mash roughly or stir vigorously. Stir in butter. Season with salt and pepper. Serve alongside fish and chips."
+        "prep": "Drain and rinse soaked peas thoroughly. Place in a pot with fresh water. Bring to a boil. Reduce heat and simmer 20–30 minutes until peas are completely soft and starting to break down. Mash roughly or stir vigorously. Stir in butter. Season with salt and pepper. Serve alongside fish and chips.",
+        "steps": [
+          {
+            "title": "Prep the peas",
+            "text": "Drain and rinse soaked peas thoroughly. Place in a pot with fresh water."
+          },
+          {
+            "title": "Simmer the peas",
+            "text": "Bring to a boil. Reduce heat and simmer 20–30 minutes until peas are completely soft and starting to break down."
+          },
+          {
+            "title": "Mash and season",
+            "text": "Mash roughly or stir vigorously. Stir in butter. Season with salt and pepper."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve alongside fish and chips."
+          }
+        ]
       },
       {
         "name": "Matar Paneer",
@@ -1525,7 +2977,25 @@
           "Salt",
           "Fresh cilantro and cream to serve"
         ],
-        "prep": "Fry paneer cubes in oil until golden on all sides. Remove. Cook onion until golden. Add garlic, ginger, and all spices and cook 2 minutes. Add tomatoes and simmer 10 minutes. Add peas and cook 5 minutes. Return paneer. Simmer 5 more minutes. Season with salt. Add a swirl of cream and fresh cilantro."
+        "prep": "Fry paneer cubes in oil until golden on all sides. Remove. Cook onion until golden. Add garlic, ginger, and all spices and cook 2 minutes. Add tomatoes and simmer 10 minutes. Add peas and cook 5 minutes. Return paneer. Simmer 5 more minutes. Season with salt. Add a swirl of cream and fresh cilantro.",
+        "steps": [
+          {
+            "title": "Fry the paneer",
+            "text": "Fry paneer cubes in oil until golden on all sides. Remove."
+          },
+          {
+            "title": "Make the sauce",
+            "text": "Cook onion until golden. Add garlic, ginger, and all spices and cook 2 minutes. Add tomatoes and simmer 10 minutes."
+          },
+          {
+            "title": "Add peas and paneer",
+            "text": "Add peas and cook 5 minutes. Return paneer. Simmer 5 more minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt. Add a swirl of cream and fresh cilantro."
+          }
+        ]
       },
       {
         "name": "Cold Pea Soup",
@@ -1541,7 +3011,29 @@
           "Juice of 1 lemon",
           "Salt, pepper, and sugar"
         ],
-        "prep": "Cook onion in butter until soft. Add garlic. Add broth and bring to a boil. Add peas and cook just 3 minutes — do not overcook or the color will fade. Add mint. Immediately blend until smooth. Stir in yogurt and lemon juice. Season with salt, pepper, and a pinch of sugar. Refrigerate until very cold — at least 2 hours. Serve chilled."
+        "prep": "Cook onion in butter until soft. Add garlic. Add broth and bring to a boil. Add peas and cook just 3 minutes — do not overcook or the color will fade. Add mint. Immediately blend until smooth. Stir in yogurt and lemon juice. Season with salt, pepper, and a pinch of sugar. Refrigerate until very cold — at least 2 hours. Serve chilled.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion in butter until soft. Add garlic."
+          },
+          {
+            "title": "Cook the peas",
+            "text": "Add broth and bring to a boil. Add peas and cook just 3 minutes — do not overcook or the color will fade. Add mint."
+          },
+          {
+            "title": "Blend the soup",
+            "text": "Immediately blend until smooth."
+          },
+          {
+            "title": "Season and chill",
+            "text": "Stir in yogurt and lemon juice. Season with salt, pepper, and a pinch of sugar. Refrigerate until very cold — at least 2 hours."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve chilled."
+          }
+        ]
       },
       {
         "name": "Hoppin John",
@@ -1557,7 +3049,25 @@
           "Salt and pepper",
           "White rice and collard greens to serve"
         ],
-        "prep": "Cook bacon or brown ham hock in a large pot. Add onion, celery, and garlic and cook until soft. Add black eyed peas, broth, bay leaves, and thyme. Simmer 1–1.5 hours until peas are very tender. Season with salt and pepper. Remove bay leaves. Serve over white rice with collard greens on the side. Traditional New Year's Day good luck dish."
+        "prep": "Cook bacon or brown ham hock in a large pot. Add onion, celery, and garlic and cook until soft. Add black eyed peas, broth, bay leaves, and thyme. Simmer 1–1.5 hours until peas are very tender. Season with salt and pepper. Remove bay leaves. Serve over white rice with collard greens on the side. Traditional New Year's Day good luck dish.",
+        "steps": [
+          {
+            "title": "Cook the meat",
+            "text": "Cook bacon or brown ham hock in a large pot."
+          },
+          {
+            "title": "Saute the aromatics",
+            "text": "Add onion, celery, and garlic and cook until soft."
+          },
+          {
+            "title": "Simmer the peas",
+            "text": "Add black eyed peas, broth, bay leaves, and thyme. Simmer 1–1.5 hours until peas are very tender."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Remove bay leaves. Serve over white rice with collard greens on the side. Traditional New Year's Day good luck dish."
+          }
+        ]
       },
       {
         "name": "Marinated Black Eyed Peas",
@@ -1569,7 +3079,21 @@
           "¼ cup fresh parsley",
           "Dressing: 3 tbsp olive oil, 2 tbsp red wine vinegar, 1 tbsp Dijon mustard, 1 tsp honey, salt and pepper"
         ],
-        "prep": "Combine black eyed peas, red onion, bell pepper, and parsley. Whisk dressing and pour over. Toss well. Refrigerate at least 1 hour. Toss again before serving."
+        "prep": "Combine black eyed peas, red onion, bell pepper, and parsley. Whisk dressing and pour over. Toss well. Refrigerate at least 1 hour. Toss again before serving.",
+        "steps": [
+          {
+            "title": "Combine the salad",
+            "text": "Combine black eyed peas, red onion, bell pepper, and parsley."
+          },
+          {
+            "title": "Dress the salad",
+            "text": "Whisk dressing and pour over. Toss well."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate at least 1 hour. Toss again before serving."
+          }
+        ]
       },
       {
         "name": "Pigeon Peas and Rice",
@@ -1587,7 +3111,25 @@
           "Salt and pepper",
           "Fresh cilantro and lime"
         ],
-        "prep": "Cook onion and garlic in olive oil until soft. Add cumin and thyme. Add rice and stir to coat. Add coconut milk, broth, and pigeon peas. Bring to a boil. Reduce heat, cover tightly, and cook 18–20 minutes until rice is fully cooked and liquid is absorbed. Fluff with a fork. Season with salt and pepper."
+        "prep": "Cook onion and garlic in olive oil until soft. Add cumin and thyme. Add rice and stir to coat. Add coconut milk, broth, and pigeon peas. Bring to a boil. Reduce heat, cover tightly, and cook 18–20 minutes until rice is fully cooked and liquid is absorbed. Fluff with a fork. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and garlic in olive oil until soft. Add cumin and thyme."
+          },
+          {
+            "title": "Add rice and liquids",
+            "text": "Add rice and stir to coat. Add coconut milk, broth, and pigeon peas."
+          },
+          {
+            "title": "Cook the rice",
+            "text": "Bring to a boil. Reduce heat, cover tightly, and cook 18–20 minutes until rice is fully cooked and liquid is absorbed."
+          },
+          {
+            "title": "Fluff and season",
+            "text": "Fluff with a fork. Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Cowpea Stew",
@@ -1605,7 +3147,25 @@
           "Salt and pepper",
           "Fresh parsley"
         ],
-        "prep": "Cook onion and garlic in olive oil until soft. Add smoked paprika, cumin, and cayenne and cook 1 minute. Add tomatoes, broth, and cowpeas. Simmer 25 minutes. Mash some peas for a thicker texture. Season with salt and pepper. Garnish with parsley."
+        "prep": "Cook onion and garlic in olive oil until soft. Add smoked paprika, cumin, and cayenne and cook 1 minute. Add tomatoes, broth, and cowpeas. Simmer 25 minutes. Mash some peas for a thicker texture. Season with salt and pepper. Garnish with parsley.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and garlic in olive oil until soft. Add smoked paprika, cumin, and cayenne and cook 1 minute."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes, broth, and cowpeas. Simmer 25 minutes."
+          },
+          {
+            "title": "Mash and season",
+            "text": "Mash some peas for a thicker texture. Season with salt and pepper."
+          },
+          {
+            "title": "Serve",
+            "text": "Garnish with parsley."
+          }
+        ]
       },
       {
         "name": "Gungo Pea Soup",
@@ -1623,7 +3183,29 @@
           "Salt and pepper",
           "Dumplings (optional): 1 cup flour, water, and salt"
         ],
-        "prep": "Cook onion, garlic, and carrots in olive oil until soft. Add thyme and allspice. Add broth, coconut milk, and pigeon peas. Simmer 20 minutes. For dumplings mix flour and salt with just enough water to form a firm dough. Shape into small dumplings and drop into simmering soup. Cook 15 minutes. Season with salt and pepper."
+        "prep": "Cook onion, garlic, and carrots in olive oil until soft. Add thyme and allspice. Add broth, coconut milk, and pigeon peas. Simmer 20 minutes. For dumplings mix flour and salt with just enough water to form a firm dough. Shape into small dumplings and drop into simmering soup. Cook 15 minutes. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Cook onion, garlic, and carrots in olive oil until soft. Add thyme and allspice."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add broth, coconut milk, and pigeon peas. Simmer 20 minutes."
+          },
+          {
+            "title": "Make the dumplings",
+            "text": "For dumplings mix flour and salt with just enough water to form a firm dough. Shape into small dumplings and drop into simmering soup."
+          },
+          {
+            "title": "Cook the dumplings",
+            "text": "Cook 15 minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       }
     ]
   },
@@ -1646,7 +3228,21 @@
           "Salt and pepper",
           "Cheese, sour cream, and jalapeños to serve"
         ],
-        "prep": "Heat lard or oil in a large skillet over medium heat. Cook onion until deeply golden. Add garlic, cumin, and paprika and cook 1 minute. Add beans and a splash of reserved bean liquid. Begin mashing beans with a fork or potato masher while stirring — add liquid gradually to reach desired consistency. Cook stirring frequently until beans pull away from the sides of the pan. Season with salt and pepper."
+        "prep": "Heat lard or oil in a large skillet over medium heat. Cook onion until deeply golden. Add garlic, cumin, and paprika and cook 1 minute. Add beans and a splash of reserved bean liquid. Begin mashing beans with a fork or potato masher while stirring — add liquid gradually to reach desired consistency. Cook stirring frequently until beans pull away from the sides of the pan. Season with salt and pepper.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Heat lard or oil in a large skillet over medium heat. Cook onion until deeply golden. Add garlic, cumin, and paprika and cook 1 minute."
+          },
+          {
+            "title": "Mash the beans",
+            "text": "Add beans and a splash of reserved bean liquid. Begin mashing beans with a fork or potato masher while stirring — add liquid gradually to reach desired consistency. Cook stirring frequently until beans pull away from the sides of the pan."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper."
+          }
+        ]
       },
       {
         "name": "Borracho Beans",
@@ -1665,7 +3261,25 @@
           "Salt and pepper",
           "Fresh cilantro"
         ],
-        "prep": "Cook bacon in a large pot until crispy. Remove. Cook onion, jalapeños, and garlic in bacon fat until soft. Add cumin and oregano. Add soaked beans, tomatoes, beer, broth, and bacon. Bring to a boil. Reduce heat and simmer 1.5–2 hours until beans are very tender. Season with salt and pepper. Garnish with cilantro. The beer gives these beans incredible depth."
+        "prep": "Cook bacon in a large pot until crispy. Remove. Cook onion, jalapeños, and garlic in bacon fat until soft. Add cumin and oregano. Add soaked beans, tomatoes, beer, broth, and bacon. Bring to a boil. Reduce heat and simmer 1.5–2 hours until beans are very tender. Season with salt and pepper. Garnish with cilantro. The beer gives these beans incredible depth.",
+        "steps": [
+          {
+            "title": "Cook the bacon",
+            "text": "Cook bacon in a large pot until crispy. Remove."
+          },
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion, jalapeños, and garlic in bacon fat until soft. Add cumin and oregano."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add soaked beans, tomatoes, beer, broth, and bacon. Bring to a boil. Reduce heat and simmer 1.5–2 hours until beans are very tender."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Garnish with cilantro. The beer gives these beans incredible depth."
+          }
+        ]
       },
       {
         "name": "Pinto Bean Tacos",
@@ -1680,7 +3294,25 @@
           "8 corn tortillas",
           "Shredded cabbage, pico de gallo, avocado, cilantro, lime"
         ],
-        "prep": "Cook onion and garlic in oil until soft. Add spices. Add beans and broth. Cook 10 minutes mashing some beans for a creamy texture. Season with salt. Warm tortillas. Fill with bean mixture and all desired toppings."
+        "prep": "Cook onion and garlic in oil until soft. Add spices. Add beans and broth. Cook 10 minutes mashing some beans for a creamy texture. Season with salt. Warm tortillas. Fill with bean mixture and all desired toppings.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and garlic in oil until soft. Add spices."
+          },
+          {
+            "title": "Simmer the beans",
+            "text": "Add beans and broth. Cook 10 minutes mashing some beans for a creamy texture."
+          },
+          {
+            "title": "Season and mash",
+            "text": "Season with salt."
+          },
+          {
+            "title": "Assemble the tacos",
+            "text": "Warm tortillas. Fill with bean mixture and all desired toppings."
+          }
+        ]
       },
       {
         "name": "Pinto Bean Soup",
@@ -1698,7 +3330,21 @@
           "Salt, pepper, and cayenne",
           "Cilantro, sour cream, and lime"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and spices and cook 1 minute. Add beans and broth. Simmer 25 minutes. Mash some beans for a thicker texture. Season with salt, pepper, and cayenne."
+        "prep": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft. Add garlic and spices and cook 1 minute. Add beans and broth. Simmer 25 minutes. Mash some beans for a thicker texture. Season with salt, pepper, and cayenne.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a large pot. Cook onion, carrots, and celery until soft."
+          },
+          {
+            "title": "Simmer the soup",
+            "text": "Add garlic and spices and cook 1 minute. Add beans and broth. Simmer 25 minutes."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Mash some beans for a thicker texture. Season with salt, pepper, and cayenne."
+          }
+        ]
       }
     ]
   },
@@ -1721,7 +3367,21 @@
           "Salt and pepper",
           "Crusty bread, toasted"
         ],
-        "prep": "Blanch fava beans in boiling water 2 minutes. Transfer to ice water. Pop outer skins off each bean. Crush beans roughly with a fork. Mix with garlic, mint, olive oil, and lemon juice. Season with salt and pepper. Spread on toasted bread. Top with Pecorino shavings."
+        "prep": "Blanch fava beans in boiling water 2 minutes. Transfer to ice water. Pop outer skins off each bean. Crush beans roughly with a fork. Mix with garlic, mint, olive oil, and lemon juice. Season with salt and pepper. Spread on toasted bread. Top with Pecorino shavings.",
+        "steps": [
+          {
+            "title": "Blanch the fava beans",
+            "text": "Blanch fava beans in boiling water 2 minutes. Transfer to ice water. Pop outer skins off each bean."
+          },
+          {
+            "title": "Make the topping",
+            "text": "Crush beans roughly with a fork. Mix with garlic, mint, olive oil, and lemon juice. Season with salt and pepper."
+          },
+          {
+            "title": "Assemble and serve",
+            "text": "Spread on toasted bread. Top with Pecorino shavings."
+          }
+        ]
       },
       {
         "name": "Lima Bean Stew",
@@ -1739,7 +3399,21 @@
           "Salt and pepper",
           "Fresh parsley"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion and carrots until soft. Add garlic and spices and cook 1 minute. Add tomatoes, broth, and lima beans. Simmer 20 minutes until sauce thickens. Season with salt and pepper. Garnish with parsley."
+        "prep": "Heat olive oil in a large pot. Cook onion and carrots until soft. Add garlic and spices and cook 1 minute. Add tomatoes, broth, and lima beans. Simmer 20 minutes until sauce thickens. Season with salt and pepper. Garnish with parsley.",
+        "steps": [
+          {
+            "title": "Saute the vegetables",
+            "text": "Heat olive oil in a large pot. Cook onion and carrots until soft."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add garlic and spices and cook 1 minute. Add tomatoes, broth, and lima beans. Simmer 20 minutes until sauce thickens."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Garnish with parsley."
+          }
+        ]
       },
       {
         "name": "Adzuki Bean Rice",
@@ -1751,7 +3425,21 @@
           "1 tsp salt",
           "Sesame seeds and sea salt to garnish"
         ],
-        "prep": "Cook soaked adzuki beans in fresh water until just tender — about 40 minutes. Reserve the cooking liquid. Add enough water to adzuki cooking liquid to make 3 cups total. Rinse rice and combine with adzuki beans and liquid. Cook in a rice cooker or pot until rice is fully cooked. Fluff with a fork. Serve topped with sesame seeds and a pinch of sea salt."
+        "prep": "Cook soaked adzuki beans in fresh water until just tender — about 40 minutes. Reserve the cooking liquid. Add enough water to adzuki cooking liquid to make 3 cups total. Rinse rice and combine with adzuki beans and liquid. Cook in a rice cooker or pot until rice is fully cooked. Fluff with a fork. Serve topped with sesame seeds and a pinch of sea salt.",
+        "steps": [
+          {
+            "title": "Cook the adzuki beans",
+            "text": "Cook soaked adzuki beans in fresh water until just tender — about 40 minutes. Reserve the cooking liquid."
+          },
+          {
+            "title": "Cook the rice",
+            "text": "Add enough water to adzuki cooking liquid to make 3 cups total. Rinse rice and combine with adzuki beans and liquid. Cook in a rice cooker or pot until rice is fully cooked."
+          },
+          {
+            "title": "Fluff and serve",
+            "text": "Fluff with a fork. Serve topped with sesame seeds and a pinch of sea salt."
+          }
+        ]
       },
       {
         "name": "Fava Bean Soup",
@@ -1767,7 +3455,25 @@
           "Salt and pepper",
           "Fresh herbs and olive oil to garnish"
         ],
-        "prep": "Cook peeled fava beans with onion and garlic in broth until very soft — about 45 minutes. Blend until completely smooth. Stir in olive oil, cumin, and lemon juice. Season generously with salt and pepper. Thin with water or broth if needed. Serve topped with a drizzle of olive oil and fresh herbs."
+        "prep": "Cook peeled fava beans with onion and garlic in broth until very soft — about 45 minutes. Blend until completely smooth. Stir in olive oil, cumin, and lemon juice. Season generously with salt and pepper. Thin with water or broth if needed. Serve topped with a drizzle of olive oil and fresh herbs.",
+        "steps": [
+          {
+            "title": "Simmer the fava beans",
+            "text": "Cook peeled fava beans with onion and garlic in broth until very soft — about 45 minutes."
+          },
+          {
+            "title": "Blend the soup",
+            "text": "Blend until completely smooth."
+          },
+          {
+            "title": "Season and thin",
+            "text": "Stir in olive oil, cumin, and lemon juice. Season generously with salt and pepper. Thin with water or broth if needed."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve topped with a drizzle of olive oil and fresh herbs."
+          }
+        ]
       },
       {
         "name": "Butter Bean Stew",
@@ -1785,7 +3491,25 @@
           "Salt and pepper",
           "Crusty bread to serve"
         ],
-        "prep": "Heat olive oil in a large pot. Cook onion and garlic until soft. Add spices. Add tomatoes, broth, and butter beans. Simmer 20 minutes. Add spinach and stir until wilted. Season with salt and pepper. Serve with crusty bread."
+        "prep": "Heat olive oil in a large pot. Cook onion and garlic until soft. Add spices. Add tomatoes, broth, and butter beans. Simmer 20 minutes. Add spinach and stir until wilted. Season with salt and pepper. Serve with crusty bread.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Heat olive oil in a large pot. Cook onion and garlic until soft."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add spices. Add tomatoes, broth, and butter beans. Simmer 20 minutes."
+          },
+          {
+            "title": "Wilt the spinach",
+            "text": "Add spinach and stir until wilted."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Serve with crusty bread."
+          }
+        ]
       },
       {
         "name": "Cranberry Bean Stew",
@@ -1801,7 +3525,21 @@
           "Salt and pepper",
           "Parmesan and bread to serve"
         ],
-        "prep": "Cook onion in olive oil until soft. Add garlic and herbs and cook 1 minute. Add tomatoes, broth, and beans. Simmer 20 minutes until sauce thickens and flavors develop. Season with salt and pepper. Drizzle with olive oil. Serve with Parmesan and crusty bread."
+        "prep": "Cook onion in olive oil until soft. Add garlic and herbs and cook 1 minute. Add tomatoes, broth, and beans. Simmer 20 minutes until sauce thickens and flavors develop. Season with salt and pepper. Drizzle with olive oil. Serve with Parmesan and crusty bread.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion in olive oil until soft. Add garlic and herbs and cook 1 minute."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes, broth, and beans. Simmer 20 minutes until sauce thickens and flavors develop."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Drizzle with olive oil. Serve with Parmesan and crusty bread."
+          }
+        ]
       },
       {
         "name": "Mung Bean Congee",
@@ -1814,7 +3552,17 @@
           "Salt",
           "Toppings: green onions, sesame oil, fried shallots, soy sauce, white pepper"
         ],
-        "prep": "Drain soaked mung beans. Combine with rice and water in a large pot. Bring to a boil. Reduce heat and simmer uncovered 45–60 minutes stirring occasionally until rice and beans break down completely and porridge is silky and thick. Add ginger early and remove before serving. Season with salt. Serve in bowls with toppings on the side."
+        "prep": "Drain soaked mung beans. Combine with rice and water in a large pot. Bring to a boil. Reduce heat and simmer uncovered 45–60 minutes stirring occasionally until rice and beans break down completely and porridge is silky and thick. Add ginger early and remove before serving. Season with salt. Serve in bowls with toppings on the side.",
+        "steps": [
+          {
+            "title": "Simmer the congee",
+            "text": "Drain soaked mung beans. Combine with rice and water in a large pot. Bring to a boil. Reduce heat and simmer uncovered 45–60 minutes stirring occasionally until rice and beans break down completely and porridge is silky and thick."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Add ginger early and remove before serving. Season with salt. Serve in bowls with toppings on the side."
+          }
+        ]
       },
       {
         "name": "Wax Bean Salad",
@@ -1826,7 +3574,21 @@
           "¼ cup fresh parsley",
           "Dressing: 3 tbsp olive oil, 2 tbsp red wine vinegar, 1 tsp Dijon, 1 tsp honey, salt and pepper"
         ],
-        "prep": "Blanch wax beans in boiling salted water 3–4 minutes until tender-crisp. Transfer to ice water. Drain and dry. Combine with red onion, olives, and parsley. Whisk dressing and toss. Let sit 15 minutes before serving."
+        "prep": "Blanch wax beans in boiling salted water 3–4 minutes until tender-crisp. Transfer to ice water. Drain and dry. Combine with red onion, olives, and parsley. Whisk dressing and toss. Let sit 15 minutes before serving.",
+        "steps": [
+          {
+            "title": "Blanch the beans",
+            "text": "Blanch wax beans in boiling salted water 3–4 minutes until tender-crisp. Transfer to ice water. Drain and dry."
+          },
+          {
+            "title": "Combine the salad",
+            "text": "Combine with red onion, olives, and parsley. Whisk dressing and toss."
+          },
+          {
+            "title": "Rest and serve",
+            "text": "Let sit 15 minutes before serving."
+          }
+        ]
       },
       {
         "name": "Runner Bean Stew",
@@ -1842,7 +3604,21 @@
           "Salt and pepper",
           "Fresh parsley"
         ],
-        "prep": "Cook onion and garlic in olive oil until soft. Add smoked paprika. Add tomatoes, broth, and runner beans. Simmer 20–25 minutes until beans are very tender and sauce is thick. Season with salt and pepper. Garnish with parsley."
+        "prep": "Cook onion and garlic in olive oil until soft. Add smoked paprika. Add tomatoes, broth, and runner beans. Simmer 20–25 minutes until beans are very tender and sauce is thick. Season with salt and pepper. Garnish with parsley.",
+        "steps": [
+          {
+            "title": "Saute the aromatics",
+            "text": "Cook onion and garlic in olive oil until soft. Add smoked paprika."
+          },
+          {
+            "title": "Simmer the stew",
+            "text": "Add tomatoes, broth, and runner beans. Simmer 20–25 minutes until beans are very tender and sauce is thick."
+          },
+          {
+            "title": "Season and serve",
+            "text": "Season with salt and pepper. Garnish with parsley."
+          }
+        ]
       },
       {
         "name": "Dragon Tongue Bean Stir Fry",
@@ -1857,7 +3633,25 @@
           "2 tbsp vegetable oil",
           "Sesame seeds to garnish"
         ],
-        "prep": "Blanch beans in boiling water 2 minutes. Drain. Heat oil in a wok over very high heat. Add beans and stir fry 3 minutes until lightly charred. Add garlic and ginger and cook 30 seconds. Add soy sauce, sesame oil, and chili paste. Toss until beans are coated. Transfer to a plate. Top with sesame seeds."
+        "prep": "Blanch beans in boiling water 2 minutes. Drain. Heat oil in a wok over very high heat. Add beans and stir fry 3 minutes until lightly charred. Add garlic and ginger and cook 30 seconds. Add soy sauce, sesame oil, and chili paste. Toss until beans are coated. Transfer to a plate. Top with sesame seeds.",
+        "steps": [
+          {
+            "title": "Blanch the beans",
+            "text": "Blanch beans in boiling water 2 minutes. Drain."
+          },
+          {
+            "title": "Stir fry the beans",
+            "text": "Heat oil in a wok over very high heat. Add beans and stir fry 3 minutes until lightly charred."
+          },
+          {
+            "title": "Add the sauce",
+            "text": "Add garlic and ginger and cook 30 seconds. Add soy sauce, sesame oil, and chili paste. Toss until beans are coated."
+          },
+          {
+            "title": "Serve",
+            "text": "Transfer to a plate. Top with sesame seeds."
+          }
+        ]
       }
     ]
   }

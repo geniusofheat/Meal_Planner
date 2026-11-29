@@ -17,7 +17,21 @@
           "1-inch fresh ginger",
           "½ cup ice"
         ],
-        "prep": "Add coconut water to blender. Add spinach and blend smooth. Add avocado, banana, lemon juice, honey, and ginger. Add ice and blend on high 60 seconds until completely creamy. The avocado makes this smoothie incredibly silky and rich with healthy fats. It will keep you satisfied for hours. Serve immediately — avocado smoothies do not keep well."
+        "prep": "Add coconut water to blender. Add spinach and blend smooth. Add avocado, banana, lemon juice, honey, and ginger. Add ice and blend on high 60 seconds until completely creamy. The avocado makes this smoothie incredibly silky and rich with healthy fats. It will keep you satisfied for hours. Serve immediately — avocado smoothies do not keep well.",
+        "steps": [
+          {
+            "title": "Blend the base",
+            "text": "Add coconut water to blender. Add spinach and blend smooth."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Add avocado, banana, lemon juice, honey, and ginger. Add ice and blend on high 60 seconds until completely creamy."
+          },
+          {
+            "title": "Serve",
+            "text": "The avocado makes this smoothie incredibly silky and rich with healthy fats. It will keep you satisfied for hours. Serve immediately — avocado smoothies do not keep well."
+          }
+        ]
       },
       {
         "name": "Berry Blast Smoothie",
@@ -32,7 +46,21 @@
           "1 tbsp honey",
           "1 tbsp chia seeds"
         ],
-        "prep": "Add almond milk and yogurt to blender. Add all frozen berries and banana. Add honey and chia seeds. Blend on high 60–90 seconds until completely smooth. The mixed berries create a deep purple color packed with antioxidants. Taste and adjust sweetness. Pour into glasses. Sprinkle extra chia seeds on top if desired."
+        "prep": "Add almond milk and yogurt to blender. Add all frozen berries and banana. Add honey and chia seeds. Blend on high 60–90 seconds until completely smooth. The mixed berries create a deep purple color packed with antioxidants. Taste and adjust sweetness. Pour into glasses. Sprinkle extra chia seeds on top if desired.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add almond milk and yogurt to blender. Add all frozen berries and banana. Add honey and chia seeds."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60–90 seconds until completely smooth. The mixed berries create a deep purple color packed with antioxidants."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Taste and adjust sweetness. Pour into glasses. Sprinkle extra chia seeds on top if desired."
+          }
+        ]
       },
       {
         "name": "Blueberry Oat Smoothie",
@@ -47,7 +75,25 @@
           "½ tsp cinnamon",
           "4 ice cubes"
         ],
-        "prep": "Add milk and yogurt to blender. Add rolled oats and blend 30 seconds to break them down before adding other ingredients. Add frozen blueberries, banana, honey, and cinnamon. Add ice. Blend on high 60 seconds until completely smooth. The oats make this smoothie incredibly filling and give it a slightly thick oatmeal-like quality. Perfect as a breakfast replacement."
+        "prep": "Add milk and yogurt to blender. Add rolled oats and blend 30 seconds to break them down before adding other ingredients. Add frozen blueberries, banana, honey, and cinnamon. Add ice. Blend on high 60 seconds until completely smooth. The oats make this smoothie incredibly filling and give it a slightly thick oatmeal-like quality. Perfect as a breakfast replacement.",
+        "steps": [
+          {
+            "title": "Blend the oats",
+            "text": "Add milk and yogurt to blender. Add rolled oats and blend 30 seconds to break them down before adding other ingredients."
+          },
+          {
+            "title": "Add the fruit",
+            "text": "Add frozen blueberries, banana, honey, and cinnamon. Add ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until completely smooth. The oats make this smoothie incredibly filling and give it a slightly thick oatmeal-like quality."
+          },
+          {
+            "title": "Serve",
+            "text": "Perfect as a breakfast replacement."
+          }
+        ]
       },
       {
         "name": "Carrot Ginger Turmeric Smoothie",
@@ -63,7 +109,25 @@
           "½ cup ice",
           "Black pepper pinch — activates turmeric"
         ],
-        "prep": "Add orange juice to blender. Add carrots first and blend until smooth. Add orange segments, frozen banana, ginger, turmeric, honey, and a pinch of black pepper — black pepper dramatically increases turmeric absorption. Add ice. Blend on high 90 seconds until very smooth. This golden smoothie is a powerful anti-inflammatory drink. Serve immediately."
+        "prep": "Add orange juice to blender. Add carrots first and blend until smooth. Add orange segments, frozen banana, ginger, turmeric, honey, and a pinch of black pepper — black pepper dramatically increases turmeric absorption. Add ice. Blend on high 90 seconds until very smooth. This golden smoothie is a powerful anti-inflammatory drink. Serve immediately.",
+        "steps": [
+          {
+            "title": "Blend the carrots",
+            "text": "Add orange juice to blender. Add carrots first and blend until smooth."
+          },
+          {
+            "title": "Add the flavorings",
+            "text": "Add orange segments, frozen banana, ginger, turmeric, honey, and a pinch of black pepper — black pepper dramatically increases turmeric absorption. Add ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 90 seconds until very smooth. This golden smoothie is a powerful anti-inflammatory drink."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "name": "Chocolate Protein Smoothie",
@@ -78,7 +142,21 @@
           "1 tbsp honey",
           "4 ice cubes"
         ],
-        "prep": "Add oat milk to blender. Add all remaining ingredients. Blend on high 60 seconds until thick and smooth. This smoothie is a complete post-workout meal with protein, healthy fats, and carbohydrates. Adjust thickness with more milk if needed. Serve immediately."
+        "prep": "Add oat milk to blender. Add all remaining ingredients. Blend on high 60 seconds until thick and smooth. This smoothie is a complete post-workout meal with protein, healthy fats, and carbohydrates. Adjust thickness with more milk if needed. Serve immediately.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add oat milk to blender. Add all remaining ingredients."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until thick and smooth. This smoothie is a complete post-workout meal with protein, healthy fats, and carbohydrates."
+          },
+          {
+            "title": "Adjust and serve",
+            "text": "Adjust thickness with more milk if needed. Serve immediately."
+          }
+        ]
       },
       {
         "name": "Classic Strawberry Banana Smoothie",
@@ -91,7 +169,21 @@
           "1 tbsp honey",
           "½ tsp vanilla extract"
         ],
-        "prep": "Add orange juice and yogurt to the blender first — liquids on the bottom help the blender run smoothly. Add frozen strawberries and banana. Add honey and vanilla. Blend on high 60 seconds until completely smooth. Add a splash more orange juice if too thick. Taste and adjust sweetness. Pour into glasses and serve immediately."
+        "prep": "Add orange juice and yogurt to the blender first — liquids on the bottom help the blender run smoothly. Add frozen strawberries and banana. Add honey and vanilla. Blend on high 60 seconds until completely smooth. Add a splash more orange juice if too thick. Taste and adjust sweetness. Pour into glasses and serve immediately.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add orange juice and yogurt to the blender first — liquids on the bottom help the blender run smoothly. Add frozen strawberries and banana. Add honey and vanilla."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until completely smooth. Add a splash more orange juice if too thick."
+          },
+          {
+            "title": "Adjust and serve",
+            "text": "Taste and adjust sweetness. Pour into glasses and serve immediately."
+          }
+        ]
       },
       {
         "name": "Coconut Mango Smoothie",
@@ -105,7 +197,21 @@
           "½ tsp vanilla extract",
           "½ cup ice"
         ],
-        "prep": "Add coconut milk and yogurt to blender. Add frozen mango, lime juice, honey, and vanilla. Add ice. Blend on high 60 seconds until thick and creamy. The full-fat coconut milk makes this incredibly rich and tropical. Taste and adjust lime or sweetness. Serve in chilled glasses. Top with toasted coconut flakes if desired."
+        "prep": "Add coconut milk and yogurt to blender. Add frozen mango, lime juice, honey, and vanilla. Add ice. Blend on high 60 seconds until thick and creamy. The full-fat coconut milk makes this incredibly rich and tropical. Taste and adjust lime or sweetness. Serve in chilled glasses. Top with toasted coconut flakes if desired.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add coconut milk and yogurt to blender. Add frozen mango, lime juice, honey, and vanilla. Add ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until thick and creamy. The full-fat coconut milk makes this incredibly rich and tropical."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Taste and adjust lime or sweetness. Serve in chilled glasses. Top with toasted coconut flakes if desired."
+          }
+        ]
       },
       {
         "name": "Green Detox Smoothie",
@@ -120,7 +226,25 @@
           "1-inch fresh ginger, peeled",
           "½ cup ice"
         ],
-        "prep": "Add coconut water to the blender first. Add spinach and blend until completely smooth before adding other ingredients — this prevents green chunks. Add mango, banana, lime juice, flaxseed, ginger, and ice. Blend on high 60 seconds until creamy. The mango and banana completely mask the taste of spinach making this a perfect way to get greens. Serve immediately."
+        "prep": "Add coconut water to the blender first. Add spinach and blend until completely smooth before adding other ingredients — this prevents green chunks. Add mango, banana, lime juice, flaxseed, ginger, and ice. Blend on high 60 seconds until creamy. The mango and banana completely mask the taste of spinach making this a perfect way to get greens. Serve immediately.",
+        "steps": [
+          {
+            "title": "Blend the spinach",
+            "text": "Add coconut water to the blender first. Add spinach and blend until completely smooth before adding other ingredients — this prevents green chunks."
+          },
+          {
+            "title": "Add the fruit",
+            "text": "Add mango, banana, lime juice, flaxseed, ginger, and ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until creamy. The mango and banana completely mask the taste of spinach making this a perfect way to get greens."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "name": "Lemon Banana Smoothie",
@@ -136,7 +260,21 @@
           "Pinch of ground ginger",
           "4–5 ice cubes"
         ],
-        "prep": "Place the frozen banana in a blender first. Add lemon juice, ground flaxseed, honey, Greek yogurt, and almond milk. Add turmeric and ginger if using. Add ice cubes. Blend on high speed for 60 seconds until completely smooth and creamy. Taste and adjust sweetness with more honey or tartness with more lemon juice. The frozen banana gives this smoothie a thick creamy texture without any added sugar. The flaxseed adds omega-3s and fiber. Pour into a chilled glass and serve immediately."
+        "prep": "Place the frozen banana in a blender first. Add lemon juice, ground flaxseed, honey, Greek yogurt, and almond milk. Add turmeric and ginger if using. Add ice cubes. Blend on high speed for 60 seconds until completely smooth and creamy. Taste and adjust sweetness with more honey or tartness with more lemon juice. The frozen banana gives this smoothie a thick creamy texture without any added sugar. The flaxseed adds omega-3s and fiber. Pour into a chilled glass and serve immediately.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Place the frozen banana in a blender first. Add lemon juice, ground flaxseed, honey, Greek yogurt, and almond milk. Add turmeric and ginger if using. Add ice cubes."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high speed for 60 seconds until completely smooth and creamy."
+          },
+          {
+            "title": "Adjust and serve",
+            "text": "Taste and adjust sweetness with more honey or tartness with more lemon juice. The frozen banana gives this smoothie a thick creamy texture without any added sugar. The flaxseed adds omega-3s and fiber. Pour into a chilled glass and serve immediately."
+          }
+        ]
       },
       {
         "name": "Mango Pineapple Smoothie",
@@ -150,7 +288,21 @@
           "1 tbsp honey",
           "½ cup ice"
         ],
-        "prep": "Add coconut milk to blender. Add frozen mango, pineapple, and banana. Add lime juice and honey. Blend on high 60 seconds until completely smooth. Add more coconut milk if too thick. Taste and adjust sweetness with honey or tartness with lime. Pour into glasses. Garnish with a pineapple slice if desired. Serve immediately."
+        "prep": "Add coconut milk to blender. Add frozen mango, pineapple, and banana. Add lime juice and honey. Blend on high 60 seconds until completely smooth. Add more coconut milk if too thick. Taste and adjust sweetness with honey or tartness with lime. Pour into glasses. Garnish with a pineapple slice if desired. Serve immediately.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add coconut milk to blender. Add frozen mango, pineapple, and banana. Add lime juice and honey."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until completely smooth. Add more coconut milk if too thick. Taste and adjust sweetness with honey or tartness with lime."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Pour into glasses. Garnish with a pineapple slice if desired. Serve immediately."
+          }
+        ]
       },
       {
         "name": "Peach Ginger Smoothie",
@@ -164,7 +316,21 @@
           "1 tbsp honey",
           "½ cup ice"
         ],
-        "prep": "Add orange juice and yogurt to blender. Add frozen peaches and banana. Add ginger and honey. Add ice. Blend on high 60 seconds until smooth. The ginger adds a pleasant warmth that pairs beautifully with the sweet peach. Taste and adjust sweetness or ginger intensity. Serve immediately."
+        "prep": "Add orange juice and yogurt to blender. Add frozen peaches and banana. Add ginger and honey. Add ice. Blend on high 60 seconds until smooth. The ginger adds a pleasant warmth that pairs beautifully with the sweet peach. Taste and adjust sweetness or ginger intensity. Serve immediately.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add orange juice and yogurt to blender. Add frozen peaches and banana. Add ginger and honey. Add ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until smooth. The ginger adds a pleasant warmth that pairs beautifully with the sweet peach."
+          },
+          {
+            "title": "Adjust and serve",
+            "text": "Taste and adjust sweetness or ginger intensity. Serve immediately."
+          }
+        ]
       },
       {
         "name": "Peanut Butter Banana Smoothie",
@@ -178,7 +344,21 @@
           "1 tbsp cocoa powder (optional)",
           "4 ice cubes"
         ],
-        "prep": "Add milk to blender. Add frozen banana, peanut butter, honey, and vanilla. Add cocoa powder if making a chocolate version. Add ice. Blend on high 60 seconds until thick and creamy. This smoothie is filling enough to be a meal replacement. If too thick add more milk. If not thick enough add more frozen banana. Serve immediately."
+        "prep": "Add milk to blender. Add frozen banana, peanut butter, honey, and vanilla. Add cocoa powder if making a chocolate version. Add ice. Blend on high 60 seconds until thick and creamy. This smoothie is filling enough to be a meal replacement. If too thick add more milk. If not thick enough add more frozen banana. Serve immediately.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add milk to blender. Add frozen banana, peanut butter, honey, and vanilla. Add cocoa powder if making a chocolate version. Add ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until thick and creamy. This smoothie is filling enough to be a meal replacement."
+          },
+          {
+            "title": "Adjust and serve",
+            "text": "If too thick add more milk. If not thick enough add more frozen banana. Serve immediately."
+          }
+        ]
       },
       {
         "name": "Raspberry Lemonade Smoothie",
@@ -192,7 +372,21 @@
           "½ cup vanilla yogurt",
           "½ cup ice"
         ],
-        "prep": "Add water or coconut water and yogurt to blender. Add frozen raspberries and banana. Add lemon juice and honey. Add ice. Blend on high 60 seconds until smooth. This has the bright tart flavor of raspberry lemonade in smoothie form. Taste and adjust — add more lemon for tartness or honey for sweetness. Serve in tall glasses."
+        "prep": "Add water or coconut water and yogurt to blender. Add frozen raspberries and banana. Add lemon juice and honey. Add ice. Blend on high 60 seconds until smooth. This has the bright tart flavor of raspberry lemonade in smoothie form. Taste and adjust — add more lemon for tartness or honey for sweetness. Serve in tall glasses.",
+        "steps": [
+          {
+            "title": "Add the ingredients",
+            "text": "Add water or coconut water and yogurt to blender. Add frozen raspberries and banana. Add lemon juice and honey. Add ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until smooth. This has the bright tart flavor of raspberry lemonade in smoothie form."
+          },
+          {
+            "title": "Adjust and serve",
+            "text": "Taste and adjust — add more lemon for tartness or honey for sweetness. Serve in tall glasses."
+          }
+        ]
       },
       {
         "name": "Spinach Apple Smoothie",
@@ -207,7 +401,25 @@
           "1-inch fresh ginger",
           "½ cup ice"
         ],
-        "prep": "Add apple juice to blender. Add spinach and blend until completely smooth. Add apple chunks, frozen banana, lemon juice, flaxseed, and ginger. Add ice. Blend on high 60 seconds. The green apple gives this smoothie a bright tart flavor that balances the banana. The flaxseed adds omega-3 fatty acids and fiber. Serve immediately."
+        "prep": "Add apple juice to blender. Add spinach and blend until completely smooth. Add apple chunks, frozen banana, lemon juice, flaxseed, and ginger. Add ice. Blend on high 60 seconds. The green apple gives this smoothie a bright tart flavor that balances the banana. The flaxseed adds omega-3 fatty acids and fiber. Serve immediately.",
+        "steps": [
+          {
+            "title": "Blend the spinach",
+            "text": "Add apple juice to blender. Add spinach and blend until completely smooth."
+          },
+          {
+            "title": "Add the fruit",
+            "text": "Add apple chunks, frozen banana, lemon juice, flaxseed, and ginger. Add ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds. The green apple gives this smoothie a bright tart flavor that balances the banana. The flaxseed adds omega-3 fatty acids and fiber."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately."
+          }
+        ]
       },
       {
         "name": "Watermelon Mint Smoothie",
@@ -220,7 +432,25 @@
           "1 tbsp honey",
           "1 cup ice"
         ],
-        "prep": "Add watermelon and lime juice to blender and blend 30 seconds. Add frozen strawberries, mint leaves, honey, and ice. Blend on high 60 seconds until completely smooth. This is an incredibly refreshing summer smoothie. Taste and adjust sweetness or mint intensity. Serve in tall glasses over extra ice. Garnish with a sprig of mint."
+        "prep": "Add watermelon and lime juice to blender and blend 30 seconds. Add frozen strawberries, mint leaves, honey, and ice. Blend on high 60 seconds until completely smooth. This is an incredibly refreshing summer smoothie. Taste and adjust sweetness or mint intensity. Serve in tall glasses over extra ice. Garnish with a sprig of mint.",
+        "steps": [
+          {
+            "title": "Blend the watermelon",
+            "text": "Add watermelon and lime juice to blender and blend 30 seconds."
+          },
+          {
+            "title": "Add the rest",
+            "text": "Add frozen strawberries, mint leaves, honey, and ice."
+          },
+          {
+            "title": "Blend the smoothie",
+            "text": "Blend on high 60 seconds until completely smooth. This is an incredibly refreshing summer smoothie."
+          },
+          {
+            "title": "Adjust and serve",
+            "text": "Taste and adjust sweetness or mint intensity. Serve in tall glasses over extra ice. Garnish with a sprig of mint."
+          }
+        ]
       }
     ]
   },
@@ -240,7 +470,21 @@
           "Ice",
           "Lemon twist or green olive to garnish"
         ],
-        "prep": "Fill a mixing glass with ice. Add gin or vodka and vermouth. Stir with a bar spoon for 30 seconds until well chilled — do not shake a martini or it will become cloudy. Strain into a chilled martini glass. Garnish with a lemon twist or olive. For a drier martini reduce the vermouth. For a dirty martini add a splash of olive brine."
+        "prep": "Fill a mixing glass with ice. Add gin or vodka and vermouth. Stir with a bar spoon for 30 seconds until well chilled — do not shake a martini or it will become cloudy. Strain into a chilled martini glass. Garnish with a lemon twist or olive. For a drier martini reduce the vermouth. For a dirty martini add a splash of olive brine.",
+        "steps": [
+          {
+            "title": "Stir the drink",
+            "text": "Fill a mixing glass with ice. Add gin or vodka and vermouth. Stir with a bar spoon for 30 seconds until well chilled — do not shake a martini or it will become cloudy."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Strain into a chilled martini glass. Garnish with a lemon twist or olive."
+          },
+          {
+            "title": "Vary the martini",
+            "text": "For a drier martini reduce the vermouth. For a dirty martini add a splash of olive brine."
+          }
+        ]
       },
       {
         "id": "ck2",
@@ -253,7 +497,21 @@
           "Large ice cube",
           "Orange peel and cherry to garnish"
         ],
-        "prep": "Place sugar cube in a rocks glass and saturate with bitters. Muddle until dissolved. Add a large ice cube. Pour whiskey over. Stir gently 10–15 seconds. Express orange peel over the glass by holding it peel-side down and giving it a firm twist to release the oils. Run peel around the rim and drop in. Add a cherry to garnish."
+        "prep": "Place sugar cube in a rocks glass and saturate with bitters. Muddle until dissolved. Add a large ice cube. Pour whiskey over. Stir gently 10–15 seconds. Express orange peel over the glass by holding it peel-side down and giving it a firm twist to release the oils. Run peel around the rim and drop in. Add a cherry to garnish.",
+        "steps": [
+          {
+            "title": "Muddle the sugar",
+            "text": "Place sugar cube in a rocks glass and saturate with bitters. Muddle until dissolved."
+          },
+          {
+            "title": "Build the drink",
+            "text": "Add a large ice cube. Pour whiskey over. Stir gently 10–15 seconds."
+          },
+          {
+            "title": "Garnish with orange",
+            "text": "Express orange peel over the glass by holding it peel-side down and giving it a firm twist to release the oils. Run peel around the rim and drop in. Add a cherry to garnish."
+          }
+        ]
       },
       {
         "id": "ck3",
@@ -266,7 +524,21 @@
           "Large ice cube",
           "Orange slice or peel to garnish"
         ],
-        "prep": "Fill a rocks glass with a large ice cube. Pour gin, sweet vermouth, and Campari directly into the glass. Stir gently with a bar spoon for 20 seconds. Garnish with an orange slice or expressed orange peel. The Negroni is perfectly balanced — equal parts of each ingredient is essential. Do not adjust the ratios or you lose the balance."
+        "prep": "Fill a rocks glass with a large ice cube. Pour gin, sweet vermouth, and Campari directly into the glass. Stir gently with a bar spoon for 20 seconds. Garnish with an orange slice or expressed orange peel. The Negroni is perfectly balanced — equal parts of each ingredient is essential. Do not adjust the ratios or you lose the balance.",
+        "steps": [
+          {
+            "title": "Build the drink",
+            "text": "Fill a rocks glass with a large ice cube. Pour gin, sweet vermouth, and Campari directly into the glass."
+          },
+          {
+            "title": "Stir and garnish",
+            "text": "Stir gently with a bar spoon for 20 seconds. Garnish with an orange slice or expressed orange peel."
+          },
+          {
+            "title": "Keep it balanced",
+            "text": "The Negroni is perfectly balanced — equal parts of each ingredient is essential. Do not adjust the ratios or you lose the balance."
+          }
+        ]
       },
       {
         "id": "ck4",
@@ -280,7 +552,17 @@
           "Ice",
           "Cherry and orange slice to garnish"
         ],
-        "prep": "If using egg white, add all ingredients to a shaker without ice and dry shake vigorously 15 seconds to emulsify. Then add ice and shake again hard for 15 seconds. If not using egg white, just add all ingredients to a shaker with ice and shake well. Strain into a rocks glass over fresh ice. Garnish with a cherry and orange slice. The egg white creates a silky texture and beautiful foam."
+        "prep": "If using egg white, add all ingredients to a shaker without ice and dry shake vigorously 15 seconds to emulsify. Then add ice and shake again hard for 15 seconds. If not using egg white, just add all ingredients to a shaker with ice and shake well. Strain into a rocks glass over fresh ice. Garnish with a cherry and orange slice. The egg white creates a silky texture and beautiful foam.",
+        "steps": [
+          {
+            "title": "Shake the drink",
+            "text": "If using egg white, add all ingredients to a shaker without ice and dry shake vigorously 15 seconds to emulsify. Then add ice and shake again hard for 15 seconds. If not using egg white, just add all ingredients to a shaker with ice and shake well."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Strain into a rocks glass over fresh ice. Garnish with a cherry and orange slice. The egg white creates a silky texture and beautiful foam."
+          }
+        ]
       },
       {
         "id": "ck5",
@@ -293,7 +575,17 @@
           "Ice",
           "Maraschino cherry to garnish"
         ],
-        "prep": "Fill a mixing glass with ice. Add whiskey, sweet vermouth, and bitters. Stir with a bar spoon for 30 seconds until well chilled. Strain into a chilled coupe or martini glass. Garnish with a maraschino cherry. A Manhattan is always stirred never shaken — shaking dilutes it too much and makes it cloudy."
+        "prep": "Fill a mixing glass with ice. Add whiskey, sweet vermouth, and bitters. Stir with a bar spoon for 30 seconds until well chilled. Strain into a chilled coupe or martini glass. Garnish with a maraschino cherry. A Manhattan is always stirred never shaken — shaking dilutes it too much and makes it cloudy.",
+        "steps": [
+          {
+            "title": "Stir the drink",
+            "text": "Fill a mixing glass with ice. Add whiskey, sweet vermouth, and bitters. Stir with a bar spoon for 30 seconds until well chilled."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Strain into a chilled coupe or martini glass. Garnish with a maraschino cherry. A Manhattan is always stirred never shaken — shaking dilutes it too much and makes it cloudy."
+          }
+        ]
       }
     ]
   },
@@ -315,7 +607,21 @@
           "Ice",
           "Lime wheel to garnish"
         ],
-        "prep": "Rub a lime wedge around the rim of a rocks glass. Dip rim in salt and set aside. Fill a cocktail shaker with ice. Add tequila, Cointreau, and fresh lime juice. Shake hard for 15 seconds until very cold. Fill glass with fresh ice. Strain margarita over ice. Garnish with a lime wheel. Always use fresh lime juice — bottled juice makes a noticeably inferior margarita."
+        "prep": "Rub a lime wedge around the rim of a rocks glass. Dip rim in salt and set aside. Fill a cocktail shaker with ice. Add tequila, Cointreau, and fresh lime juice. Shake hard for 15 seconds until very cold. Fill glass with fresh ice. Strain margarita over ice. Garnish with a lime wheel. Always use fresh lime juice — bottled juice makes a noticeably inferior margarita.",
+        "steps": [
+          {
+            "title": "Rim the glass",
+            "text": "Rub a lime wedge around the rim of a rocks glass. Dip rim in salt and set aside."
+          },
+          {
+            "title": "Shake the drink",
+            "text": "Fill a cocktail shaker with ice. Add tequila, Cointreau, and fresh lime juice. Shake hard for 15 seconds until very cold."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Fill glass with fresh ice. Strain margarita over ice. Garnish with a lime wheel. Always use fresh lime juice — bottled juice makes a noticeably inferior margarita."
+          }
+        ]
       },
       {
         "id": "mg2",
@@ -331,7 +637,21 @@
           "Salt rim optional",
           "Strawberry to garnish"
         ],
-        "prep": "Muddle fresh strawberries with sugar in a shaker until broken down. Add tequila, triple sec, and lime juice. Fill with ice and shake vigorously 15 seconds. Strain over fresh ice in a salted or unsalted glass. Garnish with a fresh strawberry. For a frozen version blend all ingredients with 1 cup of ice instead of shaking."
+        "prep": "Muddle fresh strawberries with sugar in a shaker until broken down. Add tequila, triple sec, and lime juice. Fill with ice and shake vigorously 15 seconds. Strain over fresh ice in a salted or unsalted glass. Garnish with a fresh strawberry. For a frozen version blend all ingredients with 1 cup of ice instead of shaking.",
+        "steps": [
+          {
+            "title": "Muddle the strawberries",
+            "text": "Muddle fresh strawberries with sugar in a shaker until broken down. Add tequila, triple sec, and lime juice."
+          },
+          {
+            "title": "Shake the drink",
+            "text": "Fill with ice and shake vigorously 15 seconds."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Strain over fresh ice in a salted or unsalted glass. Garnish with a fresh strawberry. For a frozen version blend all ingredients with 1 cup of ice instead of shaking."
+          }
+        ]
       },
       {
         "id": "mg3",
@@ -346,7 +666,25 @@
           "Salt for rims",
           "Lime wheels to garnish"
         ],
-        "prep": "Salt the rims of two glasses and set aside. Add tequila, triple sec, lime juice, sugar, and ice to a blender. Blend on high until completely smooth. The mixture should be thick enough to mound slightly. Pour into salted glasses. Garnish with lime wheels. If too thin add more ice and blend again. If too thick add a splash of water."
+        "prep": "Salt the rims of two glasses and set aside. Add tequila, triple sec, lime juice, sugar, and ice to a blender. Blend on high until completely smooth. The mixture should be thick enough to mound slightly. Pour into salted glasses. Garnish with lime wheels. If too thin add more ice and blend again. If too thick add a splash of water.",
+        "steps": [
+          {
+            "title": "Rim the glasses",
+            "text": "Salt the rims of two glasses and set aside."
+          },
+          {
+            "title": "Blend the drink",
+            "text": "Add tequila, triple sec, lime juice, sugar, and ice to a blender. Blend on high until completely smooth. The mixture should be thick enough to mound slightly."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Pour into salted glasses. Garnish with lime wheels."
+          },
+          {
+            "title": "Adjust the texture",
+            "text": "If too thin add more ice and blend again. If too thick add a splash of water."
+          }
+        ]
       },
       {
         "id": "mg4",
@@ -361,7 +699,21 @@
           "Ice",
           "Jalapeño slice and lime to garnish"
         ],
-        "prep": "Muddle jalapeño slices in the bottom of a shaker — 2 slices for mild, 3 for hot. Add tequila, triple sec, and lime juice. Fill with ice and shake hard 15 seconds. Double strain through a fine mesh strainer into a Tajin or salt rimmed glass over fresh ice. Garnish with a jalapeño slice and lime wheel. Double straining removes jalapeño seeds and pulp for a cleaner drink."
+        "prep": "Muddle jalapeño slices in the bottom of a shaker — 2 slices for mild, 3 for hot. Add tequila, triple sec, and lime juice. Fill with ice and shake hard 15 seconds. Double strain through a fine mesh strainer into a Tajin or salt rimmed glass over fresh ice. Garnish with a jalapeño slice and lime wheel. Double straining removes jalapeño seeds and pulp for a cleaner drink.",
+        "steps": [
+          {
+            "title": "Muddle the jalapeño",
+            "text": "Muddle jalapeño slices in the bottom of a shaker — 2 slices for mild, 3 for hot."
+          },
+          {
+            "title": "Shake the drink",
+            "text": "Add tequila, triple sec, and lime juice. Fill with ice and shake hard 15 seconds."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Double strain through a fine mesh strainer into a Tajin or salt rimmed glass over fresh ice. Garnish with a jalapeño slice and lime wheel. Double straining removes jalapeño seeds and pulp for a cleaner drink."
+          }
+        ]
       },
       {
         "id": "mg5",
@@ -376,7 +728,21 @@
           "Ice",
           "Mango slice and lime to garnish"
         ],
-        "prep": "Rim a glass with Tajin by rubbing lime around the edge and dipping in Tajin. Fill shaker with ice. Add tequila, triple sec, lime juice, and mango puree. Shake vigorously 15 seconds. Strain over fresh ice in rimmed glass. Garnish with a mango slice and lime wheel. For best results use fresh ripe mango blended smooth rather than bottled mango juice."
+        "prep": "Rim a glass with Tajin by rubbing lime around the edge and dipping in Tajin. Fill shaker with ice. Add tequila, triple sec, lime juice, and mango puree. Shake vigorously 15 seconds. Strain over fresh ice in rimmed glass. Garnish with a mango slice and lime wheel. For best results use fresh ripe mango blended smooth rather than bottled mango juice.",
+        "steps": [
+          {
+            "title": "Rim the glass",
+            "text": "Rim a glass with Tajin by rubbing lime around the edge and dipping in Tajin."
+          },
+          {
+            "title": "Shake the drink",
+            "text": "Fill shaker with ice. Add tequila, triple sec, lime juice, and mango puree. Shake vigorously 15 seconds."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Strain over fresh ice in rimmed glass. Garnish with a mango slice and lime wheel. For best results use fresh ripe mango blended smooth rather than bottled mango juice."
+          }
+        ]
       }
     ]
   },
@@ -397,7 +763,21 @@
           "Ice",
           "Lime wedge and fresh mint to garnish"
         ],
-        "prep": "Fill a copper mug or rocks glass with ice. Pour vodka over ice. Add fresh lime juice. Top with ginger beer — pour gently to preserve the fizz. Give it one gentle stir. Garnish with a lime wedge and a sprig of fresh mint. Use a good quality spicy ginger beer for the best flavor. The copper mug keeps the drink colder longer."
+        "prep": "Fill a copper mug or rocks glass with ice. Pour vodka over ice. Add fresh lime juice. Top with ginger beer — pour gently to preserve the fizz. Give it one gentle stir. Garnish with a lime wedge and a sprig of fresh mint. Use a good quality spicy ginger beer for the best flavor. The copper mug keeps the drink colder longer.",
+        "steps": [
+          {
+            "title": "Build the drink",
+            "text": "Fill a copper mug or rocks glass with ice. Pour vodka over ice. Add fresh lime juice."
+          },
+          {
+            "title": "Add the ginger beer",
+            "text": "Top with ginger beer — pour gently to preserve the fizz. Give it one gentle stir."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with a lime wedge and a sprig of fresh mint. Use a good quality spicy ginger beer for the best flavor. The copper mug keeps the drink colder longer."
+          }
+        ]
       },
       {
         "id": "md2",
@@ -410,7 +790,21 @@
           "Lime wedge",
           "Optional: cucumber slice, rosemary sprig"
         ],
-        "prep": "Fill a tall glass or wine glass with ice. Pour gin over ice. Top with tonic water — pour slowly down the side of the glass to preserve carbonation. Squeeze a lime wedge over and drop in. Garnish with cucumber or rosemary if desired. The quality of the tonic water matters as much as the gin — use a premium tonic for a noticeably better drink."
+        "prep": "Fill a tall glass or wine glass with ice. Pour gin over ice. Top with tonic water — pour slowly down the side of the glass to preserve carbonation. Squeeze a lime wedge over and drop in. Garnish with cucumber or rosemary if desired. The quality of the tonic water matters as much as the gin — use a premium tonic for a noticeably better drink.",
+        "steps": [
+          {
+            "title": "Build the drink",
+            "text": "Fill a tall glass or wine glass with ice. Pour gin over ice."
+          },
+          {
+            "title": "Add the tonic",
+            "text": "Top with tonic water — pour slowly down the side of the glass to preserve carbonation."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Squeeze a lime wedge over and drop in. Garnish with cucumber or rosemary if desired. The quality of the tonic water matters as much as the gin — use a premium tonic for a noticeably better drink."
+          }
+        ]
       },
       {
         "id": "md3",
@@ -423,7 +817,21 @@
           "Ice",
           "Lime wedge to garnish"
         ],
-        "prep": "Fill a tall glass with ice. Pour ginger beer over ice. Squeeze lime juice in. Slowly pour dark rum over the back of a spoon so it floats on top of the ginger beer — this layered presentation is the signature of a Dark and Stormy. Garnish with a lime wedge. Goslings Black Seal rum is the traditional choice. Stir before drinking."
+        "prep": "Fill a tall glass with ice. Pour ginger beer over ice. Squeeze lime juice in. Slowly pour dark rum over the back of a spoon so it floats on top of the ginger beer — this layered presentation is the signature of a Dark and Stormy. Garnish with a lime wedge. Goslings Black Seal rum is the traditional choice. Stir before drinking.",
+        "steps": [
+          {
+            "title": "Build the drink",
+            "text": "Fill a tall glass with ice. Pour ginger beer over ice. Squeeze lime juice in."
+          },
+          {
+            "title": "Float the rum",
+            "text": "Slowly pour dark rum over the back of a spoon so it floats on top of the ginger beer — this layered presentation is the signature of a Dark and Stormy."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with a lime wedge. Goslings Black Seal rum is the traditional choice. Stir before drinking."
+          }
+        ]
       },
       {
         "id": "md4",
@@ -438,7 +846,25 @@
           "Ice",
           "Grapefruit slice to garnish"
         ],
-        "prep": "Rim a tall glass with Tajin or salt. Fill with ice. Pour tequila and lime juice over ice. Add a pinch of salt. Top with fresh grapefruit juice or grapefruit soda. Stir gently. Garnish with a grapefruit slice. The Paloma is Mexico's most popular cocktail — arguably more beloved there than the margarita. Fresh grapefruit juice is far superior to grapefruit soda."
+        "prep": "Rim a tall glass with Tajin or salt. Fill with ice. Pour tequila and lime juice over ice. Add a pinch of salt. Top with fresh grapefruit juice or grapefruit soda. Stir gently. Garnish with a grapefruit slice. The Paloma is Mexico's most popular cocktail — arguably more beloved there than the margarita. Fresh grapefruit juice is far superior to grapefruit soda.",
+        "steps": [
+          {
+            "title": "Rim the glass",
+            "text": "Rim a tall glass with Tajin or salt."
+          },
+          {
+            "title": "Build the drink",
+            "text": "Fill with ice. Pour tequila and lime juice over ice. Add a pinch of salt."
+          },
+          {
+            "title": "Top with grapefruit",
+            "text": "Top with fresh grapefruit juice or grapefruit soda. Stir gently."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with a grapefruit slice. The Paloma is Mexico's most popular cocktail — arguably more beloved there than the margarita. Fresh grapefruit juice is far superior to grapefruit soda."
+          }
+        ]
       },
       {
         "id": "md5",
@@ -451,7 +877,21 @@
           "Ice",
           "Orange slice and green olive to garnish"
         ],
-        "prep": "Fill a large wine glass with ice. Pour prosecco first — always add sparkling wine before liqueur to preserve bubbles. Add Aperol. Top with a splash of soda water. Give it one gentle stir. Garnish with a slice of orange and a green olive on a cocktail pick. The ratio 3-2-1 is the classic formula — 3 parts prosecco, 2 parts Aperol, 1 part soda."
+        "prep": "Fill a large wine glass with ice. Pour prosecco first — always add sparkling wine before liqueur to preserve bubbles. Add Aperol. Top with a splash of soda water. Give it one gentle stir. Garnish with a slice of orange and a green olive on a cocktail pick. The ratio 3-2-1 is the classic formula — 3 parts prosecco, 2 parts Aperol, 1 part soda.",
+        "steps": [
+          {
+            "title": "Build the drink",
+            "text": "Fill a large wine glass with ice. Pour prosecco first — always add sparkling wine before liqueur to preserve bubbles. Add Aperol."
+          },
+          {
+            "title": "Top and stir",
+            "text": "Top with a splash of soda water. Give it one gentle stir."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with a slice of orange and a green olive on a cocktail pick. The ratio 3-2-1 is the classic formula — 3 parts prosecco, 2 parts Aperol, 1 part soda."
+          }
+        ]
       }
     ]
   },
@@ -470,7 +910,21 @@
           "1–2 tbsp MCT oil or coconut oil",
           "Optional: collagen powder, cinnamon, vanilla"
         ],
-        "prep": "Brew strong coffee. Add hot coffee, butter, and MCT oil to a blender. Blend on high 30 seconds until frothy and emulsified. Pour into a mug and serve immediately."
+        "prep": "Brew strong coffee. Add hot coffee, butter, and MCT oil to a blender. Blend on high 30 seconds until frothy and emulsified. Pour into a mug and serve immediately.",
+        "steps": [
+          {
+            "title": "Brew the coffee",
+            "text": "Brew strong coffee."
+          },
+          {
+            "title": "Blend the coffee",
+            "text": "Add hot coffee, butter, and MCT oil to a blender. Blend on high 30 seconds until frothy and emulsified."
+          },
+          {
+            "title": "Serve",
+            "text": "Pour into a mug and serve immediately."
+          }
+        ]
       },
       {
         "name": "Cold Brew Coffee",
@@ -480,7 +934,21 @@
           "4 cups (960 ml) cold filtered water",
           "Milk or cream to serve"
         ],
-        "prep": "Combine coarsely ground coffee and cold water in a large jar or pitcher. Stir to make sure all grounds are wet. Cover and refrigerate 12–24 hours — 18 hours is the sweet spot. Longer steeping produces a stronger more concentrated brew. Strain through a fine mesh sieve lined with cheesecloth or a coffee filter. Pour slowly — do not press or squeeze the grounds or the coffee will turn bitter. Store strained cold brew in the refrigerator up to 2 weeks. Serve over ice with milk or cream."
+        "prep": "Combine coarsely ground coffee and cold water in a large jar or pitcher. Stir to make sure all grounds are wet. Cover and refrigerate 12–24 hours — 18 hours is the sweet spot. Longer steeping produces a stronger more concentrated brew. Strain through a fine mesh sieve lined with cheesecloth or a coffee filter. Pour slowly — do not press or squeeze the grounds or the coffee will turn bitter. Store strained cold brew in the refrigerator up to 2 weeks. Serve over ice with milk or cream.",
+        "steps": [
+          {
+            "title": "Steep the coffee",
+            "text": "Combine coarsely ground coffee and cold water in a large jar or pitcher. Stir to make sure all grounds are wet. Cover and refrigerate 12–24 hours — 18 hours is the sweet spot. Longer steeping produces a stronger more concentrated brew."
+          },
+          {
+            "title": "Strain the brew",
+            "text": "Strain through a fine mesh sieve lined with cheesecloth or a coffee filter. Pour slowly — do not press or squeeze the grounds or the coffee will turn bitter."
+          },
+          {
+            "title": "Store and serve",
+            "text": "Store strained cold brew in the refrigerator up to 2 weeks. Serve over ice with milk or cream."
+          }
+        ]
       },
       {
         "name": "Dalgona Coffee",
@@ -492,7 +960,17 @@
           "1½ cups milk per serving",
           "Ice cubes"
         ],
-        "prep": "Combine instant coffee, sugar, and hot water in a bowl. Beat vigorously until thick, pale, and fluffy — about 2 minutes with a hand mixer or 8–10 minutes by hand. The mixture should hold stiff peaks. Fill two glasses with ice and milk. Spoon the whipped coffee mixture on top. Stir before drinking."
+        "prep": "Combine instant coffee, sugar, and hot water in a bowl. Beat vigorously until thick, pale, and fluffy — about 2 minutes with a hand mixer or 8–10 minutes by hand. The mixture should hold stiff peaks. Fill two glasses with ice and milk. Spoon the whipped coffee mixture on top. Stir before drinking.",
+        "steps": [
+          {
+            "title": "Whip the coffee",
+            "text": "Combine instant coffee, sugar, and hot water in a bowl. Beat vigorously until thick, pale, and fluffy — about 2 minutes with a hand mixer or 8–10 minutes by hand. The mixture should hold stiff peaks."
+          },
+          {
+            "title": "Assemble the drink",
+            "text": "Fill two glasses with ice and milk. Spoon the whipped coffee mixture on top. Stir before drinking."
+          }
+        ]
       },
       {
         "name": "Irish Coffee",
@@ -504,7 +982,21 @@
           "Heavy cream, lightly whipped",
           "Freshly grated nutmeg (optional)"
         ],
-        "prep": "Preheat a glass mug. Add brown sugar. Pour hot coffee over sugar and stir. Add Irish whiskey. Hold a spoon upside down and slowly pour whipped cream over the back so it floats on top. Sip coffee through the cream layer."
+        "prep": "Preheat a glass mug. Add brown sugar. Pour hot coffee over sugar and stir. Add Irish whiskey. Hold a spoon upside down and slowly pour whipped cream over the back so it floats on top. Sip coffee through the cream layer.",
+        "steps": [
+          {
+            "title": "Prepare the mug",
+            "text": "Preheat a glass mug. Add brown sugar."
+          },
+          {
+            "title": "Add the whiskey",
+            "text": "Pour hot coffee over sugar and stir. Add Irish whiskey."
+          },
+          {
+            "title": "Top with cream",
+            "text": "Hold a spoon upside down and slowly pour whipped cream over the back so it floats on top. Sip coffee through the cream layer."
+          }
+        ]
       },
       {
         "name": "Vietnamese Iced Coffee",
@@ -515,7 +1007,21 @@
           "Hot water",
           "Lots of ice"
         ],
-        "prep": "Add condensed milk to the bottom of a glass. Set a Vietnamese phin filter on top. Add coffee to the filter chamber. Pour hot water to bloom 30 seconds then fill the chamber. Allow coffee to drip slowly — 4–5 minutes. Remove filter. Stir condensed milk and coffee together. Pour over a glass full of ice and stir vigorously."
+        "prep": "Add condensed milk to the bottom of a glass. Set a Vietnamese phin filter on top. Add coffee to the filter chamber. Pour hot water to bloom 30 seconds then fill the chamber. Allow coffee to drip slowly — 4–5 minutes. Remove filter. Stir condensed milk and coffee together. Pour over a glass full of ice and stir vigorously.",
+        "steps": [
+          {
+            "title": "Set up the filter",
+            "text": "Add condensed milk to the bottom of a glass. Set a Vietnamese phin filter on top. Add coffee to the filter chamber."
+          },
+          {
+            "title": "Drip the coffee",
+            "text": "Pour hot water to bloom 30 seconds then fill the chamber. Allow coffee to drip slowly — 4–5 minutes."
+          },
+          {
+            "title": "Mix and serve",
+            "text": "Remove filter. Stir condensed milk and coffee together. Pour over a glass full of ice and stir vigorously."
+          }
+        ]
       }
     ]
   },
@@ -533,7 +1039,21 @@
           "1–2 shots freshly brewed hot espresso",
           "Amaretti cookies or chocolate shavings (optional)"
         ],
-        "prep": "Place gelato in a small chilled glass. Brew espresso shots. Pour the hot espresso directly over the cold gelato immediately before serving. The contrast of hot and cold, bitter and sweet is extraordinary. Serve immediately with amaretti cookies on the side."
+        "prep": "Place gelato in a small chilled glass. Brew espresso shots. Pour the hot espresso directly over the cold gelato immediately before serving. The contrast of hot and cold, bitter and sweet is extraordinary. Serve immediately with amaretti cookies on the side.",
+        "steps": [
+          {
+            "title": "Prepare the gelato",
+            "text": "Place gelato in a small chilled glass."
+          },
+          {
+            "title": "Brew the espresso",
+            "text": "Brew espresso shots."
+          },
+          {
+            "title": "Pour and serve",
+            "text": "Pour the hot espresso directly over the cold gelato immediately before serving. The contrast of hot and cold, bitter and sweet is extraordinary. Serve immediately with amaretti cookies on the side."
+          }
+        ]
       },
       {
         "name": "Cappuccino",
@@ -543,7 +1063,21 @@
           "4 oz (120 ml) whole milk",
           "Cocoa powder or cinnamon for dusting (optional)"
         ],
-        "prep": "Brew two shots of espresso into a prewarmed small cup. Steam milk to 150°F (65°C) creating stiff microfoam. Pour a small amount of liquid milk over the espresso then spoon the stiff foam on top filling the cup. Dust with cocoa powder or cinnamon. A traditional cappuccino is equal parts espresso, steamed milk, and foam."
+        "prep": "Brew two shots of espresso into a prewarmed small cup. Steam milk to 150°F (65°C) creating stiff microfoam. Pour a small amount of liquid milk over the espresso then spoon the stiff foam on top filling the cup. Dust with cocoa powder or cinnamon. A traditional cappuccino is equal parts espresso, steamed milk, and foam.",
+        "steps": [
+          {
+            "title": "Brew the espresso",
+            "text": "Brew two shots of espresso into a prewarmed small cup."
+          },
+          {
+            "title": "Steam the milk",
+            "text": "Steam milk to 150°F (65°C) creating stiff microfoam."
+          },
+          {
+            "title": "Assemble the cappuccino",
+            "text": "Pour a small amount of liquid milk over the espresso then spoon the stiff foam on top filling the cup. Dust with cocoa powder or cinnamon. A traditional cappuccino is equal parts espresso, steamed milk, and foam."
+          }
+        ]
       },
       {
         "name": "Cinnamon Dolce Latte",
@@ -555,7 +1089,21 @@
           "Whipped cream",
           "Cinnamon sugar for topping"
         ],
-        "prep": "Make cinnamon dolce syrup by simmering sugar, water, and cinnamon until dissolved. Add vanilla. Cool. Add 2 tbsp syrup to a mug. Brew espresso over syrup. Steam milk and pour over. Top with whipped cream and cinnamon sugar."
+        "prep": "Make cinnamon dolce syrup by simmering sugar, water, and cinnamon until dissolved. Add vanilla. Cool. Add 2 tbsp syrup to a mug. Brew espresso over syrup. Steam milk and pour over. Top with whipped cream and cinnamon sugar.",
+        "steps": [
+          {
+            "title": "Make the syrup",
+            "text": "Make cinnamon dolce syrup by simmering sugar, water, and cinnamon until dissolved. Add vanilla. Cool."
+          },
+          {
+            "title": "Brew the espresso",
+            "text": "Add 2 tbsp syrup to a mug. Brew espresso over syrup."
+          },
+          {
+            "title": "Add milk and topping",
+            "text": "Steam milk and pour over. Top with whipped cream and cinnamon sugar."
+          }
+        ]
       },
       {
         "name": "Classic Latte",
@@ -565,7 +1113,21 @@
           "8 oz (240 ml) whole milk",
           "1–2 tsp sugar or simple syrup (optional)"
         ],
-        "prep": "Brew two shots of espresso into a prewarmed cup. Steam milk using an espresso machine steam wand until temperature reaches 150°F (65°C) — the milk should be silky with microfoam, not large bubbles. Hold the steam wand just below the surface at the beginning to create foam, then submerge to heat. Tap the pitcher on the counter and swirl to integrate. Pour steamed milk over espresso holding back foam with a spoon then spooning foam on top."
+        "prep": "Brew two shots of espresso into a prewarmed cup. Steam milk using an espresso machine steam wand until temperature reaches 150°F (65°C) — the milk should be silky with microfoam, not large bubbles. Hold the steam wand just below the surface at the beginning to create foam, then submerge to heat. Tap the pitcher on the counter and swirl to integrate. Pour steamed milk over espresso holding back foam with a spoon then spooning foam on top.",
+        "steps": [
+          {
+            "title": "Brew the espresso",
+            "text": "Brew two shots of espresso into a prewarmed cup."
+          },
+          {
+            "title": "Steam the milk",
+            "text": "Steam milk using an espresso machine steam wand until temperature reaches 150°F (65°C) — the milk should be silky with microfoam, not large bubbles. Hold the steam wand just below the surface at the beginning to create foam, then submerge to heat. Tap the pitcher on the counter and swirl to integrate."
+          },
+          {
+            "title": "Pour the latte",
+            "text": "Pour steamed milk over espresso holding back foam with a spoon then spooning foam on top."
+          }
+        ]
       },
       {
         "name": "Cortado",
@@ -575,7 +1137,21 @@
           "2 oz warm steamed milk",
           "No foam"
         ],
-        "prep": "Brew two shots of espresso. Steam a small amount of milk to 140°F with very little foam. Pour equal parts steamed milk directly into the espresso. A cortado is defined by its 1:1 ratio of espresso to milk served in a small 4 oz glass."
+        "prep": "Brew two shots of espresso. Steam a small amount of milk to 140°F with very little foam. Pour equal parts steamed milk directly into the espresso. A cortado is defined by its 1:1 ratio of espresso to milk served in a small 4 oz glass.",
+        "steps": [
+          {
+            "title": "Brew the espresso",
+            "text": "Brew two shots of espresso."
+          },
+          {
+            "title": "Steam the milk",
+            "text": "Steam a small amount of milk to 140°F with very little foam."
+          },
+          {
+            "title": "Pour and serve",
+            "text": "Pour equal parts steamed milk directly into the espresso. A cortado is defined by its 1:1 ratio of espresso to milk served in a small 4 oz glass."
+          }
+        ]
       },
       {
         "name": "Espresso Martini",
@@ -588,7 +1164,21 @@
           "Ice",
           "3 coffee beans to garnish"
         ],
-        "prep": "Brew espresso and cool slightly. Fill a cocktail shaker with ice. Add vodka, coffee liqueur, espresso, and simple syrup. Shake very vigorously 15–20 seconds. Double strain into chilled martini glasses. Garnish with 3 coffee beans."
+        "prep": "Brew espresso and cool slightly. Fill a cocktail shaker with ice. Add vodka, coffee liqueur, espresso, and simple syrup. Shake very vigorously 15–20 seconds. Double strain into chilled martini glasses. Garnish with 3 coffee beans.",
+        "steps": [
+          {
+            "title": "Brew the espresso",
+            "text": "Brew espresso and cool slightly."
+          },
+          {
+            "title": "Shake the drink",
+            "text": "Fill a cocktail shaker with ice. Add vodka, coffee liqueur, espresso, and simple syrup. Shake very vigorously 15–20 seconds."
+          },
+          {
+            "title": "Strain and garnish",
+            "text": "Double strain into chilled martini glasses. Garnish with 3 coffee beans."
+          }
+        ]
       },
       {
         "name": "Flat White",
@@ -597,7 +1187,21 @@
           "2 shots ristretto espresso",
           "4 oz (120 ml) whole milk"
         ],
-        "prep": "Brew ristretto shots — shorter pulls for sweeter more concentrated espresso. Steam milk to 140°F creating very fine velvety microfoam with almost no visible foam. Pour milk from low down in a continuous stream directly into the espresso."
+        "prep": "Brew ristretto shots — shorter pulls for sweeter more concentrated espresso. Steam milk to 140°F creating very fine velvety microfoam with almost no visible foam. Pour milk from low down in a continuous stream directly into the espresso.",
+        "steps": [
+          {
+            "title": "Brew the espresso",
+            "text": "Brew ristretto shots — shorter pulls for sweeter more concentrated espresso."
+          },
+          {
+            "title": "Steam the milk",
+            "text": "Steam milk to 140°F creating very fine velvety microfoam with almost no visible foam."
+          },
+          {
+            "title": "Pour the milk",
+            "text": "Pour milk from low down in a continuous stream directly into the espresso."
+          }
+        ]
       },
       {
         "name": "Iced Caramel Latte",
@@ -609,7 +1213,21 @@
           "Ice cubes",
           "Whipped cream (optional)"
         ],
-        "prep": "Brew espresso and allow to cool slightly. Fill a tall glass with ice. Pour caramel sauce over ice. Pour cooled espresso over caramel. Slowly pour milk over the espresso. Stir gently. Top with whipped cream and an extra drizzle of caramel sauce if desired."
+        "prep": "Brew espresso and allow to cool slightly. Fill a tall glass with ice. Pour caramel sauce over ice. Pour cooled espresso over caramel. Slowly pour milk over the espresso. Stir gently. Top with whipped cream and an extra drizzle of caramel sauce if desired.",
+        "steps": [
+          {
+            "title": "Brew the espresso",
+            "text": "Brew espresso and allow to cool slightly."
+          },
+          {
+            "title": "Build the drink",
+            "text": "Fill a tall glass with ice. Pour caramel sauce over ice. Pour cooled espresso over caramel. Slowly pour milk over the espresso."
+          },
+          {
+            "title": "Stir and top",
+            "text": "Stir gently. Top with whipped cream and an extra drizzle of caramel sauce if desired."
+          }
+        ]
       },
       {
         "name": "Mocha",
@@ -621,7 +1239,21 @@
           "Whipped cream",
           "Cocoa powder for dusting"
         ],
-        "prep": "Stir chocolate syrup into the bottom of a prewarmed mug. Brew espresso directly over the chocolate and stir to combine. Steam milk to 150°F with microfoam. Pour steamed milk over the espresso-chocolate mixture. Top with whipped cream and dust with cocoa powder."
+        "prep": "Stir chocolate syrup into the bottom of a prewarmed mug. Brew espresso directly over the chocolate and stir to combine. Steam milk to 150°F with microfoam. Pour steamed milk over the espresso-chocolate mixture. Top with whipped cream and dust with cocoa powder.",
+        "steps": [
+          {
+            "title": "Make the mocha base",
+            "text": "Stir chocolate syrup into the bottom of a prewarmed mug. Brew espresso directly over the chocolate and stir to combine."
+          },
+          {
+            "title": "Steam the milk",
+            "text": "Steam milk to 150°F with microfoam."
+          },
+          {
+            "title": "Pour and top",
+            "text": "Pour steamed milk over the espresso-chocolate mixture. Top with whipped cream and dust with cocoa powder."
+          }
+        ]
       }
     ]
   },
@@ -642,7 +1274,21 @@
           "1 tbsp honey",
           "¼ tsp vanilla"
         ],
-        "prep": "Steep Earl Grey and dried lavender in boiling water 4 minutes. Strain into a mug. Warm oat milk with honey and vanilla. Froth until foamy. Pour over tea."
+        "prep": "Steep Earl Grey and dried lavender in boiling water 4 minutes. Strain into a mug. Warm oat milk with honey and vanilla. Froth until foamy. Pour over tea.",
+        "steps": [
+          {
+            "title": "Steep the tea",
+            "text": "Steep Earl Grey and dried lavender in boiling water 4 minutes. Strain into a mug."
+          },
+          {
+            "title": "Prepare the milk",
+            "text": "Warm oat milk with honey and vanilla. Froth until foamy."
+          },
+          {
+            "title": "Pour and serve",
+            "text": "Pour over tea."
+          }
+        ]
       },
       {
         "name": "Homemade Masala Chai",
@@ -654,7 +1300,25 @@
           "4 cardamom pods crushed, 1 cinnamon stick, 4 cloves, ½-inch ginger, 4 peppercorns",
           "2 tbsp sugar"
         ],
-        "prep": "Combine water and all spices in a saucepan. Bring to a boil. Simmer 5 minutes. Add tea and simmer 2 more minutes. Add milk and sugar. Bring back to a gentle boil stirring constantly. Simmer 2 minutes. Strain into cups pressing on the solids. Serve immediately."
+        "prep": "Combine water and all spices in a saucepan. Bring to a boil. Simmer 5 minutes. Add tea and simmer 2 more minutes. Add milk and sugar. Bring back to a gentle boil stirring constantly. Simmer 2 minutes. Strain into cups pressing on the solids. Serve immediately.",
+        "steps": [
+          {
+            "title": "Simmer the spices",
+            "text": "Combine water and all spices in a saucepan. Bring to a boil. Simmer 5 minutes."
+          },
+          {
+            "title": "Add the tea",
+            "text": "Add tea and simmer 2 more minutes."
+          },
+          {
+            "title": "Add milk and sugar",
+            "text": "Add milk and sugar. Bring back to a gentle boil stirring constantly. Simmer 2 minutes."
+          },
+          {
+            "title": "Strain and serve",
+            "text": "Strain into cups pressing on the solids. Serve immediately."
+          }
+        ]
       },
       {
         "name": "Iced Green Tea Lemonade",
@@ -667,7 +1331,21 @@
           "Ice cubes",
           "Fresh mint and lemon slices to garnish"
         ],
-        "prep": "Brew green tea in hot water — not boiling. Steep 2–3 minutes. Remove bags. Add honey and stir. Cool then refrigerate. Add lemon juice and taste. Serve over ice with fresh mint and lemon slices."
+        "prep": "Brew green tea in hot water — not boiling. Steep 2–3 minutes. Remove bags. Add honey and stir. Cool then refrigerate. Add lemon juice and taste. Serve over ice with fresh mint and lemon slices.",
+        "steps": [
+          {
+            "title": "Brew the tea",
+            "text": "Brew green tea in hot water — not boiling. Steep 2–3 minutes. Remove bags."
+          },
+          {
+            "title": "Sweeten and chill",
+            "text": "Add honey and stir. Cool then refrigerate."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add lemon juice and taste. Serve over ice with fresh mint and lemon slices."
+          }
+        ]
       },
       {
         "name": "Jasmine Green Tea",
@@ -677,7 +1355,21 @@
           "2 cups water at 175°F",
           "Honey to taste (optional)"
         ],
-        "prep": "Heat water to 175°F — never boiling. Place tea leaves in an infuser. Pour hot water over. Steep exactly 2 minutes. Remove leaves immediately. Add a touch of honey if desired."
+        "prep": "Heat water to 175°F — never boiling. Place tea leaves in an infuser. Pour hot water over. Steep exactly 2 minutes. Remove leaves immediately. Add a touch of honey if desired.",
+        "steps": [
+          {
+            "title": "Heat the water",
+            "text": "Heat water to 175°F — never boiling."
+          },
+          {
+            "title": "Steep the tea",
+            "text": "Place tea leaves in an infuser. Pour hot water over. Steep exactly 2 minutes."
+          },
+          {
+            "title": "Sweeten and serve",
+            "text": "Remove leaves immediately. Add a touch of honey if desired."
+          }
+        ]
       },
       {
         "name": "Matcha Latte",
@@ -689,7 +1381,21 @@
           "1 tsp honey",
           "Pinch of vanilla"
         ],
-        "prep": "Sift matcha into a bowl. Add hot water and whisk vigorously until smooth and frothy. Heat milk with honey and vanilla. Pour hot milk into a mug. Pour matcha mixture over milk and stir gently. Top with a light dusting of matcha powder."
+        "prep": "Sift matcha into a bowl. Add hot water and whisk vigorously until smooth and frothy. Heat milk with honey and vanilla. Pour hot milk into a mug. Pour matcha mixture over milk and stir gently. Top with a light dusting of matcha powder.",
+        "steps": [
+          {
+            "title": "Whisk the matcha",
+            "text": "Sift matcha into a bowl. Add hot water and whisk vigorously until smooth and frothy."
+          },
+          {
+            "title": "Heat the milk",
+            "text": "Heat milk with honey and vanilla. Pour hot milk into a mug."
+          },
+          {
+            "title": "Combine and serve",
+            "text": "Pour matcha mixture over milk and stir gently. Top with a light dusting of matcha powder."
+          }
+        ]
       },
       {
         "name": "Spiced Apple Cider Tea",
@@ -704,7 +1410,21 @@
           "2 tbsp honey",
           "½ tsp vanilla extract"
         ],
-        "prep": "Combine all ingredients in a saucepan. Bring to a gentle simmer. Simmer 15 minutes to infuse all flavors. Add honey and vanilla. Strain into mugs. Serve hot with a cinnamon stick garnish."
+        "prep": "Combine all ingredients in a saucepan. Bring to a gentle simmer. Simmer 15 minutes to infuse all flavors. Add honey and vanilla. Strain into mugs. Serve hot with a cinnamon stick garnish.",
+        "steps": [
+          {
+            "title": "Simmer the cider",
+            "text": "Combine all ingredients in a saucepan. Bring to a gentle simmer. Simmer 15 minutes to infuse all flavors."
+          },
+          {
+            "title": "Flavor and strain",
+            "text": "Add honey and vanilla. Strain into mugs."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve hot with a cinnamon stick garnish."
+          }
+        ]
       },
       {
         "name": "Iced Matcha Latte",
@@ -716,7 +1436,21 @@
           "1 tsp honey or simple syrup",
           "Ice cubes"
         ],
-        "prep": "Sift matcha into a bowl. Add hot water and whisk vigorously in a W motion until smooth. Fill a glass with ice. Pour milk over ice. Pour matcha mixture over milk. Sweeten with honey and stir before drinking."
+        "prep": "Sift matcha into a bowl. Add hot water and whisk vigorously in a W motion until smooth. Fill a glass with ice. Pour milk over ice. Pour matcha mixture over milk. Sweeten with honey and stir before drinking.",
+        "steps": [
+          {
+            "title": "Whisk the matcha",
+            "text": "Sift matcha into a bowl. Add hot water and whisk vigorously in a W motion until smooth."
+          },
+          {
+            "title": "Assemble the drink",
+            "text": "Fill a glass with ice. Pour milk over ice. Pour matcha mixture over milk."
+          },
+          {
+            "title": "Sweeten and serve",
+            "text": "Sweeten with honey and stir before drinking."
+          }
+        ]
       }
     ]
   },
@@ -736,7 +1470,21 @@
           "1 tbsp honey",
           "Ice (optional)"
         ],
-        "prep": "Steep butterfly pea flowers in hot water 5 minutes until deep vivid blue. Strain. Add honey. Add lemon juice — watch it transform from blue to purple. Serve hot or over ice."
+        "prep": "Steep butterfly pea flowers in hot water 5 minutes until deep vivid blue. Strain. Add honey. Add lemon juice — watch it transform from blue to purple. Serve hot or over ice.",
+        "steps": [
+          {
+            "title": "Steep the flowers",
+            "text": "Steep butterfly pea flowers in hot water 5 minutes until deep vivid blue. Strain."
+          },
+          {
+            "title": "Flavor the tea",
+            "text": "Add honey. Add lemon juice — watch it transform from blue to purple."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve hot or over ice."
+          }
+        ]
       },
       {
         "name": "Chamomile Honey Latte",
@@ -749,7 +1497,21 @@
           "¼ tsp vanilla extract",
           "Pinch of cinnamon"
         ],
-        "prep": "Steep chamomile in hot water 5 minutes. Warm milk with honey and vanilla until steaming. Froth vigorously. Pour chamomile tea into a mug. Pour frothed milk over. Dust with cinnamon."
+        "prep": "Steep chamomile in hot water 5 minutes. Warm milk with honey and vanilla until steaming. Froth vigorously. Pour chamomile tea into a mug. Pour frothed milk over. Dust with cinnamon.",
+        "steps": [
+          {
+            "title": "Steep the chamomile",
+            "text": "Steep chamomile in hot water 5 minutes."
+          },
+          {
+            "title": "Froth the milk",
+            "text": "Warm milk with honey and vanilla until steaming. Froth vigorously."
+          },
+          {
+            "title": "Assemble the latte",
+            "text": "Pour chamomile tea into a mug. Pour frothed milk over. Dust with cinnamon."
+          }
+        ]
       },
       {
         "name": "Ginger Lemon Honey Tea",
@@ -761,7 +1523,21 @@
           "3 tbsp raw honey",
           "Pinch of cayenne (optional)"
         ],
-        "prep": "Combine ginger and water in a saucepan. Bring to a boil. Simmer 15 minutes. Strain into mugs. Add lemon juice and honey and stir. Add cayenne for an extra kick. Serve hot or over ice."
+        "prep": "Combine ginger and water in a saucepan. Bring to a boil. Simmer 15 minutes. Strain into mugs. Add lemon juice and honey and stir. Add cayenne for an extra kick. Serve hot or over ice.",
+        "steps": [
+          {
+            "title": "Simmer the ginger",
+            "text": "Combine ginger and water in a saucepan. Bring to a boil. Simmer 15 minutes."
+          },
+          {
+            "title": "Strain the tea",
+            "text": "Strain into mugs."
+          },
+          {
+            "title": "Flavor and serve",
+            "text": "Add lemon juice and honey and stir. Add cayenne for an extra kick. Serve hot or over ice."
+          }
+        ]
       },
       {
         "name": "Golden Milk",
@@ -776,7 +1552,17 @@
           "½ tsp vanilla extract",
           "Pinch of cardamom (optional)"
         ],
-        "prep": "Combine all ingredients in a saucepan over medium heat. Whisk constantly while heating until milk is hot and steaming — do not boil. Pour into mugs through a small strainer. Sprinkle cinnamon on top."
+        "prep": "Combine all ingredients in a saucepan over medium heat. Whisk constantly while heating until milk is hot and steaming — do not boil. Pour into mugs through a small strainer. Sprinkle cinnamon on top.",
+        "steps": [
+          {
+            "title": "Heat the milk",
+            "text": "Combine all ingredients in a saucepan over medium heat. Whisk constantly while heating until milk is hot and steaming — do not boil."
+          },
+          {
+            "title": "Strain and serve",
+            "text": "Pour into mugs through a small strainer. Sprinkle cinnamon on top."
+          }
+        ]
       },
       {
         "name": "Hibiscus Iced Tea",
@@ -788,7 +1574,21 @@
           "Juice of 1 lime",
           "Ice and fresh mint to serve"
         ],
-        "prep": "Place hibiscus flowers in a heatproof pitcher. Pour boiling water over. Steep 10–15 minutes. Strain. Add honey and lime juice. Cool then refrigerate until cold. Serve over ice with fresh mint."
+        "prep": "Place hibiscus flowers in a heatproof pitcher. Pour boiling water over. Steep 10–15 minutes. Strain. Add honey and lime juice. Cool then refrigerate until cold. Serve over ice with fresh mint.",
+        "steps": [
+          {
+            "title": "Steep the hibiscus",
+            "text": "Place hibiscus flowers in a heatproof pitcher. Pour boiling water over. Steep 10–15 minutes."
+          },
+          {
+            "title": "Sweeten and chill",
+            "text": "Strain. Add honey and lime juice. Cool then refrigerate until cold."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice with fresh mint."
+          }
+        ]
       },
       {
         "name": "Lemon Verbena Iced Tea",
@@ -800,7 +1600,21 @@
           "Juice of 1 lemon",
           "Ice and lemon slices to serve"
         ],
-        "prep": "Steep lemon verbena in boiling water 7–10 minutes. Strain. Add honey and lemon juice. Cool completely and refrigerate. Serve over ice with lemon slices."
+        "prep": "Steep lemon verbena in boiling water 7–10 minutes. Strain. Add honey and lemon juice. Cool completely and refrigerate. Serve over ice with lemon slices.",
+        "steps": [
+          {
+            "title": "Steep the verbena",
+            "text": "Steep lemon verbena in boiling water 7–10 minutes. Strain."
+          },
+          {
+            "title": "Sweeten and chill",
+            "text": "Add honey and lemon juice. Cool completely and refrigerate."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice with lemon slices."
+          }
+        ]
       },
       {
         "name": "Peppermint Tea",
@@ -811,7 +1625,17 @@
           "1 tbsp honey (optional)",
           "Lemon slice (optional)"
         ],
-        "prep": "Place mint leaves in a teapot or heatproof pitcher. Pour boiling water over. Steep 5–7 minutes. Strain into cups. Add honey and lemon if desired. Serve hot or over ice."
+        "prep": "Place mint leaves in a teapot or heatproof pitcher. Pour boiling water over. Steep 5–7 minutes. Strain into cups. Add honey and lemon if desired. Serve hot or over ice.",
+        "steps": [
+          {
+            "title": "Steep the mint",
+            "text": "Place mint leaves in a teapot or heatproof pitcher. Pour boiling water over. Steep 5–7 minutes."
+          },
+          {
+            "title": "Strain and serve",
+            "text": "Strain into cups. Add honey and lemon if desired. Serve hot or over ice."
+          }
+        ]
       },
       {
         "name": "Rooibos Vanilla Latte",
@@ -824,7 +1648,21 @@
           "1 tsp vanilla extract",
           "Pinch of cinnamon"
         ],
-        "prep": "Steep rooibos in boiling water 5 minutes. Remove bags. Warm oat milk with honey and vanilla and froth. Pour rooibos tea into a mug. Pour frothed milk over. Dust with cinnamon."
+        "prep": "Steep rooibos in boiling water 5 minutes. Remove bags. Warm oat milk with honey and vanilla and froth. Pour rooibos tea into a mug. Pour frothed milk over. Dust with cinnamon.",
+        "steps": [
+          {
+            "title": "Steep the rooibos",
+            "text": "Steep rooibos in boiling water 5 minutes. Remove bags."
+          },
+          {
+            "title": "Froth the milk",
+            "text": "Warm oat milk with honey and vanilla and froth."
+          },
+          {
+            "title": "Assemble the latte",
+            "text": "Pour rooibos tea into a mug. Pour frothed milk over. Dust with cinnamon."
+          }
+        ]
       },
       {
         "name": "Turmeric Ginger Tea",
@@ -838,7 +1676,21 @@
           "Pinch of black pepper",
           "Pinch of cinnamon"
         ],
-        "prep": "Combine turmeric, ginger, and water in a saucepan. Bring to a boil. Simmer 10 minutes. Strain into mugs. Add lemon juice, honey, black pepper, and cinnamon. Stir well."
+        "prep": "Combine turmeric, ginger, and water in a saucepan. Bring to a boil. Simmer 10 minutes. Strain into mugs. Add lemon juice, honey, black pepper, and cinnamon. Stir well.",
+        "steps": [
+          {
+            "title": "Simmer the spices",
+            "text": "Combine turmeric, ginger, and water in a saucepan. Bring to a boil. Simmer 10 minutes."
+          },
+          {
+            "title": "Strain the tea",
+            "text": "Strain into mugs."
+          },
+          {
+            "title": "Flavor and serve",
+            "text": "Add lemon juice, honey, black pepper, and cinnamon. Stir well."
+          }
+        ]
       }
     ]
   },
@@ -858,7 +1710,21 @@
           "1-inch fresh ginger",
           "Juice of 1 lemon"
         ],
-        "prep": "Quarter beets. Process beets, carrots, apples, and ginger through a juicer. Add lemon juice and stir. Serve immediately."
+        "prep": "Quarter beets. Process beets, carrots, apples, and ginger through a juicer. Add lemon juice and stir. Serve immediately.",
+        "steps": [
+          {
+            "title": "Prep the beets",
+            "text": "Quarter beets."
+          },
+          {
+            "title": "Juice the produce",
+            "text": "Process beets, carrots, apples, and ginger through a juicer."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add lemon juice and stir. Serve immediately."
+          }
+        ]
       },
       {
         "name": "Carrot Apple Ginger Juice",
@@ -870,7 +1736,17 @@
           "Juice of 1 orange",
           "½ lemon, juiced"
         ],
-        "prep": "Process carrots, apples, and ginger through a juicer. Stir in orange and lemon juice. Serve over ice."
+        "prep": "Process carrots, apples, and ginger through a juicer. Stir in orange and lemon juice. Serve over ice.",
+        "steps": [
+          {
+            "title": "Juice the produce",
+            "text": "Process carrots, apples, and ginger through a juicer."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Stir in orange and lemon juice. Serve over ice."
+          }
+        ]
       },
       {
         "name": "Celery Juice",
@@ -879,7 +1755,21 @@
           "1 large bunch celery, about 9–10 stalks",
           "Water for rinsing"
         ],
-        "prep": "Wash celery. Process through a juicer. Drink 16 oz on an empty stomach in the morning. Drink immediately."
+        "prep": "Wash celery. Process through a juicer. Drink 16 oz on an empty stomach in the morning. Drink immediately.",
+        "steps": [
+          {
+            "title": "Wash the celery",
+            "text": "Wash celery."
+          },
+          {
+            "title": "Juice the celery",
+            "text": "Process through a juicer."
+          },
+          {
+            "title": "Drink",
+            "text": "Drink 16 oz on an empty stomach in the morning. Drink immediately."
+          }
+        ]
       },
       {
         "name": "Classic Green Juice",
@@ -893,7 +1783,21 @@
           "Juice of 1 lemon",
           "½ cup fresh parsley"
         ],
-        "prep": "Wash all produce. Process through juicer in order: leafy greens, celery, cucumber, apple, ginger, lemon. Drink immediately for maximum nutrients."
+        "prep": "Wash all produce. Process through juicer in order: leafy greens, celery, cucumber, apple, ginger, lemon. Drink immediately for maximum nutrients.",
+        "steps": [
+          {
+            "title": "Wash the produce",
+            "text": "Wash all produce."
+          },
+          {
+            "title": "Juice the produce",
+            "text": "Process through juicer in order: leafy greens, celery, cucumber, apple, ginger, lemon."
+          },
+          {
+            "title": "Serve",
+            "text": "Drink immediately for maximum nutrients."
+          }
+        ]
       },
       {
         "name": "Cranberry Detox Juice",
@@ -908,7 +1812,17 @@
           "Pinch of cayenne",
           "Fresh mint"
         ],
-        "prep": "Combine all ingredients and stir until honey dissolves. Pour over ice with fresh mint."
+        "prep": "Combine all ingredients and stir until honey dissolves. Pour over ice with fresh mint.",
+        "steps": [
+          {
+            "title": "Mix the juice",
+            "text": "Combine all ingredients and stir until honey dissolves."
+          },
+          {
+            "title": "Serve",
+            "text": "Pour over ice with fresh mint."
+          }
+        ]
       },
       {
         "name": "Fresh Lemonade",
@@ -920,7 +1834,21 @@
           "3 cups cold water",
           "Ice and lemon slices to serve"
         ],
-        "prep": "Make simple syrup by heating sugar and water until dissolved. Cool. Combine lemon juice, simple syrup, and cold water. Stir well. Serve over ice."
+        "prep": "Make simple syrup by heating sugar and water until dissolved. Cool. Combine lemon juice, simple syrup, and cold water. Stir well. Serve over ice.",
+        "steps": [
+          {
+            "title": "Make the syrup",
+            "text": "Make simple syrup by heating sugar and water until dissolved. Cool."
+          },
+          {
+            "title": "Mix the lemonade",
+            "text": "Combine lemon juice, simple syrup, and cold water. Stir well."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice."
+          }
+        ]
       },
       {
         "name": "Orange Carrot Turmeric Juice",
@@ -932,7 +1860,17 @@
           "1-inch fresh ginger",
           "Pinch of black pepper"
         ],
-        "prep": "Process carrots, oranges, turmeric, and ginger through a juicer. Stir in black pepper. Drink immediately."
+        "prep": "Process carrots, oranges, turmeric, and ginger through a juicer. Stir in black pepper. Drink immediately.",
+        "steps": [
+          {
+            "title": "Juice the produce",
+            "text": "Process carrots, oranges, turmeric, and ginger through a juicer."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Stir in black pepper. Drink immediately."
+          }
+        ]
       },
       {
         "name": "Pineapple Cucumber Mint Juice",
@@ -945,7 +1883,17 @@
           "1-inch fresh ginger",
           "½ cup coconut water"
         ],
-        "prep": "Process pineapple, cucumber, mint, and ginger through a juicer. Stir in lime juice and coconut water. Serve over ice immediately."
+        "prep": "Process pineapple, cucumber, mint, and ginger through a juicer. Stir in lime juice and coconut water. Serve over ice immediately.",
+        "steps": [
+          {
+            "title": "Juice the produce",
+            "text": "Process pineapple, cucumber, mint, and ginger through a juicer."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Stir in lime juice and coconut water. Serve over ice immediately."
+          }
+        ]
       },
       {
         "name": "Pineapple Ginger Detox Juice",
@@ -957,7 +1905,17 @@
           "1 cup coconut water",
           "Pinch of cayenne"
         ],
-        "prep": "Process pineapple, ginger, and lemon through a juicer. Stir in coconut water and cayenne. Serve immediately."
+        "prep": "Process pineapple, ginger, and lemon through a juicer. Stir in coconut water and cayenne. Serve immediately.",
+        "steps": [
+          {
+            "title": "Juice the produce",
+            "text": "Process pineapple, ginger, and lemon through a juicer."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Stir in coconut water and cayenne. Serve immediately."
+          }
+        ]
       },
       {
         "name": "V8 Style Vegetable Juice",
@@ -974,7 +1932,21 @@
           "Salt and black pepper",
           "Fresh parsley and basil"
         ],
-        "prep": "Process all vegetables through a juicer. Stir in lemon juice, Worcestershire, hot sauce, salt, pepper, parsley, and basil. Refrigerate 1 hour. Shake well before serving over ice."
+        "prep": "Process all vegetables through a juicer. Stir in lemon juice, Worcestershire, hot sauce, salt, pepper, parsley, and basil. Refrigerate 1 hour. Shake well before serving over ice.",
+        "steps": [
+          {
+            "title": "Juice the vegetables",
+            "text": "Process all vegetables through a juicer."
+          },
+          {
+            "title": "Season the juice",
+            "text": "Stir in lemon juice, Worcestershire, hot sauce, salt, pepper, parsley, and basil."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate 1 hour. Shake well before serving over ice."
+          }
+        ]
       },
       {
         "name": "Watermelon Juice",
@@ -985,7 +1957,21 @@
           "Fresh mint leaves",
           "Pinch of sea salt"
         ],
-        "prep": "Blend watermelon until liquid. Strain if desired. Add lime juice and sea salt. Pour over ice with fresh mint. Serve immediately."
+        "prep": "Blend watermelon until liquid. Strain if desired. Add lime juice and sea salt. Pour over ice with fresh mint. Serve immediately.",
+        "steps": [
+          {
+            "title": "Blend the watermelon",
+            "text": "Blend watermelon until liquid. Strain if desired."
+          },
+          {
+            "title": "Season the juice",
+            "text": "Add lime juice and sea salt."
+          },
+          {
+            "title": "Serve",
+            "text": "Pour over ice with fresh mint. Serve immediately."
+          }
+        ]
       }
     ]
   },
@@ -1006,7 +1992,17 @@
           "Pinch of cinnamon",
           "Pinch of cayenne (optional)"
         ],
-        "prep": "Combine all ingredients and stir until honey dissolves. Drink through a straw to protect tooth enamel. Best consumed first thing in the morning."
+        "prep": "Combine all ingredients and stir until honey dissolves. Drink through a straw to protect tooth enamel. Best consumed first thing in the morning.",
+        "steps": [
+          {
+            "title": "Mix the drink",
+            "text": "Combine all ingredients and stir until honey dissolves."
+          },
+          {
+            "title": "Serve",
+            "text": "Drink through a straw to protect tooth enamel. Best consumed first thing in the morning."
+          }
+        ]
       },
       {
         "name": "Immunity Ginger Shot",
@@ -1019,7 +2015,21 @@
           "1 tbsp raw honey",
           "Pinch of cayenne"
         ],
-        "prep": "Juice ginger and turmeric. Combine with lemon juice, black pepper, honey, and cayenne. Pour into shot glasses. Store refrigerated up to 3 days."
+        "prep": "Juice ginger and turmeric. Combine with lemon juice, black pepper, honey, and cayenne. Pour into shot glasses. Store refrigerated up to 3 days.",
+        "steps": [
+          {
+            "title": "Juice the ginger",
+            "text": "Juice ginger and turmeric."
+          },
+          {
+            "title": "Mix the shots",
+            "text": "Combine with lemon juice, black pepper, honey, and cayenne. Pour into shot glasses."
+          },
+          {
+            "title": "Store",
+            "text": "Store refrigerated up to 3 days."
+          }
+        ]
       },
       {
         "name": "Wheatgrass Shot",
@@ -1030,7 +2040,17 @@
           "Juice of ½ lemon",
           "Orange slice to chase"
         ],
-        "prep": "Process wheatgrass through a slow masticating juicer. Add lemon juice. Pour into shot glasses. Drink in one or two sips followed by an orange slice."
+        "prep": "Process wheatgrass through a slow masticating juicer. Add lemon juice. Pour into shot glasses. Drink in one or two sips followed by an orange slice.",
+        "steps": [
+          {
+            "title": "Juice the wheatgrass",
+            "text": "Process wheatgrass through a slow masticating juicer. Add lemon juice."
+          },
+          {
+            "title": "Pour and serve",
+            "text": "Pour into shot glasses. Drink in one or two sips followed by an orange slice."
+          }
+        ]
       },
       {
         "name": "Aloe Vera Juice",
@@ -1042,7 +2062,17 @@
           "1 tsp honey",
           "Pinch of mint"
         ],
-        "prep": "Blend aloe gel with coconut water, lemon juice, honey, and mint. Strain if desired. Drink immediately."
+        "prep": "Blend aloe gel with coconut water, lemon juice, honey, and mint. Strain if desired. Drink immediately.",
+        "steps": [
+          {
+            "title": "Blend the drink",
+            "text": "Blend aloe gel with coconut water, lemon juice, honey, and mint."
+          },
+          {
+            "title": "Strain and serve",
+            "text": "Strain if desired. Drink immediately."
+          }
+        ]
       }
     ]
   },
@@ -1061,7 +2091,17 @@
           "Ice cubes",
           "Lemon slices and mint to garnish"
         ],
-        "prep": "Fill tall glasses with ice. Pour equal parts iced tea and lemonade over ice. Stir gently. Garnish with lemon and mint."
+        "prep": "Fill tall glasses with ice. Pour equal parts iced tea and lemonade over ice. Stir gently. Garnish with lemon and mint.",
+        "steps": [
+          {
+            "title": "Pour the drink",
+            "text": "Fill tall glasses with ice. Pour equal parts iced tea and lemonade over ice."
+          },
+          {
+            "title": "Stir and garnish",
+            "text": "Stir gently. Garnish with lemon and mint."
+          }
+        ]
       },
       {
         "name": "Cucumber Jalapeño Limeade",
@@ -1075,7 +2115,25 @@
           "Ice cubes",
           "Cucumber slices and jalapeño rings to garnish"
         ],
-        "prep": "Blend cucumber and strain. Muddle jalapeño with simple syrup. Add cucumber juice and lime juice. Add sparkling water. Serve over ice garnished with cucumber and jalapeño."
+        "prep": "Blend cucumber and strain. Muddle jalapeño with simple syrup. Add cucumber juice and lime juice. Add sparkling water. Serve over ice garnished with cucumber and jalapeño.",
+        "steps": [
+          {
+            "title": "Prepare the juice",
+            "text": "Blend cucumber and strain."
+          },
+          {
+            "title": "Muddle the jalapeño",
+            "text": "Muddle jalapeño with simple syrup."
+          },
+          {
+            "title": "Mix the drink",
+            "text": "Add cucumber juice and lime juice. Add sparkling water."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice garnished with cucumber and jalapeño."
+          }
+        ]
       },
       {
         "name": "Cucumber Mint Cooler",
@@ -1089,7 +2147,21 @@
           "Ice cubes",
           "Cucumber ribbons and mint to garnish"
         ],
-        "prep": "Blend cucumber and mint with ½ cup water. Strain. Combine with lime juice and honey. Fill glasses with ice. Pour cucumber mixture halfway. Top with sparkling water. Garnish."
+        "prep": "Blend cucumber and mint with ½ cup water. Strain. Combine with lime juice and honey. Fill glasses with ice. Pour cucumber mixture halfway. Top with sparkling water. Garnish.",
+        "steps": [
+          {
+            "title": "Make the cucumber base",
+            "text": "Blend cucumber and mint with ½ cup water. Strain."
+          },
+          {
+            "title": "Mix the drink",
+            "text": "Combine with lime juice and honey."
+          },
+          {
+            "title": "Assemble and serve",
+            "text": "Fill glasses with ice. Pour cucumber mixture halfway. Top with sparkling water. Garnish."
+          }
+        ]
       },
       {
         "name": "Lavender Lemonade",
@@ -1100,7 +2172,21 @@
           "3 cups cold water",
           "Ice and lavender sprigs to garnish"
         ],
-        "prep": "Simmer lavender syrup 5 minutes. Steep 20 minutes. Strain. Cool. Combine lemon juice, ½ cup syrup, and cold water. Refrigerate until cold. Serve over ice."
+        "prep": "Simmer lavender syrup 5 minutes. Steep 20 minutes. Strain. Cool. Combine lemon juice, ½ cup syrup, and cold water. Refrigerate until cold. Serve over ice.",
+        "steps": [
+          {
+            "title": "Make the syrup",
+            "text": "Simmer lavender syrup 5 minutes. Steep 20 minutes. Strain. Cool."
+          },
+          {
+            "title": "Mix the lemonade",
+            "text": "Combine lemon juice, ½ cup syrup, and cold water. Refrigerate until cold."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice."
+          }
+        ]
       },
       {
         "name": "Passion Fruit Mocktail",
@@ -1113,7 +2199,21 @@
           "Ice cubes",
           "Fresh mint to garnish"
         ],
-        "prep": "Strain passion fruit pulp. Combine with lime juice and honey. Pour over ice. Top with sparkling water. Garnish with mint."
+        "prep": "Strain passion fruit pulp. Combine with lime juice and honey. Pour over ice. Top with sparkling water. Garnish with mint.",
+        "steps": [
+          {
+            "title": "Prepare the pulp",
+            "text": "Strain passion fruit pulp."
+          },
+          {
+            "title": "Mix the drink",
+            "text": "Combine with lime juice and honey."
+          },
+          {
+            "title": "Serve",
+            "text": "Pour over ice. Top with sparkling water. Garnish with mint."
+          }
+        ]
       },
       {
         "name": "Pineapple Coconut Cooler",
@@ -1126,7 +2226,17 @@
           "Ice cubes",
           "Pineapple slices and toasted coconut to garnish"
         ],
-        "prep": "Shake pineapple juice, coconut cream, and lime with ice. Strain into glasses. Top with sparkling water. Garnish with pineapple and toasted coconut."
+        "prep": "Shake pineapple juice, coconut cream, and lime with ice. Strain into glasses. Top with sparkling water. Garnish with pineapple and toasted coconut.",
+        "steps": [
+          {
+            "title": "Shake the drink",
+            "text": "Shake pineapple juice, coconut cream, and lime with ice."
+          },
+          {
+            "title": "Strain and serve",
+            "text": "Strain into glasses. Top with sparkling water. Garnish with pineapple and toasted coconut."
+          }
+        ]
       },
       {
         "name": "Rosemary Lemon Spritzer",
@@ -1137,7 +2247,21 @@
           "3 cups sparkling water",
           "Ice and rosemary sprigs to garnish"
         ],
-        "prep": "Simmer rosemary syrup 5 minutes. Steep 30 minutes. Strain and cool. Combine 3 tbsp syrup with lemon juice. Top with sparkling water. Serve over ice with rosemary."
+        "prep": "Simmer rosemary syrup 5 minutes. Steep 30 minutes. Strain and cool. Combine 3 tbsp syrup with lemon juice. Top with sparkling water. Serve over ice with rosemary.",
+        "steps": [
+          {
+            "title": "Make the syrup",
+            "text": "Simmer rosemary syrup 5 minutes. Steep 30 minutes. Strain and cool."
+          },
+          {
+            "title": "Mix the spritzer",
+            "text": "Combine 3 tbsp syrup with lemon juice. Top with sparkling water."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice with rosemary."
+          }
+        ]
       },
       {
         "name": "Virgin Mojito",
@@ -1150,7 +2274,21 @@
           "Ice cubes",
           "Lime slices and mint sprigs to garnish"
         ],
-        "prep": "Muddle mint and sugar in the bottom of each glass. Add lime juice and stir. Fill glass with ice. Top with sparkling water. Stir gently. Garnish with lime and mint."
+        "prep": "Muddle mint and sugar in the bottom of each glass. Add lime juice and stir. Fill glass with ice. Top with sparkling water. Stir gently. Garnish with lime and mint.",
+        "steps": [
+          {
+            "title": "Muddle the mint",
+            "text": "Muddle mint and sugar in the bottom of each glass. Add lime juice and stir."
+          },
+          {
+            "title": "Build the drink",
+            "text": "Fill glass with ice. Top with sparkling water."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Stir gently. Garnish with lime and mint."
+          }
+        ]
       },
       {
         "name": "Watermelon Agua Fresca",
@@ -1162,7 +2300,21 @@
           "2 tbsp honey or sugar",
           "Fresh mint and lime slices to garnish"
         ],
-        "prep": "Blend watermelon with 1 cup water. Strain into a pitcher. Add remaining water, lime juice, and honey. Refrigerate until cold. Serve over ice with mint and lime."
+        "prep": "Blend watermelon with 1 cup water. Strain into a pitcher. Add remaining water, lime juice, and honey. Refrigerate until cold. Serve over ice with mint and lime.",
+        "steps": [
+          {
+            "title": "Blend the watermelon",
+            "text": "Blend watermelon with 1 cup water. Strain into a pitcher."
+          },
+          {
+            "title": "Mix the agua fresca",
+            "text": "Add remaining water, lime juice, and honey. Refrigerate until cold."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice with mint and lime."
+          }
+        ]
       }
     ]
   },
@@ -1183,7 +2335,21 @@
           "3 cups sparkling water",
           "Ice and lemon slices to serve"
         ],
-        "prep": "Simmer ginger, sugar, and water 5 minutes. Steep 20 minutes. Strain. Cool completely. Combine 4 tbsp syrup with lemon juice. Top with sparkling water. Pour over ice."
+        "prep": "Simmer ginger, sugar, and water 5 minutes. Steep 20 minutes. Strain. Cool completely. Combine 4 tbsp syrup with lemon juice. Top with sparkling water. Pour over ice.",
+        "steps": [
+          {
+            "title": "Make the ginger syrup",
+            "text": "Simmer ginger, sugar, and water 5 minutes. Steep 20 minutes. Strain. Cool completely."
+          },
+          {
+            "title": "Mix the drink",
+            "text": "Combine 4 tbsp syrup with lemon juice. Top with sparkling water."
+          },
+          {
+            "title": "Serve",
+            "text": "Pour over ice."
+          }
+        ]
       },
       {
         "name": "Cherry Limeade",
@@ -1196,7 +2362,17 @@
           "Maraschino cherries and lime slices to garnish",
           "Ice cubes"
         ],
-        "prep": "Combine cherry juice, lime juice, and simple syrup. Add sparkling water just before serving. Pour over ice. Garnish with cherries and lime."
+        "prep": "Combine cherry juice, lime juice, and simple syrup. Add sparkling water just before serving. Pour over ice. Garnish with cherries and lime.",
+        "steps": [
+          {
+            "title": "Mix the limeade",
+            "text": "Combine cherry juice, lime juice, and simple syrup."
+          },
+          {
+            "title": "Serve",
+            "text": "Add sparkling water just before serving. Pour over ice. Garnish with cherries and lime."
+          }
+        ]
       },
       {
         "name": "Shirley Temple",
@@ -1208,7 +2384,17 @@
           "Maraschino cherries and orange slices to garnish",
           "Ice cubes"
         ],
-        "prep": "Fill two tall glasses with ice. Pour soda over ice. Add grenadine — it sinks creating a gradient. Add a splash of orange juice. Do not stir. Garnish with cherries and orange slices."
+        "prep": "Fill two tall glasses with ice. Pour soda over ice. Add grenadine — it sinks creating a gradient. Add a splash of orange juice. Do not stir. Garnish with cherries and orange slices.",
+        "steps": [
+          {
+            "title": "Build the drink",
+            "text": "Fill two tall glasses with ice. Pour soda over ice. Add grenadine — it sinks creating a gradient. Add a splash of orange juice."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Do not stir. Garnish with cherries and orange slices."
+          }
+        ]
       },
       {
         "name": "Pomegranate Sparkling Punch",
@@ -1222,7 +2408,17 @@
           "1 cup pomegranate seeds",
           "Ice and mint to serve"
         ],
-        "prep": "Combine juices, lime, and honey. Refrigerate. Add sparkling water and pomegranate seeds just before serving. Pour over ice with mint."
+        "prep": "Combine juices, lime, and honey. Refrigerate. Add sparkling water and pomegranate seeds just before serving. Pour over ice with mint.",
+        "steps": [
+          {
+            "title": "Mix the punch",
+            "text": "Combine juices, lime, and honey. Refrigerate."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add sparkling water and pomegranate seeds just before serving. Pour over ice with mint."
+          }
+        ]
       },
       {
         "name": "Sparkling Cranberry Punch",
@@ -1237,7 +2433,17 @@
           "Orange and lime slices",
           "Fresh cranberries and mint"
         ],
-        "prep": "Combine juices, lime, and honey. Refrigerate. Add ginger ale and sparkling water just before serving. Add fruit and mint. Ladle into ice-filled glasses."
+        "prep": "Combine juices, lime, and honey. Refrigerate. Add ginger ale and sparkling water just before serving. Add fruit and mint. Ladle into ice-filled glasses.",
+        "steps": [
+          {
+            "title": "Mix the punch",
+            "text": "Combine juices, lime, and honey. Refrigerate."
+          },
+          {
+            "title": "Finish and serve",
+            "text": "Add ginger ale and sparkling water just before serving. Add fruit and mint. Ladle into ice-filled glasses."
+          }
+        ]
       },
       {
         "name": "Sparkling Strawberry Lemonade",
@@ -1249,7 +2455,21 @@
           "2 cups sparkling water",
           "Ice and fresh strawberry slices to garnish"
         ],
-        "prep": "Blend strawberries and strain. Combine with lemon juice and simple syrup. Add sparkling water just before serving. Pour over ice. Garnish with strawberry slices."
+        "prep": "Blend strawberries and strain. Combine with lemon juice and simple syrup. Add sparkling water just before serving. Pour over ice. Garnish with strawberry slices.",
+        "steps": [
+          {
+            "title": "Make the strawberry base",
+            "text": "Blend strawberries and strain."
+          },
+          {
+            "title": "Mix the lemonade",
+            "text": "Combine with lemon juice and simple syrup. Add sparkling water just before serving."
+          },
+          {
+            "title": "Serve",
+            "text": "Pour over ice. Garnish with strawberry slices."
+          }
+        ]
       }
     ]
   },
@@ -1269,7 +2489,17 @@
           "½ tsp vanilla extract",
           "Pinch of cinnamon"
         ],
-        "prep": "Blend all ingredients 30 seconds until completely smooth. Serve immediately over ice. Best consumed right away as banana oxidizes."
+        "prep": "Blend all ingredients 30 seconds until completely smooth. Serve immediately over ice. Best consumed right away as banana oxidizes.",
+        "steps": [
+          {
+            "title": "Blend the milk",
+            "text": "Blend all ingredients 30 seconds until completely smooth."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve immediately over ice. Best consumed right away as banana oxidizes."
+          }
+        ]
       },
       {
         "name": "Lavender Honey Milk",
@@ -1281,7 +2511,21 @@
           "½ tsp vanilla extract",
           "Pinch of sea salt"
         ],
-        "prep": "Combine milk and lavender in a saucepan. Heat until steaming. Remove from heat and steep 15 minutes. Strain. Add honey, vanilla, and salt. Reheat gently. Serve in mugs."
+        "prep": "Combine milk and lavender in a saucepan. Heat until steaming. Remove from heat and steep 15 minutes. Strain. Add honey, vanilla, and salt. Reheat gently. Serve in mugs.",
+        "steps": [
+          {
+            "title": "Steep the lavender",
+            "text": "Combine milk and lavender in a saucepan. Heat until steaming. Remove from heat and steep 15 minutes."
+          },
+          {
+            "title": "Flavor the milk",
+            "text": "Strain. Add honey, vanilla, and salt. Reheat gently."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve in mugs."
+          }
+        ]
       },
       {
         "name": "Pumpkin Spice Latte",
@@ -1295,7 +2539,21 @@
           "½ tsp vanilla extract",
           "Whipped cream and cinnamon to top"
         ],
-        "prep": "Combine pumpkin, maple syrup, spice, and vanilla in a saucepan. Add milk and whisk over medium heat until steaming. Brew espresso. Pour espresso into mugs. Pour pumpkin milk over through a strainer. Top with whipped cream and cinnamon."
+        "prep": "Combine pumpkin, maple syrup, spice, and vanilla in a saucepan. Add milk and whisk over medium heat until steaming. Brew espresso. Pour espresso into mugs. Pour pumpkin milk over through a strainer. Top with whipped cream and cinnamon.",
+        "steps": [
+          {
+            "title": "Make the pumpkin milk",
+            "text": "Combine pumpkin, maple syrup, spice, and vanilla in a saucepan. Add milk and whisk over medium heat until steaming."
+          },
+          {
+            "title": "Brew the espresso",
+            "text": "Brew espresso."
+          },
+          {
+            "title": "Assemble and serve",
+            "text": "Pour espresso into mugs. Pour pumpkin milk over through a strainer. Top with whipped cream and cinnamon."
+          }
+        ]
       },
       {
         "name": "Rich Hot Chocolate",
@@ -1310,7 +2568,25 @@
           "Pinch of cinnamon",
           "Whipped cream or marshmallows to serve"
         ],
-        "prep": "Heat milk until steaming. Add chocolate and cocoa powder. Whisk constantly until smooth. Add sugar, vanilla, salt, and cinnamon. Whisk on low heat 2 minutes. Pour into mugs. Top with whipped cream or marshmallows."
+        "prep": "Heat milk until steaming. Add chocolate and cocoa powder. Whisk constantly until smooth. Add sugar, vanilla, salt, and cinnamon. Whisk on low heat 2 minutes. Pour into mugs. Top with whipped cream or marshmallows.",
+        "steps": [
+          {
+            "title": "Heat the milk",
+            "text": "Heat milk until steaming."
+          },
+          {
+            "title": "Melt the chocolate",
+            "text": "Add chocolate and cocoa powder. Whisk constantly until smooth."
+          },
+          {
+            "title": "Flavor the chocolate",
+            "text": "Add sugar, vanilla, salt, and cinnamon. Whisk on low heat 2 minutes."
+          },
+          {
+            "title": "Serve",
+            "text": "Pour into mugs. Top with whipped cream or marshmallows."
+          }
+        ]
       },
       {
         "name": "Strawberry Milk",
@@ -1321,7 +2597,21 @@
           "2 tbsp honey or sugar",
           "½ tsp vanilla extract"
         ],
-        "prep": "Blend strawberries with honey until smooth. Strain through a fine mesh sieve. Combine with cold milk and vanilla. Stir well. Serve over ice immediately."
+        "prep": "Blend strawberries with honey until smooth. Strain through a fine mesh sieve. Combine with cold milk and vanilla. Stir well. Serve over ice immediately.",
+        "steps": [
+          {
+            "title": "Make the strawberry base",
+            "text": "Blend strawberries with honey until smooth. Strain through a fine mesh sieve."
+          },
+          {
+            "title": "Mix the milk",
+            "text": "Combine with cold milk and vanilla. Stir well."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice immediately."
+          }
+        ]
       },
       {
         "name": "Tahini Date Milk",
@@ -1334,7 +2624,21 @@
           "Pinch of cinnamon",
           "Pinch of sea salt"
         ],
-        "prep": "Soak dates in warm water 10 minutes. Drain. Blend all ingredients 60 seconds until smooth. Serve over ice or heat gently."
+        "prep": "Soak dates in warm water 10 minutes. Drain. Blend all ingredients 60 seconds until smooth. Serve over ice or heat gently.",
+        "steps": [
+          {
+            "title": "Soak the dates",
+            "text": "Soak dates in warm water 10 minutes. Drain."
+          },
+          {
+            "title": "Blend the milk",
+            "text": "Blend all ingredients 60 seconds until smooth."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve over ice or heat gently."
+          }
+        ]
       },
       {
         "name": "Turmeric Golden Milk",
@@ -1349,7 +2653,17 @@
           "½ tsp vanilla extract",
           "1 tsp coconut oil (optional)"
         ],
-        "prep": "Whisk all ingredients in a saucepan. Heat over medium heat stirring constantly until hot and steaming. Pour through a strainer into mugs. Sprinkle cinnamon on top."
+        "prep": "Whisk all ingredients in a saucepan. Heat over medium heat stirring constantly until hot and steaming. Pour through a strainer into mugs. Sprinkle cinnamon on top.",
+        "steps": [
+          {
+            "title": "Heat the milk",
+            "text": "Whisk all ingredients in a saucepan. Heat over medium heat stirring constantly until hot and steaming."
+          },
+          {
+            "title": "Strain and serve",
+            "text": "Pour through a strainer into mugs. Sprinkle cinnamon on top."
+          }
+        ]
       }
     ]
   },
@@ -1369,7 +2683,25 @@
           "1 tsp vanilla extract (optional)",
           "1 tbsp honey (optional)"
         ],
-        "prep": "Pour hot water over coconut in a blender. Let sit 5 minutes. Blend on high 90 seconds. Strain through a nut milk bag squeezing firmly. Add salt, vanilla, and honey. Refrigerate up to 4 days. Shake well before using."
+        "prep": "Pour hot water over coconut in a blender. Let sit 5 minutes. Blend on high 90 seconds. Strain through a nut milk bag squeezing firmly. Add salt, vanilla, and honey. Refrigerate up to 4 days. Shake well before using.",
+        "steps": [
+          {
+            "title": "Soak the coconut",
+            "text": "Pour hot water over coconut in a blender. Let sit 5 minutes."
+          },
+          {
+            "title": "Blend the milk",
+            "text": "Blend on high 90 seconds."
+          },
+          {
+            "title": "Strain the milk",
+            "text": "Strain through a nut milk bag squeezing firmly."
+          },
+          {
+            "title": "Flavor and store",
+            "text": "Add salt, vanilla, and honey. Refrigerate up to 4 days. Shake well before using."
+          }
+        ]
       },
       {
         "name": "Hemp Seed Milk",
@@ -1381,7 +2713,17 @@
           "½ tsp vanilla extract",
           "Pinch of sea salt"
         ],
-        "prep": "Blend hemp seeds and cold water 60 seconds. No straining needed. Add maple syrup, vanilla, and salt. Store refrigerated up to 4 days."
+        "prep": "Blend hemp seeds and cold water 60 seconds. No straining needed. Add maple syrup, vanilla, and salt. Store refrigerated up to 4 days.",
+        "steps": [
+          {
+            "title": "Blend the milk",
+            "text": "Blend hemp seeds and cold water 60 seconds. No straining needed."
+          },
+          {
+            "title": "Flavor and store",
+            "text": "Add maple syrup, vanilla, and salt. Store refrigerated up to 4 days."
+          }
+        ]
       },
       {
         "name": "Homemade Almond Milk",
@@ -1393,7 +2735,25 @@
           "½ tsp vanilla extract (optional)",
           "Pinch of sea salt"
         ],
-        "prep": "Soak almonds 8–12 hours. Drain and rinse. Blend with 4 cups fresh water 90 seconds until white and creamy. Strain through a nut milk bag squeezing to extract every drop. Add sweetener, vanilla, and salt. Store refrigerated up to 4 days."
+        "prep": "Soak almonds 8–12 hours. Drain and rinse. Blend with 4 cups fresh water 90 seconds until white and creamy. Strain through a nut milk bag squeezing to extract every drop. Add sweetener, vanilla, and salt. Store refrigerated up to 4 days.",
+        "steps": [
+          {
+            "title": "Soak the almonds",
+            "text": "Soak almonds 8–12 hours. Drain and rinse."
+          },
+          {
+            "title": "Blend the milk",
+            "text": "Blend with 4 cups fresh water 90 seconds until white and creamy."
+          },
+          {
+            "title": "Strain the milk",
+            "text": "Strain through a nut milk bag squeezing to extract every drop."
+          },
+          {
+            "title": "Flavor and store",
+            "text": "Add sweetener, vanilla, and salt. Store refrigerated up to 4 days."
+          }
+        ]
       },
       {
         "name": "Homemade Cashew Milk",
@@ -1405,7 +2765,21 @@
           "½ tsp vanilla extract",
           "Pinch of sea salt"
         ],
-        "prep": "Soak cashews 2–4 hours. Drain and rinse. Blend with 4 cups fresh water 90 seconds until completely smooth. No straining needed. Add sweetener, vanilla, and salt. Refrigerate up to 4 days."
+        "prep": "Soak cashews 2–4 hours. Drain and rinse. Blend with 4 cups fresh water 90 seconds until completely smooth. No straining needed. Add sweetener, vanilla, and salt. Refrigerate up to 4 days.",
+        "steps": [
+          {
+            "title": "Soak the cashews",
+            "text": "Soak cashews 2–4 hours. Drain and rinse."
+          },
+          {
+            "title": "Blend the milk",
+            "text": "Blend with 4 cups fresh water 90 seconds until completely smooth. No straining needed."
+          },
+          {
+            "title": "Flavor and store",
+            "text": "Add sweetener, vanilla, and salt. Refrigerate up to 4 days."
+          }
+        ]
       },
       {
         "name": "Homemade Oat Milk",
@@ -1417,7 +2791,21 @@
           "½ tsp vanilla extract (optional)",
           "Pinch of sea salt"
         ],
-        "prep": "Add oats and cold water to a blender. Blend exactly 30 seconds — no more. Strain immediately through cheesecloth. Do not squeeze. Add maple syrup, vanilla, and salt. Refrigerate up to 5 days."
+        "prep": "Add oats and cold water to a blender. Blend exactly 30 seconds — no more. Strain immediately through cheesecloth. Do not squeeze. Add maple syrup, vanilla, and salt. Refrigerate up to 5 days.",
+        "steps": [
+          {
+            "title": "Blend the oats",
+            "text": "Add oats and cold water to a blender. Blend exactly 30 seconds — no more."
+          },
+          {
+            "title": "Strain the milk",
+            "text": "Strain immediately through cheesecloth. Do not squeeze."
+          },
+          {
+            "title": "Flavor and store",
+            "text": "Add maple syrup, vanilla, and salt. Refrigerate up to 5 days."
+          }
+        ]
       },
       {
         "name": "Macadamia Nut Milk",
@@ -1429,7 +2817,21 @@
           "½ tsp vanilla extract",
           "Pinch of sea salt"
         ],
-        "prep": "Soak macadamia nuts 4 hours. Drain and rinse. Blend with 4 cups fresh water 90 seconds until smooth. No straining needed. Add honey, vanilla, and salt. Refrigerate up to 4 days."
+        "prep": "Soak macadamia nuts 4 hours. Drain and rinse. Blend with 4 cups fresh water 90 seconds until smooth. No straining needed. Add honey, vanilla, and salt. Refrigerate up to 4 days.",
+        "steps": [
+          {
+            "title": "Soak the nuts",
+            "text": "Soak macadamia nuts 4 hours. Drain and rinse."
+          },
+          {
+            "title": "Blend the milk",
+            "text": "Blend with 4 cups fresh water 90 seconds until smooth. No straining needed."
+          },
+          {
+            "title": "Flavor and store",
+            "text": "Add honey, vanilla, and salt. Refrigerate up to 4 days."
+          }
+        ]
       },
       {
         "name": "Chocolate Hazelnut Milk",
@@ -1442,7 +2844,17 @@
           "½ tsp vanilla extract",
           "Pinch of sea salt"
         ],
-        "prep": "Combine all ingredients in a blender. Blend 30 seconds until smooth and creamy. Serve cold over ice or heat gently for a warm version."
+        "prep": "Combine all ingredients in a blender. Blend 30 seconds until smooth and creamy. Serve cold over ice or heat gently for a warm version.",
+        "steps": [
+          {
+            "title": "Blend the milk",
+            "text": "Combine all ingredients in a blender. Blend 30 seconds until smooth and creamy."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve cold over ice or heat gently for a warm version."
+          }
+        ]
       },
       {
         "name": "Mexican Horchata",
@@ -1458,7 +2870,25 @@
           "1 tsp ground cinnamon",
           "Ice and cinnamon for serving"
         ],
-        "prep": "Soak rice and almonds overnight. Drain. Blend with 2 cups cold water until very smooth. Strain through cheesecloth. Add remaining water, milk, sugar, vanilla, and cinnamon. Blend briefly. Refrigerate until cold. Serve over ice dusted with cinnamon."
+        "prep": "Soak rice and almonds overnight. Drain. Blend with 2 cups cold water until very smooth. Strain through cheesecloth. Add remaining water, milk, sugar, vanilla, and cinnamon. Blend briefly. Refrigerate until cold. Serve over ice dusted with cinnamon.",
+        "steps": [
+          {
+            "title": "Soak the rice",
+            "text": "Soak rice and almonds overnight. Drain."
+          },
+          {
+            "title": "Blend and strain",
+            "text": "Blend with 2 cups cold water until very smooth. Strain through cheesecloth."
+          },
+          {
+            "title": "Flavor the horchata",
+            "text": "Add remaining water, milk, sugar, vanilla, and cinnamon. Blend briefly."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate until cold. Serve over ice dusted with cinnamon."
+          }
+        ]
       }
     ]
   }

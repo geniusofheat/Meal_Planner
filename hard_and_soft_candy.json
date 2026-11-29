@@ -12,7 +12,21 @@
           "1 cup (170 g) milk chocolate chips",
           "1 cup (240 ml) whipped topping such as Cool Whip"
         ],
-        "prep": "Melt chocolate chips and cool slightly. Fold in whipped topping until combined. Spread into a parchment lined dish and freeze 1 hour. Cut into bars and dip in melted chocolate. Let set on parchment."
+        "prep": "Melt chocolate chips and cool slightly. Fold in whipped topping until combined. Spread into a parchment lined dish and freeze 1 hour. Cut into bars and dip in melted chocolate. Let set on parchment.",
+        "steps": [
+          {
+            "title": "Make the filling",
+            "text": "Melt chocolate chips and cool slightly. Fold in whipped topping until combined."
+          },
+          {
+            "title": "Chill the filling",
+            "text": "Spread into a parchment lined dish and freeze 1 hour."
+          },
+          {
+            "title": "Dip the bars",
+            "text": "Cut into bars and dip in melted chocolate. Let set on parchment."
+          }
+        ]
       },
       {
         "name": "Caramel Shortbread Twix Bars",
@@ -22,7 +36,21 @@
           "Caramel: 1 cup (220 g) brown sugar, ½ cup (115 g) butter, ½ cup (120 ml) heavy cream, 1 tsp vanilla",
           "1½ cups (255 g) chocolate chips, melted"
         ],
-        "prep": "Press shortbread into a lined pan and bake at 325°F for 18–20 minutes. Cool. Make caramel by cooking brown sugar, butter, and cream until thickened. Pour over shortbread. Cool. Pour melted chocolate over caramel layer. Chill until set then cut into bars."
+        "prep": "Press shortbread into a lined pan and bake at 325°F for 18–20 minutes. Cool. Make caramel by cooking brown sugar, butter, and cream until thickened. Pour over shortbread. Cool. Pour melted chocolate over caramel layer. Chill until set then cut into bars.",
+        "steps": [
+          {
+            "title": "Bake the shortbread",
+            "text": "Press shortbread into a lined pan and bake at 325°F for 18–20 minutes. Cool."
+          },
+          {
+            "title": "Make the caramel",
+            "text": "Make caramel by cooking brown sugar, butter, and cream until thickened. Pour over shortbread. Cool."
+          },
+          {
+            "title": "Add the chocolate",
+            "text": "Pour melted chocolate over caramel layer. Chill until set then cut into bars."
+          }
+        ]
       },
       {
         "name": "Homemade Chocolate Bars — Dark",
@@ -33,7 +61,17 @@
           "4 tsp coconut oil, melted",
           "½ tsp vanilla extract"
         ],
-        "prep": "Mix all ingredients until completely smooth. Pour into a silicone mold and tap to remove air bubbles. Refrigerate until set, about 30 minutes."
+        "prep": "Mix all ingredients until completely smooth. Pour into a silicone mold and tap to remove air bubbles. Refrigerate until set, about 30 minutes.",
+        "steps": [
+          {
+            "title": "Mix the chocolate",
+            "text": "Mix all ingredients until completely smooth."
+          },
+          {
+            "title": "Mold and set",
+            "text": "Pour into a silicone mold and tap to remove air bubbles. Refrigerate until set, about 30 minutes."
+          }
+        ]
       },
       {
         "name": "Homemade Chocolate Bars — Milk",
@@ -45,7 +83,17 @@
           "4 tsp coconut oil, melted",
           "½ tsp vanilla extract"
         ],
-        "prep": "Mix all ingredients until smooth. Pour into a silicone mold and refrigerate until set."
+        "prep": "Mix all ingredients until smooth. Pour into a silicone mold and refrigerate until set.",
+        "steps": [
+          {
+            "title": "Mix the chocolate",
+            "text": "Mix all ingredients until smooth."
+          },
+          {
+            "title": "Mold and set",
+            "text": "Pour into a silicone mold and refrigerate until set."
+          }
+        ]
       },
       {
         "name": "Homemade Chocolate Bars — White",
@@ -56,7 +104,17 @@
           "5 tsp coconut oil, melted",
           "½ tsp vanilla extract"
         ],
-        "prep": "Mix all ingredients until smooth. Pour into a silicone mold and refrigerate until set."
+        "prep": "Mix all ingredients until smooth. Pour into a silicone mold and refrigerate until set.",
+        "steps": [
+          {
+            "title": "Mix the chocolate",
+            "text": "Mix all ingredients until smooth."
+          },
+          {
+            "title": "Mold and set",
+            "text": "Pour into a silicone mold and refrigerate until set."
+          }
+        ]
       }
     ]
   },
@@ -76,7 +134,25 @@
           "1 cup sliced almonds",
           "1 cup semisweet chocolate chips"
         ],
-        "prep": "Melt butter, sugar, and water in a heavy saucepan over medium heat. Cook while stirring until mixture reaches hard-crack stage and turns golden. Stir in almonds and pour onto a parchment-lined sheet. Sprinkle chocolate chips over hot toffee and spread when melted. Cool completely and break into pieces."
+        "prep": "Melt butter, sugar, and water in a heavy saucepan over medium heat. Cook while stirring until mixture reaches hard-crack stage and turns golden. Stir in almonds and pour onto a parchment-lined sheet. Sprinkle chocolate chips over hot toffee and spread when melted. Cool completely and break into pieces.",
+        "steps": [
+          {
+            "title": "Cook the toffee",
+            "text": "Melt butter, sugar, and water in a heavy saucepan over medium heat. Cook while stirring until mixture reaches hard-crack stage and turns golden."
+          },
+          {
+            "title": "Add the almonds",
+            "text": "Stir in almonds and pour onto a parchment-lined sheet."
+          },
+          {
+            "title": "Add the chocolate",
+            "text": "Sprinkle chocolate chips over hot toffee and spread when melted."
+          },
+          {
+            "title": "Cool and break",
+            "text": "Cool completely and break into pieces."
+          }
+        ]
       },
       {
         "name": "Candy Apples",
@@ -89,7 +165,21 @@
           "1 tsp red food coloring",
           "½ tsp cinnamon extract (optional)"
         ],
-        "prep": "Insert sticks into apples. Combine sugar, corn syrup, and water in saucepan and boil without stirring until mixture reaches 300°F hard-crack stage. Remove from heat and add food coloring and flavoring. Quickly dip apples and rotate to coat. Place on greased parchment and allow coating to harden."
+        "prep": "Insert sticks into apples. Combine sugar, corn syrup, and water in saucepan and boil without stirring until mixture reaches 300°F hard-crack stage. Remove from heat and add food coloring and flavoring. Quickly dip apples and rotate to coat. Place on greased parchment and allow coating to harden.",
+        "steps": [
+          {
+            "title": "Prepare the apples",
+            "text": "Insert sticks into apples."
+          },
+          {
+            "title": "Cook the sugar syrup",
+            "text": "Combine sugar, corn syrup, and water in saucepan and boil without stirring until mixture reaches 300°F hard-crack stage. Remove from heat and add food coloring and flavoring."
+          },
+          {
+            "title": "Dip the apples",
+            "text": "Quickly dip apples and rotate to coat. Place on greased parchment and allow coating to harden."
+          }
+        ]
       },
       {
         "name": "Chocolate Truffles",
@@ -101,7 +191,21 @@
           "1 tsp vanilla extract",
           "Cocoa powder, powdered sugar, or crushed nuts for rolling"
         ],
-        "prep": "Heat cream to a simmer. Pour over chopped chocolate, let sit 2 minutes, then stir until smooth. Add butter and vanilla. Chill 2 hours until firm. Use a melon baller or spoon to scoop and roll into balls. Roll in cocoa powder or coatings of choice. Refrigerate until serving."
+        "prep": "Heat cream to a simmer. Pour over chopped chocolate, let sit 2 minutes, then stir until smooth. Add butter and vanilla. Chill 2 hours until firm. Use a melon baller or spoon to scoop and roll into balls. Roll in cocoa powder or coatings of choice. Refrigerate until serving.",
+        "steps": [
+          {
+            "title": "Make the ganache",
+            "text": "Heat cream to a simmer. Pour over chopped chocolate, let sit 2 minutes, then stir until smooth. Add butter and vanilla."
+          },
+          {
+            "title": "Chill the ganache",
+            "text": "Chill 2 hours until firm."
+          },
+          {
+            "title": "Shape and coat",
+            "text": "Use a melon baller or spoon to scoop and roll into balls. Roll in cocoa powder or coatings of choice. Refrigerate until serving."
+          }
+        ]
       },
       {
         "name": "Lemonheads",
@@ -114,7 +218,21 @@
           "1 tsp citric acid",
           "yellow food coloring"
         ],
-        "prep": "Combine sugar, corn syrup, and water in saucepan and cook to hard-crack stage about 300°F. Remove from heat and stir in lemon extract, citric acid, and coloring. Drop small spoonfuls onto parchment or shape into small balls. Allow to cool and harden completely."
+        "prep": "Combine sugar, corn syrup, and water in saucepan and cook to hard-crack stage about 300°F. Remove from heat and stir in lemon extract, citric acid, and coloring. Drop small spoonfuls onto parchment or shape into small balls. Allow to cool and harden completely.",
+        "steps": [
+          {
+            "title": "Cook the candy syrup",
+            "text": "Combine sugar, corn syrup, and water in saucepan and cook to hard-crack stage about 300°F."
+          },
+          {
+            "title": "Flavor the candy",
+            "text": "Remove from heat and stir in lemon extract, citric acid, and coloring."
+          },
+          {
+            "title": "Shape and harden",
+            "text": "Drop small spoonfuls onto parchment or shape into small balls. Allow to cool and harden completely."
+          }
+        ]
       },
       {
         "name": "Peanut Brittle",
@@ -128,7 +246,25 @@
           "1 tsp baking soda",
           "½ tsp salt"
         ],
-        "prep": "Combine sugar, corn syrup, and water in saucepan and cook over medium heat until mixture turns golden. Stir in peanuts and cook until syrup reaches hard-crack stage. Remove from heat and quickly stir in butter, baking soda, and salt. Spread thinly on greased baking sheet and cool before breaking into pieces."
+        "prep": "Combine sugar, corn syrup, and water in saucepan and cook over medium heat until mixture turns golden. Stir in peanuts and cook until syrup reaches hard-crack stage. Remove from heat and quickly stir in butter, baking soda, and salt. Spread thinly on greased baking sheet and cool before breaking into pieces.",
+        "steps": [
+          {
+            "title": "Cook the syrup",
+            "text": "Combine sugar, corn syrup, and water in saucepan and cook over medium heat until mixture turns golden."
+          },
+          {
+            "title": "Add the peanuts",
+            "text": "Stir in peanuts and cook until syrup reaches hard-crack stage."
+          },
+          {
+            "title": "Finish the brittle",
+            "text": "Remove from heat and quickly stir in butter, baking soda, and salt."
+          },
+          {
+            "title": "Spread and cool",
+            "text": "Spread thinly on greased baking sheet and cool before breaking into pieces."
+          }
+        ]
       },
       {
         "name": "Rock Candy",
@@ -139,7 +275,21 @@
           "food coloring optional",
           "flavoring extract optional"
         ],
-        "prep": "Heat water in saucepan and add sugar gradually while stirring until completely dissolved forming a supersaturated syrup. Pour into jars and add coloring or flavoring if desired. Place sugar-coated sticks or strings into jars and allow crystals to grow for 5–7 days before removing and drying."
+        "prep": "Heat water in saucepan and add sugar gradually while stirring until completely dissolved forming a supersaturated syrup. Pour into jars and add coloring or flavoring if desired. Place sugar-coated sticks or strings into jars and allow crystals to grow for 5–7 days before removing and drying.",
+        "steps": [
+          {
+            "title": "Make the sugar syrup",
+            "text": "Heat water in saucepan and add sugar gradually while stirring until completely dissolved forming a supersaturated syrup."
+          },
+          {
+            "title": "Fill the jars",
+            "text": "Pour into jars and add coloring or flavoring if desired."
+          },
+          {
+            "title": "Grow the crystals",
+            "text": "Place sugar-coated sticks or strings into jars and allow crystals to grow for 5–7 days before removing and drying."
+          }
+        ]
       }
     ]
   },
@@ -160,7 +310,25 @@
           "1 can of evaporated milk",
           "1 tsp vanilla extract"
         ],
-        "prep": "Butter an 8x8-inch pan. Combine butter, brown sugar, corn syrup, and condensed milk in a heavy saucepan. Cook over medium heat stirring constantly until mixture reaches 245°F. Remove from heat and stir in vanilla. Pour into prepared pan. Cool completely and cut into squares."
+        "prep": "Butter an 8x8-inch pan. Combine butter, brown sugar, corn syrup, and condensed milk in a heavy saucepan. Cook over medium heat stirring constantly until mixture reaches 245°F. Remove from heat and stir in vanilla. Pour into prepared pan. Cool completely and cut into squares.",
+        "steps": [
+          {
+            "title": "Prepare the pan",
+            "text": "Butter an 8x8-inch pan."
+          },
+          {
+            "title": "Cook the caramel",
+            "text": "Combine butter, brown sugar, corn syrup, and condensed milk in a heavy saucepan. Cook over medium heat stirring constantly until mixture reaches 245°F."
+          },
+          {
+            "title": "Finish and pour",
+            "text": "Remove from heat and stir in vanilla. Pour into prepared pan."
+          },
+          {
+            "title": "Cool and cut",
+            "text": "Cool completely and cut into squares."
+          }
+        ]
       },
       {
         "name": "Chocolate Covered Strawberries",
@@ -171,7 +339,21 @@
           "1 tbsp coconut oil or shortening",
           "White chocolate for drizzle (optional)"
         ],
-        "prep": "Melt chocolate chips with coconut oil in a double boiler or microwave in 30-second intervals, stirring until smooth. Dip each strawberry into chocolate holding by the stem. Allow excess to drip off. Place on parchment paper. Drizzle with white chocolate if desired. Refrigerate 15 minutes until set."
+        "prep": "Melt chocolate chips with coconut oil in a double boiler or microwave in 30-second intervals, stirring until smooth. Dip each strawberry into chocolate holding by the stem. Allow excess to drip off. Place on parchment paper. Drizzle with white chocolate if desired. Refrigerate 15 minutes until set.",
+        "steps": [
+          {
+            "title": "Melt the chocolate",
+            "text": "Melt chocolate chips with coconut oil in a double boiler or microwave in 30-second intervals, stirring until smooth."
+          },
+          {
+            "title": "Dip the strawberries",
+            "text": "Dip each strawberry into chocolate holding by the stem. Allow excess to drip off. Place on parchment paper."
+          },
+          {
+            "title": "Drizzle and chill",
+            "text": "Drizzle with white chocolate if desired. Refrigerate 15 minutes until set."
+          }
+        ]
       },
       {
         "name": "Fruit Gummies",
@@ -182,7 +364,25 @@
           "2½ tsp unflavored powdered gelatin",
           "2 tbsp cold water"
         ],
-        "prep": "Bloom gelatin in cold water 5 minutes. Warm fruit puree with honey — do not boil. Add bloomed gelatin and stir until fully dissolved. Pour into silicone molds and refrigerate at least 2 hours."
+        "prep": "Bloom gelatin in cold water 5 minutes. Warm fruit puree with honey — do not boil. Add bloomed gelatin and stir until fully dissolved. Pour into silicone molds and refrigerate at least 2 hours.",
+        "steps": [
+          {
+            "title": "Bloom the gelatin",
+            "text": "Bloom gelatin in cold water 5 minutes."
+          },
+          {
+            "title": "Warm the puree",
+            "text": "Warm fruit puree with honey — do not boil."
+          },
+          {
+            "title": "Add the gelatin",
+            "text": "Add bloomed gelatin and stir until fully dissolved."
+          },
+          {
+            "title": "Mold and chill",
+            "text": "Pour into silicone molds and refrigerate at least 2 hours."
+          }
+        ]
       },
       {
         "name": "Honey Caramels",
@@ -195,7 +395,29 @@
           "1 cup heavy cream",
           "1 tsp vanilla extract"
         ],
-        "prep": "Combine honey, sugar, and corn syrup in saucepan and cook over medium heat. Slowly stir in butter and cream. Continue cooking and stirring until mixture reaches firm-ball stage around 248°F. Remove from heat and add vanilla. Pour into a buttered pan. Cool completely then cut into squares."
+        "prep": "Combine honey, sugar, and corn syrup in saucepan and cook over medium heat. Slowly stir in butter and cream. Continue cooking and stirring until mixture reaches firm-ball stage around 248°F. Remove from heat and add vanilla. Pour into a buttered pan. Cool completely then cut into squares.",
+        "steps": [
+          {
+            "title": "Cook the caramel",
+            "text": "Combine honey, sugar, and corn syrup in saucepan and cook over medium heat."
+          },
+          {
+            "title": "Add butter and cream",
+            "text": "Slowly stir in butter and cream."
+          },
+          {
+            "title": "Cook to firm-ball",
+            "text": "Continue cooking and stirring until mixture reaches firm-ball stage around 248°F."
+          },
+          {
+            "title": "Finish the caramels",
+            "text": "Remove from heat and add vanilla. Pour into a buttered pan."
+          },
+          {
+            "title": "Cool and cut",
+            "text": "Cool completely then cut into squares."
+          }
+        ]
       }
     ]
   }
