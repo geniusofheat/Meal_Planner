@@ -3433,5 +3433,242 @@
         ]
       }
     ]
+  },
+  {
+    "id": "salad_dressings",
+    "icon": "🥣",
+    "name": "Salad Dressings",
+    "desc": "Homemade dressings for green salads, pasta salads, and more.",
+    "recipes": [
+      {
+        "name": "Classic Ranch Dressing",
+        "servings": "about 1½ cups",
+        "ingredients": [
+          "½ cup mayonnaise",
+          "½ cup sour cream",
+          "½ cup buttermilk",
+          "1 tbsp fresh chives, minced",
+          "1 tbsp fresh parsley, minced",
+          "1 tbsp fresh dill, minced",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "1 tsp lemon juice",
+          "salt",
+          "pepper"
+        ],
+        "steps": [
+          {
+            "title": "Mix the base",
+            "text": "Whisk the mayonnaise, sour cream, and buttermilk together until smooth."
+          },
+          {
+            "title": "Add the seasonings",
+            "text": "Stir in the chives, parsley, dill, garlic powder, onion powder, and lemon juice. Season with salt and pepper."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate at least 30 minutes so the flavors blend. Thin with a splash more buttermilk if needed."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 1 week."
+      },
+      {
+        "name": "Italian Dressing",
+        "servings": "about 1 cup",
+        "ingredients": [
+          "½ cup olive oil",
+          "¼ cup red wine vinegar",
+          "1 tbsp lemon juice",
+          "1 garlic clove, minced",
+          "1 tsp dried oregano",
+          "1 tsp dried basil",
+          "1 tsp sugar",
+          "½ tsp onion powder",
+          "salt",
+          "pepper"
+        ],
+        "steps": [
+          {
+            "title": "Combine the ingredients",
+            "text": "Add the vinegar, lemon juice, garlic, oregano, basil, sugar, onion powder, salt, and pepper to a jar."
+          },
+          {
+            "title": "Add the oil and shake",
+            "text": "Pour in the olive oil, seal the jar, and shake until well blended. Shake again before each use."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 2 weeks."
+      },
+      {
+        "name": "Basic Vinaigrette",
+        "servings": "about ¾ cup",
+        "ingredients": [
+          "½ cup extra virgin olive oil",
+          "3 tbsp red wine vinegar",
+          "1 tsp Dijon mustard",
+          "1 tsp honey",
+          "1 small shallot, finely minced",
+          "salt",
+          "pepper"
+        ],
+        "steps": [
+          {
+            "title": "Mix the base",
+            "text": "Whisk the vinegar, mustard, honey, shallot, salt, and pepper together in a small bowl."
+          },
+          {
+            "title": "Add the oil",
+            "text": "Slowly drizzle in the olive oil while whisking constantly until the dressing thickens slightly and comes together."
+          },
+          {
+            "title": "Taste and serve",
+            "text": "Taste and adjust the salt or vinegar. Whisk again before serving."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 1 week."
+      },
+      {
+        "name": "Caesar Dressing",
+        "servings": "about 1 cup",
+        "ingredients": [
+          "½ cup mayonnaise",
+          "¼ cup grated Parmesan cheese",
+          "2 tbsp lemon juice",
+          "2 tsp Dijon mustard",
+          "2 tsp Worcestershire sauce",
+          "2 garlic cloves, minced",
+          "3 anchovy fillets, minced (or 1 tsp anchovy paste)",
+          "2 tbsp olive oil",
+          "black pepper"
+        ],
+        "steps": [
+          {
+            "title": "Mash the anchovies",
+            "text": "Mash the anchovies and garlic together into a paste in a bowl."
+          },
+          {
+            "title": "Mix the dressing",
+            "text": "Whisk in the mayonnaise, lemon juice, mustard, and Worcestershire sauce until smooth. Stir in the Parmesan and olive oil."
+          },
+          {
+            "title": "Season and chill",
+            "text": "Season generously with black pepper. Refrigerate at least 30 minutes before serving."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 5 days."
+      },
+      {
+        "name": "Blue Cheese Dressing",
+        "servings": "about 1½ cups",
+        "ingredients": [
+          "½ cup sour cream",
+          "½ cup mayonnaise",
+          "¼ cup buttermilk",
+          "4 oz (115 g) blue cheese, crumbled",
+          "1 tbsp white wine vinegar",
+          "1 tsp Worcestershire sauce",
+          "½ tsp garlic powder",
+          "salt",
+          "pepper"
+        ],
+        "steps": [
+          {
+            "title": "Mix the base",
+            "text": "Whisk the sour cream, mayonnaise, buttermilk, vinegar, Worcestershire sauce, and garlic powder until smooth."
+          },
+          {
+            "title": "Fold in the cheese",
+            "text": "Stir in most of the crumbled blue cheese, leaving some chunks. Season with salt and pepper."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate at least 1 hour. Top with the remaining blue cheese before serving."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 1 week."
+      },
+      {
+        "name": "Honey Mustard Dressing",
+        "servings": "about 1 cup",
+        "ingredients": [
+          "¼ cup Dijon mustard",
+          "¼ cup honey",
+          "¼ cup mayonnaise",
+          "2 tbsp white vinegar",
+          "2 tbsp olive oil",
+          "salt"
+        ],
+        "steps": [
+          {
+            "title": "Mix the dressing",
+            "text": "Whisk the mustard, honey, mayonnaise, and vinegar together until smooth."
+          },
+          {
+            "title": "Add the oil",
+            "text": "Slowly whisk in the olive oil until blended. Season with a pinch of salt."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate 15 minutes. Thin with a teaspoon of water if too thick."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 2 weeks."
+      },
+      {
+        "name": "Thousand Island Dressing",
+        "servings": "about 1½ cups",
+        "ingredients": [
+          "1 cup mayonnaise",
+          "¼ cup ketchup",
+          "2 tbsp sweet pickle relish",
+          "1 tbsp white vinegar",
+          "1 tbsp finely minced onion",
+          "1 tsp Worcestershire sauce",
+          "1 tsp sugar",
+          "salt",
+          "pepper"
+        ],
+        "steps": [
+          {
+            "title": "Mix the dressing",
+            "text": "Whisk the mayonnaise, ketchup, relish, vinegar, onion, Worcestershire sauce, and sugar together until smooth."
+          },
+          {
+            "title": "Season and chill",
+            "text": "Season with salt and pepper. Refrigerate at least 30 minutes before serving."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 1 week."
+      },
+      {
+        "name": "French Dressing",
+        "servings": "about 1½ cups",
+        "ingredients": [
+          "¾ cup vegetable oil",
+          "½ cup ketchup",
+          "⅓ cup white vinegar",
+          "¼ cup sugar",
+          "1 tbsp finely grated onion",
+          "1 tsp paprika",
+          "1 tsp Worcestershire sauce",
+          "salt"
+        ],
+        "steps": [
+          {
+            "title": "Blend the base",
+            "text": "Combine the ketchup, vinegar, sugar, onion, paprika, Worcestershire sauce, and salt in a blender."
+          },
+          {
+            "title": "Add the oil",
+            "text": "With the blender running, slowly pour in the oil until the dressing is thick and creamy."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Refrigerate at least 1 hour. Shake or stir before serving."
+          }
+        ],
+        "notes": "Keeps refrigerated up to 2 weeks."
+      }
+    ]
   }
 ]
