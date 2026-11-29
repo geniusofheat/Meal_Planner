@@ -9885,40 +9885,48 @@
           },
           {
             "name": "Buffalo Hot Wings",
-            "servings": "4 servings",
+            "servings": "6 servings (about 3 lbs wings)",
             "ingredients": [
-              "2 lbs (900 g) chicken wings, split into drumettes and flats",
-              "1 tsp salt",
-              "1 tsp black pepper",
-              "1 tsp garlic powder",
-              "1 tsp baking powder (aluminum-free)",
-              "3 cups vegetable oil, for frying",
-              "½ cup (120 ml) hot sauce",
-              "½ cup (115 g) unsalted butter, melted"
+              "3 lbs (1.4 kg) fresh whole chicken wings (not frozen)",
+              "vegetable oil, enough to fully submerge the wings",
+              "⅓ cup (80 ml) Frank's RedHot Original sauce (not wing sauce)",
+              "4 tbsp (½ stick, 60 g) unsalted butter",
+              "¼ tsp garlic powder",
+              "¼ tsp cayenne pepper (optional, for more heat)",
+              "blue cheese or ranch dressing, for serving",
+              "celery sticks and carrot sticks, for serving"
             ],
             "steps": [
               {
-                "title": "Dry and season",
-                "text": "Pat the wings very dry with paper towels. Toss with the salt, pepper, garlic powder, and baking powder until evenly coated."
+                "title": "Cut the wings",
+                "text": "Use fresh wings, because frozen wings hold extra water and the skin will not crisp. Cut off the wing tips and save them for stock. Cut each wing at the joint to separate the flat (wingette) from the drumette."
               },
               {
-                "title": "Heat the oil",
-                "text": "Heat the oil in a heavy pot to 375°F."
-              },
-              {
-                "title": "Fry the wings",
-                "text": "Fry in small batches for 10 to 12 minutes until deep golden and cooked through (165°F). Drain on a wire rack."
+                "title": "Dry the wings",
+                "text": "Press the pieces between paper towels to dry them as much as you can. Dry skin is what makes wings crisp."
               },
               {
                 "title": "Make the sauce",
-                "text": "Whisk the melted butter and hot sauce together."
+                "text": "Melt the butter in a small saucepan over medium-low heat. Remove from the heat and whisk in the hot sauce, garlic powder, and cayenne. Pour into a large bowl."
               },
               {
-                "title": "Toss and serve",
-                "text": "Toss the hot wings in the sauce until fully coated and serve right away with celery and blue cheese or ranch."
+                "title": "Heat the oil",
+                "text": "Heat enough oil in a heavy-bottomed pot or Dutch oven to fully cover the wings. Bring it to 400°F, checking with a thermometer."
+              },
+              {
+                "title": "Fry the wings",
+                "text": "Fry in 3 batches for about 10 minutes each, until cooked through (165°F) and crisp. The wings rise to the surface when done. Let the oil return to 400°F before each new batch."
+              },
+              {
+                "title": "Drain and toss",
+                "text": "Drain each batch briefly on a wire rack set over a sheet pan, then toss in the bowl with the sauce until fully coated. Keep the finished wings warm in a 250°F oven while you fry the rest."
+              },
+              {
+                "title": "Serve",
+                "text": "Serve hot with blue cheese or ranch dressing and celery and carrot sticks."
               }
             ],
-            "notes": "To bake instead of frying, bake on a rack at 425°F for 45 to 50 minutes, flipping halfway."
+            "notes": "Sources: A Family Feast (Classic Buffalo Wings) and The Kitchn (Crispy Buffalo Chicken Wings). To bake instead of frying, toss dried wings with 1¾ tsp salt and 1½ tsp aluminum-free baking powder, dry-brine on a rack in the refrigerator 8 hours, and bake at 425°F for 25 to 30 minutes, then flip and bake 15 to 20 minutes more."
           },
           {
             "name": "Butter Chicken",
@@ -10357,44 +10365,55 @@
             "name": "Crispy Chicken Nuggets",
             "servings": "4 servings",
             "ingredients": [
-              "1 lb chicken breast, cut into bite-sized pieces",
-              "1 cup all-purpose flour",
-              "1 tsp garlic powder",
-              "1 tsp onion powder",
-              "1 tsp paprika",
-              "salt and pepper",
-              "2 eggs, beaten",
-              "1 cup breadcrumbs (panko for extra crunch)",
-              "1 tsp dried oregano (optional)",
-              "vegetable oil for frying"
+              "2 boneless, skinless chicken breasts (about 1 lb)",
+              "½ cup (65 g) all-purpose flour",
+              "1 tsp granulated garlic (or garlic powder)",
+              "1 tsp kosher salt, plus more for the breadcrumbs and for finishing",
+              "¼ tsp ground black pepper, plus more for the breadcrumbs",
+              "1 large egg",
+              "1 tbsp water",
+              "1 cup (110 g) plain breadcrumbs",
+              "1 cup (240 ml) vegetable oil, for frying"
             ],
-            "prep": "Pat chicken dry. Set up three bowls: (1) flour mixed with garlic powder, onion powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with oregano. Dredge chicken in flour, dip in egg, then coat in breadcrumbs. Heat oil to about 350°F. Fry nuggets in batches 4–5 minutes per side until golden brown and internal temperature reaches 165°F. Remove to paper towels and serve hot.",
             "steps": [
               {
-                "title": "Set up the breading",
-                "text": "Pat chicken dry. Set up three bowls: (1) flour mixed with garlic powder, onion powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with oregano."
+                "title": "Cut the chicken",
+                "text": "Use boneless, skinless chicken breasts. Trim off any fat and cut the chicken into 1½-inch pieces so the nuggets cook evenly."
+              },
+              {
+                "title": "Season the flour",
+                "text": "Put the flour, garlic, 1 teaspoon salt, and ¼ teaspoon pepper in a resealable plastic bag and shake to combine."
+              },
+              {
+                "title": "Season the breadcrumbs",
+                "text": "Spread the breadcrumbs on a rimmed plate and season with a pinch of salt and pepper."
+              },
+              {
+                "title": "Make the egg wash",
+                "text": "Whisk the egg and water together in a medium bowl."
               },
               {
                 "title": "Dredge in flour",
-                "text": "Dredge each piece of chicken in the seasoned flour, shaking off the excess."
+                "text": "Add the chicken to the bag in batches and shake until each piece is coated in flour."
               },
               {
                 "title": "Dip in egg",
-                "text": "Dip into the beaten eggs, letting the excess drip off."
+                "text": "Take a floured piece, dip it in the egg wash, and let the excess drip off."
               },
               {
                 "title": "Coat with breadcrumbs",
-                "text": "Press into the breadcrumbs until evenly and completely coated."
+                "text": "Roll the piece in the breadcrumbs, pressing gently so they stick. Set on a clean plate and repeat with the rest."
               },
               {
                 "title": "Fry the nuggets",
-                "text": "Heat oil to about 350°F. Fry nuggets in batches 4–5 minutes per side until golden brown and internal temperature reaches 165°F."
+                "text": "Heat the oil in a large frying pan over medium-high heat. Fry the nuggets in batches, browning each side for about 8 minutes total, until golden and cooked through (165°F)."
               },
               {
                 "title": "Drain and serve",
-                "text": "Remove to paper towels and serve hot."
+                "text": "Move to a paper towel-lined plate and sprinkle with salt while hot. Serve with your favorite dipping sauce."
               }
-            ]
+            ],
+            "notes": "Source: Food Network, Homemade Chicken Nuggets (Melissa d'Arabian). Chicken thighs or ground chicken also work, but this recipe is made with breast meat."
           },
           {
             "name": "Honey Garlic Chicken",
