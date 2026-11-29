@@ -9852,49 +9852,6 @@
         "desc": "Roasted, fried, grilled, braised, and baked chicken dishes from around the world.",
         "recipes": [
           {
-            "name": "Crispy Chicken Nuggets",
-            "servings": "4 servings",
-            "ingredients": [
-              "1 lb chicken breast, cut into bite-sized pieces",
-              "1 cup all-purpose flour",
-              "1 tsp garlic powder",
-              "1 tsp onion powder",
-              "1 tsp paprika",
-              "salt and pepper",
-              "2 eggs, beaten",
-              "1 cup breadcrumbs (panko for extra crunch)",
-              "1 tsp dried oregano (optional)",
-              "vegetable oil for frying"
-            ],
-            "prep": "Pat chicken dry. Set up three bowls: (1) flour mixed with garlic powder, onion powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with oregano. Dredge chicken in flour, dip in egg, then coat in breadcrumbs. Heat oil to about 350°F. Fry nuggets in batches 4–5 minutes per side until golden brown and internal temperature reaches 165°F. Remove to paper towels and serve hot.",
-            "steps": [
-              {
-                "title": "Set up the breading",
-                "text": "Pat chicken dry. Set up three bowls: (1) flour mixed with garlic powder, onion powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with oregano."
-              },
-              {
-                "title": "Dredge in flour",
-                "text": "Dredge each piece of chicken in the seasoned flour, shaking off the excess."
-              },
-              {
-                "title": "Dip in egg",
-                "text": "Dip into the beaten eggs, letting the excess drip off."
-              },
-              {
-                "title": "Coat with breadcrumbs",
-                "text": "Press into the breadcrumbs until evenly and completely coated."
-              },
-              {
-                "title": "Fry the nuggets",
-                "text": "Heat oil to about 350°F. Fry nuggets in batches 4–5 minutes per side until golden brown and internal temperature reaches 165°F."
-              },
-              {
-                "title": "Drain and serve",
-                "text": "Remove to paper towels and serve hot."
-              }
-            ]
-          },
-          {
             "name": "BBQ Chicken",
             "servings": "4 servings",
             "ingredients": [
@@ -9925,6 +9882,43 @@
                 "text": "Rest 5 minutes."
               }
             ]
+          },
+          {
+            "name": "Buffalo Hot Wings",
+            "servings": "4 servings",
+            "ingredients": [
+              "2 lbs (900 g) chicken wings, split into drumettes and flats",
+              "1 tsp salt",
+              "1 tsp black pepper",
+              "1 tsp garlic powder",
+              "1 tsp baking powder (aluminum-free)",
+              "3 cups vegetable oil, for frying",
+              "½ cup (120 ml) hot sauce",
+              "½ cup (115 g) unsalted butter, melted"
+            ],
+            "steps": [
+              {
+                "title": "Dry and season",
+                "text": "Pat the wings very dry with paper towels. Toss with the salt, pepper, garlic powder, and baking powder until evenly coated."
+              },
+              {
+                "title": "Heat the oil",
+                "text": "Heat the oil in a heavy pot to 375°F."
+              },
+              {
+                "title": "Fry the wings",
+                "text": "Fry in small batches for 10 to 12 minutes until deep golden and cooked through (165°F). Drain on a wire rack."
+              },
+              {
+                "title": "Make the sauce",
+                "text": "Whisk the melted butter and hot sauce together."
+              },
+              {
+                "title": "Toss and serve",
+                "text": "Toss the hot wings in the sauce until fully coated and serve right away with celery and blue cheese or ranch."
+              }
+            ],
+            "notes": "To bake instead of frying, bake on a rack at 425°F for 45 to 50 minutes, flipping halfway."
           },
           {
             "name": "Butter Chicken",
@@ -10314,6 +10308,49 @@
               {
                 "title": "Serve",
                 "text": "Serve with crusty bread or mashed potatoes."
+              }
+            ]
+          },
+          {
+            "name": "Crispy Chicken Nuggets",
+            "servings": "4 servings",
+            "ingredients": [
+              "1 lb chicken breast, cut into bite-sized pieces",
+              "1 cup all-purpose flour",
+              "1 tsp garlic powder",
+              "1 tsp onion powder",
+              "1 tsp paprika",
+              "salt and pepper",
+              "2 eggs, beaten",
+              "1 cup breadcrumbs (panko for extra crunch)",
+              "1 tsp dried oregano (optional)",
+              "vegetable oil for frying"
+            ],
+            "prep": "Pat chicken dry. Set up three bowls: (1) flour mixed with garlic powder, onion powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with oregano. Dredge chicken in flour, dip in egg, then coat in breadcrumbs. Heat oil to about 350°F. Fry nuggets in batches 4–5 minutes per side until golden brown and internal temperature reaches 165°F. Remove to paper towels and serve hot.",
+            "steps": [
+              {
+                "title": "Set up the breading",
+                "text": "Pat chicken dry. Set up three bowls: (1) flour mixed with garlic powder, onion powder, paprika, salt, and pepper, (2) beaten eggs, (3) breadcrumbs with oregano."
+              },
+              {
+                "title": "Dredge in flour",
+                "text": "Dredge each piece of chicken in the seasoned flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the beaten eggs, letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumbs until evenly and completely coated."
+              },
+              {
+                "title": "Fry the nuggets",
+                "text": "Heat oil to about 350°F. Fry nuggets in batches 4–5 minutes per side until golden brown and internal temperature reaches 165°F."
+              },
+              {
+                "title": "Drain and serve",
+                "text": "Remove to paper towels and serve hot."
               }
             ]
           },

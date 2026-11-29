@@ -6,43 +6,6 @@
     "desc": "Crispy fried finger foods.",
     "recipes": [
       {
-        "name": "Buffalo Hot Wings",
-        "servings": "4 servings",
-        "ingredients": [
-          "2 lbs (900 g) chicken wings, split into drumettes and flats",
-          "1 tsp salt",
-          "1 tsp black pepper",
-          "1 tsp garlic powder",
-          "1 tsp baking powder (aluminum-free)",
-          "3 cups vegetable oil, for frying",
-          "½ cup (120 ml) hot sauce",
-          "½ cup (115 g) unsalted butter, melted"
-        ],
-        "steps": [
-          {
-            "title": "Dry and season",
-            "text": "Pat the wings very dry with paper towels. Toss with the salt, pepper, garlic powder, and baking powder until evenly coated."
-          },
-          {
-            "title": "Heat the oil",
-            "text": "Heat the oil in a heavy pot to 375°F."
-          },
-          {
-            "title": "Fry the wings",
-            "text": "Fry in small batches for 10 to 12 minutes until deep golden and cooked through (165°F). Drain on a wire rack."
-          },
-          {
-            "title": "Make the sauce",
-            "text": "Whisk the melted butter and hot sauce together."
-          },
-          {
-            "title": "Toss and serve",
-            "text": "Toss the hot wings in the sauce until fully coated and serve right away with celery and blue cheese or ranch."
-          }
-        ],
-        "notes": "To bake instead of frying, bake on a rack at 425°F for 45 to 50 minutes, flipping halfway."
-      },
-      {
         "name": "Chicken Tenders",
         "servings": "4 servings",
         "ingredients": [
