@@ -6,6 +6,34 @@
     "desc": "Crispy homemade chips for snacking and dipping.",
     "recipes": [
       {
+        "name": "Fried Corn Tortilla Chips",
+        "servings": "4 servings",
+        "ingredients": [
+          "12 corn tortillas",
+          "3 cups vegetable oil, for frying",
+          "1 tsp salt"
+        ],
+        "steps": [
+          {
+            "title": "Cut the tortillas",
+            "text": "Stack the tortillas and cut each one into quarters, then cut each quarter in half again so you have 8 small triangles per tortilla."
+          },
+          {
+            "title": "Heat the oil",
+            "text": "Heat about 1 inch of oil in a heavy skillet or pot to 350°F."
+          },
+          {
+            "title": "Fry the chips",
+            "text": "Fry the triangles in small batches for 1 to 2 minutes, turning once, until golden and crisp."
+          },
+          {
+            "title": "Drain and season",
+            "text": "Lift out with a slotted spoon, drain on paper towels, and sprinkle with salt while hot."
+          }
+        ],
+        "notes": "These are the same triangle shape as store-bought corn chips. Do not crowd the pan or the chips will turn out greasy."
+      },
+      {
         "name": "Homemade Potato Chips",
         "servings": "4 servings",
         "ingredients": [
@@ -90,133 +118,177 @@
     ]
   },
   {
-    "id": "chips_and_dip",
-    "icon": "🥣",
-    "name": "Chips and Dip",
-    "desc": "Chips served with a dip: complete dishes for parties and game day.",
+    "id": "breads_and_crackers",
+    "icon": "🥖",
+    "name": "Breads and Crackers",
+    "desc": "Homemade breads and crackers for dipping, topping, and snacking.",
     "recipes": [
       {
-        "name": "Chips and Dip",
-        "servings": "4 servings",
+        "name": "Homemade Cheese Crackers (Cheez-It Style)",
+        "servings": "about 60 crackers",
         "ingredients": [
-          "bag of chips",
-          "dip of choice"
+          "8 tbsp (115 g) cold butter, cubed",
+          "8 oz (225 g) sharp cheddar, finely grated",
+          "1½ cups (190 g) all-purpose flour",
+          "1 tsp salt",
+          "3 to 4 tbsp ice water",
+          "flaky salt, for the tops"
         ],
-        "prep": "Serve chips with dip.",
         "steps": [
           {
-            "title": "Serve",
-            "text": "Serve chips with dip."
+            "title": "Make the dough",
+            "text": "Pulse the butter, cheddar, flour, and salt in a food processor until crumbly. Add the ice water a tablespoon at a time until the dough comes together."
+          },
+          {
+            "title": "Chill the dough",
+            "text": "Shape into a disk, wrap, and chill for 30 minutes."
+          },
+          {
+            "title": "Roll and cut",
+            "text": "Roll the dough out to ⅛ inch thick on a floured surface. Cut into 1-inch squares and poke a hole in the center of each with a toothpick. Place on parchment-lined baking sheets and sprinkle with flaky salt."
+          },
+          {
+            "title": "Bake the crackers",
+            "text": "Bake at 375°F for 15 to 18 minutes until golden and crisp. Cool completely on the pan."
+          }
+        ],
+        "notes": "They crisp up more as they cool. Store in an airtight container."
+      },
+      {
+        "name": "Homemade Pita Bread",
+        "servings": "8 pitas",
+        "ingredients": [
+          "3 cups (375 g) all-purpose flour",
+          "1 packet (2¼ tsp) instant yeast",
+          "1½ tsp salt",
+          "1 tsp sugar",
+          "1 cup (240 ml) warm water",
+          "2 tbsp olive oil"
+        ],
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Mix the flour, yeast, salt, and sugar. Stir in the water and olive oil until a dough forms, then knead 8 minutes until smooth."
+          },
+          {
+            "title": "Let it rise",
+            "text": "Cover and let rise 1 hour until doubled."
+          },
+          {
+            "title": "Roll the pitas",
+            "text": "Divide into 8 pieces and roll each into a 6-inch round about ¼ inch thick. Let rest 10 minutes."
+          },
+          {
+            "title": "Cook the pitas",
+            "text": "Cook one at a time in a very hot dry skillet for 1 minute until puffed, flip, and cook 1 more minute. Wrap in a towel to keep soft."
           }
         ]
       },
       {
-        "name": "Tortilla Chips and Salsa",
-        "servings": "6 servings",
+        "name": "Skillet Flatbread",
+        "servings": "6 flatbreads",
         "ingredients": [
-          "1 batch Homemade Tortilla Chips (or 1 bag, 12 oz, tortilla chips)",
-          "4 ripe Roma tomatoes, finely diced",
-          "½ small red onion, finely diced",
-          "1 jalapeño, seeded and minced",
-          "¼ cup chopped fresh cilantro",
-          "2 tbsp fresh lime juice",
-          "½ tsp salt"
+          "2 cups (250 g) all-purpose flour",
+          "1 tsp baking powder",
+          "1 tsp salt",
+          "¾ cup (180 g) plain yogurt",
+          "1 tbsp olive oil, plus more for brushing"
         ],
-        "prep": "Stir the tomatoes, onion, jalapeño, cilantro, lime juice, and salt together in a bowl. Let the salsa rest 15 minutes so the flavors blend. Serve in a bowl surrounded by the tortilla chips.",
         "steps": [
           {
-            "title": "Make the salsa",
-            "text": "Stir the tomatoes, onion, jalapeño, cilantro, lime juice, and salt together in a bowl. Let the salsa rest 15 minutes so the flavors blend."
+            "title": "Make the dough",
+            "text": "Stir the flour, baking powder, and salt together. Mix in the yogurt and olive oil, then knead 2 minutes until smooth."
           },
           {
-            "title": "Serve",
-            "text": "Serve in a bowl surrounded by the tortilla chips."
+            "title": "Roll the flatbreads",
+            "text": "Divide into 6 pieces and roll each into a thin round."
+          },
+          {
+            "title": "Cook the flatbreads",
+            "text": "Cook in a hot, dry skillet 1 to 2 minutes per side until puffed and spotted brown. Brush with olive oil and serve warm."
           }
         ]
       },
       {
-        "name": "Tortilla Chips and Guacamole",
-        "servings": "6 servings",
+        "name": "Garlic Toast",
+        "servings": "8 slices",
         "ingredients": [
-          "1 batch Homemade Tortilla Chips (or 1 bag, 12 oz, tortilla chips)",
-          "3 ripe avocados",
-          "2 tbsp fresh lime juice",
-          "¼ small red onion, finely diced",
-          "1 small tomato, diced",
-          "2 tbsp chopped fresh cilantro",
-          "½ tsp salt"
+          "8 slices thick-cut bread",
+          "4 tbsp softened butter",
+          "3 garlic cloves, minced",
+          "1 tbsp chopped parsley",
+          "¼ tsp salt"
         ],
-        "prep": "Mash the avocados in a bowl with the lime juice and salt, leaving some chunks. Fold in the onion, tomato, and cilantro. Taste and adjust the salt and lime. Serve right away with the tortilla chips.",
         "steps": [
           {
-            "title": "Make the guacamole",
-            "text": "Mash the avocados in a bowl with the lime juice and salt, leaving some chunks. Fold in the onion, tomato, and cilantro. Taste and adjust the salt and lime."
+            "title": "Make the garlic butter",
+            "text": "Mix the butter, garlic, parsley, and salt together."
           },
           {
-            "title": "Serve",
-            "text": "Serve right away with the tortilla chips."
+            "title": "Spread the bread",
+            "text": "Spread the garlic butter on one side of each slice."
+          },
+          {
+            "title": "Toast the bread",
+            "text": "Toast butter-side up under the broiler for 2 to 3 minutes until golden, or cook butter-side down in a skillet until crisp."
           }
         ]
       },
       {
-        "name": "Pita Chips and Hummus",
-        "servings": "6 servings",
+        "name": "Rosemary Olive Oil Crackers",
+        "servings": "about 40 crackers",
         "ingredients": [
-          "1 batch Homemade Pita Chips (4 pitas)",
-          "1 can (15 oz) chickpeas, drained and rinsed",
-          "¼ cup tahini",
-          "3 tbsp fresh lemon juice",
-          "1 garlic clove",
-          "2 tbsp olive oil, plus more for serving",
-          "½ tsp salt",
-          "2–4 tbsp cold water"
+          "1½ cups (190 g) all-purpose flour",
+          "1 tbsp chopped fresh rosemary",
+          "¾ tsp salt",
+          "¼ cup (60 ml) olive oil",
+          "⅓ cup (80 ml) water",
+          "flaky salt, for the tops"
         ],
-        "prep": "Blend the chickpeas, tahini, lemon juice, garlic, olive oil, and salt until smooth, adding cold water a tablespoon at a time until creamy. Spoon into a shallow bowl, make a well in the center, and drizzle with olive oil. Serve with the pita chips.",
         "steps": [
           {
-            "title": "Make the hummus",
-            "text": "Blend the chickpeas, tahini, lemon juice, garlic, olive oil, and salt until smooth, adding cold water a tablespoon at a time until creamy."
+            "title": "Make the dough",
+            "text": "Stir the flour, rosemary, and salt together. Mix in the oil and water until the dough comes together."
           },
           {
-            "title": "Plate the hummus",
-            "text": "Spoon into a shallow bowl, make a well in the center, and drizzle with olive oil."
+            "title": "Roll and cut",
+            "text": "Roll very thin on parchment. Brush with a little oil, sprinkle with flaky salt, and cut into squares with a knife or pizza cutter."
           },
           {
-            "title": "Serve",
-            "text": "Serve with the pita chips."
+            "title": "Bake the crackers",
+            "text": "Bake at 375°F for 12 to 15 minutes until golden at the edges. Cool on the pan."
           }
         ]
       },
       {
-        "name": "Potato Chips and French Onion Dip",
-        "servings": "6 servings",
+        "name": "Homemade Breadsticks",
+        "servings": "12 breadsticks",
         "ingredients": [
-          "1 batch Homemade Potato Chips (or 1 bag, 8 oz, potato chips)",
-          "1 large yellow onion, finely diced",
-          "1 tbsp butter",
-          "1 cup sour cream",
-          "¼ cup mayonnaise",
-          "½ tsp garlic powder",
-          "½ tsp salt",
-          "¼ tsp black pepper"
+          "3 cups (375 g) all-purpose flour",
+          "1 packet (2¼ tsp) instant yeast",
+          "2 tsp sugar",
+          "1½ tsp salt",
+          "1 cup (240 ml) warm water",
+          "3 tbsp olive oil",
+          "3 tbsp melted butter",
+          "1 tsp garlic powder"
         ],
-        "prep": "Cook the onion in the butter over medium-low heat for 20–25 minutes, stirring often, until deep golden. Let cool completely. Stir the onion into the sour cream and mayonnaise with the garlic powder, salt, and pepper. Chill at least 1 hour. Serve with the potato chips.",
         "steps": [
           {
-            "title": "Caramelize the onion",
-            "text": "Cook the onion in the butter over medium-low heat for 20–25 minutes, stirring often, until deep golden. Let cool completely."
+            "title": "Make the dough",
+            "text": "Mix the flour, yeast, sugar, and salt. Stir in the water and olive oil, then knead 6 minutes until smooth."
           },
           {
-            "title": "Mix the dip",
-            "text": "Stir the onion into the sour cream and mayonnaise with the garlic powder, salt, and pepper."
+            "title": "Let it rise",
+            "text": "Cover and let rise 1 hour until doubled."
           },
           {
-            "title": "Chill the dip",
-            "text": "Chill at least 1 hour."
+            "title": "Shape the sticks",
+            "text": "Roll into a rectangle ½ inch thick and cut into 12 strips. Place on a baking sheet and let rest 15 minutes."
           },
           {
-            "title": "Serve",
-            "text": "Serve with the potato chips."
+            "title": "Bake the breadsticks",
+            "text": "Bake at 400°F for 15 to 18 minutes until golden. Brush with the melted butter mixed with the garlic powder."
           }
         ]
       }
@@ -612,6 +684,356 @@
           {
             "title": "Chill and serve",
             "text": "Cover and refrigerate at least 1 hour before serving for the flavors to develop. Serve with crackers, sliced baguette, celery sticks, or as a spread on sandwiches and burgers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cheese_and_charcuterie",
+    "icon": "🧀",
+    "name": "Cheese and Charcuterie",
+    "desc": "Cheese and meat boards and bites you assemble.",
+    "recipes": [
+      {
+        "name": "Classic Charcuterie Board",
+        "servings": "6 servings",
+        "ingredients": [
+          "4 oz (115 g) salami, sliced",
+          "4 oz (115 g) prosciutto",
+          "4 oz (115 g) aged cheddar",
+          "4 oz (115 g) brie",
+          "4 oz (115 g) gouda",
+          "1 cup (150 g) grapes",
+          "½ cup (80 g) olives",
+          "½ cup (70 g) almonds",
+          "¼ cup (60 g) honey or fig jam",
+          "crackers and sliced baguette"
+        ],
+        "steps": [
+          {
+            "title": "Place the cheeses",
+            "text": "Set the cheeses on a large board, spaced apart. Cut some into slices or cubes and leave the brie whole with a knife."
+          },
+          {
+            "title": "Add the meats",
+            "text": "Fold the salami into quarters and ruffle the prosciutto, then arrange in groups between the cheeses."
+          },
+          {
+            "title": "Fill the gaps",
+            "text": "Add the grapes, olives, and almonds in small piles. Spoon the honey or jam into a small bowl."
+          },
+          {
+            "title": "Add the bread",
+            "text": "Fan the crackers and baguette slices around the edges. Serve at room temperature."
+          }
+        ],
+        "notes": "Take the cheese out of the refrigerator 30 minutes before serving."
+      },
+      {
+        "name": "Antipasto Platter",
+        "servings": "8 servings",
+        "ingredients": [
+          "4 oz (115 g) salami",
+          "4 oz (115 g) provolone, cubed",
+          "4 oz (115 g) fresh mozzarella balls",
+          "1 cup (150 g) marinated artichoke hearts",
+          "1 cup (150 g) roasted red peppers",
+          "1 cup (150 g) mixed olives",
+          "½ cup (80 g) pepperoncini",
+          "cherry tomatoes",
+          "fresh basil",
+          "olive oil, for drizzling"
+        ],
+        "steps": [
+          {
+            "title": "Arrange the meats and cheeses",
+            "text": "Place the salami, provolone, and mozzarella on a platter in separate groups."
+          },
+          {
+            "title": "Add the vegetables",
+            "text": "Add the artichokes, red peppers, olives, pepperoncini, and tomatoes in small piles."
+          },
+          {
+            "title": "Finish the platter",
+            "text": "Tuck in basil leaves and drizzle the mozzarella with olive oil. Serve with crusty bread."
+          }
+        ]
+      },
+      {
+        "name": "Cheese and Fruit Board",
+        "servings": "6 servings",
+        "ingredients": [
+          "6 oz (170 g) sharp cheddar",
+          "6 oz (170 g) brie",
+          "4 oz (115 g) blue cheese",
+          "1 apple, sliced",
+          "1 pear, sliced",
+          "1 cup (150 g) grapes",
+          "½ cup (70 g) walnuts",
+          "¼ cup (60 g) honey",
+          "crackers"
+        ],
+        "steps": [
+          {
+            "title": "Place the cheeses",
+            "text": "Set the cheeses on a board, spaced apart, and slice the cheddar."
+          },
+          {
+            "title": "Add the fruit and nuts",
+            "text": "Arrange the apple, pear, and grapes around the cheese. Add the walnuts in a small pile."
+          },
+          {
+            "title": "Add the honey and crackers",
+            "text": "Put the honey in a small bowl, drizzle a little over the blue cheese, and fan the crackers around the edges."
+          }
+        ],
+        "notes": "Toss the sliced apple and pear with a little lemon juice to keep them from browning."
+      },
+      {
+        "name": "Meat and Cheese Skewers",
+        "servings": "12 skewers",
+        "ingredients": [
+          "6 oz (170 g) cheddar, cubed",
+          "6 oz (170 g) salami, cut into squares",
+          "12 cherry tomatoes",
+          "12 pitted olives",
+          "12 small skewers or toothpicks"
+        ],
+        "steps": [
+          {
+            "title": "Prepare the pieces",
+            "text": "Cube the cheese and cut the salami into squares for folding."
+          },
+          {
+            "title": "Assemble the skewers",
+            "text": "Thread a cheese cube, a folded piece of salami, an olive, and a cherry tomato onto each skewer."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Arrange on a platter and chill until ready to serve."
+          }
+        ]
+      },
+      {
+        "name": "Marinated Mozzarella Bites",
+        "servings": "8 servings",
+        "ingredients": [
+          "16 oz (450 g) small fresh mozzarella balls",
+          "½ cup (120 ml) olive oil",
+          "2 garlic cloves, thinly sliced",
+          "1 tsp dried oregano",
+          "½ tsp red pepper flakes",
+          "zest of 1 lemon",
+          "1 tsp salt"
+        ],
+        "steps": [
+          {
+            "title": "Make the marinade",
+            "text": "Stir the oil, garlic, oregano, red pepper flakes, lemon zest, and salt together in a bowl."
+          },
+          {
+            "title": "Marinate the cheese",
+            "text": "Drain the mozzarella, pat dry, and add to the marinade. Toss to coat."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Cover and refrigerate at least 2 hours, up to 3 days. Serve with crusty bread."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baked_and_fried_bites",
+    "icon": "🍤",
+    "name": "Baked and Fried Bites",
+    "desc": "Hot, crispy bites for sharing.",
+    "recipes": [
+      {
+        "name": "Fried Mozzarella Sticks",
+        "servings": "6 servings",
+        "ingredients": [
+          "12 oz (340 g) low-moisture mozzarella, cut into sticks",
+          "½ cup (65 g) flour",
+          "2 eggs, beaten",
+          "1½ cups (160 g) Italian breadcrumbs",
+          "3 cups vegetable oil, for frying",
+          "marinara sauce, for dipping"
+        ],
+        "steps": [
+          {
+            "title": "Freeze the sticks",
+            "text": "Freeze the mozzarella sticks for 1 hour so they hold their shape."
+          },
+          {
+            "title": "Bread the sticks",
+            "text": "Roll in flour, dip in egg, then coat in breadcrumbs. Dip in the egg and breadcrumbs a second time for a thick coating. Freeze 30 more minutes."
+          },
+          {
+            "title": "Fry the sticks",
+            "text": "Heat the oil to 375°F. Fry in small batches for 1 to 2 minutes until deep golden."
+          },
+          {
+            "title": "Drain and serve",
+            "text": "Drain on paper towels and serve hot with warm marinara."
+          }
+        ]
+      },
+      {
+        "name": "Beer-Battered Onion Rings",
+        "servings": "4 servings",
+        "ingredients": [
+          "2 large sweet onions, sliced ½ inch thick",
+          "1 cup (125 g) flour, plus ½ cup for dredging",
+          "1 tsp baking powder",
+          "1 tsp salt",
+          "1 tsp paprika",
+          "¾ cup (180 ml) cold beer",
+          "3 cups vegetable oil, for frying"
+        ],
+        "steps": [
+          {
+            "title": "Prepare the onions",
+            "text": "Separate the onion slices into rings and toss with the ½ cup flour."
+          },
+          {
+            "title": "Make the batter",
+            "text": "Whisk the 1 cup flour, baking powder, salt, and paprika together. Whisk in the cold beer until just combined."
+          },
+          {
+            "title": "Fry the rings",
+            "text": "Heat the oil to 375°F. Dip the rings in the batter and fry in small batches 2 to 3 minutes per side until golden."
+          },
+          {
+            "title": "Drain and season",
+            "text": "Drain on a rack and sprinkle with salt while hot."
+          }
+        ]
+      },
+      {
+        "name": "Fried Pickles",
+        "servings": "4 servings",
+        "ingredients": [
+          "2 cups dill pickle chips, patted dry",
+          "1 cup (125 g) flour",
+          "1 tsp garlic powder",
+          "½ tsp paprika",
+          "2 eggs, beaten",
+          "1 cup (110 g) panko breadcrumbs",
+          "3 cups vegetable oil, for frying",
+          "ranch dressing, for dipping"
+        ],
+        "steps": [
+          {
+            "title": "Dry the pickles",
+            "text": "Pat the pickle chips very dry with paper towels."
+          },
+          {
+            "title": "Bread the pickles",
+            "text": "Mix the flour, garlic powder, and paprika. Dredge the pickles in the flour, dip in the egg, then coat in the panko."
+          },
+          {
+            "title": "Fry the pickles",
+            "text": "Heat the oil to 375°F. Fry in small batches 1 to 2 minutes until golden brown."
+          },
+          {
+            "title": "Drain and serve",
+            "text": "Drain on paper towels and serve hot with ranch."
+          }
+        ]
+      },
+      {
+        "name": "Fried Jalapeño Poppers",
+        "servings": "12 poppers",
+        "ingredients": [
+          "12 jalapeños, halved and seeded",
+          "8 oz (225 g) cream cheese, softened",
+          "1 cup (110 g) shredded cheddar",
+          "½ tsp garlic powder",
+          "½ cup (65 g) flour",
+          "2 eggs, beaten",
+          "1 cup (110 g) panko breadcrumbs",
+          "3 cups vegetable oil, for frying"
+        ],
+        "steps": [
+          {
+            "title": "Make the filling",
+            "text": "Mix the cream cheese, cheddar, and garlic powder together."
+          },
+          {
+            "title": "Stuff the peppers",
+            "text": "Fill each jalapeño half with the cheese mixture and press two halves together."
+          },
+          {
+            "title": "Bread the poppers",
+            "text": "Roll in flour, dip in egg, then coat in panko. Freeze 20 minutes."
+          },
+          {
+            "title": "Fry the poppers",
+            "text": "Heat the oil to 350°F. Fry in small batches 2 to 3 minutes until golden. Drain on paper towels and cool slightly before serving."
+          }
+        ]
+      },
+      {
+        "name": "Soft Pretzel Bites",
+        "servings": "6 servings",
+        "ingredients": [
+          "1½ cups (360 ml) warm water",
+          "1 packet (2¼ tsp) instant yeast",
+          "1 tbsp brown sugar",
+          "4 cups (500 g) flour",
+          "1 tsp salt",
+          "⅔ cup (90 g) baking soda for the bath",
+          "8 cups water for the bath",
+          "3 tbsp melted butter",
+          "coarse salt"
+        ],
+        "steps": [
+          {
+            "title": "Make the dough",
+            "text": "Mix the warm water, yeast, and brown sugar and let sit 5 minutes. Stir in the flour and salt, then knead 6 minutes. Cover and rest 1 hour."
+          },
+          {
+            "title": "Cut the bites",
+            "text": "Divide the dough into 8 pieces, roll each into a rope, and cut into 1-inch bites."
+          },
+          {
+            "title": "Boil the bites",
+            "text": "Bring the 8 cups of water and baking soda to a boil. Boil the bites 30 seconds in small batches and lift out with a slotted spoon."
+          },
+          {
+            "title": "Bake the bites",
+            "text": "Place on a greased baking sheet, brush with butter, and sprinkle with coarse salt. Bake at 450°F for 10 to 12 minutes until deep brown."
+          }
+        ]
+      },
+      {
+        "name": "Stuffed Mushrooms",
+        "servings": "6 servings",
+        "ingredients": [
+          "24 button mushrooms, stems removed and chopped",
+          "8 oz (225 g) cream cheese, softened",
+          "½ cup (50 g) grated Parmesan",
+          "2 garlic cloves, minced",
+          "½ cup (55 g) breadcrumbs",
+          "2 tbsp chopped parsley",
+          "2 tbsp olive oil",
+          "salt",
+          "pepper"
+        ],
+        "steps": [
+          {
+            "title": "Cook the filling",
+            "text": "Cook the chopped stems and garlic in the olive oil until soft. Cool slightly, then mix with the cream cheese, Parmesan, breadcrumbs, parsley, salt, and pepper."
+          },
+          {
+            "title": "Stuff the mushrooms",
+            "text": "Spoon the filling into the mushroom caps and place on a baking sheet."
+          },
+          {
+            "title": "Bake the mushrooms",
+            "text": "Bake at 375°F for 20 to 25 minutes until golden and tender."
           }
         ]
       }
