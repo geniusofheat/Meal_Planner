@@ -37,7 +37,6 @@ const CATEGORIES = [
   { id: 'beans_and_legumes',        icon: '🫘', label: 'Beans & Legumes' },
   { id: 'breads_and_grains',        icon: '🍞', label: 'Breads & Grains' },
   { id: 'desserts',                 icon: '🍰', label: 'Desserts' },
-  { id: 'dips_sauces_and_gravies',  icon: '🥣', label: 'Dips' },
   { id: 'hard_and_soft_candy',      icon: '🍬', label: 'Hard & Soft Candy' },
   { id: 'meats',                    icon: '🥩', label: 'Meats' },
   { id: 'pastas',                   icon: '🍝', label: 'Pastas' },

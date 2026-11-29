@@ -3,7 +3,7 @@
 // Auto-updating: always fetches fresh files, cache is backup only
 // ============================================================
 
-const CACHE_NAME = 'Meal_Planner-v138';
+const CACHE_NAME = 'Meal_Planner-v139';
 
 const FILES_TO_CACHE = [
   'index.html',
@@ -64,7 +64,6 @@ const FILES_TO_CACHE = [
   'beverages.json',
   'breads_and_grains.json',
   'desserts.json',
-  'dips_sauces_and_gravies.json',
   'hard_and_soft_candy.json',
   'meats.json',
   'pastas.json',

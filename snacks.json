@@ -221,5 +221,400 @@
         ]
       }
     ]
+  },
+  {
+    "id": "dips",
+    "icon": "🥣",
+    "name": "Dips",
+    "desc": "Homemade dips for chips, veggies, and fries.",
+    "recipes": [
+      {
+        "name": "Classic Hummus",
+        "servings": "8 servings (about 2 cups)",
+        "ingredients": [
+          "2 cans (15 oz each) chickpeas, drained — reserve the liquid",
+          "¼ cup (60 ml) fresh lemon juice",
+          "¼ cup (60 g) tahini",
+          "3 garlic cloves, minced",
+          "2 tbsp extra virgin olive oil, plus more for serving",
+          "½ tsp ground cumin",
+          "½ tsp kosher salt",
+          "2–3 tbsp reserved chickpea liquid or cold water",
+          "Smoked paprika and chopped parsley for garnish"
+        ],
+        "prep": "In a food processor, combine tahini and lemon juice and process for about 1 minute until whipped and creamy — this step is key to smooth hummus. Add the olive oil, minced garlic, cumin, and salt. Process another 30 seconds. Add the drained chickpeas to the food processor. Process for about 2 minutes, pausing to scrape down the sides. With the processor running, drizzle in the reserved chickpea liquid or cold water one tablespoon at a time until the hummus is very smooth and light in texture. Taste and adjust with more lemon juice, salt, or cumin. Transfer to a shallow serving bowl. Swirl the top with the back of a spoon and drizzle generously with olive oil. Dust with smoked paprika and garnish with fresh parsley. Serve with warm pita bread, raw vegetables, or crackers. Store covered in the refrigerator up to 5 days.",
+        "steps": [
+          {
+            "title": "Whip the tahini",
+            "text": "In a food processor, combine tahini and lemon juice and process for about 1 minute until whipped and creamy — this step is key to smooth hummus."
+          },
+          {
+            "title": "Add the seasonings",
+            "text": "Add the olive oil, minced garlic, cumin, and salt. Process another 30 seconds."
+          },
+          {
+            "title": "Process the chickpeas",
+            "text": "Add the drained chickpeas to the food processor. Process for about 2 minutes, pausing to scrape down the sides. With the processor running, drizzle in the reserved chickpea liquid or cold water one tablespoon at a time until the hummus is very smooth and light in texture."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust with more lemon juice, salt, or cumin."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Transfer to a shallow serving bowl. Swirl the top with the back of a spoon and drizzle generously with olive oil. Dust with smoked paprika and garnish with fresh parsley. Serve with warm pita bread, raw vegetables, or crackers."
+          },
+          {
+            "title": "Store the hummus",
+            "text": "Store covered in the refrigerator up to 5 days."
+          }
+        ]
+      },
+      {
+        "name": "Mayonnaise Chili Dip for Fries",
+        "servings": "6 servings (about 1 cup)",
+        "ingredients": [
+          "¾ cup (180 g) good quality mayonnaise",
+          "2 tbsp sriracha or your favorite chili sauce",
+          "1 tbsp sweet chili sauce",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "1 tsp fresh lemon juice",
+          "½ tsp smoked paprika",
+          "¼ tsp cayenne pepper — adjust to your heat preference",
+          "Salt and black pepper to taste"
+        ],
+        "prep": "Combine mayonnaise, sriracha, sweet chili sauce, garlic powder, onion powder, lemon juice, smoked paprika, and cayenne in a bowl. Whisk everything together until completely smooth and evenly combined. Taste and adjust — add more sriracha for heat, more sweet chili for sweetness, or more lemon for brightness. Season with salt and pepper. Cover and refrigerate at least 30 minutes before serving — the resting time allows the flavors to meld and deepen. This dip is thick, creamy, spicy, and slightly sweet. It is the ultimate dipping sauce for hot crispy french fries, onion rings, sweet potato fries, and chicken strips. Keeps refrigerated in an airtight container up to 2 weeks.",
+        "steps": [
+          {
+            "title": "Mix the dip",
+            "text": "Combine mayonnaise, sriracha, sweet chili sauce, garlic powder, onion powder, lemon juice, smoked paprika, and cayenne in a bowl. Whisk everything together until completely smooth and evenly combined."
+          },
+          {
+            "title": "Taste and season",
+            "text": "Taste and adjust — add more sriracha for heat, more sweet chili for sweetness, or more lemon for brightness. Season with salt and pepper."
+          },
+          {
+            "title": "Chill the dip",
+            "text": "Cover and refrigerate at least 30 minutes before serving — the resting time allows the flavors to meld and deepen."
+          },
+          {
+            "title": "Serve",
+            "text": "This dip is thick, creamy, spicy, and slightly sweet. It is the ultimate dipping sauce for hot crispy french fries, onion rings, sweet potato fries, and chicken strips. Keeps refrigerated in an airtight container up to 2 weeks."
+          }
+        ]
+      },
+      {
+        "name": "Spinach Artichoke Dip",
+        "servings": "10 servings",
+        "ingredients": [
+          "1 can (14 oz) artichoke hearts in brine, drained and roughly chopped",
+          "10 oz (280 g) frozen chopped spinach, thawed and squeezed completely dry",
+          "8 oz (225 g) cream cheese, softened to room temperature",
+          "½ cup (120 g) sour cream",
+          "½ cup (120 g) mayonnaise",
+          "1 cup (100 g) Parmesan cheese, freshly grated",
+          "1 cup (100 g) shredded mozzarella",
+          "3 garlic cloves, minced",
+          "½ tsp garlic powder",
+          "Salt and black pepper to taste"
+        ],
+        "prep": "Preheat oven to 375°F (190°C). The most important step is removing all excess moisture — squeeze the thawed spinach repeatedly in a clean kitchen towel until completely dry, or your dip will be watery. In a large bowl combine the softened cream cheese, sour cream, mayonnaise, most of the Parmesan, minced garlic, and garlic powder. Stir until smooth and well combined. Fold in the drained and chopped artichoke hearts and dried spinach. Season generously with salt and pepper. Transfer the mixture into a baking dish or oven-safe skillet. Smooth the top and sprinkle remaining Parmesan and all of the mozzarella over the surface. Bake 20 to 25 minutes until the edges are bubbling and the cheese on top is golden. Rest 5 minutes before serving. Serve hot with tortilla chips, toasted baguette slices, pita chips, or crackers.",
+        "steps": [
+          {
+            "title": "Preheat and dry spinach",
+            "text": "Preheat oven to 375°F (190°C). The most important step is removing all excess moisture — squeeze the thawed spinach repeatedly in a clean kitchen towel until completely dry, or your dip will be watery."
+          },
+          {
+            "title": "Mix the dip",
+            "text": "In a large bowl combine the softened cream cheese, sour cream, mayonnaise, most of the Parmesan, minced garlic, and garlic powder. Stir until smooth and well combined. Fold in the drained and chopped artichoke hearts and dried spinach. Season generously with salt and pepper."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Transfer the mixture into a baking dish or oven-safe skillet. Smooth the top and sprinkle remaining Parmesan and all of the mozzarella over the surface."
+          },
+          {
+            "title": "Bake the dip",
+            "text": "Bake 20 to 25 minutes until the edges are bubbling and the cheese on top is golden. Rest 5 minutes before serving."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve hot with tortilla chips, toasted baguette slices, pita chips, or crackers."
+          }
+        ]
+      },
+      {
+        "name": "Buffalo Chicken Dip",
+        "servings": "10 servings",
+        "ingredients": [
+          "2 cups (about 280 g) cooked shredded chicken — rotisserie works great",
+          "8 oz (225 g) cream cheese, softened",
+          "½ cup (120 ml) Frank's RedHot buffalo sauce",
+          "½ cup (120 g) sour cream",
+          "½ cup (120 g) ranch dressing",
+          "1½ cups (150 g) shredded cheddar or Monterey Jack, divided",
+          "3 green onions, sliced for garnish",
+          "Salt and pepper to taste"
+        ],
+        "prep": "Preheat oven to 350°F (175°C). In a large bowl combine the softened cream cheese, buffalo sauce, sour cream, and ranch dressing. Mix until smooth. Stir in the shredded chicken and 1 cup of the shredded cheese. Season with salt and pepper if needed. Spread the mixture evenly into a baking dish. Top with the remaining shredded cheese. Bake 20 to 25 minutes until the dip is hot throughout, the edges are bubbling, and the cheese on top is melted and golden in spots. Remove from oven and let cool 5 minutes. Garnish with sliced green onions. Serve hot with tortilla chips, celery sticks, crackers, or toasted baguette slices. This dip can also be made ahead and refrigerated unbaked — just add 5 to 10 minutes to the baking time.",
+        "steps": [
+          {
+            "title": "Preheat the oven",
+            "text": "Preheat oven to 350°F (175°C)."
+          },
+          {
+            "title": "Mix the dip",
+            "text": "In a large bowl combine the softened cream cheese, buffalo sauce, sour cream, and ranch dressing. Mix until smooth. Stir in the shredded chicken and 1 cup of the shredded cheese. Season with salt and pepper if needed."
+          },
+          {
+            "title": "Assemble the dish",
+            "text": "Spread the mixture evenly into a baking dish. Top with the remaining shredded cheese."
+          },
+          {
+            "title": "Bake the dip",
+            "text": "Bake 20 to 25 minutes until the dip is hot throughout, the edges are bubbling, and the cheese on top is melted and golden in spots. Remove from oven and let cool 5 minutes."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with sliced green onions. Serve hot with tortilla chips, celery sticks, crackers, or toasted baguette slices. This dip can also be made ahead and refrigerated unbaked — just add 5 to 10 minutes to the baking time."
+          }
+        ]
+      },
+      {
+        "name": "Fresh Guacamole",
+        "servings": "6 servings",
+        "ingredients": [
+          "3 ripe avocados",
+          "Juice of 1½ limes",
+          "½ red onion, very finely diced",
+          "2 Roma tomatoes, seeded and diced",
+          "1 jalapeño, seeds removed and finely minced",
+          "3 tbsp fresh cilantro, chopped",
+          "2 garlic cloves, finely minced",
+          "½ tsp kosher salt, plus more to taste",
+          "Pinch of cumin"
+        ],
+        "prep": "Halve the avocados, remove the pits, and scoop the flesh into a bowl. Add the lime juice immediately — this prevents browning. Use a fork to mash the avocado to your preferred texture, whether chunky or smooth. Fold in the finely diced red onion, tomato, jalapeño, cilantro, and garlic. Add the salt and a pinch of cumin. Stir gently to combine. Taste carefully and adjust — add more lime juice for brightness, more jalapeño for heat, or more salt as needed. For the best guacamole, taste and adjust until every element is in balance. Press a piece of plastic wrap directly against the surface of the guacamole before refrigerating to minimize browning. Serve with tortilla chips, tacos, burritos, or alongside grilled meats.",
+        "steps": [
+          {
+            "title": "Mash the avocado",
+            "text": "Halve the avocados, remove the pits, and scoop the flesh into a bowl. Add the lime juice immediately — this prevents browning. Use a fork to mash the avocado to your preferred texture, whether chunky or smooth."
+          },
+          {
+            "title": "Add the mix-ins",
+            "text": "Fold in the finely diced red onion, tomato, jalapeño, cilantro, and garlic. Add the salt and a pinch of cumin. Stir gently to combine."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste carefully and adjust — add more lime juice for brightness, more jalapeño for heat, or more salt as needed. For the best guacamole, taste and adjust until every element is in balance."
+          },
+          {
+            "title": "Store the guacamole",
+            "text": "Press a piece of plastic wrap directly against the surface of the guacamole before refrigerating to minimize browning."
+          },
+          {
+            "title": "Serve",
+            "text": "Serve with tortilla chips, tacos, burritos, or alongside grilled meats."
+          }
+        ]
+      },
+      {
+        "name": "Queso Dip",
+        "servings": "10 servings",
+        "ingredients": [
+          "1 lb (450 g) Velveeta cheese, cubed",
+          "1 can (10 oz) Ro-Tel diced tomatoes and green chiles, undrained",
+          "½ cup (120 ml) whole milk",
+          "½ lb (225 g) ground chorizo or spicy sausage, cooked and crumbled",
+          "1 jalapeño, finely diced",
+          "½ tsp garlic powder",
+          "½ tsp cumin",
+          "Fresh cilantro and sliced jalapeños for garnish"
+        ],
+        "prep": "Cook the ground chorizo in a skillet over medium heat, breaking it up with a spoon until browned and cooked through. Drain excess fat and set aside. In a medium saucepan over low heat, combine the cubed Velveeta, Ro-Tel tomatoes with their juices, and milk. Stir frequently with a rubber spatula as the cheese melts to prevent scorching on the bottom. Once the cheese is fully melted and smooth, stir in the cooked chorizo, diced jalapeño, garlic powder, and cumin. Continue stirring over low heat until everything is heated through and fully combined. Taste and adjust salt and spice level. Transfer to a serving bowl or keep warm in a slow cooker set to warm. Garnish with fresh cilantro and jalapeño slices. Serve with tortilla chips, warm soft pretzels, or raw vegetables.",
+        "steps": [
+          {
+            "title": "Brown the chorizo",
+            "text": "Cook the ground chorizo in a skillet over medium heat, breaking it up with a spoon until browned and cooked through. Drain excess fat and set aside."
+          },
+          {
+            "title": "Melt the cheese",
+            "text": "In a medium saucepan over low heat, combine the cubed Velveeta, Ro-Tel tomatoes with their juices, and milk. Stir frequently with a rubber spatula as the cheese melts to prevent scorching on the bottom."
+          },
+          {
+            "title": "Combine the queso",
+            "text": "Once the cheese is fully melted and smooth, stir in the cooked chorizo, diced jalapeño, garlic powder, and cumin. Continue stirring over low heat until everything is heated through and fully combined."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust salt and spice level."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Transfer to a serving bowl or keep warm in a slow cooker set to warm. Garnish with fresh cilantro and jalapeño slices. Serve with tortilla chips, warm soft pretzels, or raw vegetables."
+          }
+        ]
+      },
+      {
+        "name": "Classic French Onion Dip",
+        "servings": "8 servings (about 2 cups)",
+        "ingredients": [
+          "2 large yellow onions, very thinly sliced",
+          "3 tbsp unsalted butter",
+          "1 tbsp olive oil",
+          "1 tsp sugar",
+          "1 cup (240 g) sour cream",
+          "½ cup (120 g) cream cheese, softened",
+          "½ cup (120 g) mayonnaise",
+          "½ tsp garlic powder",
+          "½ tsp onion powder",
+          "Salt and black pepper to taste",
+          "Fresh chives for garnish"
+        ],
+        "prep": "Caramelizing the onions is the soul of this dip and cannot be rushed. Melt butter with olive oil in a large skillet over medium-low heat. Add the sliced onions and sugar. Cook slowly, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are deeply golden brown, very soft, and sweet. Lower the heat if they start to burn. Season with salt and remove from heat. Let the onions cool completely — this is important before mixing into the dairy. Combine the cooled caramelized onions with sour cream, softened cream cheese, mayonnaise, garlic powder, and onion powder. Stir until fully combined. Season with salt and black pepper. Refrigerate at least 1 hour before serving, or overnight for best flavor. Garnish with fresh chives. Serve with potato chips, bagel chips, pretzels, or raw vegetables.",
+        "steps": [
+          {
+            "title": "Caramelize the onions",
+            "text": "Caramelizing the onions is the soul of this dip and cannot be rushed. Melt butter with olive oil in a large skillet over medium-low heat. Add the sliced onions and sugar. Cook slowly, stirring every 5 to 8 minutes, for 45 minutes to 1 hour until the onions are deeply golden brown, very soft, and sweet. Lower the heat if they start to burn. Season with salt and remove from heat."
+          },
+          {
+            "title": "Cool the onions",
+            "text": "Let the onions cool completely — this is important before mixing into the dairy."
+          },
+          {
+            "title": "Mix the dip",
+            "text": "Combine the cooled caramelized onions with sour cream, softened cream cheese, mayonnaise, garlic powder, and onion powder. Stir until fully combined. Season with salt and black pepper."
+          },
+          {
+            "title": "Chill the dip",
+            "text": "Refrigerate at least 1 hour before serving, or overnight for best flavor."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Garnish with fresh chives. Serve with potato chips, bagel chips, pretzels, or raw vegetables."
+          }
+        ]
+      },
+      {
+        "name": "Tzatziki",
+        "servings": "8 servings (about 2 cups)",
+        "ingredients": [
+          "1½ cups (360 g) full-fat Greek yogurt",
+          "1 medium English cucumber",
+          "3 garlic cloves, finely grated or minced",
+          "2 tbsp fresh dill, finely chopped",
+          "2 tbsp extra virgin olive oil",
+          "1 tbsp fresh lemon juice",
+          "½ tsp lemon zest",
+          "Salt and white pepper to taste"
+        ],
+        "prep": "Grate the cucumber on the coarse side of a box grater. Place the grated cucumber into a clean kitchen towel or several layers of paper towels and squeeze firmly and repeatedly until as much liquid as possible has been removed — skipping this step will make the tzatziki watery and thin. In a bowl combine the Greek yogurt, drained cucumber, grated garlic, fresh dill, olive oil, lemon juice, and lemon zest. Stir everything together until fully combined. Season generously with salt and white pepper. Cover and refrigerate at least 1 to 2 hours before serving — the flavors develop significantly during this resting time. Before serving drizzle with a little extra olive oil and a pinch of dried dill. Serve cold as a dip for warm pita bread, grilled meats, kebabs, falafel, and fresh vegetable crudités.",
+        "steps": [
+          {
+            "title": "Drain the cucumber",
+            "text": "Grate the cucumber on the coarse side of a box grater. Place the grated cucumber into a clean kitchen towel or several layers of paper towels and squeeze firmly and repeatedly until as much liquid as possible has been removed — skipping this step will make the tzatziki watery and thin."
+          },
+          {
+            "title": "Mix the tzatziki",
+            "text": "In a bowl combine the Greek yogurt, drained cucumber, grated garlic, fresh dill, olive oil, lemon juice, and lemon zest. Stir everything together until fully combined. Season generously with salt and white pepper."
+          },
+          {
+            "title": "Chill the tzatziki",
+            "text": "Cover and refrigerate at least 1 to 2 hours before serving — the flavors develop significantly during this resting time."
+          },
+          {
+            "title": "Garnish and serve",
+            "text": "Before serving drizzle with a little extra olive oil and a pinch of dried dill. Serve cold as a dip for warm pita bread, grilled meats, kebabs, falafel, and fresh vegetable crudités."
+          }
+        ]
+      },
+      {
+        "name": "Seven Layer Dip",
+        "servings": "12 servings",
+        "ingredients": [
+          "Layer 1 — 1 can (16 oz) refried beans, seasoned with ½ tsp cumin and salt",
+          "Layer 2 — 1½ cups (360 g) sour cream mixed with 1 packet taco seasoning",
+          "Layer 3 — 2 cups fresh guacamole (3 avocados, lime juice, salt, garlic)",
+          "Layer 4 — 1½ cups (360 ml) chunky salsa, drained of excess liquid",
+          "Layer 5 — 2 cups (200 g) shredded Mexican cheese blend",
+          "Layer 6 — 1 can (4 oz) sliced black olives, drained",
+          "Layer 7 — 4 green onions, sliced, and 1 Roma tomato, diced",
+          "Tortilla chips for serving"
+        ],
+        "prep": "Use a large, shallow dish — a 9x13 baking dish or a clear glass trifle bowl works perfectly so all the layers are visible from the side. Spread the refried beans evenly across the bottom of the dish as the first layer. Mix the sour cream with the taco seasoning until fully combined and spread it evenly over the bean layer. Spread the fresh guacamole over the sour cream layer, taking care not to mix the layers. Drain as much liquid as possible from the salsa before spreading it over the guacamole to keep the layers distinct and prevent sogginess. Sprinkle the shredded cheese evenly over the salsa layer. Scatter the sliced black olives over the cheese. Top with the sliced green onions and diced tomatoes as the final layer. Cover tightly with plastic wrap and refrigerate at least 1 hour before serving for the layers to set. Serve cold with tortilla chips.",
+        "steps": [
+          {
+            "title": "Prepare the dish",
+            "text": "Use a large, shallow dish — a 9x13 baking dish or a clear glass trifle bowl works perfectly so all the layers are visible from the side."
+          },
+          {
+            "title": "Layer the beans",
+            "text": "Spread the refried beans evenly across the bottom of the dish as the first layer."
+          },
+          {
+            "title": "Add the sour cream",
+            "text": "Mix the sour cream with the taco seasoning until fully combined and spread it evenly over the bean layer."
+          },
+          {
+            "title": "Add the guacamole",
+            "text": "Spread the fresh guacamole over the sour cream layer, taking care not to mix the layers."
+          },
+          {
+            "title": "Add the salsa",
+            "text": "Drain as much liquid as possible from the salsa before spreading it over the guacamole to keep the layers distinct and prevent sogginess."
+          },
+          {
+            "title": "Add the toppings",
+            "text": "Sprinkle the shredded cheese evenly over the salsa layer. Scatter the sliced black olives over the cheese. Top with the sliced green onions and diced tomatoes as the final layer."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Cover tightly with plastic wrap and refrigerate at least 1 hour before serving for the layers to set. Serve cold with tortilla chips."
+          }
+        ]
+      },
+      {
+        "name": "Pimento Cheese Dip",
+        "servings": "8 servings (about 2 cups)",
+        "ingredients": [
+          "2 cups (200 g) sharp cheddar cheese, freshly grated — never use pre-shredded",
+          "4 oz (115 g) cream cheese, softened to room temperature",
+          "½ cup (120 g) mayonnaise",
+          "1 jar (4 oz) pimento peppers, drained and chopped",
+          "½ tsp garlic powder",
+          "½ tsp onion powder",
+          "¼ tsp smoked paprika",
+          "¼ tsp cayenne pepper",
+          "Salt and black pepper to taste"
+        ],
+        "prep": "The most important step is grating the cheddar yourself from a block — pre-shredded cheese contains anti-caking agents that create a grainy, dry dip. In a large bowl beat the softened cream cheese with a fork until smooth. Add the mayonnaise and stir until fully combined and creamy. Fold in the freshly grated cheddar and the drained, chopped pimento peppers. Add the garlic powder, onion powder, smoked paprika, and cayenne. Stir until everything is well incorporated. Season with salt and black pepper. Taste and adjust — add more cayenne for heat or more mayonnaise for a creamier consistency. Cover and refrigerate at least 1 hour before serving for the flavors to develop. Serve with crackers, sliced baguette, celery sticks, or as a spread on sandwiches and burgers.",
+        "steps": [
+          {
+            "title": "Grate the cheddar",
+            "text": "The most important step is grating the cheddar yourself from a block — pre-shredded cheese contains anti-caking agents that create a grainy, dry dip."
+          },
+          {
+            "title": "Mix the base",
+            "text": "In a large bowl beat the softened cream cheese with a fork until smooth. Add the mayonnaise and stir until fully combined and creamy."
+          },
+          {
+            "title": "Fold in the cheese",
+            "text": "Fold in the freshly grated cheddar and the drained, chopped pimento peppers."
+          },
+          {
+            "title": "Season the dip",
+            "text": "Add the garlic powder, onion powder, smoked paprika, and cayenne. Stir until everything is well incorporated. Season with salt and black pepper."
+          },
+          {
+            "title": "Taste and adjust",
+            "text": "Taste and adjust — add more cayenne for heat or more mayonnaise for a creamier consistency."
+          },
+          {
+            "title": "Chill and serve",
+            "text": "Cover and refrigerate at least 1 hour before serving for the flavors to develop. Serve with crackers, sliced baguette, celery sticks, or as a spread on sandwiches and burgers."
+          }
+        ]
+      }
+    ]
   }
 ]

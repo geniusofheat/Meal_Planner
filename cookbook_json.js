@@ -8,7 +8,6 @@ window.COOKBOOK_JSON_FILES = {
   beverages:               'beverages.json',
   breads_and_grains:       'breads_and_grains.json',
   desserts:                'desserts.json',
-  dips_sauces_and_gravies: 'dips_sauces_and_gravies.json',
   hard_and_soft_candy:     'hard_and_soft_candy.json',
   meats:                   'meats.json',
   pastas:                  'pastas.json',
