@@ -10224,6 +10224,48 @@
             ]
           },
           {
+            "name": "Chicken Tenders",
+            "servings": "4 servings",
+            "ingredients": [
+              "1 lb (450 g) chicken tenders",
+              "1 cup (125 g) all-purpose flour",
+              "1 tsp garlic powder",
+              "1 tsp paprika",
+              "1 tsp salt",
+              "½ tsp black pepper",
+              "2 large eggs",
+              "2 tbsp milk",
+              "1½ cups (160 g) breadcrumbs",
+              "3 cups vegetable oil, for frying"
+            ],
+            "steps": [
+              {
+                "title": "Season the chicken",
+                "text": "Pat the tenders dry and season with salt and pepper."
+              },
+              {
+                "title": "Set up the breading",
+                "text": "In three shallow dishes, put: (1) the flour mixed with the garlic powder, paprika, and salt, (2) the eggs beaten with the milk, and (3) the breadcrumbs."
+              },
+              {
+                "title": "Dredge in flour",
+                "text": "Dredge each tender in the seasoned flour, shaking off the excess."
+              },
+              {
+                "title": "Dip in egg",
+                "text": "Dip into the egg mixture, letting the excess drip off."
+              },
+              {
+                "title": "Coat with breadcrumbs",
+                "text": "Press into the breadcrumbs until evenly coated. Rest on a rack 10 minutes."
+              },
+              {
+                "title": "Fry the tenders",
+                "text": "Heat the oil to 350°F. Fry in batches 4 to 5 minutes until golden and cooked through (165°F). Drain on a rack and serve hot."
+              }
+            ]
+          },
+          {
             "name": "Chicken Tikka Masala",
             "servings": "4 servings",
             "ingredients": [
