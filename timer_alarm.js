@@ -19,17 +19,40 @@
   function unlock() {
     try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume(); } catch (e) {}
   }
-  function beep() {
+  /* ── sounds (made in the browser, so no files are needed) ── */
+  var SOUNDS = [
+    { id: 'beep', name: 'Beep' }, { id: 'chime', name: 'Chime' }, { id: 'bell', name: 'Bell' },
+    { id: 'digital', name: 'Digital' }, { id: 'rise', name: 'Soft Rise' }, { id: 'phone', name: 'Phone Ring' }
+  ];
+  function tone(type, freq, start, dur, vol, endFreq) {
+    var o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + start;
+    o.type = type; o.frequency.setValueAtTime(freq, t);
+    if (endFreq) o.frequency.exponentialRampToValueAtTime(endFreq, t + dur);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + dur + 0.05);
+  }
+  function playSound(id) {
     if (!ac) return;
-    var t = ac.currentTime;
-    [0, 0.25, 0.5].forEach(function (d) {
-      var o = ac.createOscillator(), g = ac.createGain();
-      o.type = 'square'; o.frequency.value = 880;
-      g.gain.setValueAtTime(0.0001, t + d); g.gain.exponentialRampToValueAtTime(0.35, t + d + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.18);
-      o.connect(g); g.connect(ac.destination); o.start(t + d); o.stop(t + d + 0.2);
-    });
+    if (id === 'chime') { tone('sine', 523, 0, 0.6, 0.4); tone('sine', 659, 0.25, 0.6, 0.4); tone('sine', 784, 0.5, 0.9, 0.4); }
+    else if (id === 'bell') { tone('sine', 880, 0, 1.4, 0.4); tone('sine', 2112, 0, 0.8, 0.15); tone('sine', 1320, 0, 1.0, 0.15); }
+    else if (id === 'digital') { [0, 0.15, 0.3, 0.45].forEach(function (d) { tone('square', 1318, d, 0.09, 0.25); }); }
+    else if (id === 'rise') { tone('sine', 400, 0, 1.2, 0.35, 1000); tone('sine', 600, 0.1, 1.1, 0.2, 1500); }
+    else if (id === 'phone') { [0, 0.5].forEach(function (d) { for (var i = 0; i < 8; i++) tone('sine', i % 2 ? 480 : 440, d + i * 0.03, 0.035, 0.3); }); }
+    else { [0, 0.25, 0.5].forEach(function (d) { tone('square', 880, d, 0.18, 0.35); }); }
+  }
+  function soundFor(kind) { return load('mealplanner_sound_' + kind, 'beep'); }
+  function beep(kind) {
+    playSound(soundFor(kind || 'alarm'));
     if (navigator.vibrate) navigator.vibrate([200, 100, 200, 100, 200]);
   }
+  function fillPicker(kind) {
+    var sel = $(kind + 'Sound'); if (!sel) return;
+    sel.innerHTML = SOUNDS.map(function (x) { return '<option value="' + x.id + '">' + x.name + '</option>'; }).join('');
+    sel.value = soundFor(kind);
+    sel.addEventListener('change', function () { save('mealplanner_sound_' + kind, sel.value); unlock(); playSound(sel.value); });
+    $(kind + 'Preview').addEventListener('click', function () { unlock(); playSound(sel.value); });
+  }
+  fillPicker('alarm'); fillPicker('timer');
   function wakeOn() { try { if (navigator.wakeLock && !wake) navigator.wakeLock.request('screen').then(function (w) { wake = w; w.addEventListener('release', function () { wake = null; }); }).catch(function () {}); } catch (e) {} }
   function wakeOff() { try { if (wake) { wake.release(); wake = null; } } catch (e) {} }
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') keepAwake(); });
@@ -46,7 +69,7 @@
     $('ringTitle').textContent = title; $('ringSub').textContent = sub || '';
     $('ringOverlay').style.display = 'flex';
     $('ringSnooze').style.display = '';
-    unlock(); beep(); ringTimer = setInterval(beep, 1500);
+    unlock(); beep(kind); ringTimer = setInterval(function () { beep(kind); }, 2000);
   }
   function stopRing() {
     clearInterval(ringTimer); ringTimer = null; ringing = null;
