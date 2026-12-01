@@ -16,7 +16,7 @@
 
 // ── SECTION 1: STATE ────────────────────────────────────────────────────────
 
-const STORAGE_KEY = 'notepad_notes';
+const STORAGE_KEY = 'mealplanner_notepad_notes';   // its own key, separate from the stand-alone Notepad app
 
 let notes = [];
 
