@@ -138,7 +138,7 @@
     if (!alarms.length) { ul.innerHTML = '<li class="empty" style="border:0;padding-top:0;">No alarms yet.</li>'; return; }
     ul.innerHTML = alarms.slice().sort(function (a, b) { return a.time < b.time ? -1 : 1; }).map(function (a) {
       return '<li class="' + (a.on ? '' : 'off') + '"><span class="alarm-time">' + t12(a.time) + '</span><span class="alarm-label">' +
-        (a.label ? a.label.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }) : '') + '</span>' +
+        (a.date ? a.date.slice(5).replace('-', '/') + ' · ' : '') + (a.label ? a.label.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }) : '') + '</span>' +
         '<button type="button" class="switch' + (a.on ? ' on' : '') + '" data-act="tog" data-id="' + a.id + '" role="switch" aria-checked="' + a.on + '" aria-label="Alarm on or off"></button>' +
         '<button type="button" class="del" data-act="del" data-id="' + a.id + '" aria-label="Delete alarm">✕</button></li>';
     }).join('');
@@ -148,8 +148,12 @@
     if (d.getSeconds() > 5) return;                      // ring in the first seconds of the minute only
     var key = d.toDateString() + now;
     if (key === firedKey) return;
-    var hit = alarms.filter(function (a) { return a.on && a.time === now; })[0];
-    if (hit) { firedKey = key; ring('alarm', hit.label || 'Alarm', t12(hit.time), hit.id); }
+    var today = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+    var hit = alarms.filter(function (a) { return a.on && a.time === now && (!a.date || a.date === today); })[0];
+    if (hit) {
+      firedKey = key; ring('alarm', hit.label || 'Alarm', t12(hit.time), hit.id);
+      if (hit.date) { hit.on = false; save(ALARM_KEY, alarms); renderAlarms(); }   // one-time alarm: turn off after it rings
+    }
   }
   $('alarmAdd').addEventListener('click', function () {
     unlock();

@@ -327,7 +327,8 @@ function day_block_html(iso, n) {
     items.forEach((it, idx) => {
       if (is_ev) {
         h += '<div class="meal-row"><div class="meal-head ev-head"><span class="ev-title"><span class="item-num">' + (idx + 1) + '.</span> ' + esc(it.title) + '</span>' +
-          (editing ? '<span class="meal-btns"><button class="orange-btn" data-act="remove-event" aria-label="Remove ' + esc(it.title) + '" data-iso="' + iso + '" data-idx="' + idx + '">✕</button></span>' : '') + '</div></div>';
+          '<span class="meal-btns">' + alarm_btn_html(iso, it, idx) +
+          (editing ? '<button class="orange-btn" data-act="remove-event" aria-label="Remove ' + esc(it.title) + '" data-iso="' + iso + '" data-idx="' + idx + '">✕</button>' : '') + '</span></div></div>';
       } else {
         const mkey = iso + '#' + idx;
         h += '<div class="meal-row"><div class="meal-head ev-head" data-act="toggle-meal" data-key="' + mkey + '">' +
@@ -471,8 +472,10 @@ function on_week_click(e) {
     }
     if (act === 'save-event') { commit_event(iso); return; }
     if (act === 'cancel-event') { event_iso = null; render_week(); return; }
+    if (act === 'event-alarm') { open_alarm_pop(iso, Number(a0.getAttribute('data-idx'))); return; }
     if (act === 'remove-event') {
       const idx = Number(a0.getAttribute('data-idx'));
+      if (events[iso] && events[iso][idx]) drop_event_alarm(iso, events[iso][idx].title);
       if (events[iso]) { events[iso].splice(idx, 1); if (!events[iso].length) delete events[iso]; save_events(); }
       render_all();
       return;
@@ -563,4 +566,45 @@ function open_recipe_card(iso, idx) {
   });
   document.body.appendChild(box);
   refresh_recipe_card();
+}
+
+
+// ---- Event alarms (stored with the Timer and Alarm page's alarms) ----
+const ALARM_KEY = 'mealplanner_alarms';
+const BELL = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>';
+function load_alarms() { try { const v = JSON.parse(localStorage.getItem(ALARM_KEY)); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+function save_alarms(a) { try { localStorage.setItem(ALARM_KEY, JSON.stringify(a)); } catch (e) {} }
+function find_event_alarm(iso, title) { return load_alarms().filter(a => a.ev && a.date === iso && a.label === title)[0]; }
+function drop_event_alarm(iso, title) { save_alarms(load_alarms().filter(a => !(a.ev && a.date === iso && a.label === title))); }
+function t12(hhmm) { const p = hhmm.split(':'), h = +p[0]; return (h % 12 || 12) + ':' + p[1] + (h < 12 ? ' AM' : ' PM'); }
+function alarm_btn_html(iso, it, idx) {
+  const al = find_event_alarm(iso, it.title);
+  return '<button class="orange-btn alarm-btn' + (al && al.on ? ' set' : '') + '" data-act="event-alarm" data-iso="' + iso + '" data-idx="' + idx + '" aria-label="Alarm for ' + esc(it.title) + '">' +
+    BELL + (al && al.on ? '<span class="alarm-time-tag">' + t12(al.time) + '</span>' : '') + '</button>';
+}
+function open_alarm_pop(iso, idx) {
+  const it = events[iso] && events[iso][idx]; if (!it) return;
+  const al = find_event_alarm(iso, it.title);
+  let box = document.getElementById('alarm-pop'); if (box) box.remove();
+  box = document.createElement('div'); box.id = 'alarm-pop';
+  box.innerHTML = '<div class="rc-card"><h3 class="rc-title">Alarm</h3>' +
+    '<div class="ap-line"><b>' + esc(it.title) + '</b></div><div class="ap-line">' + esc(full_date(iso)) + '</div>' +
+    '<input class="event-input ap-time" id="alarm-time-input" type="time" value="' + (al ? al.time : '08:00') + '">' +
+    '<div class="add-choice-btns"><button class="orange-btn" data-ap="save">' + (al ? 'Update alarm' : 'Set alarm') + '</button>' +
+    (al ? '<button class="orange-btn" data-ap="remove">Remove alarm</button>' : '') +
+    '<button class="orange-btn" data-ap="cancel">Cancel</button></div>' +
+    '<div class="ap-note">The alarm rings on this date at this time while the Timer and Alarm page is open.</div></div>';
+  box.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-ap]');
+    if (ev.target !== box && !b) return;
+    const what = b ? b.getAttribute('data-ap') : 'cancel';
+    if (what === 'save') {
+      const v = document.getElementById('alarm-time-input').value; if (!v) return;
+      const list = load_alarms().filter(a => !(a.ev && a.date === iso && a.label === it.title));
+      list.push({ id: Date.now(), time: v, date: iso, label: it.title, on: true, ev: true });
+      save_alarms(list);
+    } else if (what === 'remove') { drop_event_alarm(iso, it.title); }
+    box.remove(); render_week();
+  });
+  document.body.appendChild(box);
 }

@@ -196,3 +196,14 @@
 #recipe-card-pop .rc-title { margin: 0 0 8px; font-family: 'Fraunces', serif; color: #1F2A24; }
 #recipe-card-pop .rc-body { padding: 0; }
 #recipe-card-pop .rc-close { margin-top: 14px; }
+
+#alarm-pop { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 50; display: flex; align-items: center; justify-content: center; padding: 16px; }
+#alarm-pop .rc-card { background: #fff; width: 100%; max-width: 360px; padding: 16px; box-sizing: border-box; }
+#alarm-pop .rc-title { margin: 0 0 8px; font-family: 'Fraunces', serif; color: #1F2A24; }
+#alarm-pop .ap-line { margin-bottom: 4px; color: #1F2A24; }
+#alarm-pop .ap-time { margin: 10px 0; font-size: 22px; text-align: center; }
+#alarm-pop .ap-note { margin-top: 10px; font-size: 12px; color: #6b6b60; }
+#alarm-pop .orange-btn { margin: 0; min-height: 40px; font-size: 14px; }
+.meal-head .alarm-btn { display: inline-flex; align-items: center; gap: 4px; }
+.meal-head .alarm-btn.set { box-shadow: inset 0 0 0 2px #fff; }
+.alarm-time-tag { font-size: 11px; font-weight: 600; }
