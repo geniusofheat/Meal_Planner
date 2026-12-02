@@ -26,10 +26,19 @@ const menuChecked = new Set();      // menu item whose serving size / price fiel
 
 /* =========================
    FIRESTORE PATH
-   users/{uid}/groceryData/main
+   users/{uid}/groceryData/main   (Grocery List)
+   users/{uid}/shoppingData/main  (Shopping List)
    ========================= */
+/* Two lists share this page: the Grocery List and the Shopping List.
+   Each keeps its own data: users/{uid}/groceryData/main and users/{uid}/shoppingData/main */
+let mode = "grocery";
+try { if (localStorage.getItem("mealplanner_list_mode") === "shopping") mode = "shopping"; } catch (e) {}
+const LABELS = {
+  grocery:  { page: "Groceries", list: "Grocery List", menu: "Grocery Menu", dataDoc: "groceryData" },
+  shopping: { page: "Shopping",  list: "Shopping List", menu: "Shopping Menu", dataDoc: "shoppingData" }
+};
 function getRef(uid) {
-  return doc(db, "users", uid, "groceryData", "main");
+  return doc(db, "users", uid, LABELS[mode].dataDoc, "main");
 }
 
 /* =========================
@@ -39,7 +48,9 @@ async function loadLists() {
   const user = auth.currentUser;
 if (!user) return;
 
+  const loadingMode = mode;
   const snap = await getDoc(getRef(user.uid));
+  if (loadingMode !== mode) return;   // the other list was opened while this one was loading
 
   if (snap.exists()) {
     const data = snap.data();
@@ -622,7 +633,43 @@ function toggleLock() {
 }
 window.toggleLock = toggleLock;
 
+/* =========================
+   GROCERY LIST / SHOPPING LIST BUTTONS
+   ========================= */
+function applyMode() {
+  const L = LABELS[mode];
+  document.getElementById("pageTitle").textContent = L.page;
+  document.title = L.list;
+  document.getElementById("menuBtn").textContent = L.menu;
+  document.querySelector(".list-title").textContent = L.list;
+  document.querySelectorAll(".menu-name").forEach(el => { el.textContent = L.menu; });
+  document.querySelectorAll("#listTabs button").forEach(b => {
+    const on = b.dataset.mode === mode;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", on);
+  });
+}
+
+async function switchList(next) {
+  if (next === mode) return;
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();   // finish any edit first
+  mode = next;
+  try { localStorage.setItem("mealplanner_list_mode", mode); } catch (e) {}
+  /* hide the other list's information and start this one clean */
+  groceryLists = {}; activeListName = "Default"; menuInfo = {};
+  locked = false; showingSavedLists = false; menuOpen = false; editMode = false; editField = null;
+  openCats.clear(); openItem = null; menuChecked.clear();
+  document.getElementById("textInput").value = "";
+  document.getElementById("saveListContainer").classList.add("hidden");
+  applyMode();
+  renderList();
+  window.scrollTo(0, 0);
+  await loadLists();
+}
+window.switchList = switchList;
+
 document.addEventListener("DOMContentLoaded", () => {
+  applyMode();
   renderList();
 });
 

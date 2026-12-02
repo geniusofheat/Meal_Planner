@@ -203,3 +203,8 @@ button { font-family: inherit; cursor: pointer; }
 
 /* help button: dark fill, white text */
 .help-btn { background: #1F2A24; color: #fff; border-color: #1F2A24; }
+
+/* GROCERY LIST / SHOPPING LIST BUTTONS */
+.list-tabs { margin: 4px 0 6px; }
+.tab-btn { flex: 1 1 0; height: 48px; border-radius: 999px; font-size: 16px; font-weight: 700; border: 1.5px solid #1F2A24; background: #fff; color: #1F2A24; }
+.tab-btn.active { background: #1F2A24; color: #fff; }
