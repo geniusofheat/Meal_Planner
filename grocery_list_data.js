@@ -752,6 +752,7 @@ window.toggleLock = toggleLock;
    ========================= */
 function applyMode() {
   const L = LABELS[mode];
+  document.body.classList.toggle("mode-shopping", mode === "shopping");
   document.getElementById("pageTitle").textContent = L.page;
   document.title = L.list;
   document.getElementById("menuBtn").textContent = L.menu;

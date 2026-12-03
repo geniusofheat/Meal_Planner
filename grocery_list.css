@@ -221,3 +221,5 @@ button { font-family: inherit; cursor: pointer; }
 .sub-open .chev { font-size: 22px; color: var(--muted); }
 .sub-add { gap: 8px; padding: 8px; }
 .sub-add .text-input { flex: 1; }
+body.mode-shopping .grocery-only{display:none!important}
+body:not(.mode-shopping) .shopping-only{display:none!important}
