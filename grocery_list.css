@@ -223,3 +223,7 @@ button { font-family: inherit; cursor: pointer; }
 .sub-add .text-input { flex: 1; }
 body.mode-shopping .grocery-only{display:none!important}
 body:not(.mode-shopping) .shopping-only{display:none!important}
+body.mode-shopping #pageTitle{display:none}
+#titleSlot .title-wrap .list-title{font-family:'Fraunces',serif;font-size:34px;font-weight:600;line-height:1.1}
+#titleSlot .plus-btn{width:38px;height:38px;font-size:26px}
+.list-head #editBtn{margin-left:auto}

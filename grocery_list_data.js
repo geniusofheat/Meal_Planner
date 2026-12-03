@@ -753,6 +753,9 @@ window.toggleLock = toggleLock;
 function applyMode() {
   const L = LABELS[mode];
   document.body.classList.toggle("mode-shopping", mode === "shopping");
+  const tw = document.querySelector(".title-wrap");
+  if (mode === "shopping") document.getElementById("titleSlot").appendChild(tw);
+  else document.querySelector(".list-head").prepend(tw);
   document.getElementById("pageTitle").textContent = L.page;
   document.title = L.list;
   document.getElementById("menuBtn").textContent = L.menu;
