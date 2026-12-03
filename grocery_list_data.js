@@ -801,7 +801,7 @@ window.plusConfirm = plusConfirm;
 function rowCount(k) {
   const l = (k.children || []).length, n = (k.items || []).length;
   const lt = l + (l === 1 ? " list" : " lists"), it = n + (n === 1 ? " item" : " items");
-  return l && n ? lt + " · " + it : l ? lt : it;
+  return l ? lt : it;
 }
 
 function renderShopPage() {
