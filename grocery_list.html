@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="grocery_list.css?v=24">
+  <link rel="stylesheet" href="grocery_list.css?v=25">
 </head>
 
 <body>
@@ -57,7 +57,8 @@
   <div id="menuPanel" class="card menu-card hidden"></div>
 
   <div id="emptyState" class="card empty-card hidden">
-    <p><strong>Adding items.</strong> Type what you need in the box, then tap Add. <span class="grocery-only">Each item is placed in the correct category for you, and you can</span><span class="shopping-only">Tap + beside a title to make your own lists, and you can</span> check it off once it is in your cart.</p>
+    <p class="grocery-only"><strong>Adding items.</strong> Type what you need in the box, then tap Add. Each item is placed in the correct category for you, and you can check it off once it is in your cart.</p>
+    <p class="shopping-only"><strong>Adding items.</strong> Tap the + beside a title, then choose Add item or Add list. You can check an item off once it is in your cart.</p>
     <p><strong>Locking your list.</strong> Tap Lock when you are ready to shop. A locked list cannot have items added or removed by accident, but you can still check things off. Tap Unlock to make changes again.</p>
     <p class="grocery-only"><strong>Using the menu.</strong> Tap <span class="menu-name">Grocery Menu</span> to see common items grouped by category. Check the items you want and tap Save on that category to put them on your list, then tap Back to return here.</p>
   </div>
@@ -97,8 +98,9 @@
   <div class="help-box" onclick="event.stopPropagation()">
     <h3>Help</h3>
     <ul>
-      <li>Type an item in the box and tap Add.</li>
-      <li>Serving size and price boxes appear when you type.</li>
+      <li class="grocery-only">Type an item in the box and tap Add.</li>
+      <li class="grocery-only">Serving size and price boxes appear when you type.</li>
+      <li class="shopping-only">Tap + beside a title, then choose Add item or Add list.</li>
       <li>Tap the circle beside an item to check it off.</li>
       <li>Tap Edit to change or delete items.</li>
       <li class="grocery-only">Tap <span class="menu-name">Grocery Menu</span> to pick items by category.</li>
@@ -119,7 +121,7 @@ document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
 
-<script type="module" src="grocery_list_data.js?v=19"></script>
+<script type="module" src="grocery_list_data.js?v=20"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 
 

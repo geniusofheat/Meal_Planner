@@ -317,8 +317,8 @@ function renderList() {
   /* panels */
   document.body.classList.toggle("menu-view", menuOpen && !locked);
   if (locked) editMode = false;
-  show("addPanel", !locked);
-  show("entryFields", !locked && document.getElementById("textInput").value.trim() !== "");
+  show("addPanel", !locked && mode !== "shopping");
+  show("entryFields", !locked && mode !== "shopping" && document.getElementById("textInput").value.trim() !== "");
   show("listHead", !locked && !showingSavedLists);
   show("editBtn", items.length > 0 || kids.length > 0);
   show("plusBtn", !locked);
