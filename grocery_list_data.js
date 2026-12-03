@@ -837,6 +837,7 @@ function nodeHtml(n) {
         <span class="section-count">${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${n.id})" aria-label="Remove ${esc(n.name)}">${X_SVG}</button>` : `${done} of ${items.length}`}</span>
       </div>
       ${plusPanel(String(n.id))}
+      ${!items.length && !(n.children || []).length && plusFor !== String(n.id) ? `<div class="card empty-card node-empty"><p><strong>${esc(n.name)} is empty.</strong> Tap the + beside the title to add an item or a new list.</p></div>` : ""}
       ${itemsBox(items)}
       ${(n.children || []).length ? `<div class="node-kids">${n.children.map(nodeHtml).join("")}</div>` : ""}
     </section>`;
