@@ -770,7 +770,14 @@ function plusPanel() {
     <button class="btn-dark" onclick="plusConfirm()">Add</button>
     ${cancel}</div></div>`;
 }
-function plusTap() { plusFor = "cur"; plusKind = null; renderList(); }
+function plusTap() {
+  /* a list holds lists OR items, never both: only an empty list asks which */
+  const hasKids = curNode().children.length > 0, hasItems = getItems().length > 0;
+  plusFor = "cur";
+  plusKind = hasKids && !hasItems ? "list" : hasItems && !hasKids ? "item" : null;
+  renderList();
+  const i = document.getElementById("plusInput"); if (i) i.focus();
+}
 window.plusTap = plusTap;
 function plusPick(k) { plusKind = k; renderList(); const i = document.getElementById("plusInput"); if (i) i.focus(); }
 window.plusPick = plusPick;
@@ -808,7 +815,7 @@ function renderShopPage() {
         ${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>` : ""}
       </div>`).join("")}</div></section>` : "") +
     (items.length ? `<section class="node"><div class="rows">${sorted.map(rowHtml).join("")}</div></section>` : "") +
-    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap the + beside the title to add an item or a new list.</p></div>` : "");
+    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap the + beside the title to add items or lists.</p></div>` : "");
 }
 function renderShopTree() { return renderShopPage(); }
 
