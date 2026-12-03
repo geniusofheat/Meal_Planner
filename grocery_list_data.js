@@ -798,6 +798,12 @@ async function plusConfirm() {
 }
 window.plusConfirm = plusConfirm;
 
+function rowCount(k) {
+  const l = (k.children || []).length, n = (k.items || []).length;
+  const lt = l + (l === 1 ? " list" : " lists"), it = n + (n === 1 ? " item" : " items");
+  return l && n ? lt + " · " + it : l ? lt : it;
+}
+
 function renderShopPage() {
   const node = curNode();
   const items = getItems();
@@ -809,7 +815,7 @@ function renderShopPage() {
       <div class="row sub-row">
         <button class="sub-open" onclick="openSub(${k.id})">
           <span class="row-name">${esc(k.name)}</span>
-          <span class="row-info">${countAll(k)} ${countAll(k) === 1 ? "item" : "items"}</span>
+          <span class="row-info">${rowCount(k)}</span>
           <span class="chev" aria-hidden="true">›</span>
         </button>
         ${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>` : ""}
