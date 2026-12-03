@@ -712,12 +712,12 @@ function renderCrumbs() {
   box.innerHTML = html;
   box.classList.remove("hidden");
 }
-function openPath(k) { viewPath = viewPath.slice(0, k); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); }
+function openPath(k) { plusFor = null; viewPath = viewPath.slice(0, k); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); }
 window.openPath = openPath;
-function openSub(id) { viewPath.push(id); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); }
+function openSub(id) { plusFor = null; viewPath.push(id); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); }
 window.openSub = openSub;
 function addSubList() {
-  if (mode === "shopping") { plusTap("root"); return; }
+  if (mode === "shopping") { plusTap(); return; }
   addingSub = true; renderList();
   const i = document.getElementById("subInput"); if (i) i.focus();
 }
@@ -735,8 +735,7 @@ async function confirmSub() {
 }
 window.confirmSub = confirmSub;
 async function removeSub(id) {
-  const par = mode === "shopping" ? parentOf(id) : curNode();
-  if (!par) return;
+  const par = curNode();
   const k = par.children.find(x => x.id === id);
   if (!k) return;
   if (countAll(k) && !confirm('Remove "' + k.name + '" and everything inside it?')) return;
@@ -747,46 +746,17 @@ async function removeSub(id) {
 window.removeSub = removeSub;
 
 /* =========================
-   SHOPPING LIST: every list is a title with its own +
+   SHOPPING LIST: each list opens as its own page (same HTML page, content swapped)
    ========================= */
-let plusFor = null;   // which title's + is open: "root" or a list id
+let plusFor = null;   // "cur" while the + panel of the open page is showing
 let plusKind = null;  // null (choosing), "item" or "list"
 
-function itemHolders() {
-  if (mode !== "shopping") return [{ get: () => getItems(), set: a => setItems(a) }];
-  if (!groceryLists[activeListName]) groceryLists[activeListName] = [];
-  const out = [{ get: () => groceryLists[activeListName], set: a => { groceryLists[activeListName] = a; } }];
-  (function walk(n) {
-    (n.children || []).forEach(c => {
-      if (!c.items) c.items = [];
-      out.push({ get: () => c.items, set: a => { c.items = a; } });
-      walk(c);
-    });
-  })(rootNode());
-  return out;
-}
-function allItems() { return itemHolders().reduce((t, h) => t.concat(h.get()), []); }
-function findItem(id) {
-  for (const h of itemHolders()) {
-    const f = h.get().find(i => String(i.id) === String(id));
-    if (f) return f;
-  }
-  return null;
-}
-function findNode(key) {
-  if (key === "root") return null;
-  let hit = null;
-  (function walk(n) { (n.children || []).forEach(c => { if (String(c.id) === String(key)) hit = c; walk(c); }); })(rootNode());
-  return hit;
-}
-function parentOf(id) {
-  let hit = null;
-  (function walk(n) { (n.children || []).forEach(c => { if (c.id === id) hit = n; walk(c); }); })(rootNode());
-  return hit;
-}
+function itemHolders() { return [{ get: () => getItems(), set: a => setItems(a) }]; }
+function allItems() { return getItems(); }
+function findItem(id) { return getItems().find(i => String(i.id) === String(id)) || null; }
 
-function plusPanel(key) {
-  if (plusFor !== key) return "";
+function plusPanel() {
+  if (plusFor !== "cur") return "";
   const cancel = `<button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button>`;
   if (!plusKind) {
     return `<div class="rows plus-panel"><div class="row sub-add">
@@ -799,7 +769,7 @@ function plusPanel(key) {
     <button class="btn-dark" onclick="plusConfirm()">Add</button>
     ${cancel}</div></div>`;
 }
-function plusTap(key) { plusFor = String(key); plusKind = null; renderList(); }
+function plusTap() { plusFor = "cur"; plusKind = null; renderList(); }
 window.plusTap = plusTap;
 function plusPick(k) { plusKind = k; renderList(); const i = document.getElementById("plusInput"); if (i) i.focus(); }
 window.plusPick = plusPick;
@@ -809,12 +779,10 @@ async function plusConfirm() {
   const i = document.getElementById("plusInput");
   const name = i ? i.value.trim() : "";
   if (!name || !plusFor) return;
-  const node = findNode(plusFor);
   if (plusKind === "list") {
-    (node || rootNode()).children.push({ id: Date.now() + (itemCounter++), name, items: [], children: [] });
+    curNode().children.push({ id: Date.now() + (itemCounter++), name, items: [], children: [] });
   } else {
-    const arr = node ? (node.items || (node.items = [])) : (groceryLists[activeListName] || (groceryLists[activeListName] = []));
-    arr.push({ id: Date.now() + (itemCounter++), name, category: "", checked: false, serving: "", price: "" });
+    getItems().push({ id: Date.now() + (itemCounter++), name, category: "", checked: false, serving: "", price: "" });
   }
   plusFor = null; plusKind = null;
   await saveLists();
@@ -822,31 +790,26 @@ async function plusConfirm() {
 }
 window.plusConfirm = plusConfirm;
 
-function itemsBox(arr) {
-  if (!arr.length) return "";
-  const sorted = [...arr.filter(i => !i.checked), ...arr.filter(i => i.checked)];
-  return `<div class="rows">${sorted.map(rowHtml).join("")}</div>`;
+function renderShopPage() {
+  const node = curNode();
+  const items = getItems();
+  const kids = node.children;
+  const sorted = [...items.filter(i => !i.checked), ...items.filter(i => i.checked)];
+  const empty = !items.length && !kids.length && viewPath.length && plusFor !== "cur";
+  return plusPanel() +
+    (kids.length ? `<section class="node"><div class="rows">${kids.map(k => `
+      <div class="row sub-row">
+        <button class="sub-open" onclick="openSub(${k.id})">
+          <span class="row-name">${esc(k.name)}</span>
+          <span class="row-info">${countAll(k)} items${(k.children || []).length ? " · " + k.children.length + " lists" : ""}</span>
+          <span class="chev" aria-hidden="true">›</span>
+        </button>
+        ${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>` : ""}
+      </div>`).join("")}</div></section>` : "") +
+    (items.length ? `<section class="node"><div class="rows">${sorted.map(rowHtml).join("")}</div></section>` : "") +
+    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap the + beside the title to add an item or a new list.</p></div>` : "");
 }
-function nodeHtml(n) {
-  const items = n.items || [];
-  const done = items.filter(i => i.checked).length;
-  return `
-    <section class="node">
-      <div class="section-head node-head">
-        <div class="title-wrap"><h2 class="group-title">${esc(n.name)}</h2>${locked ? "" : `<button class="plus-btn small" onclick="plusTap(${n.id})" aria-label="Add to ${esc(n.name)}">+</button>`}</div>
-        <span class="section-count">${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${n.id})" aria-label="Remove ${esc(n.name)}">${X_SVG}</button>` : `${done} of ${items.length}`}</span>
-      </div>
-      ${plusPanel(String(n.id))}
-      ${!items.length && !(n.children || []).length && plusFor !== String(n.id) ? `<div class="card empty-card node-empty"><p><strong>${esc(n.name)} is empty.</strong> Tap the + beside the title to add an item or a new list.</p></div>` : ""}
-      ${itemsBox(items)}
-      ${(n.children || []).length ? `<div class="node-kids">${n.children.map(nodeHtml).join("")}</div>` : ""}
-    </section>`;
-}
-function renderShopTree() {
-  const root = rootNode();
-  const rootItems = groceryLists[activeListName] || [];
-  return plusPanel("root") + (rootItems.length ? `<section class="node">${itemsBox(rootItems)}</section>` : "") + root.children.map(nodeHtml).join("");
-}
+function renderShopTree() { return renderShopPage(); }
 
 /* =========================
    LOCK
@@ -902,7 +865,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 function handleBack() {
-  if (viewPath.length) { viewPath.pop(); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); return; }
+  if (viewPath.length) { viewPath.pop(); addingSub = false; plusFor = null; editMode = false; renderList(); window.scrollTo(0, 0); return; }
   if (menuOpen) { menuOpen = false; renderList(); window.scrollTo(0, 0); return; }
 
   const user = auth.currentUser;
