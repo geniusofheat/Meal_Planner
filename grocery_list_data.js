@@ -294,7 +294,7 @@ function renderList() {
   document.getElementById("summary").textContent =
     viewPath.length ? items.length + " items" :
     activeListName !== "Default" ? activeListName + " - " + items.length + " items" :
-    items.length === 0 ? "Your list is empty" :
+    items.length === 0 ? (kids.length ? kids.length + (kids.length === 1 ? " list" : " lists") + ", no items yet" : "Your list is empty") :
     doneCount + " of " + items.length + " in the cart";
   let total = 0, priced = 0;
   items.forEach(i => {
