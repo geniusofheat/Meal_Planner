@@ -322,6 +322,7 @@ function renderList() {
   show("listHead", !showingSavedLists);
   show("editBtn", !locked && (items.length > 0 || kids.length > 0));
   show("plusBtn", !locked);
+  show("listTabs", !viewPath.length);
   renderCrumbs();
   show("editNote", editMode && (items.length > 0 || kids.length > 0) && !locked && !showingSavedLists);
   document.getElementById("editBtn").textContent = editMode ? "Done" : "Edit";
