@@ -812,8 +812,10 @@ function renderShopPage() {
   const kids = node.children;
   const sorted = [...items.filter(i => !i.checked), ...items.filter(i => i.checked)];
   const empty = !items.length && !kids.length && viewPath.length && plusFor !== "cur";
-  return plusPanel() +
-    (kids.length ? `<section class="node"><div class="section-head"><h2 class="group-title">Lists</h2></div><div class="rows">${kids.map(k => `
+  const word = items.length && !kids.length ? "Items" : "Lists";
+  const head = `<div class="section-head"><div class="title-wrap"><h2 class="group-title">${word}</h2>${locked ? "" : `<button class="plus-btn small" onclick="plusTap()" aria-label="Add to ${esc(node.name || "this list")}">+</button>`}</div></div>`;
+  return head + plusPanel() +
+    (kids.length ? `<section class="node"><div class="rows">${kids.map(k => `
       <div class="row sub-row">
         <button class="sub-open" onclick="openSub(${k.id})">
           <span class="row-name">${esc(k.name)}</span>
@@ -823,7 +825,7 @@ function renderShopPage() {
         ${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>` : ""}
       </div>`).join("")}</div></section>` : "") +
     (items.length ? `<section class="node"><div class="rows">${sorted.map(rowHtml).join("")}</div></section>` : "") +
-    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap the + beside the title to add items or lists.</p></div>` : "");
+    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap the + beside ${word} to add items or lists.</p></div>` : "");
 }
 function renderShopTree() { return renderShopPage(); }
 

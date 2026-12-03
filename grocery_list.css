@@ -243,3 +243,5 @@ body.mode-shopping #menuBtnRow{display:none}
 body.mode-shopping .list-count, body.mode-shopping .list-count + hr{display:none}
 body.home-view .page > *:not(.nav-row):not(.title-row):not(#listTabs){display:none!important}
 body.home-view .title-row .title-wrap, body.home-view #editBtn{display:none!important}
+body.mode-shopping #plusBtn{display:none!important}
+.section-head .title-wrap .group-title{margin:0}
