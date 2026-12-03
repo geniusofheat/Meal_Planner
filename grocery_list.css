@@ -240,3 +240,4 @@ body.mode-shopping #menuBtnRow{display:none}
 .title-help{margin:6px 4px 10px}
 .crumbs{margin:8px 4px 4px}
 .list-head #lockBtn{margin-left:auto}
+body.mode-shopping .list-count, body.mode-shopping .list-count + hr{display:none}

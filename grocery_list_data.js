@@ -798,11 +798,11 @@ function renderShopPage() {
   const sorted = [...items.filter(i => !i.checked), ...items.filter(i => i.checked)];
   const empty = !items.length && !kids.length && viewPath.length && plusFor !== "cur";
   return plusPanel() +
-    (kids.length ? `<section class="node"><div class="rows">${kids.map(k => `
+    (kids.length ? `<section class="node"><div class="section-head"><h2 class="group-title">Lists</h2></div><div class="rows">${kids.map(k => `
       <div class="row sub-row">
         <button class="sub-open" onclick="openSub(${k.id})">
           <span class="row-name">${esc(k.name)}</span>
-          <span class="row-info">${countAll(k)} items${(k.children || []).length ? " · " + k.children.length + " lists" : ""}</span>
+          <span class="row-info">${countAll(k)} ${countAll(k) === 1 ? "item" : "items"}</span>
           <span class="chev" aria-hidden="true">›</span>
         </button>
         ${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>` : ""}
