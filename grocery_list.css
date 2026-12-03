@@ -234,3 +234,5 @@ body.mode-shopping #pageTitle{display:none}
 .node-kids{margin:12px 0 0 6px;padding-left:12px;border-left:2px solid var(--line)}
 .plus-panel{margin-bottom:10px}
 .section-count .remove-btn{margin:-6px 0}
+.list-tabs{margin:14px 0 10px}
+body.mode-shopping #menuBtnRow{display:none}

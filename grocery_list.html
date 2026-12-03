@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="grocery_list.css?v=25">
+  <link rel="stylesheet" href="grocery_list.css?v=27">
 </head>
 
 <body>
@@ -21,10 +21,6 @@
     </div>
   </nav>
 
-  <div class="two-btns list-tabs" id="listTabs">
-    <button type="button" class="tab-btn active" data-mode="grocery" onclick="switchList('grocery')" aria-pressed="true">Grocery List</button>
-    <button type="button" class="tab-btn" data-mode="shopping" onclick="switchList('shopping')" aria-pressed="false">Shopping List</button>
-  </div>
 
   <div class="title-row">
     <div id="titleSlot">
@@ -34,6 +30,11 @@
   </div>
 
   <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+
+  <div class="two-btns list-tabs" id="listTabs">
+    <button type="button" class="tab-btn active" data-mode="grocery" onclick="switchList('grocery')" aria-pressed="true">Grocery List</button>
+    <button type="button" class="tab-btn" data-mode="shopping" onclick="switchList('shopping')" aria-pressed="false">Shopping List</button>
+  </div>
 
   <div class="two-btns" id="menuBtnRow">
     <button class="btn-outline-green" id="menuBtn" onclick="toggleMenu()">Grocery Menu</button>
