@@ -223,7 +223,7 @@ button { font-family: inherit; cursor: pointer; }
 .sub-add .text-input { flex: 1; }
 body.mode-shopping .grocery-only{display:none!important}
 body:not(.mode-shopping) .shopping-only{display:none!important}
-body.mode-shopping #pageTitle{display:none}
+body:not(.home-view) #pageTitle{display:none}
 #titleSlot .title-wrap .list-title{font-family:'Fraunces',serif;font-size:34px;font-weight:600;line-height:1.1}
 #titleSlot .plus-btn{width:38px;height:38px;font-size:26px}
 .list-head #editBtn{margin-left:auto}
@@ -241,3 +241,5 @@ body.mode-shopping #menuBtnRow{display:none}
 .crumbs{margin:8px 4px 4px}
 .list-head #lockBtn{margin-left:auto}
 body.mode-shopping .list-count, body.mode-shopping .list-count + hr{display:none}
+body.home-view .page > *:not(.nav-row):not(.title-row):not(#listTabs){display:none!important}
+body.home-view .title-row .title-wrap, body.home-view #editBtn{display:none!important}

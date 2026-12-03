@@ -13,6 +13,7 @@ import {
 let groceryLists = {};
 let tree = {};            // lists inside lists: { listName: { children: [ {id,name,items:[],children:[]} ] } }
 let viewPath = [];        // ids of the lists opened, from the main list down
+let home = true;          // the first page: only the Grocery List / Shopping List buttons
 let addingSub = false;    // the "new list" box is showing
 let activeListName = "Default";
 
@@ -322,7 +323,8 @@ function renderList() {
   show("listHead", !showingSavedLists);
   show("editBtn", !locked && (items.length > 0 || kids.length > 0));
   show("plusBtn", !locked);
-  show("listTabs", !viewPath.length);
+  document.body.classList.toggle("home-view", home);
+  show("listTabs", home);
   renderCrumbs();
   show("editNote", editMode && (items.length > 0 || kids.length > 0) && !locked && !showingSavedLists);
   document.getElementById("editBtn").textContent = editMode ? "Done" : "Edit";
@@ -841,24 +843,25 @@ function applyMode() {
   const L = LABELS[mode];
   document.body.classList.toggle("mode-shopping", mode === "shopping");
   const tw = document.querySelector(".title-wrap");
-  if (mode === "shopping") document.getElementById("titleSlot").appendChild(tw);
-  else document.querySelector(".list-head").prepend(tw);
-  document.getElementById("pageTitle").textContent = L.page;
+  document.getElementById("titleSlot").appendChild(tw);
+  document.getElementById("pageTitle").textContent = "My Lists";
+  document.body.classList.toggle("home-view", home);
   document.title = L.list;
   document.getElementById("menuBtn").textContent = L.menu;
   document.querySelector(".list-title").textContent = L.list;
   document.querySelectorAll(".menu-name").forEach(el => { el.textContent = L.menu; });
   document.querySelectorAll("#listTabs button").forEach(b => {
     const on = b.dataset.mode === mode;
-    b.classList.toggle("active", on);
-    b.setAttribute("aria-pressed", on);
+    b.classList.toggle("active", on && !home);
+    b.setAttribute("aria-pressed", on && !home);
   });
 }
 
 async function switchList(next) {
-  if (next === mode) return;
+  if (next === mode && !home) return;
+  if (next === mode && home) { home = false; viewPath = []; applyMode(); renderList(); window.scrollTo(0, 0); return; }
   if (document.activeElement && document.activeElement.blur) document.activeElement.blur();   // finish any edit first
-  mode = next;
+  mode = next; home = false;
   try { localStorage.setItem("mealplanner_list_mode", mode); } catch (e) {}
   /* hide the other list's information and start this one clean */
   groceryLists = {}; activeListName = "Default"; menuInfo = {}; tree = {}; plusFor = null; plusKind = null; viewPath = []; addingSub = false;
@@ -879,6 +882,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 function handleBack() {
+  if (!home && !viewPath.length && !menuOpen) { home = true; showingSavedLists = false; locked = false; editMode = false; applyMode(); renderList(); window.scrollTo(0, 0); return; }
   if (viewPath.length) { viewPath.pop(); addingSub = false; plusFor = null; editMode = false; renderList(); window.scrollTo(0, 0); return; }
   if (menuOpen) { menuOpen = false; renderList(); window.scrollTo(0, 0); return; }
 
