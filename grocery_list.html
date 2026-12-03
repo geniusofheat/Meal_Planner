@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="grocery_list.css?v=20">
+  <link rel="stylesheet" href="grocery_list.css?v=21">
 </head>
 
 <body>
@@ -63,8 +63,9 @@
   </div>
 
   <div id="listHead" class="hidden">
+    <div id="crumbs" class="crumbs hidden"></div>
     <div class="list-head">
-      <h2 class="list-title">Grocery List</h2>
+      <div class="title-wrap"><h2 class="list-title">Grocery List</h2><button class="plus-btn" id="plusBtn" onclick="addSubList()" aria-label="Add a list inside this list">+</button></div>
       <button class="pill-outline" id="editBtn" onclick="toggleEdit()">Edit</button>
     </div>
     <hr class="list-rule">
@@ -118,7 +119,7 @@ document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
 
-<script type="module" src="grocery_list_data.js?v=14"></script>
+<script type="module" src="grocery_list_data.js?v=15"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 
 

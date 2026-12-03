@@ -11,6 +11,9 @@ import {
    STATE
    ========================= */
 let groceryLists = {};
+let tree = {};            // lists inside lists: { listName: { children: [ {id,name,items:[],children:[]} ] } }
+let viewPath = [];        // ids of the lists opened, from the main list down
+let addingSub = false;    // the "new list" box is showing
 let activeListName = "Default";
 
 let locked = false;
@@ -57,8 +60,11 @@ if (!user) return;
     groceryLists = data.lists || {};
     activeListName = data.activeListName || "Default";
     menuInfo = data.menuInfo || {};
+    tree = data.tree || {};
+    viewPath = [];
   } else {
     groceryLists = { Default: [] };
+    tree = {};
     activeListName = "Default";
     await saveLists();
   }
@@ -76,7 +82,8 @@ async function saveLists() {
   await setDoc(getRef(user.uid), {
     lists: groceryLists,
     activeListName,
-    menuInfo
+    menuInfo,
+    tree
   });
 }
 
@@ -196,11 +203,33 @@ function esc(t) {
 /* =========================
    GET ACTIVE ITEMS
    ========================= */
+function rootNode() {
+  if (!tree[activeListName]) tree[activeListName] = { children: [] };
+  if (!tree[activeListName].children) tree[activeListName].children = [];
+  return tree[activeListName];
+}
+function curNode() {
+  let n = rootNode();
+  for (const id of viewPath) {
+    const c = (n.children || []).find(x => x.id === id);
+    if (!c) { viewPath = []; return rootNode(); }
+    n = c;
+  }
+  if (!n.children) n.children = [];
+  if (!n.items) n.items = [];
+  return n;
+}
+function countAll(n) {
+  return (n.items || []).length + (n.children || []).reduce((t, c) => t + countAll(c), 0);
+}
+function setItems(arr) {
+  if (viewPath.length) curNode().items = arr; else groceryLists[activeListName] = arr;
+}
 function getItems() {
   if (!groceryLists[activeListName]) {
     groceryLists[activeListName] = [];
   }
-  const items = groceryLists[activeListName];
+  const items = viewPath.length ? curNode().items : groceryLists[activeListName];
   items.forEach(i => { if (!i.category || !CATEGORIES.includes(i.category)) i.category = guessCategory(i.name); });
   return items;
 }
@@ -240,9 +269,13 @@ function renderList() {
   const el = document.getElementById("grocery-list");
   const items = getItems();
   const doneCount = items.filter(i => i.checked).length;
+  const node = curNode();
+  const kids = node.children;
 
   /* header */
+  document.querySelector(".list-title").textContent = viewPath.length ? node.name : LABELS[mode].list;
   document.getElementById("summary").textContent =
+    viewPath.length ? items.length + " items" :
     activeListName !== "Default" ? activeListName + " - " + items.length + " items" :
     items.length === 0 ? "Your list is empty" :
     doneCount + " of " + items.length + " in the cart";
@@ -267,12 +300,15 @@ function renderList() {
   if (locked) editMode = false;
   show("addPanel", !locked);
   show("entryFields", !locked && document.getElementById("textInput").value.trim() !== "");
-  show("listHead", items.length > 0 && !locked && !showingSavedLists);
-  show("editNote", editMode && items.length > 0 && !locked && !showingSavedLists);
+  show("listHead", !locked && !showingSavedLists);
+  show("editBtn", items.length > 0 || kids.length > 0);
+  show("plusBtn", !locked);
+  renderCrumbs();
+  show("editNote", editMode && (items.length > 0 || kids.length > 0) && !locked && !showingSavedLists);
   document.getElementById("editBtn").textContent = editMode ? "Done" : "Edit";
   show("menuHead", menuOpen && !locked);
   show("menuPanel", menuOpen && !locked);
-  show("emptyState", items.length === 0 && !showingSavedLists);
+  show("emptyState", items.length === 0 && kids.length === 0 && !viewPath.length && !showingSavedLists);
   show("clearBtn", doneCount > 0 && !locked && !showingSavedLists);
   if (menuOpen && !locked) renderMenu(items);
 
@@ -283,7 +319,31 @@ function renderList() {
   }
 
   /* list grouped by category */
-  el.innerHTML = CATEGORIES.map(cat => {
+  const subBox = (kids.length || addingSub) ? `
+      <section>
+        <div class="section-head">
+          <h2 class="group-title">Lists</h2>
+          <span class="section-count">${kids.length}</span>
+        </div>
+        <div class="rows">
+          ${addingSub ? `<div class="row sub-add">
+            <input id="subInput" class="text-input" placeholder="Name of the new list" aria-label="Name of the new list" onkeydown="if(event.key==='Enter'){event.stopPropagation();confirmSub();}">
+            <button class="btn-dark" onclick="confirmSub()">Add</button>
+            <button class="remove-btn" onclick="cancelSub()" aria-label="Cancel">${X_SVG}</button>
+          </div>` : ""}
+          ${kids.map(k => `
+            <div class="row sub-row">
+              <button class="sub-open" onclick="openSub(${k.id})">
+                <span class="row-name">${esc(k.name)}</span>
+                <span class="row-info">${countAll(k)} items${(k.children || []).length ? " · " + k.children.length + " lists" : ""}</span>
+                <span class="chev" aria-hidden="true">›</span>
+              </button>
+              ${editMode && !locked ? `<button class="remove-btn" onclick="removeSub(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>` : ""}
+            </div>`).join("")}
+        </div>
+      </section>` : "";
+
+  el.innerHTML = subBox + CATEGORIES.map(cat => {
     const list = items.filter(i => i.category === cat);
     if (!list.length) return "";
     const sorted = [...list.filter(i => !i.checked), ...list.filter(i => i.checked)];
@@ -525,8 +585,7 @@ window.voiceInput = voiceInput;
    REMOVE / CHECK / CLEAR
    ========================= */
 async function removeItem(id) {
-  groceryLists[activeListName] =
-    getItems().filter(i => i.id !== id);
+  setItems(getItems().filter(i => i.id !== id));
 
   await saveLists();
   renderList();
@@ -543,7 +602,7 @@ async function toggleCheck(id) {
 window.toggleCheck = toggleCheck;
 
 async function clearChecked() {
-  groceryLists[activeListName] = getItems().filter(i => !i.checked);
+  setItems(getItems().filter(i => !i.checked));
   await saveLists();
   renderList();
 }
@@ -563,8 +622,10 @@ async function confirmSaveList() {
   const name = input.value.trim();
   if (!name) return;
 
-  groceryLists[name] = JSON.parse(JSON.stringify(getItems()));
+  groceryLists[name] = JSON.parse(JSON.stringify(groceryLists[activeListName] || []));
+  tree[name] = JSON.parse(JSON.stringify(rootNode()));
   activeListName = name;
+  viewPath = [];
 
   await saveLists();
 
@@ -586,6 +647,7 @@ window.toggleSavedLists = toggleSavedLists;
 
 async function loadList(i) {
   activeListName = Object.keys(groceryLists)[i];
+  viewPath = []; addingSub = false;
   showingSavedLists = false;
 
   await saveLists();
@@ -596,6 +658,7 @@ window.loadList = loadList;
 async function deleteList(i) {
   const name = Object.keys(groceryLists)[i];
   delete groceryLists[name];
+  delete tree[name];
 
   if (activeListName === name) {
     activeListName = Object.keys(groceryLists)[0] || "Default";
@@ -623,6 +686,55 @@ function renderSavedListsPanel() {
     </div>
   `;
 }
+
+/* =========================
+   LISTS INSIDE LISTS
+   ========================= */
+function renderCrumbs() {
+  const box = document.getElementById("crumbs");
+  if (!viewPath.length || locked || showingSavedLists) { box.classList.add("hidden"); return; }
+  let n = rootNode();
+  let html = `<button onclick="openPath(0)">${esc(LABELS[mode].list)}</button>`;
+  viewPath.forEach((id, k) => {
+    n = (n.children || []).find(x => x.id === id) || n;
+    html += `<span class="sep">›</span>` + (k === viewPath.length - 1
+      ? `<span class="here">${esc(n.name)}</span>`
+      : `<button onclick="openPath(${k + 1})">${esc(n.name)}</button>`);
+  });
+  box.innerHTML = html;
+  box.classList.remove("hidden");
+}
+function openPath(k) { viewPath = viewPath.slice(0, k); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); }
+window.openPath = openPath;
+function openSub(id) { viewPath.push(id); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); }
+window.openSub = openSub;
+function addSubList() {
+  addingSub = true; renderList();
+  const i = document.getElementById("subInput"); if (i) i.focus();
+}
+window.addSubList = addSubList;
+function cancelSub() { addingSub = false; renderList(); }
+window.cancelSub = cancelSub;
+async function confirmSub() {
+  const i = document.getElementById("subInput");
+  const name = i ? i.value.trim() : "";
+  if (!name) return;
+  curNode().children.push({ id: Date.now() + (itemCounter++), name, items: [], children: [] });
+  addingSub = false;
+  await saveLists();
+  renderList();
+}
+window.confirmSub = confirmSub;
+async function removeSub(id) {
+  const n = curNode();
+  const k = n.children.find(x => x.id === id);
+  if (!k) return;
+  if (countAll(k) && !confirm('Remove "' + k.name + '" and everything inside it?')) return;
+  n.children = n.children.filter(x => x.id !== id);
+  await saveLists();
+  renderList();
+}
+window.removeSub = removeSub;
 
 /* =========================
    LOCK
@@ -656,7 +768,7 @@ async function switchList(next) {
   mode = next;
   try { localStorage.setItem("mealplanner_list_mode", mode); } catch (e) {}
   /* hide the other list's information and start this one clean */
-  groceryLists = {}; activeListName = "Default"; menuInfo = {};
+  groceryLists = {}; activeListName = "Default"; menuInfo = {}; tree = {}; viewPath = []; addingSub = false;
   locked = false; showingSavedLists = false; menuOpen = false; editMode = false; editField = null;
   openCats.clear(); openItem = null; menuChecked.clear();
   document.getElementById("textInput").value = "";
@@ -674,6 +786,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 function handleBack() {
+  if (viewPath.length) { viewPath.pop(); addingSub = false; editMode = false; renderList(); window.scrollTo(0, 0); return; }
   if (menuOpen) { menuOpen = false; renderList(); window.scrollTo(0, 0); return; }
 
   const user = auth.currentUser;
