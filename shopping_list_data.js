@@ -123,7 +123,7 @@ function render() {
   const done = node.items.filter(i => i.checked).length;
   $("progressFill").style.width = (node.items.length ? Math.round(done / node.items.length * 100) : 0) + "%";
 
-  $("rowWord").textContent = node.items.length && !node.children.length ? "Items" : "Lists";
+  $("rowWord").textContent = rowCount(node);
   $("plusBtn").classList.toggle("hidden", locked);
   $("editBtn").classList.toggle("hidden", locked);
   $("editBtn").textContent = editMode ? "Done" : "Edit";
