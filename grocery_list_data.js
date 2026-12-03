@@ -230,7 +230,7 @@ function getItems() {
     groceryLists[activeListName] = [];
   }
   const items = viewPath.length ? curNode().items : groceryLists[activeListName];
-  items.forEach(i => { if (!i.category || !CATEGORIES.includes(i.category)) i.category = guessCategory(i.name); });
+  items.forEach(i => { if (mode === 'shopping') i.category = ''; else if (!i.category || !CATEGORIES.includes(i.category)) i.category = guessCategory(i.name); });
   return items;
 }
 
@@ -294,6 +294,8 @@ function renderList() {
   lockBtn.classList.toggle("on", locked);
   lockBtn.setAttribute("aria-pressed", locked);
   document.getElementById("menuBtn").disabled = locked;
+  show("menuBtn", mode !== "shopping");
+  if (mode === "shopping") menuOpen = false;
 
   /* panels */
   document.body.classList.toggle("menu-view", menuOpen && !locked);
@@ -343,7 +345,7 @@ function renderList() {
         </div>
       </section>` : "";
 
-  el.innerHTML = subBox + CATEGORIES.map(cat => {
+  el.innerHTML = subBox + (mode === 'shopping' ? [''] : CATEGORIES).map(cat => {
     const list = items.filter(i => i.category === cat);
     if (!list.length) return "";
     const sorted = [...list.filter(i => !i.checked), ...list.filter(i => i.checked)];
@@ -351,7 +353,7 @@ function renderList() {
     return `
       <section>
         <div class="section-head">
-          <h2 class="group-title">${cat}</h2>
+          <h2 class="group-title">${cat || "Items"}</h2>
           <span class="section-count">${done} of ${list.length}</span>
         </div>
         <div class="rows">
@@ -467,7 +469,7 @@ function addItem(name, category, serving, price) {
   items.push({
     id: Date.now() + (itemCounter++),
     name,
-    category: category || guessCategory(name),
+    category: mode === 'shopping' ? '' : (category || guessCategory(name)),
     checked: false,
     serving: serving || "",
     price: price || ""
