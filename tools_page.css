@@ -57,3 +57,5 @@ h1, h2, h3, h4, h5, p { margin: 0; }
 
 /* help button: dark fill, white text */
 .help-btn { background: #1F2A24; color: #fff; border-color: #1F2A24; }
+
+#sign-out-btn { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 700; line-height: 1; padding-top: 0; padding-bottom: 0; text-align: center; }

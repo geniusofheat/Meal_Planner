@@ -209,39 +209,35 @@ button { font-family: inherit; cursor: pointer; }
 .tab-btn { flex: 1 1 0; height: 48px; border-radius: 999px; font-size: 16px; font-weight: 700; border: 1.5px solid #1F2A24; background: #fff; color: #1F2A24; }
 .tab-btn.active { background: #1F2A24; color: #fff; }
 
-/* lists inside lists */
-.title-wrap { display: flex; align-items: center; gap: 10px; }
-.plus-btn { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--ink, #1F2A24); background: transparent; color: var(--ink, #1F2A24); font-size: 20px; line-height: 1; cursor: pointer; padding: 0; }
-.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 13px; margin: 4px 4px 0; color: var(--muted); }
-.crumbs button { background: none; border: 0; padding: 2px 0; font: inherit; color: var(--ink, #1F2A24); text-decoration: underline; cursor: pointer; }
-.crumbs .here { font-weight: 600; color: var(--ink, #1F2A24); }
+/* ===== Shopping List ===== */
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 13px; margin: 8px 4px 4px; color: var(--muted); }
+.crumbs button { background: none; border: 0; padding: 2px 0; font: inherit; color: var(--ink); text-decoration: underline; cursor: pointer; }
+.crumbs .here { font-weight: 600; color: var(--ink); }
+#pageTitle { font-family: 'Fraunces', serif; font-size: 34px; font-weight: 600; line-height: 1.1; overflow-wrap: anywhere; }
+.page-total { font-family: 'Geologica', sans-serif; font-size: 18px; margin: 4px 0 0; }
+.start-help { display: flex; flex-direction: column; gap: 10px; padding: 0 4px; color: var(--muted); font-size: 16px; line-height: 1.45; }
+.lists-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 4px; border-top: 1px solid var(--line); padding-top: 14px; }
+.lists-row .group-title { margin: 0; }
+.row-btns { display: flex; align-items: center; gap: 8px; }
+.plus-btn { width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); font-size: 24px; line-height: 1; padding: 0; cursor: pointer; }
+.pill-sm { height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); font: 500 15px 'DM Sans', sans-serif; cursor: pointer; }
+.pill-sm.on { background: var(--ink); color: #fff; }
+.node { margin-bottom: 4px; }
 .sub-row { padding: 0 6px 0 0; }
-.sub-open { flex: 1; display: flex; align-items: center; gap: 10px; background: none; border: 0; padding: 14px 10px; font: inherit; text-align: left; cursor: pointer; color: inherit; }
+.sub-open { flex: 1; display: flex; align-items: center; gap: 10px; background: none; border: 0; padding: 14px 10px; font: inherit; text-align: left; cursor: pointer; color: inherit; min-width: 0; }
 .sub-open .row-name { flex: 1; }
 .sub-open .chev { font-size: 22px; color: var(--muted); }
-.sub-add { gap: 8px; padding: 8px; }
-.sub-add .text-input { flex: 1; }
-body.mode-shopping .grocery-only{display:none!important}
-body:not(.mode-shopping) .shopping-only{display:none!important}
-body:not(.home-view) #pageTitle{display:none}
-#titleSlot .title-wrap .list-title{font-family:'Fraunces',serif;font-size:34px;font-weight:600;line-height:1.1}
-#titleSlot .plus-btn{width:38px;height:38px;font-size:26px}
-.list-head #editBtn{margin-left:auto}
-
-.node{margin-bottom:14px}
-.node-head .title-wrap .group-title{margin:0}
-.plus-btn.small{width:26px;height:26px;font-size:18px}
-.node-kids{margin:12px 0 0 6px;padding-left:12px;border-left:2px solid var(--line)}
-.plus-panel{margin-bottom:10px}
-.section-count .remove-btn{margin:-6px 0}
-.list-tabs{margin:14px 0 10px}
-body.mode-shopping #menuBtnRow{display:none}
-.node-empty{margin:0 0 4px}.node-empty p{margin:0}
-.title-help{margin:6px 4px 10px}
-.crumbs{margin:8px 4px 4px}
-.list-head #lockBtn{margin-left:auto}
-body.mode-shopping .list-count, body.mode-shopping .list-count + hr{display:none}
-body.home-view .page > *:not(.nav-row):not(.title-row):not(#listTabs){display:none!important}
-body.home-view .title-row .title-wrap, body.home-view #editBtn{display:none!important}
-body.mode-shopping #plusBtn{display:none!important}
-.section-head .title-wrap .group-title{margin:0}
+.sub-name { flex: 1; padding: 14px 10px; font-size: 18px; overflow-wrap: anywhere; }
+.sub-count { font-size: 15px; color: var(--muted); padding-right: 6px; white-space: nowrap; }
+.sub-add { gap: 8px; padding: 8px; flex-wrap: wrap; }
+.sub-add .text-input { flex: 1; min-width: 120px; }
+.sub-add .small-in { flex: 1; min-width: 90px; }
+.plus-panel { margin-top: 0; }
+.node-empty p { margin: 0; }
+.cat-title { padding: 0 4px; margin: 6px 0 8px; }
+/* Edit mode: everything you can change has a dotted line under it */
+.edit-tap { border-bottom: 1.5px dotted var(--ink); padding-bottom: 1px; }
+.dotted { background: none; border: 0; border-bottom: 1.5px dotted var(--ink); padding: 0 0 1px; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+h1 .dotted { font: inherit; }
+.title-edit { width: 100%; height: 48px; font-size: 24px; }
+.bottom-row { margin-top: 6px; }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping List</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="shopping_list.css?v=40">
+</head>
+
+<body>
+<div class="page">
+  <div id="crumbs" class="crumbs hidden"></div>
+
+  <nav class="nav-row">
+    <button class="nav-btn" onclick="handleBack()">← Back</button>
+    <div class="nav-right">
+      <div class="nav-date" id="dateDisplay"></div>
+      <button class="help-btn" onclick="showHelp()" aria-label="Help"><span class="help-q">?</span><span class="help-word">help</span></button>
+    </div>
+  </nav>
+
+  <div>
+    <div id="titleSlot"></div>
+    <div class="page-total" id="pageTotal">Total $0.00</div>
+  </div>
+
+  <div class="start-help" id="startHelp">
+    <p>Tap the + beside Lists to make your first list, such as a store name. Inside it you can add more lists or add items.</p>
+    <p>Tap a list to open it, and tap Back to return. Use the Grocery Menu tool to add groceries to any of your lists.</p>
+  </div>
+
+  <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+
+  <div>
+    <div class="lists-row">
+      <h2 class="group-title" id="rowWord">Lists</h2>
+      <div class="row-btns">
+        <button class="plus-btn" id="plusBtn" onclick="plusTap()" aria-label="Add a list or an item">+</button>
+        <button class="pill-sm" id="editBtn" onclick="toggleEdit()">Edit</button>
+        <button class="pill-sm" id="lockBtn" onclick="toggleLock()" aria-pressed="false">Lock</button>
+      </div>
+    </div>
+    <div id="plusHost"></div>
+  </div>
+
+  <div id="grocery-list"></div>
+
+  <div class="bottom-row" id="bottomRow">
+    <button class="pill-outline" id="clearBtn" onclick="clearChecked()">Clear checked items</button>
+  </div>
+</div>
+
+<div class="help-overlay" id="helpOverlay" onclick="hideHelp()">
+  <div class="help-box" onclick="event.stopPropagation()">
+    <h3>Help</h3>
+    <ul>
+      <li>Tap + beside Lists, then choose Add list or Add item.</li>
+      <li>Tap a list to open it. Tap Back to go up one level.</li>
+      <li>Tap the circle beside an item to check it off.</li>
+      <li>Tap Edit, then tap any underlined title, item, serving size or price to change it.</li>
+      <li>Lock keeps your lists from changing.</li>
+    </ul>
+    <button class="pill-outline" onclick="hideHelp()">Close</button>
+  </div>
+</div>
+
+<script>
+function showHelp() { document.getElementById('helpOverlay').style.display = 'flex'; }
+function hideHelp() { document.getElementById('helpOverlay').style.display = 'none'; }
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('meal_planner_service_worker.js');
+}
+document.getElementById('dateDisplay').textContent =
+  new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
+</script>
+<script type="module" src="shopping_list_data.js?v=40"></script>
+<script type="module" src="firebase_login_auth.js"></script>
+</body>
+</html>

@@ -1,8 +1,6 @@
-/* ingredient_picker.js — tap ingredients on a recipe card, press Add, and they go on the grocery list.
-   Shared by the Recipes Menu and Favorite Recipes. Writes to users/{uid}/groceryData/main (same data the
-   Grocery List page reads). */
-import { auth, db } from './firebase_config.js';
-import { doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+/* ingredient_picker.js — tap ingredients on a recipe card, press Add, and they go on the Shopping List.
+   Shared by the Recipes Menu and Favorite Recipes. Adds them to the list called Grocery List inside the Shopping List (users/{uid}/shoppingData/main). */
+import { loadRoot, saveRoot, newId, groceryListFor, waitForUser } from './shopping_data.js';
 
 function esc(t) {
   return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -32,7 +30,7 @@ function popup(lines) {
 window.ing_picker_html = function (ingredients) {
   const list = (ingredients || []);
   return '<div class="pick-block">' +
-    '<div class="pick-row"><span class="pick-tip" data-idle="Press Select, then check the ingredients you would like to add to your grocery list.">Press Select, then check the ingredients you would like to add to your grocery list.</span>' +
+    '<div class="pick-row"><span class="pick-tip" data-idle="Press Select, then check the ingredients you would like to add to your Shopping List.">Press Select, then check the ingredients you would like to add to your Shopping List.</span>' +
     '<span class="pick-btns"><button type="button" class="orange-btn pick-main-btn">Select</button></span></div>' +
     '<ul class="ingredients-list pick-list">' +
     list.map(i => '<li class="pick-ing" role="checkbox" aria-checked="false" tabindex="0">' + esc(i) + '</li>').join('') +
@@ -62,23 +60,18 @@ function toggle(li) {
 }
 
 async function add_to_grocery(names) {
-  if (auth.authStateReady) await auth.authStateReady();
-  const user = auth.currentUser;
-  if (!user) return { ok: false, msg: 'Please sign in to use your grocery list.' };
-  const ref = doc(db, 'users', user.uid, 'groceryData', 'main');
-  const snap = await getDoc(ref);
-  const data = snap.exists() ? snap.data() : {};
-  const lists = data.lists || {};
-  const active = data.activeListName || 'Default';
-  if (!lists[active]) lists[active] = [];
+  const user = await waitForUser();
+  if (!user) return { ok: false, msg: 'Please sign in to use your Shopping List.' };
+  const root = await loadRoot();
+  const dest = groceryListFor(root);   // the list called Grocery List inside your Shopping List
   let added = 0; const dups = [];
-  names.forEach((n, k) => {
+  names.forEach(n => {
     const kn = key(n);
-    if (lists[active].some(i => key(i.name) === kn)) { dups.push(n); return; }
-    lists[active].push({ id: Date.now() + k, name: n, checked: false, serving: '', price: '' });
+    if (dest.items.some(i => key(i.name) === kn)) { dups.push(n); return; }
+    dest.items.push({ id: newId(), name: n, category: '', checked: false, serving: '', price: '' });
     added++;
   });
-  await setDoc(ref, { lists, activeListName: active, menuInfo: data.menuInfo || {} });
+  await saveRoot(root);
   return { ok: true, added, dups };
 }
 
@@ -95,17 +88,17 @@ document.addEventListener('click', async (e) => {
   btn.disabled = true;
   let res;
   try { res = await add_to_grocery(picked.map(li => li.textContent.trim())); }
-  catch (err) { console.error(err); res = { ok: false, msg: 'Could not reach your grocery list. Try again.' }; }
+  catch (err) { console.error(err); res = { ok: false, msg: 'Could not reach your Shopping List. Try again.' }; }
   if (res.ok) {
     set_selecting(block, false);
     if (res.added) {
-      tip.textContent = 'Added ' + res.added + (res.added === 1 ? ' item' : ' items') + ' to your grocery list.';
+      tip.textContent = 'Added ' + res.added + (res.added === 1 ? ' item' : ' items') + ' to your Shopping List.';
       setTimeout(() => { if (!block.classList.contains('selecting')) tip.textContent = tip.getAttribute('data-idle'); }, 3500);
     }
     if (res.dups.length) {
       popup(res.dups.length === 1
-        ? ['This item is already in the grocery list:', res.dups[0]]
-        : ['These items are already in the grocery list:'].concat(res.dups));
+        ? ['This item is already in the Shopping List:', res.dups[0]]
+        : ['These items are already in the Shopping List:'].concat(res.dups));
     }
   } else {
     tip.textContent = res.msg;
