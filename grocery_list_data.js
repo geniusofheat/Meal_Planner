@@ -319,8 +319,8 @@ function renderList() {
   if (locked) editMode = false;
   show("addPanel", !locked && mode !== "shopping");
   show("entryFields", !locked && mode !== "shopping" && document.getElementById("textInput").value.trim() !== "");
-  show("listHead", !locked && !showingSavedLists);
-  show("editBtn", items.length > 0 || kids.length > 0);
+  show("listHead", !showingSavedLists);
+  show("editBtn", !locked && (items.length > 0 || kids.length > 0));
   show("plusBtn", !locked);
   renderCrumbs();
   show("editNote", editMode && (items.length > 0 || kids.length > 0) && !locked && !showingSavedLists);
