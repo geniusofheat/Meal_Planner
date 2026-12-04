@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="shopping_list.css?v=42">
+  <link rel="stylesheet" href="shopping_list.css?v=43">
 </head>
 
 <body>
@@ -29,8 +29,8 @@
   </div>
 
   <div class="start-help" id="startHelp">
-    <p>Tap the + beside Lists to make your first list, such as a store name. Inside it you can add more lists or add items.</p>
-    <p>Tap a list to open it, and tap Back to return. Use the Grocery Menu tool to add groceries to any of your lists.</p>
+    <p>Tap New List to make your first list, such as a store name. A list can hold more lists or it can hold items.</p>
+    <p>Lists inside of lists repeat until you add your items. Tap a list to open it, and tap Back to return.</p>
   </div>
 
   <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
@@ -60,7 +60,7 @@
   <div class="help-box" onclick="event.stopPropagation()">
     <h3>Help</h3>
     <ul>
-      <li>Tap + beside Lists, then choose Add list or Add item.</li>
+      <li>Tap New List, then choose Add list or Add item.</li>
       <li>Tap a list to open it. Tap Back to go up one level.</li>
       <li>Tap the circle beside an item to check it off.</li>
       <li>Tap Edit, then tap any underlined title, item, serving size or price to change it.</li>
@@ -79,7 +79,7 @@ if ('serviceWorker' in navigator) {
 document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
-<script type="module" src="shopping_list_data.js?v=43"></script>
+<script type="module" src="shopping_list_data.js?v=44"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 </body>
 </html>

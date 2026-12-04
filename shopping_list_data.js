@@ -139,7 +139,7 @@ function render() {
 
   const empty = !node.items.length && !node.children.length && !plusOpen;
   $("grocery-list").innerHTML = listsHtml(node) + itemsHtml(node) +
-    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap the + beside Lists to add a list or an item.</p></div>` : "");
+    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap New List to add a list or an item.</p></div>` : "");
 
   renderCrumbs();
   const inp = plusOpen && plusKind ? $("plusName") : null;
