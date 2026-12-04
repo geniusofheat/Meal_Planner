@@ -391,20 +391,35 @@ const SETUP_STEPS = [
   ['Open the note', 'Tap the note name to open it and start writing.']
 ];
 
+// The steps for what the user is doing right now ('' when nothing is being added and
+// there are notes). They go at the top of the container that holds the folders and notes.
+function setup_steps_html() {
+  if (nav.level === 'note') return '';
+  const total = notes.reduce((n, c) => n + (c.items ? c.items.length : 0), 0);
+  const fields = document.getElementById('listAddFields');
+  const folder_open = !!(fields && fields.style.display !== 'none');
+  let steps = null, now = 0;
+  if (total === 0) {                       // first time: the whole guide
+    steps = SETUP_STEPS;
+    if (notes.length === 0) now = folder_open ? 1 : 0;
+    else now = adding_to ? 3 : 2;
+  } else if (adding_to) {
+    steps = [['Name the note', 'Type a title for the note, then tap Save.']];
+  } else if (folder_open) {
+    steps = [['Name the folder', 'Type a name for the folder, then tap Save.']];
+  }
+  if (!steps) return '';
+  return '<div class="np-setup"><ol class="setup-steps">' +
+    steps.map((s, i) => '<li' + (i === now ? ' class="now"' : '') + '><span class="step-head">Step ' + (i + 1) + ': ' + s[0] + '</span><span class="step-text">' + s[1] + '</span></li>').join('') +
+    '</ol></div>';
+}
+
 function render_setup() {
   const host = document.getElementById('setupHost');
   if (!host) return;
-  const total = notes.reduce((n, c) => n + (c.items ? c.items.length : 0), 0);
-  if (nav.level === 'note' || total > 0) { host.style.display = 'none'; host.innerHTML = ''; return; }
-  const fields = document.getElementById('listAddFields');
-  const folder_open = !!(fields && fields.style.display !== 'none');
-  let now = 0;
-  if (notes.length === 0) now = folder_open ? 1 : 0;
-  else now = adding_to ? 3 : 2;
-  host.innerHTML = '<h2 class="setup-title">Setup instructions:</h2><div class="setup-card"><ol class="setup-steps">' +
-    SETUP_STEPS.map((s, i) => '<li' + (i === now ? ' class="now"' : '') + '><span class="step-head">Step ' + (i + 1) + ': ' + s[0] + '</span><span class="step-text">' + s[1] + '</span></li>').join('') +
-    '</ol></div>';
-  host.style.display = 'block';
+  const has = !!setup_steps_html();
+  host.innerHTML = has ? '<h2 class="setup-title">Setup instructions:</h2>' : '';
+  host.style.display = has ? 'block' : 'none';
 }
 window.render_setup = render_setup;
 
@@ -415,7 +430,7 @@ function show_list_toolbar() {
   const fields = document.getElementById('listAddFields');
   if (fields) {
     fields.style.display = 'flex';
-    render_setup();
+    redraw_list();
     setTimeout(() => {
       const input = document.getElementById('newListInput');
       if (input) { input.value = ''; input.focus(); }
@@ -429,7 +444,7 @@ function hide_list_toolbar() {
   if (fields) fields.style.display = 'none';
   const input = document.getElementById('newListInput');
   if (input) input.value = '';
-  render_setup();
+  redraw_list();
 }
 
 
@@ -531,8 +546,7 @@ function add_note_item() {
 
   if (!cat.items) cat.items = [];
 
-  const idx = alpha_insert_index(cat.items, title);
-  cat.items.splice(idx, 0, item);
+  cat.items.unshift(item);                 // a new note goes at the top of its folder
 
   save_notes();
   cancel_add_note();
@@ -670,12 +684,12 @@ function redraw_list() {
   const list = document.getElementById('notes-list');
   if (!list) return;
   const eb2 = document.getElementById('editBtn'); if (eb2) eb2.style.display = '';
-  const body_box = document.querySelector('#notes-list-view .notepad-body'); if (body_box) body_box.style.display = notes.length ? '' : 'none';
   render_setup();
+  const steps_html = setup_steps_html();
+  const body_box = document.querySelector('#notes-list-view .notepad-body'); if (body_box) body_box.style.display = (notes.length || steps_html) ? '' : 'none';
 
   if (notes.length === 0) {
-    list.innerHTML = '';
-    render_setup();
+    list.innerHTML = steps_html ? '<div class="np-inner">' + steps_html + '</div>' : '';
     const eb = document.getElementById('editBtn'); if (eb) eb.style.display = 'none';
     return;
   }
@@ -724,7 +738,7 @@ function redraw_list() {
     html += `</div>`;
   });
 
-  list.innerHTML = '<div class="np-inner">' + html + '</div>';
+  list.innerHTML = '<div class="np-inner">' + steps_html + html + '</div>';
   list.classList.toggle('editing-titles', edit_mode);
 
   // A title being renamed gets the cursor right away.
@@ -4179,7 +4193,7 @@ const HELP_TOPICS_MAIN = [
     'This home screen holds your folders, and each folder holds your notes.',
     'Tap a folder title to open or close it.',
     'Tap a note title to open it for writing and formatting.',
-    'New folders and new notes are placed in alphabetical order automatically.'
+    'New folders are placed in alphabetical order; a new note goes to the top of its folder.'
   ]},
   { title: 'Making a folder', items: [
     'Tap [ New Folder + ], type a name, and tap Save to add it.',

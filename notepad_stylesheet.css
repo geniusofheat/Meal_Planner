@@ -1614,3 +1614,5 @@ header .page-title:empty { display: none; }
 .setup-steps .step-head { font-weight: 500; }
 .setup-steps li.now { color: var(--ink); }
 .setup-steps li.now .step-head { font-weight: 700; }
+.np-setup { padding: 14px 16px; border-bottom: 1px solid var(--line); background: #fff; border-radius: 12px; margin-bottom: 8px; }
+.setup .setup-card { display: none; }
