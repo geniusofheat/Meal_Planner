@@ -241,3 +241,8 @@ button { font-family: inherit; cursor: pointer; }
 h1 .dotted { font: inherit; }
 .title-edit { width: 100%; height: 48px; font-size: 24px; }
 .bottom-row { margin-top: 6px; }
+
+.title-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.title-line #titleSlot { min-width: 0; }
+.plus-btn { width: auto; height: 36px; padding: 0 12px; display: inline-flex; align-items: center; gap: 8px; font: 500 15px 'DM Sans', sans-serif; white-space: nowrap; }
+.plus-btn .plus-sign { font-size: 24px; line-height: 1; }

@@ -128,6 +128,7 @@ function render() {
   $("editBtn").classList.toggle("hidden", locked);
   $("editBtn").textContent = editMode ? "Done" : "Edit";
   $("editBtn").classList.toggle("on", editMode);
+  $("lockBtn").classList.toggle("hidden", !node.items.length);
   $("lockBtn").textContent = locked ? "Unlock" : "Lock";
   $("lockBtn").classList.toggle("on", locked);
   $("lockBtn").setAttribute("aria-pressed", locked);

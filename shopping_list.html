@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="shopping_list.css?v=40">
+  <link rel="stylesheet" href="shopping_list.css?v=41">
 </head>
 
 <body>
@@ -18,12 +18,14 @@
     <button class="nav-btn" onclick="handleBack()">← Back</button>
     <div class="nav-right">
       <div class="nav-date" id="dateDisplay"></div>
-      <button class="help-btn" onclick="showHelp()" aria-label="Help"><span class="help-q">?</span><span class="help-word">help</span></button>
     </div>
   </nav>
 
   <div>
-    <div id="titleSlot"></div>
+    <div class="title-line">
+      <div id="titleSlot"></div>
+      <button class="help-btn" onclick="showHelp()" aria-label="Help"><span class="help-q">?</span><span class="help-word">help</span></button>
+    </div>
     <div class="page-total" id="pageTotal">Total $0.00</div>
   </div>
 
@@ -38,7 +40,7 @@
     <div class="lists-row">
       <h2 class="group-title" id="rowWord">0 lists</h2>
       <div class="row-btns">
-        <button class="plus-btn" id="plusBtn" onclick="plusTap()" aria-label="Add a list or an item">+</button>
+        <button class="plus-btn" id="plusBtn" onclick="plusTap()" aria-label="New list">New List <span class="plus-sign">+</span></button>
         <button class="pill-sm" id="editBtn" onclick="toggleEdit()">Edit</button>
         <button class="pill-sm" id="lockBtn" onclick="toggleLock()" aria-pressed="false">Lock</button>
       </div>
@@ -76,7 +78,7 @@ if ('serviceWorker' in navigator) {
 document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
-<script type="module" src="shopping_list_data.js?v=41"></script>
+<script type="module" src="shopping_list_data.js?v=42"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 </body>
 </html>
