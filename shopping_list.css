@@ -254,3 +254,6 @@ h1 .dotted { font: inherit; }
 .setup-steps .step-n { font: 400 12px 'Space Mono', monospace; text-transform: uppercase; letter-spacing: .04em; }
 .setup-steps li.now { color: var(--ink); }
 .setup-steps li.now .step-n { font-weight: 700; }
+
+.setup-steps .step-n { font: 500 16px 'DM Sans', sans-serif; text-transform: none; letter-spacing: 0; }
+.setup-steps li.now .step-n { font-weight: 700; }

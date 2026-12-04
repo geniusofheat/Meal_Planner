@@ -380,12 +380,42 @@ function render_breadcrumb() {
 }
 
 
+// ── SETUP INSTRUCTIONS (first-time guide) ───────────────────────────────────
+// Shown above the buttons until the first note exists. Each step is "Step N: title"
+// with a line telling the user what to do; the step they are on is bold.
+const SETUP_STEPS = [
+  ['Create a folder', 'Tap New Folder + to start. Folders keep your notes organized.'],
+  ['Name the folder', 'Type a name for the folder, then tap Save.'],
+  ['Create a note', 'Tap New Note + beside the folder name.'],
+  ['Name the note', 'Type a name for the note, then tap Save.'],
+  ['Open the note', 'Tap the note name to open it and start writing.']
+];
+
+function render_setup() {
+  const host = document.getElementById('setupHost');
+  if (!host) return;
+  const total = notes.reduce((n, c) => n + (c.items ? c.items.length : 0), 0);
+  if (nav.level === 'note' || total > 0) { host.style.display = 'none'; host.innerHTML = ''; return; }
+  const fields = document.getElementById('listAddFields');
+  const folder_open = !!(fields && fields.style.display !== 'none');
+  let now = 0;
+  if (notes.length === 0) now = folder_open ? 1 : 0;
+  else now = adding_to ? 3 : 2;
+  host.innerHTML = '<h2 class="setup-title">Setup instructions:</h2><div class="setup-card"><ol class="setup-steps">' +
+    SETUP_STEPS.map((s, i) => '<li' + (i === now ? ' class="now"' : '') + '><span class="step-head">Step ' + (i + 1) + ': ' + s[0] + '</span><span class="step-text">' + s[1] + '</span></li>').join('') +
+    '</ol></div>';
+  host.style.display = 'block';
+}
+window.render_setup = render_setup;
+
+
 // ── SECTION 7: LIST TOOLBAR (NEW LIST) ──────────────────────────────────────
 
 function show_list_toolbar() {
   const fields = document.getElementById('listAddFields');
   if (fields) {
     fields.style.display = 'flex';
+    render_setup();
     setTimeout(() => {
       const input = document.getElementById('newListInput');
       if (input) { input.value = ''; input.focus(); }
@@ -399,6 +429,7 @@ function hide_list_toolbar() {
   if (fields) fields.style.display = 'none';
   const input = document.getElementById('newListInput');
   if (input) input.value = '';
+  render_setup();
 }
 
 
@@ -460,7 +491,7 @@ window.add_category = add_category;
 function delete_category(cat_id) {
   const cat = notes.find(c => c.id === cat_id);
   if (!cat) return;
-  if (!confirm(`Delete "${cat.title}" and all its notes?`)) return;
+  if (!confirm(`Delete folder "${cat.title}" and all its notes?`)) return;
 
   notes = notes.filter(c => c.id !== cat_id);
   expanded.delete(cat_id);
@@ -638,9 +669,14 @@ function redraw_list() {
 
   const list = document.getElementById('notes-list');
   if (!list) return;
+  const eb2 = document.getElementById('editBtn'); if (eb2) eb2.style.display = '';
+  const body_box = document.querySelector('#notes-list-view .notepad-body'); if (body_box) body_box.style.display = notes.length ? '' : 'none';
+  render_setup();
 
   if (notes.length === 0) {
-    list.innerHTML = '<div class="np-inner"><div class="notepad-placeholder">Tap [ new list + ] above to create your first list.</div></div>';
+    list.innerHTML = '';
+    render_setup();
+    const eb = document.getElementById('editBtn'); if (eb) eb.style.display = 'none';
     return;
   }
 
@@ -656,15 +692,15 @@ function redraw_list() {
         ${rename_target && rename_target.cat_id === cat.id && !rename_target.item_id
           ? rename_row_html()
           : `<span class="note-list-title" onclick="title_tap('${cat.id}')">${cat.title}</span>`}
-        <button class="np-add" onclick="show_add_note_row('${cat.id}')">Add +</button>
-        <button class="np-x" onclick="delete_category('${cat.id}')" aria-label="Delete list">✕</button>
+        <button class="np-add" onclick="show_add_note_row('${cat.id}')">New Note +</button>
+        <button class="np-x" onclick="delete_category('${cat.id}')" aria-label="Delete folder">✕</button>
       </div>`;
 
     if (is_adding) {
       html += `
         <div class="np-add-row">
           <input class="text-input" id="newNoteInput" placeholder="Enter note title..." onkeydown="if(event.key==='Enter') add_note_item()">
-          <button class="orange-btn-44" onclick="add_note_item()">＋</button>
+          <button class="orange-btn-44" onclick="add_note_item()">Save</button>
           <button class="np-x" onclick="cancel_add_note()" aria-label="Cancel">✕</button>
         </div>`;
     }
@@ -681,7 +717,7 @@ function redraw_list() {
             </div>`;
         });
       } else {
-        html += `<div class="np-empty" id="description-paragraph">Tap [ add + ] beside the list title to create your first note.</div>`;
+        html += `<div class="np-empty" id="description-paragraph">Tap New Note + beside the folder name to create your first note.</div>`;
       }
     }
 
@@ -766,6 +802,7 @@ function open_note(cat_id, item_id) {
   const mainDesc = document.getElementById('mainPageDescription');
   if (mainDesc) mainDesc.style.display = 'none';
 
+  render_setup();
   document.getElementById('note-title-display').textContent = item.title;
   set_header_title('');
   render_breadcrumb();
@@ -1061,7 +1098,7 @@ function import_notes(event) {
     }
 
     const replace = confirm(
-      'Tap OK to REPLACE all current lists with this backup.\nTap Cancel to MERGE instead (keeps what\'s here and adds anything new from the backup).'
+      'Tap OK to REPLACE all current folders with this backup.\nTap Cancel to MERGE instead (keeps what\'s here and adds anything new from the backup).'
     );
 
     if (replace) {
@@ -4138,36 +4175,36 @@ window.redo_note = redo_note;
 // closes the one that was open (same idea as the Formatting list).
 
 const HELP_TOPICS_MAIN = [
-  { title: 'Your lists and notes', items: [
-    'This home screen holds your lists, and each list holds your notes.',
-    'Tap a list title to open or close it.',
+  { title: 'Your folders and notes', items: [
+    'This home screen holds your folders, and each folder holds your notes.',
+    'Tap a folder title to open or close it.',
     'Tap a note title to open it for writing and formatting.',
-    'New lists and new notes are placed in alphabetical order automatically.'
+    'New folders and new notes are placed in alphabetical order automatically.'
   ]},
-  { title: 'Making a list', items: [
-    'Tap [ new list + ], type a title, and confirm to add it.',
-    'The new list appears in alphabetical order with the other lists.'
+  { title: 'Making a folder', items: [
+    'Tap [ New Folder + ], type a name, and tap Save to add it.',
+    'The new folder appears in alphabetical order with the other folders.'
   ]},
   { title: 'Adding and opening notes', items: [
-    'Open a list, then tap [ add + ] inside it.',
-    'Type a title for the note and confirm to add it.',
+    'Tap [ New Note + ] beside a folder title.',
+    'Type a title for the note and tap Save to add it.',
     'Tap the note title to open the writing screen.',
     'Use the ← Back button on the note screen to return here.'
   ]},
-  { title: 'Renaming lists and notes', items: [
+  { title: 'Renaming folders and notes', items: [
     'Tap [ edit ] in the toolbar to turn Edit mode on; the button now reads [ done ].',
-    'While Edit mode is on, tap any list title or note title and it turns into a text box with a cursor.',
+    'While Edit mode is on, tap any folder title or note title and it turns into a text box with a cursor.',
     'Type the new name, then press Enter or ✓ to save it (✕ cancels).',
-    'The renamed list or note moves to its new alphabetical place, and the change syncs to your other devices.',
+    'The renamed folder or note moves to its new alphabetical place, and the change syncs to your other devices.',
     'Tapping titles does not open them while Edit mode is on; tap [ done ] when you are finished.'
   ]},
-  { title: 'Deleting lists and notes', items: [
-    'The ✕ next to a list deletes that whole list and every note in it, after asking you to confirm.',
+  { title: 'Deleting folders and notes', items: [
+    'The ✕ next to a folder deletes that whole folder and every note in it, after asking you to confirm.',
     'The ✕ next to a note deletes only that note, right away, with no confirmation.',
-    'Deleted lists and notes cannot be brought back.'
+    'Deleted folders and notes cannot be brought back.'
   ]},
   { title: 'Signing in', items: [
-    'You sign in once with your Meal Planner account, and the Notepad opens to this list screen.',
+    'You sign in once with your Meal Planner account, and the Notepad opens to this folders screen.',
     'Your notes are kept under your own account, so other people never see them.',
     'Sign in with the same account on another device to see the same notes there.'
   ]},
@@ -4350,7 +4387,7 @@ function show_help_modal() {
       : 'Tap a topic to see how it works.') + '</p>' +
     build_help_html(in_note ? HELP_TOPICS_NOTE : HELP_TOPICS_MAIN);
 
-  if (heading) heading.textContent = in_note ? 'Help — Writing a note' : 'Help — Your lists';
+  if (heading) heading.textContent = in_note ? 'Help — Writing a note' : 'Help — Your folders';
   body.scrollTop = 0;
   const modal = body.closest('.help-modal');
   if (modal) modal.scrollTop = 0;

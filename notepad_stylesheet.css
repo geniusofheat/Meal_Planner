@@ -1604,3 +1604,13 @@ header .page-title:empty { display: none; }
 .select-empty-msg { background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; margin: 10px 4px; font: 400 16px/1.45 'DM Sans', sans-serif; color: var(--ink); }
 .fmt-check { display: inline-block; width: 22px; margin-right: 6px; font-weight: 700; }
 .fmt-quick-item { padding-left: 18px; }
+
+/* setup instructions (first-time guide) */
+.setup { margin: 4px 0 12px; }
+.setup-title { font: 700 17px 'DM Sans', sans-serif; margin: 6px 4px 8px; color: var(--ink); }
+.setup-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+.setup-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.setup-steps li { display: flex; flex-direction: column; gap: 2px; color: var(--muted); font-size: 16px; line-height: 1.4; }
+.setup-steps .step-head { font-weight: 500; }
+.setup-steps li.now { color: var(--ink); }
+.setup-steps li.now .step-head { font-weight: 700; }

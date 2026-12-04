@@ -13,7 +13,7 @@
   <link rel="manifest" href="meal_planner_manifest.json">
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@200..900&family=Playfair+Display:wght@400;600&family=Space+Mono&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="notepad_stylesheet.css?v=24">
+  <link rel="stylesheet" href="notepad_stylesheet.css?v=25">
 
   <!-- Critical toolbar rules, kept here on purpose: even if the browser serves
        an old cached notepad_stylesheet.css, the formatting menu stays closed,
@@ -59,14 +59,15 @@
 <!-- ═══════════════════════════════════════════════════════════════════════
      MAIN PAGE DESCRIPTION — intro text shown only on the list-of-lists page
 ═══════════════════════════════════════════════════════════════════════ -->
-      <p id="mainPageDescription">Your lists live here; press the ? button to see how everything works.</p>
+      <p id="mainPageDescription">Your folders live here; press the ? button to see how everything works.</p>
 <!-- ═══ END MAIN PAGE DESCRIPTION ═══ -->
+<div id="setupHost" class="setup" style="display:none;"></div>
 
 <!-- ═══════════════════════════════════════════════════════════════════════
      TOOLBAR ROW — always visible, [ new list + ] reveals input below
 ═══════════════════════════════════════════════════════════════════════ -->
 <div class="toolbar-row" id="listToolbarRow">
-  <div class="orange-btn" style="margin: 0px;" id="newListBtn" onclick="show_list_toolbar()">new list +</div>
+  <div class="orange-btn" style="margin: 0px;" id="newListBtn" onclick="show_list_toolbar()">New Folder +</div>
   <div class="orange-btn" style="margin: 0px;" id="editBtn" role="button" aria-pressed="false" onclick="toggle_edit_mode()">edit</div>
 </div>
 <!-- ═══ END TOOLBAR ROW ═══ -->
@@ -76,8 +77,8 @@
 ═══════════════════════════════════════════════════════════════════════ -->
 <div id="listAddFields" style="display:none;">
 
-  <input class="text-input" id="newListInput" placeholder="Enter list name...">
-  <button class="orange-btn" style="margin: 0px;" onclick="add_category()">＋</button>
+  <input class="text-input" id="newListInput" placeholder="Enter folder name...">
+  <button class="orange-btn" style="margin: 0px;" onclick="add_category()">Save</button>
 </div>
 
 <input
@@ -982,7 +983,7 @@
 ═══════════════════════════════════════════════════════════════════════ -->
 <script type="module" src="notepad_sync.js?v=3"></script>
 <script src="notepad_fonts.js?v=3"></script>
-<script src="notepad_engine.js?v=10"></script>
+<script src="notepad_engine.js?v=11"></script>
 <script src="notepad_photos.js?v=3"></script>
 <script src="notepad_menu.js?v=4"></script>
 

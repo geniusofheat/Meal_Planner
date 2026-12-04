@@ -110,21 +110,18 @@ function plusPanel(node) {
 
 function setupHtml(node, isRoot) {
   const steps = isRoot
-    ? ["Tap New List, then tap Add list.",
-       "Type a title for your first list, such as a store name.",
-       "Tap Save.",
-       "To make another list, repeat steps 1 to 3.",
-       "To put items in a list instead, open the list, tap New List, then tap Add item."]
-    : ["Tap New List.",
-       "Tap Add list to make a list inside this one, or tap Add item to put something on it.",
-       "Type the title or the name. For an item you can also type a serving size and a price.",
-       "Tap Save.",
-       "A list holds lists or items, not both."];
+    ? [["Create a list", "Tap New List + to start. Lists keep your items organized."],
+       ["Name the list", "Choose Add list, type a name such as a store, then tap Save."],
+       ["Make another list", "Repeat steps 1 and 2 for each list you want."],
+       ["Add items", "Open a list, tap New List +, then choose Add item."]]
+    : [["Choose what to add", "Tap New List +, then choose Add list or Add item."],
+       ["Name it", "Type the name. For an item you can also type a serving size and a price."],
+       ["Save it", "Tap Save. A list holds lists or items, not both."]];
   let now = 0;
-  if (plusOpen && !plusKind) now = isRoot ? 0 : 1;
-  else if (plusKind) now = isRoot ? 1 : 2;
+  if (plusOpen && !plusKind) now = isRoot ? 0 : 0;
+  else if (plusKind) now = isRoot ? 1 : 1;
   return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card"><ol class="setup-steps">${
-    steps.map((s, i) => `<li class="${i === now ? "now" : ""}"><span class="step-n">Step ${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join("")}</ol></div>`;
+    steps.map((s, i) => `<li class="${i === now ? "now" : ""}"><span class="step-n">Step ${i + 1}: ${esc(s[0])}</span><span class="step-t">${esc(s[1])}</span></li>`).join("")}</ol></div>`;
 }
 
 function render() {
