@@ -119,6 +119,8 @@ function render() {
 
   $("titleSlot").innerHTML = `<h1 id="pageTitle">${editing && !isRoot ? editBtn("title", node.id, "name", node.name, "List title", "title") : esc(node.name)}</h1>`;
   $("pageTotal").textContent = "Total " + money(totalOf(node));
+  $("pageTotal").classList.toggle("hidden", isRoot);
+  $("helpBtn").classList.toggle("hidden", !isRoot);
   $("startHelp").classList.toggle("hidden", !isRoot);
   const done = node.items.filter(i => i.checked).length;
   $("progressFill").style.width = (node.items.length ? Math.round(done / node.items.length * 100) : 0) + "%";
