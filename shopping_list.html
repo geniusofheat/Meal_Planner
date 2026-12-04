@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="shopping_list.css?v=43">
+  <link rel="stylesheet" href="shopping_list.css?v=44">
 </head>
 
 <body>
@@ -28,10 +28,7 @@
     </div>
   </div>
 
-  <div class="start-help" id="startHelp">
-    <p>Tap New List to make your first list, such as a store name. A list can hold more lists or it can hold items.</p>
-    <p>Lists inside of lists repeat until you add your items. Tap a list to open it, and tap Back to return.</p>
-  </div>
+  <div id="setup" class="setup hidden"></div>
 
   <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
 
@@ -79,7 +76,7 @@ if ('serviceWorker' in navigator) {
 document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
-<script type="module" src="shopping_list_data.js?v=44"></script>
+<script type="module" src="shopping_list_data.js?v=45"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 </body>
 </html>

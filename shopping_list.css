@@ -246,3 +246,11 @@ h1 .dotted { font: inherit; }
 .title-line #titleSlot { min-width: 0; }
 .plus-btn { width: auto; height: 36px; padding: 0 12px; display: inline-flex; align-items: center; gap: 8px; font: 500 15px 'DM Sans', sans-serif; white-space: nowrap; }
 .plus-btn .plus-sign { font-size: 24px; line-height: 1; }
+
+.setup-title { font: 700 17px 'DM Sans', sans-serif; margin: 6px 4px 8px; color: var(--ink); }
+.setup-card { padding: 14px 16px; }
+.setup-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.setup-steps li { display: flex; flex-direction: column; gap: 2px; color: var(--muted); font-size: 16px; line-height: 1.4; }
+.setup-steps .step-n { font: 400 12px 'Space Mono', monospace; text-transform: uppercase; letter-spacing: .04em; }
+.setup-steps li.now { color: var(--ink); }
+.setup-steps li.now .step-n { font-weight: 700; }

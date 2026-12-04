@@ -99,13 +99,32 @@ function plusPanel(node) {
   if (plusKind === "list") {
     return `<div class="rows plus-panel"><div class="row sub-add">
       <input id="plusName" class="text-input" placeholder="Title of the new list" aria-label="Title of the new list">
-      <button class="btn-dark" onclick="plusConfirm()">Add</button>${cancel}</div></div>`;
+      <button class="btn-dark" onclick="plusConfirm()">Save</button>${cancel}</div></div>`;
   }
   return `<div class="rows plus-panel"><div class="row sub-add">
     <input id="plusName" class="text-input" placeholder="Name of the item" aria-label="Name of the item">
     <input id="plusServing" class="text-input small-in" placeholder="Serving size" aria-label="Serving size">
     <input id="plusPrice" class="text-input small-in" placeholder="Price" aria-label="Price" inputmode="decimal">
-    <button class="btn-dark" onclick="plusConfirm()">Add</button>${cancel}</div></div>`;
+    <button class="btn-dark" onclick="plusConfirm()">Save</button>${cancel}</div></div>`;
+}
+
+function setupHtml(node, isRoot) {
+  const steps = isRoot
+    ? ["Tap New List, then tap Add list.",
+       "Type a title for your first list, such as a store name.",
+       "Tap Save.",
+       "To make another list, repeat steps 1 to 3.",
+       "To put items in a list instead, open the list, tap New List, then tap Add item."]
+    : ["Tap New List.",
+       "Tap Add list to make a list inside this one, or tap Add item to put something on it.",
+       "Type the title or the name. For an item you can also type a serving size and a price.",
+       "Tap Save.",
+       "A list holds lists or items, not both."];
+  let now = 0;
+  if (plusOpen && !plusKind) now = isRoot ? 0 : 1;
+  else if (plusKind) now = isRoot ? 1 : 2;
+  return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card"><ol class="setup-steps">${
+    steps.map((s, i) => `<li class="${i === now ? "now" : ""}"><span class="step-n">Step ${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join("")}</ol></div>`;
 }
 
 function render() {
@@ -121,7 +140,6 @@ function render() {
   $("pageTotal").textContent = "Total " + money(totalOf(node));
   $("pageTotal").classList.toggle("hidden", isRoot);
   $("helpBtn").classList.toggle("hidden", !isRoot);
-  $("startHelp").classList.toggle("hidden", !isRoot);
   const done = node.items.filter(i => i.checked).length;
   $("progressFill").style.width = (node.items.length ? Math.round(done / node.items.length * 100) : 0) + "%";
 
@@ -137,9 +155,10 @@ function render() {
   $("bottomRow").classList.toggle("hidden", !node.items.length);
   $("plusHost").innerHTML = plusPanel(node);
 
-  const empty = !node.items.length && !node.children.length && !plusOpen;
-  $("grocery-list").innerHTML = listsHtml(node) + itemsHtml(node) +
-    (empty ? `<div class="card empty-card node-empty"><p><strong>${esc(node.name)} is empty.</strong> Tap New List to add a list or an item.</p></div>` : "");
+  const empty = !node.items.length && !node.children.length;
+  $("setup").classList.toggle("hidden", !empty);
+  if (empty) $("setup").innerHTML = setupHtml(node, isRoot);
+  $("grocery-list").innerHTML = listsHtml(node) + itemsHtml(node);
 
   renderCrumbs();
   const inp = plusOpen && plusKind ? $("plusName") : null;
