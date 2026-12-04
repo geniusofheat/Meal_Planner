@@ -3,7 +3,7 @@
    A list holds either lists or items. Data: shopping_data.js
    ============================================================ */
 import { auth } from './firebase_config.js';
-import { loadRoot, saveRoot, newNode, newId, totalOf, money, ROOT_NAME } from './shopping_data.js';
+import { loadRoot, saveRoot, newNode, newId, priceNumber, money, ROOT_NAME } from './shopping_data.js';
 import { CATEGORY_ORDER } from './grocery_menu_items.js';
 
 let root = null;          // the whole tree
@@ -39,11 +39,11 @@ function rowCount(k) {
   return l ? l + (l === 1 ? " folder" : " folders") : n + (n === 1 ? " item" : " items");
 }
 
-function editBtn(kind, id, field, value, label, cls) {
+function editBtn(kind, id, field, value, label, cls, shownText) {
   if (editRef && editRef.kind === kind && editRef.id === id && editRef.field === field) {
     return `<input class="text-input edit-in ${cls === "title" ? "title-edit" : ""}" data-kind="${kind}" data-id="${id}" data-field="${field}" placeholder="${label}" aria-label="${label}" value="${esc(value)}">`;
   }
-  const shown = value ? esc(value) : `<em>${label}</em>`;
+  const shown = value ? esc(shownText || value) : `<em>Add ${label.toLowerCase()}</em>`;
   return `<button class="edit-tap ${cls || ""}" data-kind="${kind}" data-id="${id}" data-field="${field}">${shown}</button>`;
 }
 
@@ -56,8 +56,8 @@ function itemRow(item) {
       </button>
       <div class="row-text">
         ${editMode && !locked ? editBtn("item", item.id, "name", item.name, "Item name", "row-name") : `<span class="row-name">${esc(item.name)}</span>`}
-        ${editMode && !locked
-          ? `<div class="edit-fields">${editBtn("item", item.id, "serving", item.serving || "", "Serving size", "edit-chip")}${editBtn("item", item.id, "price", item.price || "", "Price", "edit-chip")}</div>`
+        ${!locked
+          ? `<div class="edit-fields">${editBtn("item", item.id, "serving", item.serving || "", "Serving size", "edit-chip")}${editBtn("item", item.id, "price", item.price || "", "Price", "edit-chip", item.price && priceNumber(item.price) ? money(priceNumber(item.price)) : item.price)}</div>`
           : (info ? `<span class="row-info">${info}</span>` : "")}
       </div>
       ${editMode && !locked ? `<button class="remove-btn" onclick="removeItem(${item.id})" aria-label="Remove ${esc(item.name)}">${X_SVG}</button>` : ""}
@@ -110,7 +110,7 @@ function setupHtml(node, isRoot) {
       <div class="step-input"><input id="plusName" class="text-input" placeholder="Title of the new ${word.toLowerCase()}" aria-label="Title of the new ${word.toLowerCase()}">
         <button class="btn-dark" onclick="plusConfirm()">Save</button>
         <button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button></div>
-      ${plusKind === "item" ? `<div class="step-input"><input id="plusServing" class="text-input small-in" placeholder="Serving size" aria-label="Serving size"><input id="plusPrice" class="text-input small-in" placeholder="Price" aria-label="Price" inputmode="decimal"></div>` : ""}</li>`;
+      ${plusKind === "item" ? `<div class="step-input"><input id="plusServing" class="text-input small-in" placeholder="Serving size (for example 1 gallon)" aria-label="Serving size"><input id="plusPrice" class="text-input small-in" placeholder="Price (for example 3.50)" aria-label="Price" inputmode="decimal"></div>` : ""}</li>`;
   }
   return html + `</ol></div>`;
 }
@@ -147,9 +147,11 @@ function render() {
   const editing = editMode && !locked;
 
   $("titleSlot").innerHTML = `<h1 id="pageTitle">${editing && !isRoot ? editBtn("title", node.id, "name", node.name, "Folder title", "title") : esc(node.name)}</h1>`;
-  $("totalCost").textContent = "Total Cost " + money(totalOf(node));
-  $("totalCost").classList.toggle("hidden", isRoot);
-  document.querySelector(".lists-row").classList.toggle("hidden", isRoot);
+  /* the total belongs only to a folder that holds items, and adds only its own items */
+  const hasCost = node.items.length > 0;
+  $("totalCost").textContent = "Total Cost " + money(node.items.reduce((t, i) => t + priceNumber(i.price), 0));
+  $("totalCost").classList.toggle("hidden", !hasCost);
+  document.querySelector(".lists-row").classList.toggle("hidden", !hasCost);
   $("helpBtn").classList.toggle("hidden", !isRoot);
   $("startHelp").classList.toggle("hidden", !isRoot);
   const done = node.items.filter(i => i.checked).length;

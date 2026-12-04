@@ -285,3 +285,6 @@ h1 .dotted { font: inherit; }
 .sec-box .node { margin: 0; }
 .sec-box .sec-head .pill-sm { padding: 0 12px; font-size: 14px; }
 .sec-box .rows { margin-left: 18px; }
+.edit-fields { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 4px; }
+.row-text .edit-chip { font-size: 15px; color: var(--muted); }
+.step-input .small-in { flex: 1; min-width: 0; }
