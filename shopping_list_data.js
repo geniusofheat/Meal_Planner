@@ -132,8 +132,9 @@ function sectionsHtml(node, isRoot) {
   const showF = isRoot || node.children.length || empty;
   const showI = !isRoot && (node.items.length || empty);
   let html = "";
-  if (showF) html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${listsHtml(node)}</div>`;
-  if (showI) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", !showF, node)}${itemsHtml(node)}</div>`;
+  const setup = ((empty || plusOpen) && !locked) ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
+  if (showF) html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${setup}${listsHtml(node)}</div>`;
+  if (showI) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", !showF, node)}${showF ? "" : setup}${itemsHtml(node)}</div>`;
   return html;
 }
 
@@ -160,9 +161,6 @@ function render() {
   $("bottomRow").classList.toggle("hidden", !node.items.length);
 
   const empty = !node.items.length && !node.children.length;
-  const showSetup = (empty || plusOpen) && !locked;
-  $("setup").classList.toggle("hidden", !showSetup);
-  if (showSetup) $("setup").innerHTML = setupHtml(node, isRoot);
   $("grocery-list").innerHTML = sectionsHtml(node, isRoot);
 
   renderCrumbs();
