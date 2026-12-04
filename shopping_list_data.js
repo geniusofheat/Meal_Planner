@@ -36,7 +36,7 @@ async function save() { try { await saveRoot(root); } catch (e) { console.error(
 /* ---------- rendering ---------- */
 function rowCount(k) {
   const l = k.children.length, n = k.items.length;
-  return l ? l + (l === 1 ? " list" : " lists") : n + (n === 1 ? " item" : " items");
+  return l ? l + (l === 1 ? " folder" : " folders") : n + (n === 1 ? " item" : " items");
 }
 
 function editBtn(kind, id, field, value, label, cls) {
@@ -82,46 +82,49 @@ function listsHtml(node) {
   return `<section class="node"><div class="rows">${node.children.map(k => `
     <div class="row sub-row">
       ${editing
-        ? `<div class="sub-name">${editBtn("list", k.id, "name", k.name, "List title", "")}</div><span class="sub-count">${rowCount(k)}</span>
+        ? `<div class="sub-name">${editBtn("list", k.id, "name", k.name, "Folder title", "")}</div><span class="sub-count">${rowCount(k)}</span>
            <button class="remove-btn" onclick="removeList(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>`
         : `<button class="sub-open" onclick="openList(${k.id})"><span class="row-name">${esc(k.name)}</span><span class="row-info">${rowCount(k)}</span><span class="chev" aria-hidden="true">›</span></button>`}
     </div>`).join("")}</div></section>`;
 }
 
-function plusPanel(node) {
-  if (!plusOpen || locked) return "";
-  const cancel = `<button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button>`;
-  if (!plusKind) {
-    return `<div class="rows plus-panel"><div class="row sub-add">
-      <button class="btn-dark" onclick="plusPick('list')">Add list</button>
-      <button class="btn-dark" onclick="plusPick('item')">Add item</button>${cancel}</div></div>`;
-  }
-  if (plusKind === "list") {
-    return `<div class="rows plus-panel"><div class="row sub-add">
-      <input id="plusName" class="text-input" placeholder="Title of the new list" aria-label="Title of the new list">
-      <button class="btn-dark" onclick="plusConfirm()">Save</button>${cancel}</div></div>`;
-  }
-  return `<div class="rows plus-panel"><div class="row sub-add">
-    <input id="plusName" class="text-input" placeholder="Name of the item" aria-label="Name of the item">
-    <input id="plusServing" class="text-input small-in" placeholder="Serving size" aria-label="Serving size">
-    <input id="plusPrice" class="text-input small-in" placeholder="Price" aria-label="Price" inputmode="decimal">
-    <button class="btn-dark" onclick="plusConfirm()">Save</button>${cancel}</div></div>`;
+/* kinds the + can add here: the main page and a folder that holds folders take folders, a folder that holds items takes items, an empty folder takes either */
+function allowedKinds(node, isRoot) {
+  if (isRoot || node.children.length) return ["list"];
+  if (node.items.length) return ["item"];
+  return ["list", "item"];
 }
 
+/* the Setup instructions container: Step 1 chooses, Step 2 names */
 function setupHtml(node, isRoot) {
-  const steps = isRoot
-    ? [["Create a list", "Tap New List + to start. Lists keep your items organized."],
-       ["Name the list", "Choose Add list, type a name such as a store, then tap Save."],
-       ["Make another list", "Repeat steps 1 and 2 for each list you want."],
-       ["Add items", "Open a list, tap New List +, then choose Add item."]]
-    : [["Choose what to add", "Tap New List +, then choose Add list or Add item."],
-       ["Name it", "Type the name. For an item you can also type a serving size and a price."],
-       ["Save it", "Tap Save. A list holds lists or items, not both."]];
-  let now = 0;
-  if (plusOpen && !plusKind) now = isRoot ? 0 : 0;
-  else if (plusKind) now = isRoot ? 1 : 1;
-  return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card"><ol class="setup-steps">${
-    steps.map((s, i) => `<li class="${i === now ? "now" : ""}"><span class="step-n">Step ${i + 1}: ${esc(s[0])}</span><span class="step-t">${esc(s[1])}</span></li>`).join("")}</ol></div>`;
+  const kinds = allowedKinds(node, isRoot);
+  const word = plusKind === "item" ? "Item" : "Folder";
+  const btn = (k, label) => `<button class="pill-sm ${plusKind === k ? "on" : ""}" onclick="plusPick('${k}')">${label}</button>`;
+  let html = `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card"><ol class="setup-steps">
+    <li class="${plusKind ? "" : "now"}"><span class="step-n">Step 1 : Create A New Item</span>
+      <span class="step-t">Please choose from one of the options below.</span>
+      <div class="step-btns">${kinds.includes("list") ? btn("list", "New Folder") : ""}${kinds.includes("item") ? btn("item", "New Item") : ""}</div></li>`;
+  if (plusKind) {
+    html += `<li class="now"><span class="step-n">Step 2 : Name The ${word}</span>
+      <span class="step-t">Please give the new ${word.toLowerCase()} a title.</span>
+      <div class="step-input"><input id="plusName" class="text-input" placeholder="Title of the new ${word.toLowerCase()}" aria-label="Title of the new ${word.toLowerCase()}">
+        <button class="btn-dark" onclick="plusConfirm()">Save</button>
+        <button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button></div>
+      ${plusKind === "item" ? `<div class="step-input"><input id="plusServing" class="text-input small-in" placeholder="Serving size" aria-label="Serving size"><input id="plusPrice" class="text-input small-in" placeholder="Price" aria-label="Price" inputmode="decimal"></div>` : ""}</li>`;
+  }
+  return html + `</ol></div>`;
+}
+
+function sectionHead(label, count, kind) {
+  return `<div class="sec-head"><h2 class="group-title">${label} - ${count}</h2>${locked ? "" : `<button class="pill-sm sec-plus" onclick="plusFor('${kind}')" aria-label="Add to ${label}">+</button>`}</div>`;
+}
+
+function sectionsHtml(node, isRoot) {
+  const empty = !node.items.length && !node.children.length;
+  let html = "";
+  if (isRoot || node.children.length || empty) html += sectionHead("Folders", node.children.length, "list") + listsHtml(node);
+  if (!isRoot && (node.items.length || empty)) html += sectionHead("Items", node.items.length, "item") + itemsHtml(node);
+  return html;
 }
 
 function render() {
@@ -133,14 +136,13 @@ function render() {
   const isRoot = path.length === 0;
   const editing = editMode && !locked;
 
-  $("titleSlot").innerHTML = `<h1 id="pageTitle">${editing && !isRoot ? editBtn("title", node.id, "name", node.name, "List title", "title") : esc(node.name)}</h1>`;
-  $("pageTotal").textContent = "Total " + money(totalOf(node));
-  $("pageTotal").classList.toggle("hidden", isRoot);
+  $("titleSlot").innerHTML = `<h1 id="pageTitle">${editing && !isRoot ? editBtn("title", node.id, "name", node.name, "Folder title", "title") : esc(node.name)}</h1>`;
+  $("totalCost").textContent = "Total Cost " + money(totalOf(node));
+  $("totalCost").classList.toggle("hidden", isRoot);
   $("helpBtn").classList.toggle("hidden", !isRoot);
   const done = node.items.filter(i => i.checked).length;
   $("progressFill").style.width = (node.items.length ? Math.round(done / node.items.length * 100) : 0) + "%";
 
-  $("rowWord").textContent = rowCount(node);
   $("plusBtn").classList.toggle("hidden", locked);
   $("editBtn").classList.toggle("hidden", locked);
   $("editBtn").textContent = editMode ? "Done" : "Edit";
@@ -150,12 +152,12 @@ function render() {
   $("lockBtn").classList.toggle("on", locked);
   $("lockBtn").setAttribute("aria-pressed", locked);
   $("bottomRow").classList.toggle("hidden", !node.items.length);
-  $("plusHost").innerHTML = plusPanel(node);
 
   const empty = !node.items.length && !node.children.length;
-  $("setup").classList.toggle("hidden", !empty);
-  if (empty) $("setup").innerHTML = setupHtml(node, isRoot);
-  $("grocery-list").innerHTML = listsHtml(node) + itemsHtml(node);
+  const showSetup = (empty || plusOpen) && !locked;
+  $("setup").classList.toggle("hidden", !showSetup);
+  if (showSetup) $("setup").innerHTML = setupHtml(node, isRoot);
+  $("grocery-list").innerHTML = sectionsHtml(node, isRoot);
 
   renderCrumbs();
   const inp = plusOpen && plusKind ? $("plusName") : null;
@@ -188,27 +190,22 @@ window.handleBack = function () {
 };
 
 /* ---------- the + button ---------- */
-window.plusTap = function () {
-  const node = curNode();
-  plusOpen = true;
-  /* a list holds lists OR items: only an empty list asks which */
-  plusKind = node.children.length && !node.items.length ? "list" : node.items.length && !node.children.length ? "item" : null;
-  render();
-};
-window.plusPick = k => { plusKind = k; render(); };
+window.plusTap = function () { plusOpen = true; plusKind = null; render(); };
+window.plusFor = k => { plusOpen = true; plusKind = k; render(); window.scrollTo(0, 0); };
+window.plusPick = k => { plusOpen = true; plusKind = k; render(); };
 window.plusCancel = () => { plusOpen = false; plusKind = null; render(); };
 window.plusConfirm = async function () {
   const name = ($("plusName") || {}).value ? $("plusName").value.trim() : "";
   if (!name) return;
   const node = curNode();
-  if (plusKind === "list") node.children.push(newNode(name));
-  else node.items.push({ id: newId(), name, category: "", checked: false, serving: ($("plusServing").value || "").trim(), price: ($("plusPrice").value || "").trim() });
+  if (plusKind === "list") node.children.unshift(newNode(name));
+  else node.items.unshift({ id: newId(), name, category: "", checked: false, serving: ($("plusServing").value || "").trim(), price: ($("plusPrice").value || "").trim() });
   plusOpen = false; plusKind = null;
   render();
   await save();
 };
 document.addEventListener("keydown", e => {
-  if (e.key === "Enter" && e.target.closest && e.target.closest(".plus-panel") && e.target.tagName === "INPUT") { e.preventDefault(); window.plusConfirm(); }
+  if (e.key === "Enter" && e.target.closest && e.target.closest(".setup-card") && e.target.tagName === "INPUT") { e.preventDefault(); window.plusConfirm(); }
 });
 
 /* ---------- items ---------- */

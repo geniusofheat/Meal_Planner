@@ -257,3 +257,23 @@ h1 .dotted { font: inherit; }
 
 .setup-steps .step-n { font: 500 16px 'DM Sans', sans-serif; text-transform: none; letter-spacing: 0; }
 .setup-steps li.now .step-n { font-weight: 700; }
+
+/* thick rule only; total cost row; setup container; section titles */
+.lists-row { border-top: 0; padding-top: 0; }
+.row-btns { margin-left: auto; }
+.total-cost { font: 700 18px 'DM Sans', sans-serif; color: var(--green); }
+.setup { margin: 0; }
+.setup .setup-card { background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; box-shadow: none; }
+.setup-steps li { gap: 6px; }
+.setup-steps li.now, .setup-steps li { color: var(--ink); }
+.setup-steps .step-btns { display: flex; gap: 8px; margin-top: 4px; }
+.setup-steps .step-input { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+.setup-steps .step-input .text-input { flex: 1; min-width: 0; }
+.sec-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 4px; margin: 6px 0 2px; }
+.sec-head .group-title { margin: 0; }
+.sec-plus { width: 36px; padding: 0; font-size: 22px; line-height: 1; }
+.pill-sm { white-space: nowrap; }
+.lists-row { padding: 0; gap: 8px; }
+.lists-row .pill-sm { padding: 0 12px; font-size: 14px; }
+.row-btns { gap: 6px; }
+.total-cost { font-size: 16px; white-space: nowrap; padding-left: 4px; }

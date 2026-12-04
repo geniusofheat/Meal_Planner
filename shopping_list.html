@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="shopping_list.css?v=45">
+  <link rel="stylesheet" href="shopping_list.css?v=47">
 </head>
 
 <body>
@@ -28,23 +28,18 @@
     </div>
   </div>
 
-  <div id="setup" class="setup hidden"></div>
-
   <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
 
-  <div>
-    <div class="lists-row">
-      <h2 class="group-title" id="rowWord">0 lists</h2>
-      <div class="row-btns">
-        <button class="plus-btn" id="plusBtn" onclick="plusTap()" aria-label="New list">New List <span class="plus-sign">+</span></button>
-        <button class="pill-sm" id="editBtn" onclick="toggleEdit()">Edit</button>
-        <button class="pill-sm" id="lockBtn" onclick="toggleLock()" aria-pressed="false">Lock</button>
-      </div>
+  <div class="lists-row">
+    <div class="total-cost hidden" id="totalCost"></div>
+    <div class="row-btns">
+      <button class="pill-sm" id="plusBtn" onclick="plusTap()" aria-label="New item">New Item +</button>
+      <button class="pill-sm" id="editBtn" onclick="toggleEdit()">Edit</button>
+      <button class="pill-sm" id="lockBtn" onclick="toggleLock()" aria-pressed="false">Lock</button>
     </div>
-    <div id="plusHost"></div>
   </div>
 
-  <div class="page-total" id="pageTotal">Total $0.00</div>
+  <div id="setup" class="setup hidden"></div>
 
   <div id="grocery-list"></div>
 
@@ -57,11 +52,11 @@
   <div class="help-box" onclick="event.stopPropagation()">
     <h3>Help</h3>
     <ul>
-      <li>Tap New List, then choose Add list or Add item.</li>
-      <li>Tap a list to open it. Tap Back to go up one level.</li>
+      <li>Tap New Item +, then choose New Folder or New Item.</li>
+      <li>Tap a folder to open it. Tap Back to go up one level.</li>
       <li>Tap the circle beside an item to check it off.</li>
       <li>Tap Edit, then tap any underlined title, item, serving size or price to change it.</li>
-      <li>Lock keeps your lists from changing.</li>
+      <li>Lock keeps your folders from changing.</li>
     </ul>
     <button class="pill-outline" onclick="hideHelp()">Close</button>
   </div>
@@ -76,7 +71,7 @@ if ('serviceWorker' in navigator) {
 document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
-<script type="module" src="shopping_list_data.js?v=46"></script>
+<script type="module" src="shopping_list_data.js?v=47"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 </body>
 </html>
