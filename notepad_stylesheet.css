@@ -1172,14 +1172,14 @@ p {
    Highlight API (a Range painted by the browser). It is never written into
    the note's HTML, so it cannot be saved. */
 ::highlight(fmt-select) {
-  background-color: #2f6fa3;
+  background-color: #000000;
   color: #ffffff;
 }
 
 /* Fallback for browsers without the Custom Highlight API: while select
    mode is on, the native selection itself is drawn blue/white. */
 #note-textarea.select-mode::selection {
-  background: #2f6fa3;
+  background: #000000;
   color: #ffffff;
 }
 
@@ -1540,7 +1540,7 @@ p { text-indent: 0; padding: 0; }
 .note-action-title.pressable { border-color: var(--ink); border-radius: 999px; }
 .note-action-btn { border: 1.5px solid var(--ink); color: var(--ink); border-radius: 10px; }
 #note-textarea { border-left: 4px solid var(--green); font-family: 'Crimson Pro', serif; }
-::highlight(fmt-select) { background-color: var(--green); color: #fff; }
+::highlight(fmt-select) { background-color: #000; color: #fff; }
 
 /* help window */
 .help-modal { border-radius: 16px; border: 1px solid var(--line); font-family: 'DM Sans', sans-serif; }
@@ -1595,3 +1595,12 @@ header { flex-direction: row; align-items: center; justify-content: space-betwee
 
 /* help button: dark fill, white text */
 .help-btn { background: #1F2A24; color: #fff; border-color: #1F2A24; }
+
+/* top row: Back, date and help; the page title sits on its own row under the Back button */
+header { flex-wrap: wrap; }
+header .page-title { flex: 0 0 100%; }
+header .page-title:empty { display: none; }
+/* Select button on: the empty-note message and the check beside the active value */
+.select-empty-msg { background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; margin: 10px 4px; font: 400 16px/1.45 'DM Sans', sans-serif; color: var(--ink); }
+.fmt-check { display: inline-block; width: 22px; margin-right: 6px; font-weight: 700; }
+.fmt-quick-item { padding-left: 18px; }

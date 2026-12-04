@@ -13,7 +13,7 @@
   <link rel="manifest" href="meal_planner_manifest.json">
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@200..900&family=Playfair+Display:wght@400;600&family=Space+Mono&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="notepad_stylesheet.css?v=23">
+  <link rel="stylesheet" href="notepad_stylesheet.css?v=24">
 
   <!-- Critical toolbar rules, kept here on purpose: even if the browser serves
        an old cached notepad_stylesheet.css, the formatting menu stays closed,
@@ -47,12 +47,12 @@
 <header>
   <div class="top-left">
     <button class="nav-btn" id="navBackBtn" onclick="handleBack()">← Back</button>
-    <h1 class="page-title" id="pageTitle">Notepad</h1>
   </div>
   <div class="nav-right">
     <div class="notepad-date" id="dateDisplay"></div>
     <button class="help-btn" id="helpBtn" onclick="show_help_modal()" aria-label="Help"><span class="help-q">?</span><span class="help-word">help</span></button>
   </div>
+  <h1 class="page-title" id="pageTitle">Notepad</h1>
 </header>
 <!-- ═══ END PAGE HEADER ═══ -->
 
@@ -121,7 +121,7 @@
     </div>
     <!-- ─── END NOTE TITLE ROW ──────────────────────────────────────── -->
 
-    <p class="note-editor-description">Use the buttons in the formatting toolbar to format your text. Use the Active button to display the selected formats. Press the help button to get a description of what each button does.</p>
+    <p class="note-editor-description">Use the buttons in the formatting toolbar to format your text. Use the Select button to display the selected formats. Press the help button to get a description of what each button does.</p>
 
     <div class="note-editor-sticky-toolbar">
 
@@ -143,7 +143,7 @@
 
         <div class="fmt-row">
           <div class="fmt-btn fmt-big fmt-cat-btn" id="fmtCategoryBtn" role="button" aria-haspopup="true" aria-expanded="false" data-label="Formatting categories" onmousedown="event.preventDefault()" onclick="toggle_fmt_menu()"><span id="fmtCategoryLabel">None</span><span class="fmt-caret">▾</span></div>
-          <div class="fmt-btn fmt-big fmt-select-btn" id="fmtSelectBtn" role="button" aria-pressed="false" data-label="Active" onmousedown="event.preventDefault()" onclick="toggle_select_mode()">Active</div>
+          <div class="fmt-btn fmt-big fmt-select-btn" id="fmtSelectBtn" role="button" aria-pressed="false" data-label="Select" onmousedown="event.preventDefault()" onclick="toggle_select_mode()">Select</div>
         </div>
 
         <div class="fmt-notice" id="fmtNotice" style="display:none;"></div>
@@ -249,6 +249,20 @@
                     <li class="fmt-item" data-act="fontpx" data-val="48" data-ctl="Size" data-short="Size: 48 px">48 px</li>
                     <li class="fmt-item" data-act="fontpx" data-val="49" data-ctl="Size" data-short="Size: 49 px">49 px</li>
                     <li class="fmt-item" data-act="fontpx" data-val="50" data-ctl="Size" data-short="Size: 50 px">50 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="51" data-ctl="Size" data-short="Size: 51 px">51 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="52" data-ctl="Size" data-short="Size: 52 px">52 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="53" data-ctl="Size" data-short="Size: 53 px">53 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="54" data-ctl="Size" data-short="Size: 54 px">54 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="55" data-ctl="Size" data-short="Size: 55 px">55 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="56" data-ctl="Size" data-short="Size: 56 px">56 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="57" data-ctl="Size" data-short="Size: 57 px">57 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="58" data-ctl="Size" data-short="Size: 58 px">58 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="59" data-ctl="Size" data-short="Size: 59 px">59 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="60" data-ctl="Size" data-short="Size: 60 px">60 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="61" data-ctl="Size" data-short="Size: 61 px">61 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="62" data-ctl="Size" data-short="Size: 62 px">62 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="63" data-ctl="Size" data-short="Size: 63 px">63 px</li>
+                    <li class="fmt-item" data-act="fontpx" data-val="64" data-ctl="Size" data-short="Size: 64 px">64 px</li>
                   </ul>
                 </li>
                 <li class="fmt-group">
@@ -896,6 +910,7 @@
 
     <!-- ─── NOTE TEXT BODY — the contenteditable writing area ─────────── -->
     <div class="notepad-body" id="noteBody">
+      <div id="selectEmptyMsg" class="select-empty-msg" style="display:none;">Type some words into the notepad, then press the Select button to view the active formatting being applied to the text.</div>
       <div id="note-textarea" contenteditable="true" data-placeholder="Your note goes here."></div>
     </div>
     <!-- ─── END NOTE TEXT BODY ─────────────────────────────────────────── -->
@@ -972,9 +987,9 @@
 ═══════════════════════════════════════════════════════════════════════ -->
 <script type="module" src="notepad_sync.js?v=3"></script>
 <script src="notepad_fonts.js?v=3"></script>
-<script src="notepad_engine.js?v=9"></script>
+<script src="notepad_engine.js?v=10"></script>
 <script src="notepad_photos.js?v=3"></script>
-<script src="notepad_menu.js?v=3"></script>
+<script src="notepad_menu.js?v=4"></script>
 
 <script>
   if ('serviceWorker' in navigator) {

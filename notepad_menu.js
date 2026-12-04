@@ -87,13 +87,11 @@
     // Active list open and the highlighted word has no formatting: say so ("None" if it does not fit).
     const mm = menu_el();
     if (mm && mm.classList.contains('view-active')) {
-      if (active_entries.length === 0) {
-        l.textContent = 'No formatting';
-        if (l.scrollWidth > l.clientWidth + 1) l.textContent = 'None';
-      } else {
-        l.textContent = active_entries.length === 1 ? (active_entries[0].full || active_entries[0].title) : 'Active';
-      }
+      l.textContent = 'Active formatting';
+      if (l.scrollWidth > l.clientWidth + 1) l.textContent = 'Active';
     }
+    // Select is on in an empty note: the full list is showing, titled Formatting.
+    if (window.select_empty_note) l.textContent = 'Formatting';
   }
   window.fmt_update_label = function (reset) {
     if (reset) last_cat_name = null;
@@ -652,31 +650,29 @@
           const q = document.createElement('div');
           q.className = 'fmt-item fmt-quick-item';
           q.dataset.quick = String(quick_items.length);
-          if (it.classList.contains('is-on')) {
-            const on = document.createElement('span');
-            on.className = 'fmt-on';
-            on.textContent = 'On';
-            q.appendChild(on);
-          }
+          const ck = document.createElement('span');
+          ck.className = 'fmt-check';
+          ck.textContent = it.classList.contains('is-on') ? '\u2713' : '';
+          q.appendChild(ck);
           q.appendChild(document.createTextNode(own_text(it)));
           quick_items.push(it);
           box.appendChild(q);
         });
-        view.appendChild(box);
+        view.insertBefore(box, row);   // the values open above the title that was pressed
 
-        // The list is its own scroll box under the title. One value on (26 px): it snaps to the top,
+        // The list is its own scroll box above the title. One value on (26 px): it snaps to the top,
         // right under the title; the values before it (1 to 25) sit above and show on scrolling up.
         const menu = menu_el();
         box.style.maxHeight = Math.max(120, Math.floor(menu.clientHeight * 0.7)) + 'px';
         box.style.overflowY = 'auto';
-        const on_q = on_count === 1 ? Array.from(box.children).find((q) => q.querySelector(':scope > .fmt-on')) : null;
+        const on_q = on_count === 1 ? Array.from(box.children).find((q) => q.querySelector(':scope > .fmt-check').textContent) : null;
         if (on_q) {
           const spacer = document.createElement('div');
           spacer.style.height = box.clientHeight + 'px';
           box.appendChild(spacer);
           box.scrollTop = on_q.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
         }
-        menu.scrollTop += row.getBoundingClientRect().top - menu.getBoundingClientRect().top;   // title stays in view
+        menu.scrollTop += box.getBoundingClientRect().top - menu.getBoundingClientRect().top;   // the values and the title stay in view
       }
     });
     add_choose_row(view);

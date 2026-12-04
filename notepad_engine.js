@@ -767,7 +767,7 @@ function open_note(cat_id, item_id) {
   if (mainDesc) mainDesc.style.display = 'none';
 
   document.getElementById('note-title-display').textContent = item.title;
-  set_header_title('Note');
+  set_header_title('');
   render_breadcrumb();
   reset_fmt_toolbar();
   document.getElementById('note-textarea').innerHTML = item.content || '';
@@ -1937,7 +1937,13 @@ function place_fmt_menu() {
   const parent = menu.offsetParent || document.body;
   const p = parent.getBoundingClientRect();
   const row_top = row.getBoundingClientRect().top;
-  const room = row_top - 4;
+  let room = row_top - 4;
+  if (room < 140 && window.scrollY > 0 && !place_fmt_menu.retry) {
+    window.scrollTo(0, 0);                    // the list always opens above the notepad
+    place_fmt_menu.retry = true;
+    try { place_fmt_menu(); } finally { place_fmt_menu.retry = false; }
+    return;
+  }
   if (room >= 140) {
     menu.style.top = 'auto';
     menu.style.bottom = (p.bottom - row_top + 2) + 'px';
@@ -2309,7 +2315,7 @@ function apply_span_style(styles) {
   const editor = get_editor();
   const sel = window.getSelection();
   if (sel.rangeCount === 0) return false;
-  if (!select_mode) return apply_pending_span_style(styles);
+  if (!select_mode && !range_edit) return apply_pending_span_style(styles);
   const props = Object.keys(styles);
 
   if (sel.isCollapsed) {
@@ -2399,10 +2405,10 @@ function apply_span_style(styles) {
   return true;
 }
 
-// Font size in exact pixels (1-50).
+// Font size in exact pixels (1-64).
 function apply_font_px(px) {
   if (!apply_span_style({ fontSize: px + 'px' })) {
-    fmt_notice('Select some text first (or press Active).');
+    fmt_notice('Select some text first (or press Select).');
   }
 }
 window.apply_font_px = apply_font_px;
@@ -2421,7 +2427,7 @@ function apply_weight(weight) {
   const sel = window.getSelection();
   if (sel.rangeCount === 0) return false;
 
-  if (!select_mode) return apply_span_style({ fontWeight: String(weight) });
+  if (!select_mode && !range_edit) return apply_span_style({ fontWeight: String(weight) });
 
   // A bare caret between words has no text to thicken.
   const caret = sel.getRangeAt(0);
@@ -2501,7 +2507,7 @@ function apply_css_item(item, override) {
   if (item.dataset.scope === 'block') {
     apply_block_style(prop, v.css);
   } else if (!apply_span_style({ [prop]: v.css })) {
-    fmt_notice('Select some text first (or press Active).');
+    fmt_notice('Select some text first (or press Select).');
   }
   return item.hasAttribute('data-min') ? v.shown : undefined;
 }
@@ -2671,7 +2677,7 @@ function selection_clip() {
 
 function copy_selection() {
   const clip = selection_clip();
-  if (!clip) { fmt_notice('Select some text first (or press Active).'); return false; }
+  if (!clip) { fmt_notice('Select some text first (or press Select).'); return false; }
   internal_clip = clip;
 
   let done = false;
@@ -2692,7 +2698,7 @@ function cut_selection() {
 function clear_selected_text() {
   const sel = window.getSelection();
   if (sel.rangeCount === 0 || sel.isCollapsed || !range_in_editor(sel.getRangeAt(0))) {
-    fmt_notice('Select some text first (or press Active).');
+    fmt_notice('Select some text first (or press Select).');
     return;
   }
   document.execCommand('delete');
@@ -2792,14 +2798,14 @@ function control_title(item) {
 
 // Options stepped by a number: {min, max, inc, kind}, or null.
 //  - Bold: weight 100-900 in steps of 100
-//  - Font Size: 1-50 px
+//  - Font Size: 1-64 px
 //  - List options: the space after each list item (0-50 px), default 6 px
 //  - CSS options with data-min / data-max / data-inc (letter spacing, line
 //    height, photo size, opacity, ...)
 function range_spec(item) {
   if (!item) return null;
   if (item.dataset.act === 'list') return { min: 0, max: 50, inc: 1, kind: 'listgap' };
-  if (item.dataset.act === 'fontpx') return { min: 1, max: 50, inc: 1, kind: 'fontpx' };
+  if (item.dataset.act === 'fontpx') return { min: 1, max: 64, inc: 1, kind: 'fontpx' };
   if (item.dataset.cmd === 'bold') return { min: 100, max: 900, inc: 100, kind: 'weight' };
   if (item.hasAttribute('data-min') && item.hasAttribute('data-max')) {
     return {
@@ -3210,8 +3216,18 @@ function ensure_typing_span() {
   }
 }
 
+// True while a format is being applied to words the user highlighted by hand (Select off): the choice goes
+// onto those words instead of being saved for the next typed text.
+let range_edit = false;
+
 function run_fmt_item(item, value_override) {
   if (nav.level !== 'note') return;
+
+  {
+    const live0 = window.getSelection();
+    range_edit = !select_mode && live0.rangeCount > 0 && range_in_editor(live0.getRangeAt(0)) && !live0.isCollapsed;
+    if (range_edit) setTimeout(() => { range_edit = false; }, 0);
+  }
 
   const had_caret = !!caret_element();
 
@@ -3221,7 +3237,7 @@ function run_fmt_item(item, value_override) {
 
   // Active is off: character formatting is for the text typed next, never for the words
   // already there, so a highlighted range collapses to its end first.
-  if (!select_mode && is_character_item(item)) {
+  if (!select_mode && !range_edit && is_character_item(item)) {
     const live = window.getSelection();
     if (live.rangeCount > 0 && range_in_editor(live.getRangeAt(0)) && !live.isCollapsed) live.collapseToEnd();
   }
@@ -3234,7 +3250,7 @@ function run_fmt_item(item, value_override) {
 
   // Character formats (Active off) go into the format for new text; existing words never change.
   let typed_as_span = false;
-  if (!select_mode && is_character_item(item)) {
+  if (!select_mode && !range_edit && is_character_item(item)) {
     const r = typing_format_item(item, val, stepping ? value_override : undefined);
     if (r.handled) { typed_as_span = true; applied_value = r.value; }
   }
@@ -3245,7 +3261,7 @@ function run_fmt_item(item, value_override) {
     } else if (cmd === 'bold' && stepping) {
       // − / + on Bold: exact weight (100-900) on the selected text
       if (apply_weight(value_override)) applied_value = value_override;
-      else { applied_value = active_fmt_value; fmt_notice('Select some text first (or press Active).'); }
+      else { applied_value = active_fmt_value; fmt_notice('Select some text first (or press Select).'); }
     } else if (cmd) {
       // bold, italic, underline, strikethrough, superscript, subscript, checkbox
       handle_fmt_click(item);
@@ -3651,15 +3667,21 @@ function move_left_right(direction) {
 }
 window.move_left_right = move_left_right;
 
+// Empty note + Select on: a message in the notepad says what to do.
+function update_select_empty_msg() {
+  const msg = document.getElementById('selectEmptyMsg');
+  const empty = select_mode && !find_first_word_range();
+  window.select_empty_note = empty;
+  if (msg) msg.style.display = empty ? 'block' : 'none';
+  if (typeof fmt_update_label === 'function') fmt_update_label(false);
+}
+
 function enter_select_mode() {
   const editor = get_editor();
   if (!editor) return;
 
-  // Where the cursor is when Active is pressed: that word is the one inspected.
+  // Select always starts on the first word of the note.
   let caret = null;
-  const live = window.getSelection();
-  if (live.rangeCount > 0 && range_in_editor(live.getRangeAt(0))) caret = live.getRangeAt(0).cloneRange();
-  else if (saved_range && range_in_editor(saved_range)) caret = saved_range.cloneRange();
 
   select_mode = true;
   select_controls_selection = true;      // − / + stretch the selection; title reads "All"
@@ -3676,7 +3698,7 @@ function enter_select_mode() {
   }
 
   let picked = false;
-  if (caret && caret.collapsed) {
+  if (false) {
     const s = window.getSelection();
     s.removeAllRanges();
     s.addRange(caret);
@@ -3696,8 +3718,10 @@ function enter_select_mode() {
     select_range = null;
     paint_select_highlight();
   }
+  update_select_empty_msg();
   update_step_buttons();
   if (typeof fmt_active_changed === 'function') fmt_active_changed(true);   // opens the Active list
+  if (!select_range && typeof fmt_choose_formatting === 'function') fmt_choose_formatting();   // empty note: the formatting options
 }
 
 // silent = true skips collapsing the native selection (used when leaving a note).
@@ -3719,6 +3743,7 @@ function exit_select_mode(silent) {
   }
 
   paint_select_highlight();
+  update_select_empty_msg();
 
   const btn = document.getElementById('fmtSelectBtn');
   if (btn) {
@@ -3753,6 +3778,7 @@ function on_editor_text_added() {
 
   const first = find_first_word_range();
   if (first) set_select_range(first, true);
+  update_select_empty_msg();
 }
 window.on_editor_text_added = on_editor_text_added;
 
@@ -3943,6 +3969,7 @@ function status_mode_tap(x, y) {
   }
 
   select_word_at_caret();
+  if (select_range && !select_range.collapsed && typeof fmt_active_changed === 'function') fmt_active_changed(true);   // title: Active formatting
 
   const over_word = !!select_range && Array.from(select_range.getClientRects()).some((r) =>
     x >= r.left - 3 && x <= r.right + 3 && y >= r.top - 3 && y <= r.bottom + 3);
@@ -4160,7 +4187,7 @@ const HELP_TOPICS_NOTE = [
     'Touch the note to scroll the note; touch anywhere else to scroll the whole page.'
   ]},
   { title: 'The Formatting list', items: [
-    'The top row is the list (it shows the title you pressed, such as Font Size) and the Active button.',
+    'The top row is the list (it shows the title you pressed, such as Font Size) and the Select button.',
     'Three levels: main categories (Text, Image, Insert), then subcategories, then options.',
     'Tap a category or subcategory to open it; the Back row at the top takes you up one level.',
     'Text shows while you work with text; tap a photo and Image shows instead. Insert is always there.',
@@ -4170,28 +4197,28 @@ const HELP_TOPICS_NOTE = [
     'The list floats above the bar and never covers the note; tap the note to close it.',
     'The list opens upward over the space above the bar. If you are typing, the keypad and cursor stay while you choose; otherwise choosing never brings the keypad up.'
   ]},
-  { title: 'The Active button', items: [
-    'Active OFF: the formatting you choose is for the text you type next; the words already in the note do not change.',
-    'Active ON: it works on the words you have selected, and the list opens on Active formatting.',
-    'Press Active once: the first word of the note turns blue and the action row title reads All.',
-    'Active formatting lists only the formatting that is on for the blue text, each with an On label.',
-    'Reset (red, above the formats that are on): turns every format off on the highlighted word and switches Active off.',
-    'Active quick select menu: tap an On title (like Size) to open its values, then tap a different value to change it; the new value shows in the action row.',
-    'The Active quick select menu only offers lists that are already on. Turn Active off to pick other formatting.',
+  { title: 'The Select button', items: [
+    'Select OFF: the formatting you choose is for the text you type next; the words already in the note do not change.',
+    'Select ON: it works on the words you have selected, and the list opens on Active formatting.',
+    'Press Select once: the first word of the note turns black and the action row title reads All.',
+    'Active formatting lists only the formatting that is on for the black text, each with an On label.',
+    'Reset (red, above the formats that are on): turns every format off on the highlighted word and switches Select off.',
+    'Select quick select menu: tap an On title (like Size) to open its values, then tap a different value to change it; the new value shows in the action row.',
+    'The Select quick select menu only offers lists that are already on. Turn Select off to pick other formatting.',
     'Tap any word to select it instead, or drag the handles to select more.',
     'With no text selected, Active formatting shows what is on for the text you will type next.',
-    'Press Active again to turn it off; the list closes.',
-    'In an empty note, Active waits and picks the first word as soon as text appears.'
+    'Press Select again to turn it off; the list closes.',
+    'In an empty note, Select waits and picks the first word as soon as text appears.'
   ]},
   { title: 'The action row (←  →  −  +)', items: [
     'The action row is the line at the top right of the white note area.',
     'The title on its left says what − and + are changing: Weight, Size, Spacing, Indent, Color, and so on.',
     '− and + step only the option you chose last, and never change other formatting.',
-    'With Active on and the title reading All, tap All to select the whole note.',
-    'With Active on, + adds the next word to the selection and − takes the last word off.',
-    'After you choose a formatting option while Active is on, − and + control that option; tap the title to give them back to the selection.',
+    'With Select on and the title reading All, tap All to select the whole note.',
+    'With Select on, + adds the next word to the selection and − takes the last word off.',
+    'After you choose a formatting option while Select is on, − and + control that option; tap the title to give them back to the selection.',
     '← and → move the cursor one letter left or right.',
-    'With Active on, ← and → move the blue highlight to the next word in that direction.'
+    'With Select on, ← and → move the blue highlight to the next word in that direction.'
   ]},
   { title: 'Undo and redo (↶ ↷)', items: [
     '↶ undoes the last change, including formatting.',
@@ -4204,7 +4231,7 @@ const HELP_TOPICS_NOTE = [
     'Family: Google Fonts, grouped as Display, Handwriting, Monospace, Sans Serif and Serif, plus System (Monospace, Sans-serif, Serif).',
     'Open a Family group to see its fonts A to Z; a font downloads from Google the first time you use it, so you need internet for that.',
     'After you choose a font, − and + move to the previous or next font in the same group.',
-    'Size: 1 px to 50 px; everything you type starts at 18 px, and − and + change it 1 px at a time.',
+    'Size: 1 px to 64 px; everything you type starts at 18 px, and − and + change it 1 px at a time.',
     'Variant: Small caps, All small caps, Petite caps or Titling caps.',
     'Weight: Thin, Extra light, Light, Medium, Semi bold, Extra bold or Black; − and + step it by 100.',
     'Kerning: Auto or None (spacing between letter pairs).',
@@ -4234,7 +4261,7 @@ const HELP_TOPICS_NOTE = [
     'After you choose a list, the action row title reads Spacing and − / + change the space after each list item (6 px to start).'
   ]},
   { title: 'Text > Clipboard and Edit', items: [
-    'Clipboard: Copy, Cut and Paste work on the selected text (turn Active on and pick words first).',
+    'Clipboard: Copy, Cut and Paste work on the selected text (turn Select on and pick words first).',
     'If your phone asks permission to paste from the clipboard, allow it; otherwise Paste uses what you last copied inside the note.',
     'Edit: Clear formatting takes all the formatting off the selected text.'
   ]},
@@ -4276,12 +4303,12 @@ const HELP_TOPICS_NOTE = [
   ]},
   { title: 'Typing and the keypad', items: [
     'The keypad appears only when you tap into the note itself.',
-    'Using the Formatting list, Active or the action row keeps it hidden.',
+    'Using the Formatting list, Select or the action row keeps it hidden.',
     'Tap the note again whenever you want to type.'
   ]},
   { title: 'Tips', items: [
-    'To type in a new style, choose the option first (Active off), then type.',
-    'To change words already written, turn Active on, select them, then choose.',
+    'To type in a new style, choose the option first (Select off), then type.',
+    'To change words already written, turn Select on, select them, then choose.',
     'Formatting stacks: choose several options in a row on the same selection.',
     'Not sure what you did? ↶ undoes it.'
   ]}
