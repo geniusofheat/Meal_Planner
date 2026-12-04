@@ -277,3 +277,10 @@ h1 .dotted { font: inherit; }
 .lists-row .pill-sm { padding: 0 12px; font-size: 14px; }
 .row-btns { gap: 6px; }
 .total-cost { font-size: 16px; white-space: nowrap; padding-left: 4px; }
+
+/* each section is one container: title row on top, then its folders or items */
+.sec-box { background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; margin-bottom: 12px; }
+.sec-box .sec-head { margin: 0; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.sec-box .rows { border: 0; border-radius: 0; }
+.sec-box .node { margin: 0; }
+.sec-box .sec-head .pill-sm { padding: 0 12px; font-size: 14px; }

@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="shopping_list.css?v=47">
+  <link rel="stylesheet" href="shopping_list.css?v=48">
 </head>
 
 <body>
@@ -32,11 +32,6 @@
 
   <div class="lists-row">
     <div class="total-cost hidden" id="totalCost"></div>
-    <div class="row-btns">
-      <button class="pill-sm" id="plusBtn" onclick="plusTap()" aria-label="New item">New Item +</button>
-      <button class="pill-sm" id="editBtn" onclick="toggleEdit()">Edit</button>
-      <button class="pill-sm" id="lockBtn" onclick="toggleLock()" aria-pressed="false">Lock</button>
-    </div>
   </div>
 
   <div id="setup" class="setup hidden"></div>
@@ -71,7 +66,7 @@ if ('serviceWorker' in navigator) {
 document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
-<script type="module" src="shopping_list_data.js?v=47"></script>
+<script type="module" src="shopping_list_data.js?v=48"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 </body>
 </html>

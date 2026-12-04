@@ -115,15 +115,25 @@ function setupHtml(node, isRoot) {
   return html + `</ol></div>`;
 }
 
-function sectionHead(label, count, kind) {
-  return `<div class="sec-head"><h2 class="group-title">${label} - ${count}</h2>${locked ? "" : `<button class="pill-sm sec-plus" onclick="plusFor('${kind}')" aria-label="Add to ${label}">+</button>`}</div>`;
+/* the title row inside each section's container: the title with its count on the left, the buttons on the right */
+function sectionHead(label, count, kind, withMain, node) {
+  let btns = "";
+  if (withMain) {
+    if (!locked) btns += `<button class="pill-sm" id="plusBtn" onclick="plusTap()" aria-label="New item">New Item +</button><button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
+    if (node.items.length) btns += `<button class="pill-sm ${locked ? "on" : ""}" id="lockBtn" onclick="toggleLock()" aria-pressed="${locked}">${locked ? "Unlock" : "Lock"}</button>`;
+  } else if (!locked) {
+    btns = `<button class="pill-sm sec-plus" onclick="plusFor('${kind}')" aria-label="Add to ${label}">+</button>`;
+  }
+  return `<div class="sec-head"><h2 class="group-title">${label} - ${count}</h2><div class="row-btns">${btns}</div></div>`;
 }
 
 function sectionsHtml(node, isRoot) {
   const empty = !node.items.length && !node.children.length;
+  const showF = isRoot || node.children.length || empty;
+  const showI = !isRoot && (node.items.length || empty);
   let html = "";
-  if (isRoot || node.children.length || empty) html += sectionHead("Folders", node.children.length, "list") + listsHtml(node);
-  if (!isRoot && (node.items.length || empty)) html += sectionHead("Items", node.items.length, "item") + itemsHtml(node);
+  if (showF) html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${listsHtml(node)}</div>`;
+  if (showI) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", !showF, node)}${itemsHtml(node)}</div>`;
   return html;
 }
 
@@ -139,18 +149,11 @@ function render() {
   $("titleSlot").innerHTML = `<h1 id="pageTitle">${editing && !isRoot ? editBtn("title", node.id, "name", node.name, "Folder title", "title") : esc(node.name)}</h1>`;
   $("totalCost").textContent = "Total Cost " + money(totalOf(node));
   $("totalCost").classList.toggle("hidden", isRoot);
+  document.querySelector(".lists-row").classList.toggle("hidden", isRoot);
   $("helpBtn").classList.toggle("hidden", !isRoot);
   const done = node.items.filter(i => i.checked).length;
   $("progressFill").style.width = (node.items.length ? Math.round(done / node.items.length * 100) : 0) + "%";
 
-  $("plusBtn").classList.toggle("hidden", locked);
-  $("editBtn").classList.toggle("hidden", locked);
-  $("editBtn").textContent = editMode ? "Done" : "Edit";
-  $("editBtn").classList.toggle("on", editMode);
-  $("lockBtn").classList.toggle("hidden", !node.items.length);
-  $("lockBtn").textContent = locked ? "Unlock" : "Lock";
-  $("lockBtn").classList.toggle("on", locked);
-  $("lockBtn").setAttribute("aria-pressed", locked);
   $("bottomRow").classList.toggle("hidden", !node.items.length);
 
   const empty = !node.items.length && !node.children.length;
