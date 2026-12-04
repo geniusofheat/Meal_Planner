@@ -151,6 +151,7 @@ function render() {
   $("totalCost").classList.toggle("hidden", isRoot);
   document.querySelector(".lists-row").classList.toggle("hidden", isRoot);
   $("helpBtn").classList.toggle("hidden", !isRoot);
+  $("startHelp").classList.toggle("hidden", !isRoot);
   const done = node.items.filter(i => i.checked).length;
   $("progressFill").style.width = (node.items.length ? Math.round(done / node.items.length * 100) : 0) + "%";
 
