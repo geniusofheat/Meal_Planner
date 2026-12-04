@@ -61,6 +61,13 @@ export function priceNumber(p) {
 export function totalOf(node) {
   return node.items.reduce((t, i) => t + priceNumber(i.price), 0) + node.children.reduce((t, c) => t + totalOf(c), 0);
 }
+/* a price is saved with its $ sign: 3.5 -> $3.50 (empty stays empty) */
+export function fmtPrice(p) {
+  const t = String(p || '').trim();
+  if (!t || t === '$') return '';
+  const n = parseFloat(t.replace(/[^0-9.]/g, ''));
+  return isNaN(n) ? t : '$' + n.toFixed(2);
+}
 export function money(n) { return '$' + n.toFixed(2); }
 
 /* finds (or makes) the list called "Grocery List" for a chosen list and returns it */

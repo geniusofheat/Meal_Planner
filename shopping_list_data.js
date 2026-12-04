@@ -3,7 +3,7 @@
    A list holds either lists or items. Data: shopping_data.js
    ============================================================ */
 import { auth } from './firebase_config.js';
-import { loadRoot, saveRoot, newNode, newId, priceNumber, money, ROOT_NAME } from './shopping_data.js';
+import { loadRoot, saveRoot, newNode, newId, priceNumber, money, fmtPrice, ROOT_NAME } from './shopping_data.js';
 import { CATEGORY_ORDER } from './grocery_menu_items.js';
 
 let root = null;          // the whole tree
@@ -41,7 +41,7 @@ function rowCount(k) {
 
 function editBtn(kind, id, field, value, label, cls, shownText) {
   if (editRef && editRef.kind === kind && editRef.id === id && editRef.field === field) {
-    return `<input class="text-input edit-in ${cls === "title" ? "title-edit" : ""}" data-kind="${kind}" data-id="${id}" data-field="${field}" placeholder="${label}" aria-label="${label}" value="${esc(value)}">`;
+    return `<input class="text-input edit-in ${cls === "title" ? "title-edit" : ""}" data-kind="${kind}" data-id="${id}" data-field="${field}" placeholder="${label}" aria-label="${label}" value="${esc(field === "price" && !value ? "$" : value)}">`;
   }
   const shown = value ? esc(shownText || value) : `<em>Add ${label.toLowerCase()}</em>`;
   return `<button class="edit-tap ${cls || ""}" data-kind="${kind}" data-id="${id}" data-field="${field}">${shown}</button>`;
@@ -57,7 +57,7 @@ function itemRow(item) {
       <div class="row-text">
         ${editMode && !locked ? editBtn("item", item.id, "name", item.name, "Item name", "row-name") : `<span class="row-name">${esc(item.name)}</span>`}
         ${!locked
-          ? `<div class="edit-fields">${editBtn("item", item.id, "serving", item.serving || "", "Serving size", "edit-chip")}${editBtn("item", item.id, "price", item.price || "", "Price", "edit-chip", item.price && priceNumber(item.price) ? money(priceNumber(item.price)) : item.price)}</div>`
+          ? `<div class="edit-fields">${editBtn("item", item.id, "serving", item.serving || "", "Serving size", "edit-chip")}${editBtn("item", item.id, "price", item.price || "", "Price", "edit-chip", item.price)}</div>`
           : (info ? `<span class="row-info">${info}</span>` : "")}
       </div>
       ${editMode && !locked ? `<button class="remove-btn" onclick="removeItem(${item.id})" aria-label="Remove ${esc(item.name)}">${X_SVG}</button>` : ""}
@@ -110,7 +110,7 @@ function setupHtml(node, isRoot) {
       <div class="step-input"><input id="plusName" class="text-input" placeholder="Title of the new ${word.toLowerCase()}" aria-label="Title of the new ${word.toLowerCase()}">
         <button class="btn-dark" onclick="plusConfirm()">Save</button>
         <button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button></div>
-      ${plusKind === "item" ? `<div class="step-input"><input id="plusServing" class="text-input small-in" placeholder="Serving size (for example 1 gallon)" aria-label="Serving size"><input id="plusPrice" class="text-input small-in" placeholder="Price (for example 3.50)" aria-label="Price" inputmode="decimal"></div>` : ""}</li>`;
+      ${plusKind === "item" ? `<div class="step-input"><input id="plusServing" class="text-input small-in" placeholder="Serving size (for example 1 gallon)" aria-label="Serving size"><input id="plusPrice" class="text-input small-in" placeholder="Price (for example 3.50)" aria-label="Price" inputmode="decimal" value="$"></div>` : ""}</li>`;
   }
   return html + `</ol></div>`;
 }
@@ -205,7 +205,7 @@ window.plusConfirm = async function () {
   if (!name) return;
   const node = curNode();
   if (plusKind === "list") node.children.unshift(newNode(name));
-  else node.items.unshift({ id: newId(), name, category: "", checked: false, serving: ($("plusServing").value || "").trim(), price: ($("plusPrice").value || "").trim() });
+  else node.items.unshift({ id: newId(), name, category: "", checked: false, serving: ($("plusServing").value || "").trim(), price: fmtPrice($("plusPrice").value) });
   plusOpen = false; plusKind = null;
   render();
   await save();
@@ -240,7 +240,7 @@ function apply(inp) {
   const node = curNode();
   if (kind === "title") { if (val) node.name = val; }
   else if (kind === "list") { const k = node.children.find(x => x.id === id); if (k && val) k.name = val; }
-  else { const it = node.items.find(x => x.id === id); if (it) { if (field === "name") { if (val) it.name = val; } else it[field] = val; } }
+  else { const it = node.items.find(x => x.id === id); if (it) { if (field === "name") { if (val) it.name = val; } else it[field] = field === "price" ? fmtPrice(val) : val; } }
 }
 function commitPending() {
   const inp = document.querySelector(".edit-in");

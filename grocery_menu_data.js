@@ -6,7 +6,7 @@
 import { auth, db } from './firebase_config.js';
 import { doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 import { sortedMenu } from './grocery_menu_items.js';
-import { loadRoot, saveRoot, newId, groceryListFor, waitForUser } from './shopping_data.js';
+import { loadRoot, saveRoot, newId, groceryListFor, waitForUser, fmtPrice } from './shopping_data.js';
 
 const MENU = sortedMenu();               // [[category, [[sub, [items]]]]]
 const $ = id => document.getElementById(id);
@@ -44,7 +44,7 @@ function render() {
             ${editing ? `
             <div class="opt-form">
               <div class="form-line"><input id="mi_serving" class="text-input" placeholder="Serving size" aria-label="Serving size for ${esc(n)}" value="${inf ? esc(inf.serving || "") : ""}"></div>
-              <div class="form-line"><input id="mi_price" class="text-input" placeholder="Price" aria-label="Price for ${esc(n)}" value="${inf ? esc(inf.price || "") : ""}" inputmode="decimal"><button class="btn-dark" onclick="saveInfo()">Save</button></div>
+              <div class="form-line"><input id="mi_price" class="text-input" placeholder="Price" aria-label="Price for ${esc(n)}" value="${inf && inf.price ? esc(inf.price) : "$"}" inputmode="decimal"><button class="btn-dark" onclick="saveInfo()">Save</button></div>
             </div>` : ""}`;
           }).join("") : ""}
         </div>`;
@@ -69,7 +69,7 @@ window.pickItem = (ci, si, ni) => {
 window.saveInfo = async () => {
   if (!openItem) return;
   const name = openItem.split("|")[2];
-  const serving = $("mi_serving").value.trim(), price = $("mi_price").value.trim();
+  const serving = $("mi_serving").value.trim(), price = fmtPrice($("mi_price").value);
   if (serving || price) info[name] = { serving, price }; else delete info[name];
   openItem = null;
   render();
@@ -111,7 +111,7 @@ window.chooseList = async function (id) {
   [...checked.values()].forEach(({ name, category }) => {
     if (dest.items.some(i => i.name.toLowerCase() === name.toLowerCase())) return;
     const inf = info[name] || {};
-    dest.items.push({ id: newId(), name, category, checked: false, serving: inf.serving || "", price: inf.price || "" });
+    dest.items.push({ id: newId(), name, category, checked: false, serving: inf.serving || "", price: fmtPrice(inf.price) });
     added++;
   });
   let ok = true;
