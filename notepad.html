@@ -13,7 +13,7 @@
   <link rel="manifest" href="meal_planner_manifest.json">
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@200..900&family=Playfair+Display:wght@400;600&family=Space+Mono&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="notepad_stylesheet.css?v=27">
+  <link rel="stylesheet" href="notepad_stylesheet.css?v=28">
 
   <!-- Critical toolbar rules, kept here on purpose: even if the browser serves
        an old cached notepad_stylesheet.css, the formatting menu stays closed,
@@ -50,9 +50,11 @@
   </div>
   <div class="nav-right">
     <div class="notepad-date" id="dateDisplay"></div>
+  </div>
+  <div class="title-line">
+    <h1 class="page-title" id="pageTitle">Notepad</h1>
     <button class="help-btn" id="helpBtn" onclick="show_help_modal()" aria-label="Help"><span class="help-q">?</span><span class="help-word">help</span></button>
   </div>
-  <h1 class="page-title" id="pageTitle">Notepad</h1>
 </header>
 <!-- ═══ END PAGE HEADER ═══ -->
 
@@ -983,7 +985,7 @@
 ═══════════════════════════════════════════════════════════════════════ -->
 <script type="module" src="notepad_sync.js?v=3"></script>
 <script src="notepad_fonts.js?v=3"></script>
-<script src="notepad_engine.js?v=13"></script>
+<script src="notepad_engine.js?v=14"></script>
 <script src="notepad_photos.js?v=3"></script>
 <script src="notepad_menu.js?v=4"></script>
 

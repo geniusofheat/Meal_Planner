@@ -418,7 +418,7 @@ function render_setup() {
   const host = document.getElementById('setupHost');
   if (!host) return;
   const has = !!setup_steps_html();
-  host.innerHTML = has ? '<h2 class="setup-title">Setup instructions:</h2>' : '';
+  host.innerHTML = has ? '<h2 class="setup-title">Setup instructions:</h2>' + setup_steps_html() : '';
   host.style.display = has ? 'block' : 'none';
 }
 window.render_setup = render_setup;
@@ -685,8 +685,8 @@ function redraw_list() {
   if (!list) return;
   const eb2 = document.getElementById('editBtn'); if (eb2) eb2.style.display = '';
   render_setup();
-  const steps_html = setup_steps_html();
-  const body_box = document.querySelector('#notes-list-view .notepad-body'); if (body_box) body_box.style.display = (notes.length || steps_html) ? '' : 'none';
+  const steps_html = '';
+  const body_box = document.querySelector('#notes-list-view .notepad-body'); if (body_box) body_box.style.display = notes.length ? '' : 'none';
 
   if (notes.length === 0) {
     list.innerHTML = steps_html ? '<div class="np-inner">' + steps_html + '</div>' : '';

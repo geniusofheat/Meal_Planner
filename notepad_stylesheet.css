@@ -1616,3 +1616,24 @@ header .page-title:empty { display: none; }
 .setup-steps li.now .step-head { font-weight: 700; }
 .np-setup { padding: 14px 16px; border-bottom: 1px solid var(--line); background: #fff; border-radius: 12px; margin-bottom: 8px; }
 .setup .setup-card { display: none; }
+
+/* help beside the page title */
+header .title-line { flex: 0 0 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+header .title-line .page-title { flex: 1; min-width: 0; }
+header .title-line .page-title:empty { display: block; min-height: 1px; }
+
+/* setup container: one black border, white background */
+.np-setup { background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; margin: 0; }
+.setup .setup-title { margin-top: 12px; }
+
+/* folders bare; each note title in its own bordered white row, offset from the folder */
+#notes-list { background: none; border: 0; border-radius: 0; padding: 0; margin: 0; overflow: visible; }
+#notes-list .np-inner { background: none; border: 0; border-radius: 0; overflow: visible; display: flex; flex-direction: column; gap: 10px; }
+#notes-list .np-cat { background: none; background-image: none; border: 0; border-radius: 0; overflow: visible; }
+#notes-list .np-cat + .np-cat { border-top: 0; background-image: none; }
+#notes-list .np-head { padding: 0 0 0 2px; }
+#notes-list .np-note-row, #notes-list .np-add-row, #notes-list .np-empty {
+  background: #fff; background-image: none; border: 1.5px solid var(--ink); border-radius: 12px; margin: 8px 0 0 20px; }
+#notes-list .np-note-row { padding: 0 4px 0 14px; }
+#notes-list .np-add-row { padding: 8px 6px 8px 10px; }
+#notes-list .np-empty { padding: 12px 14px; }
