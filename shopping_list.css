@@ -284,3 +284,4 @@ h1 .dotted { font: inherit; }
 .sec-box .rows { border: 0; border-radius: 0; }
 .sec-box .node { margin: 0; }
 .sec-box .sec-head .pill-sm { padding: 0 12px; font-size: 14px; }
+.sec-box .rows { margin-left: 18px; }
