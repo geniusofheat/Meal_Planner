@@ -119,10 +119,10 @@ function setupHtml(node, isRoot) {
 function sectionHead(label, count, kind, withMain, node) {
   let btns = "";
   if (withMain) {
-    if (!locked) btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
+    if (!locked) btns += `<button class="pill-sm" onclick="plusFor('${kind}')" aria-label="Add to ${label}">Add +</button><button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
     if (node.items.length) btns += `<button class="pill-sm ${locked ? "on" : ""}" id="lockBtn" onclick="toggleLock()" aria-pressed="${locked}">${locked ? "Unlock" : "Lock"}</button>`;
   } else if (!locked) {
-    btns = `<button class="pill-sm sec-plus" onclick="plusFor('${kind}')" aria-label="Add to ${label}">+</button>`;
+    btns = `<button class="pill-sm" onclick="plusFor('${kind}')" aria-label="Add to ${label}">Add +</button>`;
   }
   return `<div class="sec-head"><h2 class="group-title">${label} - ${count}</h2><div class="row-btns">${btns}</div></div>`;
 }
@@ -132,7 +132,7 @@ function sectionsHtml(node, isRoot) {
   const showF = isRoot || node.children.length || empty;
   const showI = !isRoot && (node.items.length || empty);
   let html = "";
-  const setup = !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
+  const setup = (empty || plusOpen) && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
   if (showF) html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${setup}${listsHtml(node)}</div>`;
   if (showI) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", !showF, node)}${showF ? "" : setup}${itemsHtml(node)}</div>`;
   return html;
