@@ -9,3 +9,6 @@
 .pick-opt:active { background: var(--ink); color: #fff; }
 .help-box h3 { line-height: 1.25; }
 .help-box p { margin: 0 0 12px; line-height: 1.5; font-size: 16px; }
+.menu-wrap { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+.menu-wrap .start-help { padding: 0 2px; }
+.menu-wrap .menu-card { padding: 0; }
