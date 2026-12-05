@@ -74,6 +74,6 @@ export function money(n) { return '$' + n.toFixed(2); }
 export function groceryListFor(target) {
   if (target.name.trim().toLowerCase() === 'grocery list') return target;
   let g = target.children.find(c => c.name.trim().toLowerCase() === 'grocery list');
-  if (!g) { g = newNode('Grocery List'); target.children.push(g); }
+  if (!g) { g = newNode('Grocery List'); g.kind = 'glist'; target.children.push(g); }
   return g;
 }

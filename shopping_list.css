@@ -312,3 +312,14 @@ h1 .dotted { font: inherit; }
 .sec-head { flex-wrap: wrap; row-gap: 8px; }
 .sec-head .group-title { white-space: nowrap; }
 .sec-head .row-btns { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
+.sub-cat { border-top: 1px solid #EEE9DD; margin-left: 10px; }
+.sub-cat:first-of-type { border-top: 0; }
+.sub-row-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; background: none; border: 0; padding: 12px 6px; font: inherit; font-size: 17px; color: var(--ink); text-align: left; }
+
+/* Grocery Menu / Grocery List folders */
+.head-title { display: flex; align-items: center; gap: 10px; background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; flex: 1; min-width: 0; }
+.head-title .group-title { margin: 0; }
+.menu-msg { padding: 10px 14px; border-bottom: 1px solid var(--line); color: var(--green); font-size: 15px; }
+.sec-box .menu-card { padding: 4px 12px 8px; }
+.setup-card .step-btns { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.opt-check { width: 22px; height: 22px; accent-color: var(--green); flex: 0 0 auto; }
