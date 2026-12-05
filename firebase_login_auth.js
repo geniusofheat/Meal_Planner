@@ -70,7 +70,7 @@ export async function updateNavBar(user) {
   }
 
   navEmail.textContent     = `Welcome, ${displayName}`;
-  signOutBtn.style.display = user ? 'inline-block' : 'none';
+  signOutBtn.style.display = user ? (signOutBtn.classList.contains('orange-btn') ? 'inline-block' : '') : 'none';   // the tools pages' own CSS (flex, centered) applies when empty
 }
 
 // ── Show post login options ────────────────────────────────────
