@@ -817,6 +817,7 @@ function open_note(cat_id, item_id) {
   if (mainDesc) mainDesc.style.display = 'none';
 
   render_setup();
+  const title_line = document.querySelector('header .title-line'); if (title_line) title_line.style.display = 'none';
   document.getElementById('note-title-display').textContent = item.title;
   set_header_title('');
   render_breadcrumb();
@@ -880,6 +881,7 @@ function back_one_level() {
     const mainDesc = document.getElementById('mainPageDescription');
     if (mainDesc) mainDesc.style.display = 'block';
 
+    const title_line2 = document.querySelector('header .title-line'); if (title_line2) title_line2.style.display = '';
     nav.level = 1;
     nav.item_id = null;
     expanded.add(nav.category_id);

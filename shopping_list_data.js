@@ -14,6 +14,8 @@ let editRef = null;       // the one thing being changed: { kind: "title"|"list"
 let plusOpen = false;     // the + panel is showing
 let plusKind = null;      // null (choosing), "list" or "item"
 let loadMsg = "Loading your lists...";
+let sel = new Set();      // checked in Edit mode, ready to move: "f12" (folder) / "i34" (item)
+let mv = null;            // the Move pop-up: { path: [ids from the main list] }
 
 const $ = id => document.getElementById(id);
 const esc = t => String(t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -36,7 +38,8 @@ async function save() { try { await saveRoot(root); } catch (e) { console.error(
 /* ---------- rendering ---------- */
 function rowCount(k) {
   const l = k.children.length, n = k.items.length;
-  return l ? l + (l === 1 ? " folder" : " folders") : n + (n === 1 ? " item" : " items");
+  const f = l + (l === 1 ? " folder" : " folders"), i = n + (n === 1 ? " item" : " items");
+  return l && n ? f + " · " + i : l ? f : i;
 }
 
 function editBtn(kind, id, field, value, label, cls, shownText) {
@@ -51,9 +54,9 @@ function itemRow(item) {
   const info = [item.serving, item.price].filter(Boolean).map(esc).join(" · ");
   return `
     <div class="row ${item.checked ? "done" : ""}">
-      <button class="check-btn" onclick="toggleCheck(${item.id})" aria-pressed="${!!item.checked}" aria-label="${item.checked ? "Uncheck " : "Check "}${esc(item.name)}">
-        <span class="box">${CHECK_SVG}</span>
-      </button>
+      ${editMode && !locked
+        ? `<button class="check-btn sel-btn ${sel.has("i" + item.id) ? "sel-on" : ""}" onclick="toggleSel('i${item.id}')" aria-pressed="${sel.has("i" + item.id)}" aria-label="Select ${esc(item.name)} to move"><span class="box">${CHECK_SVG}</span></button>`
+        : `<button class="check-btn" onclick="toggleCheck(${item.id})" aria-pressed="${!!item.checked}" aria-label="${item.checked ? "Uncheck " : "Check "}${esc(item.name)}"><span class="box">${CHECK_SVG}</span></button>`}
       <div class="row-text">
         ${editMode && !locked ? editBtn("item", item.id, "name", item.name, "Item name", "row-name") : `<span class="row-name">${esc(item.name)}</span>`}
         ${!locked
@@ -82,17 +85,11 @@ function listsHtml(node) {
   return `<section class="node"><div class="rows">${node.children.map(k => `
     <div class="row sub-row">
       ${editing
-        ? `<div class="sub-name">${editBtn("list", k.id, "name", k.name, "Folder title", "")}</div><span class="sub-count">${rowCount(k)}</span>
+        ? `<button class="check-btn sel-btn ${sel.has("f" + k.id) ? "sel-on" : ""}" onclick="toggleSel('f${k.id}')" aria-pressed="${sel.has("f" + k.id)}" aria-label="Select ${esc(k.name)} to move"><span class="box">${CHECK_SVG}</span></button>
+           <div class="sub-name">${editBtn("list", k.id, "name", k.name, "Folder title", "")}</div><span class="sub-count">${rowCount(k)}</span>
            <button class="remove-btn" onclick="removeList(${k.id})" aria-label="Remove ${esc(k.name)}">${X_SVG}</button>`
         : `<button class="sub-open" onclick="openList(${k.id})"><span class="row-name">${esc(k.name)}</span><span class="row-info">${rowCount(k)}</span><span class="chev" aria-hidden="true">›</span></button>`}
     </div>`).join("")}</div></section>`;
-}
-
-/* kinds the + can add here: the main page and a folder that holds folders take folders, a folder that holds items takes items, an empty folder takes either */
-function allowedKinds(node, isRoot) {
-  if (isRoot || node.children.length) return ["list"];
-  if (node.items.length) return ["item"];
-  return ["list", "item"];
 }
 
 /* the Setup instructions container: one question, the box and Save */
@@ -110,26 +107,26 @@ function setupHtml(node, isRoot) {
 /* the title row inside each section's container: the title with its count on the left, the buttons on the right */
 function sectionHead(label, count, kind, withMain, node) {
   let btns = "";
+  if (!locked) btns += `<button class="pill-sm" onclick="plusFor('${kind}')" aria-label="Add to ${label}">Add +</button>`;
   if (withMain) {
-    if (!locked) btns += `<button class="pill-sm" onclick="plusFor('${kind}')" aria-label="Add to ${label}">Add +</button><button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
+    if (!locked) {
+      btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
+      if (editMode) btns += `<button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button>`;
+    }
     if (node.items.length) btns += `<button class="pill-sm ${locked ? "on" : ""}" id="lockBtn" onclick="toggleLock()" aria-pressed="${locked}">${locked ? "Unlock" : "Lock"}</button>`;
-  } else if (!locked) {
-    btns = `<button class="pill-sm" onclick="plusFor('${kind}')" aria-label="Add to ${label}">Add +</button>`;
   }
   return `<div class="sec-head"><h2 class="group-title">${label} - ${count}</h2><div class="row-btns">${btns}</div></div>`;
 }
 
+/* every folder (not the main page) has a Folders section and an Items section */
 function sectionsHtml(node, isRoot) {
   const empty = !node.items.length && !node.children.length;
-  const showF = isRoot || node.children.length || empty;
-  const showI = !isRoot && (node.items.length || empty);
   let html = "";
   if (isRoot && empty && !plusOpen) { plusOpen = true; plusKind = "list"; }   // first folder: ask right away
   const setup = plusOpen && plusKind && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
-  const setupF = plusKind === "item" && showI ? "" : setup;
-  const setupI = plusKind === "item" && showI ? setup : "";
-  if (showF) html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${setupF}${listsHtml(node)}</div>`;
-  if (showI) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", !showF, node)}${setupI}${itemsHtml(node)}</div>`;
+  const forItems = plusKind === "item" && !isRoot;
+  html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${forItems ? "" : setup}${listsHtml(node)}</div>`;
+  if (!isRoot) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", false, node)}${forItems ? setup : ""}${itemsHtml(node)}</div>`;
   return html;
 }
 
@@ -176,7 +173,7 @@ function renderCrumbs() {
 }
 
 /* ---------- navigation ---------- */
-function go(newPath) { commitPending(); path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
+function go(newPath) { commitPending(); sel = new Set(); path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
 window.openList = id => go(path.concat([id]));
 window.openPath = k => go(path.slice(0, k));
 
@@ -223,8 +220,56 @@ window.removeList = async id => {
   render(); await save();
 };
 
+/* ---------- Move (Edit mode: check folders and items, press Move, pick the folder, Save) ---------- */
+window.toggleSel = key => { if (sel.has(key)) sel.delete(key); else sel.add(key); render(); };
+
+function nodeByPath(p) {
+  let n = root;
+  for (const id of p) { const c = n.children.find(x => x.id === id); if (!c) break; n = c; }
+  return n;
+}
+const selFolderIds = () => new Set([...sel].filter(k => k[0] === "f").map(k => Number(k.slice(1))));
+
+window.openMove = function () {
+  if (!sel.size) { alert("Check the folders or items you want to move first."); return; }
+  mv = { path: [], msg: "" };
+  paintMove();
+  $("moveOverlay").style.display = "flex";
+};
+function paintMove() {
+  const here = nodeByPath(mv.path);
+  const skip = selFolderIds();
+  const names = [root].concat(mv.path.map((id, i) => nodeByPath(mv.path.slice(0, i + 1))));
+  $("moveCrumbs").innerHTML = names.map(n => esc(n.name)).join(" › ");
+  const kids = here.children.filter(c => !skip.has(c.id));
+  $("moveList").innerHTML = kids.length
+    ? kids.map(c => `<button class="move-row" onclick="mvOpen(${c.id})"><span>${esc(c.name)}</span><span class="chev" aria-hidden="true">›</span></button>`).join("")
+    : `<p class="move-none">No folders inside ${esc(here.name)}.</p>`;
+  $("moveUp").classList.toggle("hidden", !mv.path.length);
+  $("moveMsg").textContent = mv.msg || "";
+  $("moveSave").textContent = "Save here: " + here.name;
+}
+window.mvOpen = id => { mv.path.push(id); mv.msg = ""; paintMove(); };
+window.mvUp = () => { mv.path.pop(); mv.msg = ""; paintMove(); };
+window.mvCancel = () => { mv = null; $("moveOverlay").style.display = "none"; };
+window.mvSave = async function () {
+  const dest = nodeByPath(mv.path), src = curNode();
+  const items = src.items.filter(i => sel.has("i" + i.id));
+  const folders = src.children.filter(c => sel.has("f" + c.id));
+  if (dest === src) { mv.msg = "Pick a different folder."; paintMove(); return; }
+  if (items.length && dest === root) { mv.msg = "Items go inside a folder. Open a folder first."; paintMove(); return; }
+  src.items = src.items.filter(i => !items.includes(i));
+  src.children = src.children.filter(c => !folders.includes(c));
+  dest.items.unshift(...items);
+  dest.children.unshift(...folders);
+  sel = new Set();
+  mvCancel();
+  render();
+  await save();
+};
+
 /* ---------- Edit / Lock ---------- */
-window.toggleEdit = () => { commitPending(); editMode = !editMode; editRef = null; render(); };
+window.toggleEdit = () => { commitPending(); editMode = !editMode; sel = new Set(); editRef = null; render(); };
 window.toggleLock = () => { commitPending(); locked = !locked; if (locked) { editMode = false; plusOpen = false; plusKind = null; } editRef = null; render(); };
 
 /* first tap on an underlined word only shows the box (no keyboard); tapping the box brings up the keyboard */

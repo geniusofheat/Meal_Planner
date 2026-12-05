@@ -295,3 +295,20 @@ h1 .dotted { font: inherit; }
 .setup-card .step-input { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
 .setup-card .step-input:first-of-type { margin-top: 0; }
 .setup-card .step-input .text-input { flex: 1; min-width: 0; }
+
+/* Move */
+.sel-on .box { background: var(--green); }
+.sel-on .box svg { opacity: 1; }
+.sub-row > .sel-btn { margin-right: 10px; flex: 0 0 auto; }
+.move-box { max-height: 85vh; display: flex; flex-direction: column; gap: 10px; }
+.move-crumbs { font: 400 13px 'Space Mono', monospace; color: var(--muted); }
+.move-list { overflow-y: auto; max-height: 38vh; border: 1px solid var(--line); border-radius: 12px; }
+.move-row { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 48px; padding: 0 14px; background: #fff; border: 0; border-bottom: 1px solid var(--line); font: 400 17px 'DM Sans', sans-serif; color: var(--ink); text-align: left; }
+.move-row:last-child { border-bottom: 0; }
+.move-none { margin: 0; padding: 14px; color: var(--muted); }
+.move-msg { color: #B3261E; min-height: 18px; font-size: 14px; }
+.move-btns { display: flex; gap: 10px; }
+.move-btns .btn-dark { flex: 1; }
+.sec-head { flex-wrap: wrap; row-gap: 8px; }
+.sec-head .group-title { white-space: nowrap; }
+.sec-head .row-btns { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
