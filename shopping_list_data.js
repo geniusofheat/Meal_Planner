@@ -95,24 +95,16 @@ function allowedKinds(node, isRoot) {
   return ["list", "item"];
 }
 
-/* the Setup instructions container: Step 1 chooses, Step 2 names */
+/* the Setup instructions container: one question, the box and Save */
 function setupHtml(node, isRoot) {
-  const kinds = allowedKinds(node, isRoot);
-  const word = plusKind === "item" ? "Item" : "Folder";
-  const btn = (k, label) => `<button class="pill-sm ${plusKind === k ? "on" : ""}" onclick="plusPick('${k}')">${label}</button>`;
-  let html = `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card"><ol class="setup-steps">
-    <li class="${plusKind ? "" : "now"}"><span class="step-n">Step 1 : Create A New Item</span>
-      <span class="step-t">Please choose from one of the options below.</span>
-      <div class="step-btns">${kinds.includes("list") ? btn("list", "New Folder") : ""}${kinds.includes("item") ? btn("item", "New Item") : ""}</div></li>`;
-  if (plusKind) {
-    html += `<li class="now"><span class="step-n">Step 2 : Name The ${word}</span>
-      <span class="step-t">Please give the new ${word.toLowerCase()} a title.</span>
-      <div class="step-input"><input id="plusName" class="text-input" placeholder="Title of the new ${word.toLowerCase()}" aria-label="Title of the new ${word.toLowerCase()}">
-        <button class="btn-dark" onclick="plusConfirm()">Save</button>
-        <button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button></div>
-      ${plusKind === "item" ? `<div class="step-input"><input id="plusServing" class="text-input small-in" placeholder="Serving size (for example 1 gallon)" aria-label="Serving size"><input id="plusPrice" class="text-input small-in" placeholder="Price (for example 3.50)" aria-label="Price" inputmode="decimal" value="$"></div>` : ""}</li>`;
-  }
-  return html + `</ol></div>`;
+  const word = plusKind === "item" ? "item" : "folder";
+  const nameWord = plusKind === "item" ? "a name" : "a name";
+  const auto = isRoot && !node.children.length && !node.items.length;   // first folder: nothing to cancel
+  return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
+    <p class="step-t">Please give the new ${word} ${nameWord}.</p>
+    <div class="step-input"><input id="plusName" class="text-input" placeholder="Title of the new ${word}" aria-label="Title of the new ${word}">
+      <button class="btn-dark" onclick="plusConfirm()">Save</button>${auto ? "" : `<button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button>`}</div>
+    ${plusKind === "item" ? `<div class="step-input"><input id="plusServing" class="text-input small-in" placeholder="Serving size" aria-label="Serving size"><input id="plusPrice" class="text-input small-in" placeholder="Price" aria-label="Price" inputmode="decimal" value="$"></div>` : ""}</div>`;
 }
 
 /* the title row inside each section's container: the title with its count on the left, the buttons on the right */
@@ -132,9 +124,12 @@ function sectionsHtml(node, isRoot) {
   const showF = isRoot || node.children.length || empty;
   const showI = !isRoot && (node.items.length || empty);
   let html = "";
-  const setup = (empty || plusOpen) && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
-  if (showF) html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${setup}${listsHtml(node)}</div>`;
-  if (showI) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", !showF, node)}${showF ? "" : setup}${itemsHtml(node)}</div>`;
+  if (isRoot && empty && !plusOpen) { plusOpen = true; plusKind = "list"; }   // first folder: ask right away
+  const setup = plusOpen && plusKind && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
+  const setupF = plusKind === "item" && showI ? "" : setup;
+  const setupI = plusKind === "item" && showI ? setup : "";
+  if (showF) html += `<div class="sec-box">${sectionHead("Folders", node.children.length, "list", true, node)}${setupF}${listsHtml(node)}</div>`;
+  if (showI) html += `<div class="sec-box">${sectionHead("Items", node.items.length, "item", !showF, node)}${setupI}${itemsHtml(node)}</div>`;
   return html;
 }
 

@@ -291,3 +291,7 @@ h1 .dotted { font: inherit; }
 .setup-in { padding: 10px 12px 12px; border-bottom: 1px solid var(--line); }
 .setup-in .setup-title { margin: 0 2px 8px; }
 .setup-in .setup-card { background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; box-shadow: none; }
+.setup-card .step-t { margin: 0 0 10px; font-size: 16px; line-height: 1.4; color: var(--ink); }
+.setup-card .step-input { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.setup-card .step-input:first-of-type { margin-top: 0; }
+.setup-card .step-input .text-input { flex: 1; min-width: 0; }
