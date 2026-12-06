@@ -361,3 +361,9 @@ h1 .dotted { font: inherit; }
 #countBar .group-title { font-family: 'Geologica', sans-serif; font-weight: 400; font-size: 17px; text-transform: none; letter-spacing: 0; color: var(--muted); }
 #countBar .group-title::first-letter { text-transform: uppercase; }
 #grocery-list { margin-top: 0; }
+
+/* TEXT STYLES: items are regular text; folder titles are big and bold */
+.row-name, .opt-name, .edit-tap.row-name { font-family: 'Geologica', sans-serif; font-weight: 400; font-size: 17px; }
+#grocery-list .group-title, #grocery-list .sec-head .group-title, .cat-row > span:first-child, .sub-row-btn > span:first-child, .sub-open .row-name, .sub-open .edit-tap.row-name {
+  font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 20px; color: var(--ink);
+}
