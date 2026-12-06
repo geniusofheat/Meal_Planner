@@ -23,6 +23,7 @@ const glCats = new Set(); // Grocery List subfolders that are expanded
 let glEdit = false;       // the Grocery List's own Edit mode (x beside items, move row)
 let glSelId = null;       // the one Grocery List item checked to move up or down
 const menuCats = new Set(), menuSubs = new Set();
+let menuOpenOrder = [];   // folders in the order they were opened (the last one still open is where Add + adds)
 const menuChecked = new Map();   // "Cat|Sub|Item" -> { name, category }
 let menuItemOpen = null;  // menu item whose serving / price form is showing
 let menuInfo = {};        // saved serving size / price per menu item: { Eggs: { serving, price } }
@@ -364,7 +365,11 @@ function render() {
   lk.classList.toggle("on", locked);
   lk.textContent = locked ? "Unlock" : "Lock";
   lk.setAttribute("aria-pressed", locked);
-  $("startHelp").classList.toggle("hidden", !isRoot);
+  /* the description under the title: the main page's, or the Grocery Menu page's */
+  const MAIN_HELP = "The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then press the note title that you created, and you will be able to enter your notes.";
+  const MENU_HELP = "Browse the menu and put a check in the box beside the items you want to send to the grocery list. Then use the grocery list to check items off as you shop.";
+  $("startHelpText").textContent = node.kind === "menu" ? MENU_HELP : MAIN_HELP;
+  $("startHelp").classList.toggle("hidden", !isRoot && node.kind !== "menu");
   const done = shown.filter(i => i.checked).length;
   $("progressFill").style.width = (shown.length ? Math.round(done / shown.length * 100) : 0) + "%";
 
@@ -390,7 +395,7 @@ function renderCrumbs() {
 }
 
 /* ---------- navigation ---------- */
-function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuTools = false; menuAddMode = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
+function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuTools = false; menuAddMode = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuOpenOrder = []; menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
 window.openList = id => { if (!locked) go(path.concat([id])); };
 window.openPath = k => go(path.slice(0, k));
 
@@ -535,10 +540,29 @@ window.toggleMenuTools = () => {                 // count bar Edit: open folders
 window.mRenameFolder = (ci, si) => { menuRenameKey = "F:" + folderId(ci, si); render(); const i = $("mrName"); if (i) { i.focus(); i.select(); } };
 window.toggleMenuAdd = () => {
   menuAddMode = !menuAddMode; menuTools = false; menuEdit = false; menuRenameKey = null; menuItemOpen = null;
-  menuAdd = menuAddMode ? { cat: null, sub: null, kind: "folder" } : null;
-  if (menuAddMode) menuOpen = true;
+  /* Add + adds to the folder that is open; with no folder open it adds a new folder to the menu */
+  const t = menuAddMode ? menuTarget() : null;
+  menuAdd = menuAddMode ? (t ? { cat: t.cat, sub: t.sub, kind: null } : { cat: null, sub: null, kind: "folder" }) : null;
   render();
+  const box = document.querySelector(".menu-page .setup-in"); if (box) box.scrollIntoView({ block: "center" });
 };
+/* the open folder Add + works on: the one opened last that is still showing */
+function menuTarget() {
+  const shown = id => {
+    const [cat, path] = id.split("|");
+    if (path === undefined) return menuCats.has(cat);
+    if (!menuCats.has(cat)) return false;
+    const parts = path.split("/");
+    return parts.every((_, k) => menuSubs.has(cat + "|" + parts.slice(0, k + 1).join("/")));
+  };
+  for (let k = menuOpenOrder.length - 1; k >= 0; k--) {
+    const id = menuOpenOrder[k];
+    if (!shown(id)) continue;
+    const [cat, path] = id.split("|");
+    return { cat, sub: path === undefined ? null : path };
+  }
+  return null;
+}
 window.menuSaveMode = () => { menuEdit = false; menuTools = false; menuAddMode = false; menuAdd = null; menuRenameKey = null; render(); };
 window.mAddTap = (ci, si) => {
   menuAdd = { cat: MENU[ci][0], sub: si < 0 ? null : MENU[ci][1][si][0], kind: null };
@@ -587,14 +611,15 @@ window.mDelete = async (ci, si, ni) => {
 };
 document.addEventListener("focusout", e => { if (e.target.id === "mrName") mRenameApply(); });
 document.addEventListener("keydown", e => { if (e.target.id === "mrName") { if (e.key === "Enter") { e.preventDefault(); e.target.blur(); } if (e.key === "Escape") { menuRenameKey = null; render(); } } });
-window.mAddCancel = () => { if (menuAdd && menuAdd.cat === null) menuAddMode = false; menuAdd = menuAddMode && !(menuAdd && menuAdd.cat === null) ? { cat: null, sub: null, kind: "folder" } : null; render(); };
+window.mAddCancel = () => { menuAddMode = false; menuAdd = null; render(); };
+window.__oldAddCancel = () => { if (menuAdd && menuAdd.cat === null) menuAddMode = false; menuAdd = menuAddMode && !(menuAdd && menuAdd.cat === null) ? { cat: null, sub: null, kind: "folder" } : null; render(); };
 window.mAddConfirm = async () => {
   const name = ($("maName") || {}).value ? $("maName").value.trim().replace(/[\/|]/g, "-") : "";
   if (!name || !menuAdd || !menuAdd.kind) return;
   const { cat, sub, kind } = menuAdd;
   if (cat === null) {                                    // a new subfolder of the Grocery Menu itself
     menuCustom[name] = menuCustom[name] || {};
-    menuCats.add(name);
+    menuCats.add(name); menuOpenOrder.push(name);
     setCustomMenu(menuCustom, menuHidden); MENU = buildMenu();
     menuAdd = { cat: null, sub: null, kind: "folder" }; render(); await saveMenuDoc(); return;
   }
@@ -602,14 +627,14 @@ window.mAddConfirm = async () => {
   if (kind === "folder") {
     const path = sub ? sub + "/" + name : name;
     c[path] = c[path] || [];
-    menuSubs.add(cat + "|" + path);
+    menuSubs.add(cat + "|" + path); menuOpenOrder.push(cat + "|" + path);
     for (let at = path.lastIndexOf("/"); at > 0; at = path.lastIndexOf("/", at - 1)) menuSubs.add(cat + "|" + path.slice(0, at));
   } else {
     (c[sub || ""] = c[sub || ""] || []).push(name);
     if (sub) menuSubs.add(cat + "|" + sub);
   }
   setCustomMenu(menuCustom, menuHidden); MENU = buildMenu();
-  menuAdd = menuAddMode ? { cat: null, sub: null, kind: "folder" } : null; render(); await saveMenuDoc();
+  menuAddMode = false; menuAdd = null; render(); await saveMenuDoc();
 };
 window.toggleGL = () => { if (locked) return; glOpen = !glOpen; if (!glOpen) { glEdit = false; glSelId = null; } render(); };
 window.glToggleCat = c => { if (locked) return; glCats.has(c) ? glCats.delete(c) : glCats.add(c); render(); };
@@ -627,8 +652,8 @@ window.glMove = async dir => {
   slots.forEach((k, j) => { g.items[k] = group[j]; });
   render(); await save();
 };
-window.mToggleCat = ci => { if (locked) return; const c = MENU[ci][0]; if (menuEdit && menuEdit.startsWith(c + "|")) menuEdit = false; menuCats.has(c) ? menuCats.delete(c) : menuCats.add(c); menuItemOpen = null; render(); };
-window.mToggleSub = (ci, si) => { if (locked) return; const k = MENU[ci][0] + "|" + MENU[ci][1][si][0]; if (menuEdit === k) menuEdit = false; menuSubs.has(k) ? menuSubs.delete(k) : menuSubs.add(k); menuItemOpen = null; render(); };
+window.mToggleCat = ci => { if (locked) return; const c = MENU[ci][0]; if (menuEdit && menuEdit.startsWith(c + "|")) menuEdit = false; if (menuCats.has(c)) { menuCats.delete(c); menuOpenOrder = menuOpenOrder.filter(x => x !== c); } else { menuCats.add(c); menuOpenOrder.push(c); } menuItemOpen = null; render(); };
+window.mToggleSub = (ci, si) => { if (locked) return; const k = MENU[ci][0] + "|" + MENU[ci][1][si][0]; if (menuEdit === k) menuEdit = false; if (menuSubs.has(k)) { menuSubs.delete(k); menuOpenOrder = menuOpenOrder.filter(x => x !== k); } else { menuSubs.add(k); menuOpenOrder.push(k); } menuItemOpen = null; render(); };
 window.mCheck = (ci, si, ni) => {
   const cat = MENU[ci][0], sub = MENU[ci][1][si][0], name = MENU[ci][1][si][1][ni], k = mKey(cat, sub, name);
   menuChecked.has(k) ? menuChecked.delete(k) : menuChecked.set(k, { name, category: cat });

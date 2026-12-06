@@ -30,7 +30,7 @@
   </div>
 
   <div class="start-help hidden" id="startHelp">
-    <p>The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then press the note title that you created, and you will be able to enter your notes.</p>
+    <p id="startHelpText">The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then press the note title that you created, and you will be able to enter your notes.</p>
   </div>
 
   <div id="countBar"></div>
@@ -86,7 +86,7 @@ if ('serviceWorker' in navigator) {
 document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
-<script type="module" src="shopping_list_data.js?v=83"></script>
+<script type="module" src="shopping_list_data.js?v=85"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 </body>
 </html>
