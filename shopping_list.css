@@ -358,7 +358,7 @@ h1 .dotted { font: inherit; }
 #grocery-list { gap: 0; }
 #grocery-list > .sec-box { margin-bottom: 10px; }
 #countBar .sec-box { margin-bottom: 0; }
-#countBar .group-title { font-family: 'Geologica', sans-serif; font-weight: 400; font-size: 17px; text-transform: none; letter-spacing: 0; color: var(--muted); }
+#countBar .group-title { font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 22px; text-transform: none; letter-spacing: 0; color: var(--ink); }
 #countBar .group-title::first-letter { text-transform: uppercase; }
 #grocery-list { margin-top: 0; }
 
