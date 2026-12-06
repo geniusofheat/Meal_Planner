@@ -140,7 +140,7 @@ function glItemsHtml(g) {
   return `<div class="gl-body">${groupedItems(g.items).map(([c, list]) => {
     if (!c) return `<div class="rows">${list.map(i => itemRow(i, ed, true)).join("")}</div>`;
     const open = glCats.has(c);
-    return `<div class="sub-cat gl-cat"><div class="sub-head"><button class="sub-row-btn" onclick="glToggleCat(${JSON.stringify(c).replace(/"/g, "&quot;")})" aria-expanded="${open}"><span>${esc(c)}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button></div>
+    return `<div class="sub-cat gl-cat"><div class="sub-head"><button class="sub-row-btn" onclick="glToggleCat(${JSON.stringify(c).replace(/"/g, "&quot;")})" aria-expanded="${open}"><span>${esc(c)} - ${list.length}${list.length === 1 ? " item" : " items"}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button></div>
       ${open ? `<div class="rows">${list.map(i => itemRow(i, ed, true)).join("")}</div>` : ""}</div>`;
   }).join("")}</div>`;
 }
