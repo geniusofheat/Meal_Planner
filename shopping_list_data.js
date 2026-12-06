@@ -195,7 +195,7 @@ function sectionHead(node, isRoot) {
     if (editMode) btns += `<button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button>`;
   }
   if (hasItems) btns += `<button class="pill-sm ${locked ? "on" : ""}" id="lockBtn" onclick="toggleLock()" aria-pressed="${locked}">${locked ? "Unlock" : "Lock"}</button>`;
-  const text = countText(regularKids(node).length, node.items.length) || (isRoot ? "0 folders" : "Empty");
+  const text = countText(regularKids(node).length, node.items.length) || "0 folders";
   return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>`;
 }
 
@@ -204,10 +204,15 @@ function sectionsHtml(node, isRoot) {
   let html = "";
   const rk = regularKids(node);
   if (isRoot && !rk.length && !node.items.length && !plusOpen) { plusOpen = true; plusKind = "list"; }   // first folder: ask right away
+  const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
+  const special = menuNode(node) || glNode(node);
+  const body = listsHtml(node) + itemsHtml(node);
+  if (!special) return `<div class="sec-box">${sectionHead(node, isRoot)}${setup}${body}</div>`;
+  /* the toolbar stays on top; the Grocery Menu and Grocery List follow, then the folders */
+  html += `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
   if (menuNode(node)) html += menuBoxHtml(node);
   if (glNode(node)) html += glBoxHtml(node);
-  const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
-  html += `<div class="sec-box">${sectionHead(node, isRoot)}${setup}${listsHtml(node)}${itemsHtml(node)}</div>`;
+  if (rk.length || node.items.length) html += `<div class="sec-box">${body}</div>`;
   return html;
 }
 
