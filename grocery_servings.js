@@ -1,0 +1,67 @@
+/* ============================================================
+   GROCERY SERVINGS — common serving sizes for each menu item, and
+   a way to find which Grocery Menu folder a typed item name belongs to.
+   The Grocery Menu folder names are the source of truth.
+   ============================================================ */
+import { sortedMenu } from './grocery_menu_items.js';
+
+const MENU = sortedMenu();
+export const QTY_OPTIONS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
+
+const DEFAULT = ["1 each", "1 lb", "1 package", "1 box", "1 bag", "1 bottle", "1 can", "1 jar"];
+const BY_SUB = {
+  "Bakery|Bread": ["1 loaf", "1 half loaf", "1 package"],
+  "Bakery|Buns and rolls": ["8 buns", "6 buns", "12 rolls", "1 package"],
+  "Bakery|Sweets and pastries": ["1 each", "6 count", "1 dozen", "1 box"],
+  "Beverages|Soda and water": ["2 liter", "12 oz can", "12 pack", "24 pack", "16.9 oz bottle", "1 gallon"],
+  "Beverages|Beer, wine and spirits": ["6 pack", "12 pack", "750 ml bottle", "1 liter", "1 bottle"],
+  "Beverages|Coffee and tea": ["12 oz bag", "1 bag", "1 box", "1 can"],
+  "Beverages|Juice": ["64 oz bottle", "59 oz carton", "12 oz bottle", "1 gallon"],
+  "Beverages|Energy and sports drinks": ["12 oz can", "1 bottle", "4 pack", "12 pack"],
+  "Beverages|Mixers and drink mixes": ["1 bottle", "1 liter", "1 canister"],
+  "Dairy|Milk and cream": ["1 gallon", "1/2 gallon", "1 quart", "1 pint", "1 carton"],
+  "Dairy|Eggs": ["1 dozen", "18 count", "2 dozen"],
+  "Dairy|Cheese": ["8 oz", "16 oz", "1 lb", "1 bag"],
+  "Dairy|Butter and spreads": ["1 lb", "1 stick", "1 tub"],
+  "Dairy|Yogurt and sour cream": ["1 cup", "16 oz tub", "32 oz tub", "4 pack"],
+  "Produce|Herbs and aromatics": ["1 bunch", "1 package", "1 each"]
+};
+const BY_CAT = {
+  "Produce": ["1 lb", "1 each", "1 bunch", "1 bag", "1 head"],
+  "Meat and fish": ["1 lb", "2 lb", "1 package", "1 each", "1 fillet"],
+  "Canned goods": ["1 can", "2 cans", "15 oz can", "1 jar"],
+  "Frozen": ["1 bag", "1 box", "1 package", "1 pint"],
+  "Pantry": ["1 box", "1 bag", "1 lb", "1 jar", "1 bottle"],
+  "Snacks": ["1 bag", "1 box", "1 canister", "1 pack"],
+  "Spices and baking": ["1 jar", "1 oz", "1 bag", "1 lb"],
+  "Condiments and sauces": ["1 bottle", "1 jar", "1 packet"],
+  "Deli": ["1 lb", "1/2 lb", "1 package", "1 container"],
+  "Dairy": ["1 each", "1 package", "1 lb"],
+  "Bakery": ["1 each", "1 package", "1 dozen"],
+  "Beverages": ["1 bottle", "1 can", "1 liter", "1 gallon"]
+};
+
+/* the common serving sizes for one item (bread: 1 loaf or 8 buns, soda: 2 liter or 12 oz, meat: lb) */
+export function servingOptions(name, cat, sub) {
+  const n = String(name || "").toLowerCase();
+  if (/\bbread\b|\bloaf\b/.test(n)) return BY_SUB["Bakery|Bread"];
+  if (/\bbuns?\b|\brolls?\b|\bbagels?\b|\btortillas?\b|english muffin/.test(n)) return BY_SUB["Bakery|Buns and rolls"];
+  return BY_SUB[cat + "|" + sub] || BY_CAT[cat] || DEFAULT;
+}
+
+/* which Grocery Menu folder a typed name belongs to: { cat, sub, name } or null */
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const forms = w => { const f = [w]; if (w.endsWith("ies")) f.push(w.slice(0, -3) + "y"); if (w.endsWith("es")) f.push(w.slice(0, -2)); if (w.endsWith("s")) f.push(w.slice(0, -1)); return f; };
+export function findMenu(typed) {
+  const t = String(typed || "").trim().toLowerCase();
+  if (t.length < 3) return null;
+  const all = [];
+  MENU.forEach(([cat, subs]) => subs.forEach(([sub, items]) => items.forEach(name => all.push({ cat, sub, name, low: name.toLowerCase() }))));
+  const fs = forms(t);
+  let hit = all.find(m => fs.includes(m.low) || forms(m.low).includes(t));
+  if (hit) return hit;
+  const words = fs.map(f => new RegExp("\\b" + esc(f) + "\\b"));
+  hit = all.filter(m => words.some(r => r.test(m.low))).sort((a, b) => a.low.length - b.low.length)[0];
+  if (hit) return hit;
+  return all.filter(m => m.low.length >= 4 && new RegExp("\\b" + esc(m.low) + "\\b").test(t)).sort((a, b) => b.low.length - a.low.length)[0] || null;
+}

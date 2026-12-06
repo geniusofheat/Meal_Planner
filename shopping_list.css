@@ -323,3 +323,27 @@ h1 .dotted { font: inherit; }
 .sec-box .menu-card { padding: 4px 12px 8px; }
 .setup-card .step-btns { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .opt-check { width: 22px; height: 22px; accent-color: var(--green); flex: 0 0 auto; }
+
+/* quantity / serving selects, subfolder Save, Grocery List indent, total and move row */
+.mini-sel { height: 40px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font: 15px 'DM Sans', sans-serif; padding: 0 8px; min-width: 0; max-width: 100%; }
+.qty-sel { width: 62px; flex: 0 0 auto; }
+.step-input .mini-sel:not(.qty-sel), .form-line .mini-sel:not(.qty-sel) { flex: 1; }
+.step-input .qty-sel, .form-line .qty-sel { flex: 0 0 62px; }
+.edit-fields { align-items: center; }
+.sub-head { display: flex; align-items: center; gap: 8px; padding-right: 8px; }
+.sub-head .sub-row-btn { flex: 1; width: auto; }
+.gl-body { margin-left: 0; }
+.gl-body .gl-cat { margin-left: 22px; }
+.gl-total { padding: 10px 14px; color: var(--green); font-weight: 700; font-size: 17px; border-bottom: 1px solid var(--line); }
+.mvbar { display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-bottom: 1px solid var(--line); }
+.mv-gap { flex: 1; }
+.arrow-btn { width: 44px; height: 36px; border-radius: 10px; border: 1.5px solid var(--ink); background: #fff; color: var(--ink); font-size: 16px; cursor: pointer; }
+.arrow-btn:disabled { opacity: .35; cursor: default; }
+.gl-body .rows { margin-left: 0; }
+.sec-head .group-title { font-size: 18px; }
+.sec-head .row-btns { gap: 6px; }
+.sec-head .row-btns .pill-sm { padding: 0 12px; }
+#grocery-list .sec-head .group-title { font-size: 17px; }
+.sec-box .gl-body .rows { margin-left: 0; }
+.sec-head .row-btns { flex-wrap: nowrap; }
+.sec-box .sec-head { column-gap: 6px; }

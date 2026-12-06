@@ -3,7 +3,7 @@
 // Auto-updating: always fetches fresh files, cache is backup only
 // ============================================================
 
-const CACHE_NAME = 'Meal_Planner-v200';
+const CACHE_NAME = 'Meal_Planner-v201';
 
 const FILES_TO_CACHE = [
   'index.html',
@@ -59,6 +59,7 @@ const FILES_TO_CACHE = [
   'shopping_list_data.js',
   'shopping_data.js',
   'grocery_menu_items.js',
+  'grocery_servings.js',
   'firebase_config.js',
   'firebase_login_auth.js',
   'cookbook_json.js',
