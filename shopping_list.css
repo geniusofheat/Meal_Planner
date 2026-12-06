@@ -357,4 +357,7 @@ h1 .dotted { font: inherit; }
 /* spacing: 10px between folders, 20px under the count bar */
 #grocery-list { gap: 0; }
 #grocery-list > .sec-box { margin-bottom: 10px; }
-#grocery-list > .sec-box:first-child:not(:last-child) { margin-bottom: 20px; }
+#countBar .sec-box { margin-bottom: 0; }
+#countBar .group-title { font-family: 'Geologica', sans-serif; font-weight: 400; font-size: 17px; text-transform: none; letter-spacing: 0; color: var(--muted); }
+#countBar .group-title::first-letter { text-transform: uppercase; }
+#grocery-list { margin-top: 0; }

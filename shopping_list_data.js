@@ -294,14 +294,11 @@ function sectionsHtml(node, isRoot) {
   const rk = regularKids(node);
   if (isRoot && !rk.length && !node.items.length && !plusOpen) { plusOpen = true; plusKind = "list"; }   // first folder: ask right away
   const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
-  const special = menuNode(node) || glNode(node);
-  const body = listsHtml(node) + itemsHtml(node);
-  if (!special) return `<div class="sec-box">${sectionHead(node, isRoot)}${setup}${body}</div>`;
-  /* the toolbar stays on top; the Grocery Menu and Grocery List follow, then the folders */
-  html += `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
+  /* the count bar (and the setup question) sits above the rule; everything else goes below it */
+  $("countBar").innerHTML = `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
   if (menuNode(node)) html += menuBoxHtml(node);
   if (glNode(node)) html += glBoxHtml(node);
-  if (rk.length || node.items.length) html += `<div class="sec-box">${body}</div>`;
+  if (rk.length || node.items.length) html += `<div class="sec-box">${listsHtml(node)}${itemsHtml(node)}</div>`;
   return html;
 }
 
