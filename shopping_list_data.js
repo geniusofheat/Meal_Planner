@@ -30,11 +30,13 @@ let menuMsg = "";
 let MENU = sortedMenu();
 let menuEdit = false;     // the Grocery Menu's own Edit mode (Add + beside each folder)
 let menuAdd = null;       // the add question showing in the menu: { cat, sub|null }
+let menuRenames = {};     // built-in menu items you renamed: { "Bakery|Bread|White": "Rye" }
+let menuRenameKey = null; // the menu item whose name is being changed
 let menuCustom = {};      // folders and items the user added to the menu: { Dairy: { Cheese: ["Brie"] } }
 /* the built-in menu plus what the user added, sorted the same way ("Other" last) */
 function buildMenu() {
   const byName = (a, b) => a === "Other" ? 1 : b === "Other" ? -1 : a.localeCompare(b);
-  const out = sortedMenu().map(([c, subs]) => [c, subs.map(([sb, items]) => [sb, items.slice()])]);
+  const out = sortedMenu().map(([c, subs]) => [c, subs.map(([sb, items]) => [sb, items.map(n => menuRenames[c + "|" + sb + "|" + n] || n).sort((a, b) => a.localeCompare(b))])]);
   Object.entries(menuCustom).forEach(([c, subs]) => {
     let cat = out.find(x => x[0] === c);
     if (!cat) { cat = [c, []]; out.push(cat); }
@@ -50,7 +52,7 @@ function buildMenu() {
   return out;
 }
 async function saveMenuDoc() {
-  try { const user = await waitForUser(); if (user) await setDoc(doc(db, "users", user.uid, "groceryMenu", "main"), { info: menuInfo, custom: menuCustom }); } catch (e) { console.error(e); }
+  try { const user = await waitForUser(); if (user) await setDoc(doc(db, "users", user.uid, "groceryMenu", "main"), { info: menuInfo, custom: menuCustom, renames: menuRenames }); } catch (e) { console.error(e); }
 }
 let mv = null;            // the Move pop-up: { path: [ids from the main list] }
 
@@ -209,7 +211,10 @@ function menuItemsHtml(cat, sub, items, ci) {
     const k = mKey(cat, sub, n), editingItem = menuItemOpen === k, si = MENU[ci][1].findIndex(x => x[0] === sub);
     return `<div class="opt-row">
       <input type="checkbox" class="opt-check" aria-label="Select ${esc(n)}" ${menuChecked.has(k) ? "checked" : ""} onchange="mCheck(${ci},${si},${ni})">
-      <button class="opt-name" onclick="mPick(${ci},${si},${ni})">${esc(n)}</button>
+      ${menuRenameKey === k
+        ? `<input id="mrName" class="text-input mr-name" value="${esc(n)}" aria-label="Name of ${esc(n)}">`
+        : menuEdit ? `<button class="opt-name opt-edit" onclick="mRename(${ci},${si},${ni})" aria-label="Change the name ${esc(n)}">${esc(n)}</button>`
+        : `<button class="opt-name" onclick="mPick(${ci},${si},${ni})">${esc(n)}</button>`}
       ${bits && !editingItem ? `<span class="opt-info">${bits}</span>` : ""}
     </div>${editingItem ? `<div class="opt-form">
       <div class="form-line"><select id="mi_qty" class="mini-sel qty-sel" aria-label="Quantity of ${esc(n)}">${qtyOpts(inf && inf.qty)}</select><select id="mi_serving" class="mini-sel" aria-label="Serving of ${esc(n)}">${optHtml(servingOptions(n, cat, sub), inf ? inf.serving || "" : "", "Serving")}</select></div>
@@ -471,12 +476,34 @@ window.mvSave = async function () {
 
 /* ---------- Grocery Menu folder ---------- */
 window.toggleMenu = () => { menuOpen = !menuOpen; if (!menuOpen) { menuEdit = false; menuAdd = null; } menuItemOpen = null; menuMsg = ""; render(); };
-window.toggleMenuEdit = () => { menuEdit = !menuEdit; menuAdd = null; if (menuEdit) menuOpen = true; menuItemOpen = null; render(); };
+window.toggleMenuEdit = () => { menuEdit = !menuEdit; menuAdd = null; menuRenameKey = null; if (menuEdit) menuOpen = true; menuItemOpen = null; render(); };
 window.mAddTap = (ci, si) => {
   menuAdd = { cat: MENU[ci][0], sub: si < 0 ? null : MENU[ci][1][si][0], kind: null };
   menuCats.add(MENU[ci][0]); menuItemOpen = null; render();
 };
 window.mAddPick = k => { menuAdd.kind = k; render(); };
+/* Edit: tap an item's name to change it */
+window.mRename = (ci, si, ni) => { menuRenameKey = mKey(MENU[ci][0], MENU[ci][1][si][0], MENU[ci][1][si][1][ni]); menuItemOpen = null; render(); const i = $("mrName"); if (i) { i.focus(); i.select(); } };
+async function mRenameApply() {
+  const key = menuRenameKey; menuRenameKey = null;
+  const inp = $("mrName"); if (!key || !inp) { render(); return; }
+  const [cat, sub, old] = key.split("|");
+  const name = inp.value.trim().replace(/[\/|]/g, "-");
+  const folder = (MENU.find(x => x[0] === cat) || [0, []])[1].find(x => x[0] === sub);
+  if (!name || name === old || (folder && folder[1].some(x => x.toLowerCase() === name.toLowerCase()))) { render(); return; }
+  const mine = menuCustom[cat] && menuCustom[cat][sub];
+  if (mine && mine.includes(old)) mine[mine.indexOf(old)] = name;
+  else {
+    const orig = Object.keys(menuRenames).find(k => k.startsWith(cat + "|" + sub + "|") && menuRenames[k] === old) || key;
+    menuRenames[orig] = name;
+  }
+  if (menuInfo[old]) { menuInfo[name] = menuInfo[old]; delete menuInfo[old]; }
+  menuChecked.delete(key);
+  setCustomMenu(menuCustom); MENU = buildMenu();
+  render(); await saveMenuDoc();
+}
+document.addEventListener("focusout", e => { if (e.target.id === "mrName") mRenameApply(); });
+document.addEventListener("keydown", e => { if (e.target.id === "mrName") { if (e.key === "Enter") { e.preventDefault(); e.target.blur(); } if (e.key === "Escape") { menuRenameKey = null; render(); } } });
 window.mAddCancel = () => { menuAdd = null; render(); };
 window.mAddConfirm = async () => {
   const name = ($("maName") || {}).value ? $("maName").value.trim().replace(/[\/|]/g, "-") : "";
@@ -541,7 +568,10 @@ window.mSave = async (ci, si) => {
   let added = 0;
   picked.forEach(([k, { name, category }]) => {
     menuChecked.delete(k);
-    const full = fullName(category, sub, name);            // the folder and the item together: White + Bread = "White bread"
+    const origKey = Object.keys(menuRenames).find(r => r.startsWith(category + "|" + sub + "|") && menuRenames[r] === name);
+    const origName = origKey ? origKey.split("|")[2] : name;
+    let full = fullName(category, sub, origName);
+    if (origName !== name) full = full === origName ? name : full.replace(new RegExp(origName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), name);            // the folder and the item together: White + Bread = "White bread"
     if (g.items.some(i => i.name.toLowerCase() === full.toLowerCase())) return;
     const inf = menuInfo[name] || {};
     g.items.unshift({ id: newId(), name: full, category, sub, checked: false, qty: inf.qty || "1", serving: inf.serving || "", price: fmtPrice(inf.price) });
@@ -604,7 +634,7 @@ render();
     if (!root) loadMsg = "Please sign in to use your Shopping List.";
     try {
       const user = await waitForUser();
-      if (user) { const snap = await getDoc(doc(db, "users", user.uid, "groceryMenu", "main")); if (snap.exists()) { menuInfo = snap.data().info || {}; menuCustom = snap.data().custom || {}; setCustomMenu(menuCustom); MENU = buildMenu(); } }
+      if (user) { const snap = await getDoc(doc(db, "users", user.uid, "groceryMenu", "main")); if (snap.exists()) { menuInfo = snap.data().info || {}; menuCustom = snap.data().custom || {}; menuRenames = snap.data().renames || {}; setCustomMenu(menuCustom); MENU = buildMenu(); } }
     } catch (e) { console.error(e); }
   } catch (e) { console.error(e); loadMsg = "Could not reach your Shopping List. Try again."; }
   render();

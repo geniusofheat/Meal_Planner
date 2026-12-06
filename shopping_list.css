@@ -351,3 +351,5 @@ h1 .dotted { font: inherit; }
 .cat-head .cat-row { flex: 1; width: auto; }
 .menu-card .setup-in { margin: 6px 0 10px; }
 .cat-head .cat-row > span:first-child { text-align: left; }
+.opt-edit { border-bottom: 1.5px dotted var(--muted); border-radius: 0; padding-bottom: 1px; }
+.opt-row .mr-name { height: 40px; font-size: 16px; flex: 1; min-width: 0; }
