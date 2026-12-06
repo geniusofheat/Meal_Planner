@@ -256,7 +256,7 @@ function menuBoxHtml(node) {
   const btns = (editMode && !locked)
     ? `<button class="remove-btn" onclick="removeMenu()" aria-label="Remove the Grocery Menu">${X_SVG}</button>`
     : "";
-  const editB = locked ? "" : `<button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit ? `<button class="pill-sm" onclick="toggleMenuEdit()">Done</button>` : ""}`;
+  const editB = locked ? "" : `<button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit ? `<button class="pill-sm" onclick="toggleMenuEdit()">Save</button>` : ""}`;
   return `<div class="sec-box"><div class="sec-head"><button class="head-title" onclick="toggleMenu()" aria-expanded="${open}"><span class="group-title">Grocery Menu</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${editB}${btns}</div></div>
     ${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${open ? menuBodyHtml() : ""}</div>`;
 }
