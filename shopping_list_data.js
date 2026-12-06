@@ -185,7 +185,7 @@ function setupHtml(node, isRoot) {
   const word = plusKind === "item" ? "item" : "folder";
   return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
     <p class="step-t">Please type a name for your new ${word} and press save.</p>
-    <div class="step-input"><input id="plusName" class="text-input" placeholder="Name of your ${word}" aria-label="Name of your ${word}" ${plusKind === "item" ? 'oninput="plusNameInput()"' : ""}>
+    <div class="step-input"><input id="plusName" class="text-input" aria-label="Name of your ${word}" ${plusKind === "item" ? 'oninput="plusNameInput()"' : ""}>
       <button class="btn-dark" onclick="plusConfirm()">Save</button>${cancel}</div>
     ${plusKind === "item" ? `<div class="step-input"><select id="plusQty" class="mini-sel qty-sel" aria-label="Quantity">${qtyOpts("1")}</select><select id="plusServing" class="mini-sel" aria-label="Serving">${optHtml(servingOptions("", "", ""), "", "Serving")}</select><input id="plusPrice" class="text-input small-in" placeholder="Price" aria-label="Price" inputmode="decimal" value="$"></div>` : ""}</div>`;
 }
@@ -199,7 +199,7 @@ function menuSetupHtml() {
     <div class="step-btns"><button class="pill-sm" onclick="mAddPick('folder')">Folder</button><button class="pill-sm" onclick="mAddPick('item')">Item</button>${cancel}</div></div></div>`;
   return `<div class="setup-in"><h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
     <p class="step-t">Please type a name for your new ${menuAdd.kind} and press save.</p>
-    <div class="step-input"><input id="maName" class="text-input" placeholder="Name of your ${menuAdd.kind}" aria-label="Name of your ${menuAdd.kind}">
+    <div class="step-input"><input id="maName" class="text-input" aria-label="Name of your ${menuAdd.kind}">
       <button class="btn-dark" onclick="mAddConfirm()">Save</button>${cancel}</div></div></div>`;
 }
 const mKey = (c, s, n) => c + "|" + s + "|" + n;
