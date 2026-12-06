@@ -188,40 +188,58 @@ function setupHtml(node, isRoot) {
 }
 
 /* ---------- the Grocery Menu and Grocery List folders ---------- */
-/* the same setup question, for adding to the Grocery Menu (never offers the Grocery Menu) */
+/* the same setup as everywhere else: "What would you like to add?" Folder / Item (never the Grocery Menu) */
 function menuSetupHtml() {
-  const word = menuAdd.sub === null ? "folder" : "item";
+  const cancel = `<button class="remove-btn" onclick="mAddCancel()" aria-label="Cancel">${X_SVG}</button>`;
+  if (!menuAdd.kind) return `<div class="setup-in"><h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
+    <p class="step-t">What would you like to add?</p>
+    <div class="step-btns"><button class="pill-sm" onclick="mAddPick('folder')">Folder</button><button class="pill-sm" onclick="mAddPick('item')">Item</button>${cancel}</div></div></div>`;
   return `<div class="setup-in"><h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
-    <p class="step-t">Please choose a name for your ${word}.</p>
-    <div class="step-input"><input id="maName" class="text-input" placeholder="Name of your ${word}" aria-label="Name of your ${word}">
-      <button class="btn-dark" onclick="mAddConfirm()">Save</button><button class="remove-btn" onclick="mAddCancel()" aria-label="Cancel">${X_SVG}</button></div></div></div>`;
+    <p class="step-t">Please choose a name for your ${menuAdd.kind}.</p>
+    <div class="step-input"><input id="maName" class="text-input" placeholder="Name of your ${menuAdd.kind}" aria-label="Name of your ${menuAdd.kind}">
+      <button class="btn-dark" onclick="mAddConfirm()">Save</button>${cancel}</div></div></div>`;
 }
 const mKey = (c, s, n) => c + "|" + s + "|" + n;
 const subChecked = (c, s) => [...menuChecked.keys()].filter(k => k.startsWith(c + "|" + s + "|")).length;
+
+/* one folder's grocery rows (checkbox, name, serving and price form) */
+function menuItemsHtml(cat, sub, items, ci) {
+  return items.map((n, ni) => {
+    const inf = menuInfo[n], bits = inf ? [inf.qty && inf.qty !== "1" ? inf.qty + " ×" : "", inf.serving, inf.price].filter(Boolean).map(esc).join(" ") : "";
+    const k = mKey(cat, sub, n), editingItem = menuItemOpen === k, si = MENU[ci][1].findIndex(x => x[0] === sub);
+    return `<div class="opt-row">
+      <input type="checkbox" class="opt-check" aria-label="Select ${esc(n)}" ${menuChecked.has(k) ? "checked" : ""} onchange="mCheck(${ci},${si},${ni})">
+      <button class="opt-name" onclick="mPick(${ci},${si},${ni})">${esc(n)}</button>
+      ${bits && !editingItem ? `<span class="opt-info">${bits}</span>` : ""}
+    </div>${editingItem ? `<div class="opt-form">
+      <div class="form-line"><select id="mi_qty" class="mini-sel qty-sel" aria-label="Quantity of ${esc(n)}">${qtyOpts(inf && inf.qty)}</select><select id="mi_serving" class="mini-sel" aria-label="Serving of ${esc(n)}">${optHtml(servingOptions(n, cat, sub), inf ? inf.serving || "" : "", "Serving")}</select></div>
+      <div class="form-line"><input id="mi_price" class="text-input" placeholder="Price" aria-label="Price for ${esc(n)}" value="${inf && inf.price ? esc(inf.price) : "$"}" inputmode="decimal"><button class="btn-dark" onclick="mSaveInfo()">Save</button></div></div>` : ""}`;
+  }).join("");
+}
+
+/* a folder inside the menu: its title row (Save and Add + beside it), then its items and the folders inside it */
+function menuSubHtml(ci, path) {
+  const [cat, subs] = MENU[ci];
+  const si = subs.findIndex(x => x[0] === path);
+  const items = subs[si][1], sopen = menuSubs.has(cat + "|" + path);
+  const kids = subs.map(([n], k) => [n, k]).filter(([n]) => n.startsWith(path + "/") && !n.slice(path.length + 1).includes("/"));
+  const title = path.split("/").pop();
+  return `<div class="sub-cat">
+    <div class="sub-head"><button class="sub-row-btn" onclick="mToggleSub(${ci},${si})" aria-expanded="${sopen}"><span>${esc(title)}</span><span class="cat-mark">${sopen ? "[–]" : "[+]"}</span></button>${menuEdit ? `<button class="pill-sm" onclick="mAddTap(${ci},${si})" aria-label="Add to ${esc(title)}">Add +</button>` : ""}${sopen ? `<button class="pill-sm" id="msave-${ci}-${si}" onclick="mSave(${ci},${si})">${subChecked(cat, path) ? "Save (" + subChecked(cat, path) + ")" : "Save"}</button>` : ""}</div>
+    ${menuAdd && menuAdd.cat === cat && menuAdd.sub === path ? menuSetupHtml() : ""}
+    ${sopen ? menuItemsHtml(cat, path, items, ci) + kids.map(([n]) => menuSubHtml(ci, n)).join("") : ""}
+  </div>`;
+}
+
 function menuBodyHtml() {
   return `<div class="menu-card">${MENU.map(([cat, subs], ci) => {
     const open = menuCats.has(cat);
+    const direct = subs.find(x => x[0] === "");            // items added straight into the category
+    const top = subs.filter(([n]) => n && !n.includes("/")).map(([n]) => n);
     return `<div class="menu-cat">
-      <div class="sub-head cat-head"><button class="cat-row" onclick="mToggleCat(${ci})" aria-expanded="${open}"><span>${esc(cat)}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button>${menuEdit ? `<button class="pill-sm" onclick="mAddTap(${ci},-1)" aria-label="Add a folder to ${esc(cat)}">Add +</button>` : ""}</div>
+      <div class="sub-head cat-head"><button class="cat-row" onclick="mToggleCat(${ci})" aria-expanded="${open}"><span>${esc(cat)}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button>${menuEdit ? `<button class="pill-sm" onclick="mAddTap(${ci},-1)" aria-label="Add to ${esc(cat)}">Add +</button>` : ""}${open && direct ? `<button class="pill-sm" id="msave-${ci}-${subs.indexOf(direct)}" onclick="mSave(${ci},${subs.indexOf(direct)})">${subChecked(cat, "") ? "Save (" + subChecked(cat, "") + ")" : "Save"}</button>` : ""}</div>
       ${menuAdd && menuAdd.cat === cat && menuAdd.sub === null ? menuSetupHtml() : ""}
-      ${open ? subs.map(([sub, items], si) => {
-        const sopen = menuSubs.has(cat + "|" + sub);
-        return `<div class="sub-cat">
-          <div class="sub-head"><button class="sub-row-btn" onclick="mToggleSub(${ci},${si})" aria-expanded="${sopen}"><span>${esc(sub)}</span><span class="cat-mark">${sopen ? "[–]" : "[+]"}</span></button>${menuEdit ? `<button class="pill-sm" onclick="mAddTap(${ci},${si})" aria-label="Add an item to ${esc(sub)}">Add +</button>` : ""}${sopen ? `<button class="pill-sm" id="msave-${ci}-${si}" onclick="mSave(${ci},${si})">${subChecked(cat, sub) ? "Save (" + subChecked(cat, sub) + ")" : "Save"}</button>` : ""}</div>
-          ${menuAdd && menuAdd.cat === cat && menuAdd.sub === sub ? menuSetupHtml() : ""}
-          ${sopen ? items.map((n, ni) => {
-            const inf = menuInfo[n], bits = inf ? [inf.qty && inf.qty !== "1" ? inf.qty + " ×" : "", inf.serving, inf.price].filter(Boolean).map(esc).join(" ") : "";
-            const k = mKey(cat, sub, n), editingItem = menuItemOpen === k;
-            return `<div class="opt-row">
-              <input type="checkbox" class="opt-check" aria-label="Select ${esc(n)}" ${menuChecked.has(k) ? "checked" : ""} onchange="mCheck(${ci},${si},${ni})">
-              <button class="opt-name" onclick="mPick(${ci},${si},${ni})">${esc(n)}</button>
-              ${bits && !editingItem ? `<span class="opt-info">${bits}</span>` : ""}
-            </div>${editingItem ? `<div class="opt-form">
-              <div class="form-line"><select id="mi_qty" class="mini-sel qty-sel" aria-label="Quantity of ${esc(n)}">${qtyOpts(inf && inf.qty)}</select><select id="mi_serving" class="mini-sel" aria-label="Serving of ${esc(n)}">${optHtml(servingOptions(n, cat, sub), inf ? inf.serving || "" : "", "Serving")}</select></div>
-              <div class="form-line"><input id="mi_price" class="text-input" placeholder="Price" aria-label="Price for ${esc(n)}" value="${inf && inf.price ? esc(inf.price) : "$"}" inputmode="decimal"><button class="btn-dark" onclick="mSaveInfo()">Save</button></div></div>` : ""}`;
-          }).join("") : ""}
-        </div>`;
-      }).join("") : ""}
+      ${open ? (direct ? menuItemsHtml(cat, "", direct[1], ci) : "") + top.map(n => menuSubHtml(ci, n)).join("") : ""}
     </div>`;
   }).join("")}</div>`;
 }
@@ -455,17 +473,25 @@ window.mvSave = async function () {
 window.toggleMenu = () => { menuOpen = !menuOpen; if (!menuOpen) { menuEdit = false; menuAdd = null; } menuItemOpen = null; menuMsg = ""; render(); };
 window.toggleMenuEdit = () => { menuEdit = !menuEdit; menuAdd = null; if (menuEdit) menuOpen = true; menuItemOpen = null; render(); };
 window.mAddTap = (ci, si) => {
-  menuAdd = { cat: MENU[ci][0], sub: si < 0 ? null : MENU[ci][1][si][0] };
+  menuAdd = { cat: MENU[ci][0], sub: si < 0 ? null : MENU[ci][1][si][0], kind: null };
   menuCats.add(MENU[ci][0]); menuItemOpen = null; render();
 };
+window.mAddPick = k => { menuAdd.kind = k; render(); };
 window.mAddCancel = () => { menuAdd = null; render(); };
 window.mAddConfirm = async () => {
-  const name = ($("maName") || {}).value ? $("maName").value.trim() : "";
-  if (!name || !menuAdd) return;
-  const { cat, sub } = menuAdd;
-  menuCustom[cat] = menuCustom[cat] || {};
-  if (sub === null) { menuCustom[cat][name] = menuCustom[cat][name] || []; menuSubs.add(cat + "|" + name); }
-  else { (menuCustom[cat][sub] = menuCustom[cat][sub] || []).push(name); menuSubs.add(cat + "|" + sub); }
+  const name = ($("maName") || {}).value ? $("maName").value.trim().replace(/[\/|]/g, "-") : "";
+  if (!name || !menuAdd || !menuAdd.kind) return;
+  const { cat, sub, kind } = menuAdd;
+  const c = menuCustom[cat] = menuCustom[cat] || {};
+  if (kind === "folder") {
+    const path = sub ? sub + "/" + name : name;
+    c[path] = c[path] || [];
+    menuSubs.add(cat + "|" + path);
+    for (let at = path.lastIndexOf("/"); at > 0; at = path.lastIndexOf("/", at - 1)) menuSubs.add(cat + "|" + path.slice(0, at));
+  } else {
+    (c[sub || ""] = c[sub || ""] || []).push(name);
+    if (sub) menuSubs.add(cat + "|" + sub);
+  }
   setCustomMenu(menuCustom); MENU = buildMenu();
   menuAdd = null; render(); await saveMenuDoc();
 };
