@@ -353,8 +353,8 @@ function renderCrumbs() {
 }
 
 /* ---------- navigation ---------- */
-function go(newPath) { commitPending(); sel = new Set(); menuOpen = false; glOpen = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
-window.openList = id => go(path.concat([id]));
+function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
+window.openList = id => { if (!locked) go(path.concat([id])); };
 window.openPath = k => go(path.slice(0, k));
 
 window.handleBack = function () {
@@ -483,7 +483,7 @@ window.mvSave = async function () {
 };
 
 /* ---------- Grocery Menu folder ---------- */
-window.toggleMenu = () => { menuOpen = !menuOpen; if (!menuOpen) { menuEdit = false; menuAdd = null; } menuItemOpen = null; menuMsg = ""; render(); };
+window.toggleMenu = () => { if (locked) return; menuOpen = !menuOpen; if (!menuOpen) { menuEdit = false; menuAdd = null; } menuItemOpen = null; menuMsg = ""; render(); };
 window.toggleMenuEdit = () => { menuEdit = !menuEdit; menuAdd = null; menuRenameKey = null; if (menuEdit) menuOpen = true; menuItemOpen = null; render(); };
 window.mAddTap = (ci, si) => {
   menuAdd = { cat: MENU[ci][0], sub: si < 0 ? null : MENU[ci][1][si][0], kind: null };
@@ -543,8 +543,8 @@ window.mAddConfirm = async () => {
   setCustomMenu(menuCustom, menuHidden); MENU = buildMenu();
   menuAdd = null; render(); await saveMenuDoc();
 };
-window.toggleGL = () => { glOpen = !glOpen; if (!glOpen) { glEdit = false; glSelId = null; } render(); };
-window.glToggleCat = c => { glCats.has(c) ? glCats.delete(c) : glCats.add(c); render(); };
+window.toggleGL = () => { if (locked) return; glOpen = !glOpen; if (!glOpen) { glEdit = false; glSelId = null; } render(); };
+window.glToggleCat = c => { if (locked) return; glCats.has(c) ? glCats.delete(c) : glCats.add(c); render(); };
 window.toggleGLEdit = () => { commitPending(); glEdit = !glEdit; glSelId = null; if (glEdit) glOpen = true; editRef = null; render(); };
 window.glSelect = id => { glSelId = glSelId === id ? null : id; render(); };
 /* move the checked Grocery List item one step up or down inside its folder */
@@ -559,8 +559,8 @@ window.glMove = async dir => {
   slots.forEach((k, j) => { g.items[k] = group[j]; });
   render(); await save();
 };
-window.mToggleCat = ci => { const c = MENU[ci][0]; menuCats.has(c) ? menuCats.delete(c) : menuCats.add(c); menuItemOpen = null; render(); };
-window.mToggleSub = (ci, si) => { const k = MENU[ci][0] + "|" + MENU[ci][1][si][0]; menuSubs.has(k) ? menuSubs.delete(k) : menuSubs.add(k); menuItemOpen = null; render(); };
+window.mToggleCat = ci => { if (locked) return; const c = MENU[ci][0]; menuCats.has(c) ? menuCats.delete(c) : menuCats.add(c); menuItemOpen = null; render(); };
+window.mToggleSub = (ci, si) => { if (locked) return; const k = MENU[ci][0] + "|" + MENU[ci][1][si][0]; menuSubs.has(k) ? menuSubs.delete(k) : menuSubs.add(k); menuItemOpen = null; render(); };
 window.mCheck = (ci, si, ni) => {
   const cat = MENU[ci][0], sub = MENU[ci][1][si][0], name = MENU[ci][1][si][1][ni], k = mKey(cat, sub, name);
   menuChecked.has(k) ? menuChecked.delete(k) : menuChecked.set(k, { name, category: cat });
