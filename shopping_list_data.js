@@ -275,14 +275,15 @@ function glBoxHtml(node) {
 
 /* the title row inside the container: the count on the left, the buttons on the right */
 function sectionHead(node, isRoot) {
-  const hasItems = allItems(node).length > 0;
   let btns = "";
   if (!locked) {
     btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;
-    btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
-    if (editMode) btns += `<button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button>`;
+    /* a folder with its own Grocery Menu / Grocery List edits inside those; every other page keeps Edit here */
+    if (!menuNode(node) && !glNode(node)) {
+      btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
+      if (editMode) btns += `<button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button>`;
+    }
   }
-  if (hasItems) btns += `<button class="pill-sm ${locked ? "on" : ""}" id="lockBtn" onclick="toggleLock()" aria-pressed="${locked}">${locked ? "Unlock" : "Lock"}</button>`;
   const text = countText(node.children.length, allItems(node).length) || "0 folders";
   return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>`;
 }
@@ -321,6 +322,11 @@ function render() {
   $("totalCost").classList.toggle("hidden", !hasCost);
   document.querySelector(".lists-row").classList.toggle("hidden", !hasCost);
   $("helpBtn").classList.toggle("hidden", !isRoot);
+  const lk = $("lockBtn");                       /* Lock sits on the title row, far right, only where there are items */
+  lk.classList.toggle("hidden", !shown.length);
+  lk.classList.toggle("on", locked);
+  lk.textContent = locked ? "Unlock" : "Lock";
+  lk.setAttribute("aria-pressed", locked);
   $("startHelp").classList.toggle("hidden", !isRoot);
   const done = shown.filter(i => i.checked).length;
   $("progressFill").style.width = (shown.length ? Math.round(done / shown.length * 100) : 0) + "%";
