@@ -259,14 +259,25 @@ function folderPick(k) {
 }
 
 function menuBoxHtml(node) {
-  const open = menuOpen;
   const btns = (editMode && !locked)
     ? `<button class="remove-btn" onclick="removeMenu()" aria-label="Remove the Grocery Menu">${X_SVG}</button>`
     : "";
-  const editB = locked || editMode ? "" : `<button class="pill-sm ${menuAddMode ? "on" : ""}" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit || menuAddMode ? `<button class="pill-sm" onclick="menuSaveMode()">Save</button>` : ""}`;
-  return `<div class="sec-box"><div class="sec-head">${folderPick(menuNode(node))}<button class="head-title" onclick="toggleMenu()" aria-expanded="${open}"><span class="group-title">Grocery Menu</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${editB}${btns}</div></div>
-    ${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${open ? menuBodyHtml() : ""}</div>`;
+  return `<div class="sec-box"><div class="sec-head">${folderPick(menuNode(node))}<button class="head-title" onclick="toggleMenu()"><span class="group-title">Grocery Menu</span><span class="chev" aria-hidden="true">›</span></button><div class="row-btns">${btns}</div></div></div>`;
 }
+
+/* the Grocery Menu's own page: Add + and Edit in the count bar, the subfolders below the rule */
+function menuPageCount() {
+  const on = !locked;
+  const btns = on ? `<button class="pill-sm ${menuAddMode ? "on" : ""}" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit || menuAddMode ? `<button class="pill-sm" onclick="menuSaveMode()">Save</button>` : ""}` : "";
+  const n = MENU.length;
+  return `<div class="sec-box"><div class="sec-head"><h2 class="group-title">${n} ${n === 1 ? "folder" : "folders"}</h2><div class="row-btns">${btns}</div></div></div>`;
+}
+function menuPageHtml() {
+  $("countBar").innerHTML = menuPageCount();
+  return `<div class="sec-box menu-page">${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${menuBodyHtml()}</div>`;
+}
+/* the store folder the Grocery Menu belongs to (its Grocery List lives there) */
+const menuStore = () => { const n = curNode(); return n.kind === "menu" ? nodeByPath(path.slice(0, -1)) : n; };
 
 function glBoxHtml(node) {
   const g = glNode(node);
@@ -295,6 +306,7 @@ function sectionHead(node, isRoot) {
 
 /* a folder's page: Grocery Menu and Grocery List (when it has them), then its own folders and items */
 function sectionsHtml(node, isRoot) {
+  if (node.kind === "menu") return menuPageHtml();
   const rk = regularKids(node);
   if (isRoot && !rk.length && !node.items.length && !plusOpen) { plusOpen = true; plusKind = "list"; }   // first folder: ask right away
   const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
@@ -493,7 +505,7 @@ window.mvSave = async function () {
 };
 
 /* ---------- Grocery Menu folder ---------- */
-window.toggleMenu = () => { if (locked) return; menuOpen = !menuOpen; if (!menuOpen) { menuEdit = false; menuAddMode = false; menuAdd = null; } menuItemOpen = null; menuMsg = ""; render(); };
+window.toggleMenu = () => { const m = menuNode(curNode()); if (!locked && m) go(path.concat([m.id])); };   // the Grocery Menu opens as its own page
 window.toggleMenuEdit = () => { menuEdit = !menuEdit; menuAddMode = false; menuAdd = null; menuRenameKey = null; if (menuEdit) menuOpen = true; menuItemOpen = null; render(); };
 /* Add +: the menu opens, asks for a new subfolder name, and every folder gets its own Add + */
 window.toggleMenuAdd = () => {
@@ -607,7 +619,7 @@ window.mSave = async (ci, si) => {
   const cat = MENU[ci][0], sub = MENU[ci][1][si][0];
   const picked = [...menuChecked.entries()].filter(([k]) => k.startsWith(cat + "|" + sub + "|"));
   if (!picked.length) { menuMsg = "Check the groceries you want in " + sub + ", then press Save."; render(); return; }
-  const node = curNode();
+  const node = menuStore();
   let g = glNode(node);
   if (!g) { g = newNode("Grocery List"); g.kind = "glist"; node.children.push(g); }
   let added = 0;
