@@ -54,17 +54,31 @@ export function servingOptions(name, cat, sub) {
 /* which Grocery Menu folder a typed name belongs to: { cat, sub, name } or null */
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const forms = w => { const f = [w]; if (w.endsWith("ies")) f.push(w.slice(0, -3) + "y"); if (w.endsWith("es")) f.push(w.slice(0, -2)); if (w.endsWith("s")) f.push(w.slice(0, -1)); return f; };
+const STOP = new Set(["and", "other", "the", "of", "a", "with"]);
+const wordsOf = n => String(n).toLowerCase().replace(/[(),]/g, " ").split(/\s+/).filter(w => w && !STOP.has(w));
+const keyForms = n => new Set(wordsOf(n).flatMap(w => forms(w)));
 export function findMenu(typed) {
   const t = String(typed || "").trim().toLowerCase();
   if (t.length < 3) return null;
   const all = [];
-  MENU.forEach(([cat, subs]) => subs.forEach(([sub, items]) => items.forEach(name => all.push({ cat, sub, name, low: name.toLowerCase() }))));
-  Object.entries(CUSTOM).forEach(([cat, subs]) => Object.entries(subs).forEach(([sub, items]) => items.forEach(name => all.push({ cat, sub, name, low: name.toLowerCase() }))));
-  const fs = forms(t);
-  let hit = all.find(m => fs.includes(m.low) || forms(m.low).includes(t));
+  const add = (cat, sub, name) => all.push({ cat, sub, name, low: name.toLowerCase(), keys: new Set([...keyForms(sub.split("/").pop()), ...keyForms(cat)]) });
+  MENU.forEach(([cat, subs]) => subs.forEach(([sub, items]) => items.forEach(name => add(cat, sub, name))));
+  Object.entries(CUSTOM).forEach(([cat, subs]) => Object.entries(subs).forEach(([sub, items]) => items.forEach(name => add(cat, sub, name))));
+  const fs = forms(t), tw = wordsOf(t), tset = new Set(tw.flatMap(w => forms(w)));
+  const RANK = ["Produce", "Dairy", "Meat and fish", "Bakery", "Deli", "Pantry", "Beverages", "Snacks", "Condiments and sauces", "Spices and baking", "Canned goods", "Frozen"];
+  const rk = m => { const k = RANK.indexOf(m.cat); return k < 0 ? 99 : k; };
+  /* 1. "white bread": the item (White) plus a word of the folder it sits in (bread) */
+  const whole = m => new RegExp("(?<![\\w-])" + esc(m.low) + "(?![\\w-])").test(t);
+  let hit = all.filter(m => m.low.length >= 3 && whole(m) && [...m.keys].some(k => tset.has(k))).sort((a, b) => b.low.length - a.low.length || rk(a) - rk(b))[0];
   if (hit) return hit;
+  /* 2. the name exactly, or just a folder's word ("milk", "bread"): food folders first, so butter is Dairy, not butter beans */
+  const exact = all.filter(m => fs.includes(m.low) || forms(m.low).includes(t)).map(m => [m, 0]);
+  const folders = all.filter(m => tw.length && tw.every(w => m.keys.has(w) || forms(w).some(f => m.keys.has(f)))).map(m => [{ cat: m.cat, sub: m.sub, name: typed }, 1]);
+  hit = exact.concat(folders).sort((a, b) => rk(a[0]) - rk(b[0]) || b[1] - a[1])[0];
+  if (hit) return hit[0];
+  /* 4. a word of the typed name inside a menu name, or the other way round */
   const words = fs.map(f => new RegExp("\\b" + esc(f) + "\\b"));
   hit = all.filter(m => words.some(r => r.test(m.low))).sort((a, b) => a.low.length - b.low.length)[0];
   if (hit) return hit;
-  return all.filter(m => m.low.length >= 4 && new RegExp("\\b" + esc(m.low) + "\\b").test(t)).sort((a, b) => b.low.length - a.low.length)[0] || null;
+  return all.filter(m => m.low.length >= 4 && whole(m)).sort((a, b) => b.low.length - a.low.length)[0] || null;
 }
