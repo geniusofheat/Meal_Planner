@@ -5,7 +5,7 @@
 import { auth, db } from './firebase_config.js';
 import { doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 import { loadRoot, saveRoot, newNode, newId, priceNumber, money, fmtPrice, waitForUser, ROOT_NAME } from './shopping_data.js';
-import { CATEGORY_ORDER, sortedMenu } from './grocery_menu_items.js';
+import { CATEGORY_ORDER, sortedMenu, fullName } from './grocery_menu_items.js';
 import { QTY_OPTIONS, servingOptions, findMenu, setCustomMenu } from './grocery_servings.js';
 
 let root = null;          // the whole tree
@@ -541,9 +541,10 @@ window.mSave = async (ci, si) => {
   let added = 0;
   picked.forEach(([k, { name, category }]) => {
     menuChecked.delete(k);
-    if (g.items.some(i => i.name.toLowerCase() === name.toLowerCase())) return;
+    const full = fullName(category, sub, name);            // the folder and the item together: White + Bread = "White bread"
+    if (g.items.some(i => i.name.toLowerCase() === full.toLowerCase())) return;
     const inf = menuInfo[name] || {};
-    g.items.unshift({ id: newId(), name, category, sub, checked: false, qty: inf.qty || "1", serving: inf.serving || "", price: fmtPrice(inf.price) });
+    g.items.unshift({ id: newId(), name: full, category, sub, checked: false, qty: inf.qty || "1", serving: inf.serving || "", price: fmtPrice(inf.price) });
     added++;
   });
   menuMsg = added + (added === 1 ? " item was" : " items were") + " added to the Grocery List.";
