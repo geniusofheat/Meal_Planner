@@ -149,8 +149,7 @@ function glItemsHtml(g) {
   }).join("")}</div>`;
 }
 
-function listsHtml(node) {
-  const kids = regularKids(node);
+function listsHtml(node, kids = regularKids(node)) {
   if (!kids.length) return "";
   const editing = editMode && !locked;
   return `<section class="node"><div class="rows">${kids.map(k => `
@@ -252,13 +251,20 @@ function menuBodyHtml() {
   }).join("")}</div>`;
 }
 
+/* the checkbox left of a folder bar while the page is in Edit */
+function folderPick(k) {
+  if (!editMode || locked || !k) return "";
+  const on = sel.has("f" + k.id);
+  return `<button class="check-btn sel-btn ${on ? "sel-on" : ""}" onclick="toggleSel('f${k.id}')" aria-pressed="${on}" aria-label="Select ${esc(k.name)} to move"><span class="box">${CHECK_SVG}</span></button>`;
+}
+
 function menuBoxHtml(node) {
   const open = menuOpen;
   const btns = (editMode && !locked)
     ? `<button class="remove-btn" onclick="removeMenu()" aria-label="Remove the Grocery Menu">${X_SVG}</button>`
     : "";
-  const editB = locked ? "" : `<button class="pill-sm ${menuAddMode ? "on" : ""}" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit || menuAddMode ? `<button class="pill-sm" onclick="menuSaveMode()">Save</button>` : ""}`;
-  return `<div class="sec-box"><div class="sec-head"><button class="head-title" onclick="toggleMenu()" aria-expanded="${open}"><span class="group-title">Grocery Menu</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${editB}${btns}</div></div>
+  const editB = locked || editMode ? "" : `<button class="pill-sm ${menuAddMode ? "on" : ""}" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit || menuAddMode ? `<button class="pill-sm" onclick="menuSaveMode()">Save</button>` : ""}`;
+  return `<div class="sec-box"><div class="sec-head">${folderPick(menuNode(node))}<button class="head-title" onclick="toggleMenu()" aria-expanded="${open}"><span class="group-title">Grocery Menu</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${editB}${btns}</div></div>
     ${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${open ? menuBodyHtml() : ""}</div>`;
 }
 
@@ -268,9 +274,9 @@ function glBoxHtml(node) {
   const n = g.items.length;
   const chk = g.items.filter(i => i.checked);
   const total = chk.reduce((t, i) => t + priceNumber(i.price) * qtyOf(i), 0);
-  const btns = locked ? "" : `<button class="pill-sm ${ed ? "on" : ""}" onclick="toggleGLEdit()">Edit</button>`;
+  const btns = locked || editMode ? "" : `<button class="pill-sm ${ed ? "on" : ""}" onclick="toggleGLEdit()">Edit</button>`;
   const bar = ed ? `<div class="mvbar"><button class="pill-sm" onclick="toggleGLEdit()">Done</button><span class="mv-gap"></span><button class="arrow-btn" onclick="glMove(-1)" ${glSelId ? "" : "disabled"} aria-label="Move up">▲</button><button class="arrow-btn" onclick="glMove(1)" ${glSelId ? "" : "disabled"} aria-label="Move down">▼</button></div>` : "";
-  return `<div class="sec-box"><div class="sec-head"><button class="head-title" onclick="toggleGL()" aria-expanded="${open}"><span class="group-title">Grocery List${n ? " - " + n + (n === 1 ? " item" : " items") : ""}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${btns}</div></div>
+  return `<div class="sec-box"><div class="sec-head">${folderPick(g)}<button class="head-title" onclick="toggleGL()" aria-expanded="${open}"><span class="group-title">Grocery List${n ? " - " + n + (n === 1 ? " item" : " items") : ""}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${btns}</div></div>
     ${open ? `${bar}<div class="gl-total">Total Cost ${money(total)}</div>${glItemsHtml(g)}` : ""}</div>`;
 }
 
@@ -278,28 +284,31 @@ function glBoxHtml(node) {
 function sectionHead(node, isRoot) {
   let btns = "";
   if (!locked) {
-    btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;
-    /* a folder with its own Grocery Menu / Grocery List edits inside those; every other page keeps Edit here */
-    if (!menuNode(node) && !glNode(node)) {
-      btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">${editMode ? "Done" : "Edit"}</button>`;
-      if (editMode) btns += `<button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button>`;
-    }
+    if (!editMode) btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;   // in Edit, only the active button shows
+    btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">Edit</button>`;
   }
   const text = countText(node.children.length, allItems(node).length) || "0 folders";
-  return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>`;
+  const hasSel = selFolderIds().size > 0;
+  const bar = editMode && !locked ? `<div class="mvbar"><button class="pill-sm" onclick="toggleEdit()">Save</button><button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? "" : "disabled"} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? "" : "disabled"} aria-label="Move folder down">▼</button></div>` : "";
+  return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>${bar}`;
 }
 
 /* a folder's page: Grocery Menu and Grocery List (when it has them), then its own folders and items */
 function sectionsHtml(node, isRoot) {
-  let html = "";
   const rk = regularKids(node);
   if (isRoot && !rk.length && !node.items.length && !plusOpen) { plusOpen = true; plusKind = "list"; }   // first folder: ask right away
   const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
-  /* the count bar (and the setup question) sits above the rule; everything else goes below it */
+  /* the count bar (the Edit move row and the setup question) sits above the rule; the folders go below it, in their saved order */
   $("countBar").innerHTML = `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
-  if (menuNode(node)) html += menuBoxHtml(node);
-  if (glNode(node)) html += glBoxHtml(node);
-  if (rk.length || node.items.length) html += `<div class="sec-box">${listsHtml(node)}${itemsHtml(node)}</div>`;
+  let html = "", run = [];
+  const flush = () => { if (run.length) { html += `<div class="sec-box">${listsHtml(node, run)}</div>`; run = []; } };
+  node.children.forEach(c => {
+    if (c.kind === "menu") { flush(); html += menuBoxHtml(node); }
+    else if (c.kind === "glist") { flush(); html += glBoxHtml(node); }
+    else run.push(c);
+  });
+  if (node.items.length) html += `<div class="sec-box">${run.length ? listsHtml(node, run) : ""}${itemsHtml(node)}</div>`;
+  else flush();
   return html;
 }
 
@@ -321,7 +330,7 @@ function render() {
   document.querySelector(".lists-row").classList.toggle("hidden", !hasCost);
   $("helpBtn").classList.toggle("hidden", !isRoot);
   const lk = $("lockBtn");                       /* Lock sits on the title row, far right, only where there are items */
-  lk.classList.toggle("hidden", !shown.length);
+  lk.classList.toggle("hidden", !shown.length || editMode);
   lk.classList.toggle("on", locked);
   lk.textContent = locked ? "Unlock" : "Lock";
   lk.setAttribute("aria-pressed", locked);
@@ -389,7 +398,10 @@ window.plusConfirm = async function () {
   const name = ($("plusName") || {}).value ? $("plusName").value.trim() : "";
   if (!name) return;
   const node = curNode();
-  if (plusKind === "list") node.children.unshift(newNode(name));
+  if (plusKind === "list") {
+    const at = node.children.findIndex(c => !c.kind);
+    node.children.splice(at < 0 ? node.children.length : at, 0, newNode(name));
+  }
   else {
     const m = findMenu(name), g = glNode(node);      // the Grocery Menu folder names are the source of truth
     (g ? g.items : node.items).unshift({ id: newId(), name, category: m ? m.cat : "", sub: m ? m.sub : "", checked: false, qty: $("plusQty").value || "1", serving: $("plusServing").value || "", price: fmtPrice($("plusPrice").value) });
@@ -467,7 +479,7 @@ window.mvCancel = () => { mv = null; $("moveOverlay").style.display = "none"; };
 window.mvSave = async function () {
   const dest = nodeByPath(mv.path), src = curNode();
   const items = allItems(src).filter(i => sel.has("i" + i.id));
-  const folders = src.children.filter(c => sel.has("f" + c.id));
+  const folders = src.children.filter(c => sel.has("f" + c.id) && !c.kind);
   if (dest === src) { mv.msg = "Pick a different folder."; paintMove(); return; }
   if (items.length && dest === root) { mv.msg = "Items go inside a folder. Open a folder first."; paintMove(); return; }
   itemArrays(src).forEach(a => { for (let k = a.length - 1; k >= 0; k--) if (items.includes(a[k])) a.splice(k, 1); });
@@ -621,7 +633,16 @@ window.removeMenu = async () => {
 };
 
 /* ---------- Edit / Lock ---------- */
-window.toggleEdit = () => { commitPending(); editMode = !editMode; sel = new Set(); editRef = null; render(); };
+window.toggleEdit = () => { commitPending(); editMode = !editMode; sel = new Set(); editRef = null; if (editMode) { menuEdit = false; menuAddMode = false; menuAdd = null; glEdit = false; glSelId = null; plusOpen = false; plusKind = null; } render(); };
+/* the arrows: move the checked folders one step up or down */
+window.fMove = async dir => {
+  const c = curNode().children, S = selFolderIds();
+  if (!S.size) return;
+  const swap = (i, j) => { const t = c[i]; c[i] = c[j]; c[j] = t; };
+  if (dir < 0) { for (let i = 1; i < c.length; i++) if (S.has(c[i].id) && !S.has(c[i - 1].id)) swap(i, i - 1); }
+  else { for (let i = c.length - 2; i >= 0; i--) if (S.has(c[i].id) && !S.has(c[i + 1].id)) swap(i, i + 1); }
+  render(); await save();
+};
 window.toggleLock = () => { commitPending(); locked = !locked; if (locked) { editMode = false; menuEdit = false; menuAddMode = false; menuAdd = null; glEdit = false; glSelId = null; plusOpen = false; plusKind = null; } editRef = null; render(); };
 
 /* first tap on an underlined word only shows the box (no keyboard); tapping the box brings up the keyboard */
