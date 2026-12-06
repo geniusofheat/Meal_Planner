@@ -6,6 +6,8 @@
 import { sortedMenu } from './grocery_menu_items.js';
 
 const MENU = sortedMenu();
+let CUSTOM = {};
+export const setCustomMenu = c => { CUSTOM = c || {}; };
 export const QTY_OPTIONS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
 
 const DEFAULT = ["1 each", "1 lb", "1 package", "1 box", "1 bag", "1 bottle", "1 can", "1 jar"];
@@ -57,6 +59,7 @@ export function findMenu(typed) {
   if (t.length < 3) return null;
   const all = [];
   MENU.forEach(([cat, subs]) => subs.forEach(([sub, items]) => items.forEach(name => all.push({ cat, sub, name, low: name.toLowerCase() }))));
+  Object.entries(CUSTOM).forEach(([cat, subs]) => Object.entries(subs).forEach(([sub, items]) => items.forEach(name => all.push({ cat, sub, name, low: name.toLowerCase() }))));
   const fs = forms(t);
   let hit = all.find(m => fs.includes(m.low) || forms(m.low).includes(t));
   if (hit) return hit;

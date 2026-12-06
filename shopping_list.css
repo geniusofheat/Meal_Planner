@@ -347,3 +347,7 @@ h1 .dotted { font: inherit; }
 .sec-box .gl-body .rows { margin-left: 0; }
 .sec-head .row-btns { flex-wrap: nowrap; }
 .sec-box .sec-head { column-gap: 6px; }
+.cat-head { padding-right: 8px; }
+.cat-head .cat-row { flex: 1; width: auto; }
+.menu-card .setup-in { margin: 6px 0 10px; }
+.cat-head .cat-row > span:first-child { text-align: left; }
