@@ -28,7 +28,8 @@ let menuItemOpen = null;  // menu item whose serving / price form is showing
 let menuInfo = {};        // saved serving size / price per menu item: { Eggs: { serving, price } }
 let menuMsg = "";
 let MENU = sortedMenu();
-let menuEdit = false;     // the Grocery Menu's own Edit mode (Add + beside each folder)
+let menuEdit = false;     // the Grocery Menu's Edit mode: delete (x) and rename only
+let menuAddMode = false;  // the Grocery Menu's Add + mode: a new subfolder, and Add + beside each folder
 let menuAdd = null;       // the add question showing in the menu: { cat, sub|null }
 let menuRenames = {};     // built-in menu items you renamed: { "Bakery|Bread|White": "Rye" }
 let menuHidden = [];      // built-in menu items you deleted: ["Bakery|Bread|Naan"]
@@ -232,19 +233,19 @@ function menuSubHtml(ci, path) {
   const kids = subs.map(([n], k) => [n, k]).filter(([n]) => n.startsWith(path + "/") && !n.slice(path.length + 1).includes("/"));
   const title = path.split("/").pop();
   return `<div class="sub-cat">
-    <div class="sub-head"><button class="sub-row-btn" onclick="mToggleSub(${ci},${si})" aria-expanded="${sopen}"><span>${esc(title)}</span><span class="cat-mark">${sopen ? "[–]" : "[+]"}</span></button>${menuEdit ? `<button class="pill-sm" onclick="mAddTap(${ci},${si})" aria-label="Add to ${esc(title)}">Add +</button>` : ""}${sopen ? `<button class="pill-sm" id="msave-${ci}-${si}" onclick="mSave(${ci},${si})">${subChecked(cat, path) ? "Save (" + subChecked(cat, path) + ")" : "Save"}</button>` : ""}</div>
+    <div class="sub-head"><button class="sub-row-btn" onclick="mToggleSub(${ci},${si})" aria-expanded="${sopen}"><span>${esc(title)}</span><span class="cat-mark">${sopen ? "[–]" : "[+]"}</span></button>${menuAddMode ? `<button class="pill-sm" onclick="mAddTap(${ci},${si})" aria-label="Add to ${esc(title)}">Add +</button>` : ""}${sopen ? `<button class="pill-sm" id="msave-${ci}-${si}" onclick="mSave(${ci},${si})">${subChecked(cat, path) ? "Save (" + subChecked(cat, path) + ")" : "Save"}</button>` : ""}</div>
     ${menuAdd && menuAdd.cat === cat && menuAdd.sub === path ? menuSetupHtml() : ""}
     ${sopen ? menuItemsHtml(cat, path, items, ci) + kids.map(([n]) => menuSubHtml(ci, n)).join("") : ""}
   </div>`;
 }
 
 function menuBodyHtml() {
-  return `<div class="menu-card">${MENU.map(([cat, subs], ci) => {
+  return `<div class="menu-card">${menuAddMode && menuAdd && menuAdd.cat === null ? menuSetupHtml() : ""}${MENU.map(([cat, subs], ci) => {
     const open = menuCats.has(cat);
     const direct = subs.find(x => x[0] === "");            // items added straight into the category
     const top = subs.filter(([n]) => n && !n.includes("/")).map(([n]) => n);
     return `<div class="menu-cat">
-      <div class="sub-head cat-head"><button class="cat-row" onclick="mToggleCat(${ci})" aria-expanded="${open}"><span>${esc(cat)}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button>${menuEdit ? `<button class="pill-sm" onclick="mAddTap(${ci},-1)" aria-label="Add to ${esc(cat)}">Add +</button>` : ""}${open && direct ? `<button class="pill-sm" id="msave-${ci}-${subs.indexOf(direct)}" onclick="mSave(${ci},${subs.indexOf(direct)})">${subChecked(cat, "") ? "Save (" + subChecked(cat, "") + ")" : "Save"}</button>` : ""}</div>
+      <div class="sub-head cat-head"><button class="cat-row" onclick="mToggleCat(${ci})" aria-expanded="${open}"><span>${esc(cat)}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button>${menuAddMode ? `<button class="pill-sm" onclick="mAddTap(${ci},-1)" aria-label="Add to ${esc(cat)}">Add +</button>` : ""}${open && direct ? `<button class="pill-sm" id="msave-${ci}-${subs.indexOf(direct)}" onclick="mSave(${ci},${subs.indexOf(direct)})">${subChecked(cat, "") ? "Save (" + subChecked(cat, "") + ")" : "Save"}</button>` : ""}</div>
       ${menuAdd && menuAdd.cat === cat && menuAdd.sub === null ? menuSetupHtml() : ""}
       ${open ? (direct ? menuItemsHtml(cat, "", direct[1], ci) : "") + top.map(n => menuSubHtml(ci, n)).join("") : ""}
     </div>`;
@@ -256,7 +257,7 @@ function menuBoxHtml(node) {
   const btns = (editMode && !locked)
     ? `<button class="remove-btn" onclick="removeMenu()" aria-label="Remove the Grocery Menu">${X_SVG}</button>`
     : "";
-  const editB = locked ? "" : `<button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit ? `<button class="pill-sm" onclick="toggleMenuEdit()">Save</button>` : ""}`;
+  const editB = locked ? "" : `<button class="pill-sm ${menuAddMode ? "on" : ""}" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm ${menuEdit ? "on" : ""}" onclick="toggleMenuEdit()">Edit</button>${menuEdit || menuAddMode ? `<button class="pill-sm" onclick="menuSaveMode()">Save</button>` : ""}`;
   return `<div class="sec-box"><div class="sec-head"><button class="head-title" onclick="toggleMenu()" aria-expanded="${open}"><span class="group-title">Grocery Menu</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${editB}${btns}</div></div>
     ${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${open ? menuBodyHtml() : ""}</div>`;
 }
@@ -350,7 +351,7 @@ function renderCrumbs() {
 }
 
 /* ---------- navigation ---------- */
-function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
+function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuAddMode = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
 window.openList = id => { if (!locked) go(path.concat([id])); };
 window.openPath = k => go(path.slice(0, k));
 
@@ -480,8 +481,16 @@ window.mvSave = async function () {
 };
 
 /* ---------- Grocery Menu folder ---------- */
-window.toggleMenu = () => { if (locked) return; menuOpen = !menuOpen; if (!menuOpen) { menuEdit = false; menuAdd = null; } menuItemOpen = null; menuMsg = ""; render(); };
-window.toggleMenuEdit = () => { menuEdit = !menuEdit; menuAdd = null; menuRenameKey = null; if (menuEdit) menuOpen = true; menuItemOpen = null; render(); };
+window.toggleMenu = () => { if (locked) return; menuOpen = !menuOpen; if (!menuOpen) { menuEdit = false; menuAddMode = false; menuAdd = null; } menuItemOpen = null; menuMsg = ""; render(); };
+window.toggleMenuEdit = () => { menuEdit = !menuEdit; menuAddMode = false; menuAdd = null; menuRenameKey = null; if (menuEdit) menuOpen = true; menuItemOpen = null; render(); };
+/* Add +: the menu opens, asks for a new subfolder name, and every folder gets its own Add + */
+window.toggleMenuAdd = () => {
+  menuAddMode = !menuAddMode; menuEdit = false; menuRenameKey = null; menuItemOpen = null;
+  menuAdd = menuAddMode ? { cat: null, sub: null, kind: "folder" } : null;
+  if (menuAddMode) menuOpen = true;
+  render();
+};
+window.menuSaveMode = () => { menuEdit = false; menuAddMode = false; menuAdd = null; menuRenameKey = null; render(); };
 window.mAddTap = (ci, si) => {
   menuAdd = { cat: MENU[ci][0], sub: si < 0 ? null : MENU[ci][1][si][0], kind: null };
   menuCats.add(MENU[ci][0]); menuItemOpen = null; render();
@@ -522,11 +531,17 @@ window.mDelete = async (ci, si, ni) => {
 };
 document.addEventListener("focusout", e => { if (e.target.id === "mrName") mRenameApply(); });
 document.addEventListener("keydown", e => { if (e.target.id === "mrName") { if (e.key === "Enter") { e.preventDefault(); e.target.blur(); } if (e.key === "Escape") { menuRenameKey = null; render(); } } });
-window.mAddCancel = () => { menuAdd = null; render(); };
+window.mAddCancel = () => { if (menuAdd && menuAdd.cat === null) menuAddMode = false; menuAdd = menuAddMode && !(menuAdd && menuAdd.cat === null) ? { cat: null, sub: null, kind: "folder" } : null; render(); };
 window.mAddConfirm = async () => {
   const name = ($("maName") || {}).value ? $("maName").value.trim().replace(/[\/|]/g, "-") : "";
   if (!name || !menuAdd || !menuAdd.kind) return;
   const { cat, sub, kind } = menuAdd;
+  if (cat === null) {                                    // a new subfolder of the Grocery Menu itself
+    menuCustom[name] = menuCustom[name] || {};
+    menuCats.add(name);
+    setCustomMenu(menuCustom, menuHidden); MENU = buildMenu();
+    menuAdd = { cat: null, sub: null, kind: "folder" }; render(); await saveMenuDoc(); return;
+  }
   const c = menuCustom[cat] = menuCustom[cat] || {};
   if (kind === "folder") {
     const path = sub ? sub + "/" + name : name;
@@ -538,7 +553,7 @@ window.mAddConfirm = async () => {
     if (sub) menuSubs.add(cat + "|" + sub);
   }
   setCustomMenu(menuCustom, menuHidden); MENU = buildMenu();
-  menuAdd = null; render(); await saveMenuDoc();
+  menuAdd = menuAddMode ? { cat: null, sub: null, kind: "folder" } : null; render(); await saveMenuDoc();
 };
 window.toggleGL = () => { if (locked) return; glOpen = !glOpen; if (!glOpen) { glEdit = false; glSelId = null; } render(); };
 window.glToggleCat = c => { if (locked) return; glCats.has(c) ? glCats.delete(c) : glCats.add(c); render(); };
@@ -607,7 +622,7 @@ window.removeMenu = async () => {
 
 /* ---------- Edit / Lock ---------- */
 window.toggleEdit = () => { commitPending(); editMode = !editMode; sel = new Set(); editRef = null; render(); };
-window.toggleLock = () => { commitPending(); locked = !locked; if (locked) { editMode = false; menuEdit = false; menuAdd = null; glEdit = false; glSelId = null; plusOpen = false; plusKind = null; } editRef = null; render(); };
+window.toggleLock = () => { commitPending(); locked = !locked; if (locked) { editMode = false; menuEdit = false; menuAddMode = false; menuAdd = null; glEdit = false; glSelId = null; plusOpen = false; plusKind = null; } editRef = null; render(); };
 
 /* first tap on an underlined word only shows the box (no keyboard); tapping the box brings up the keyboard */
 function apply(inp) {
