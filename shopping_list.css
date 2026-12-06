@@ -354,3 +354,7 @@ h1 .dotted { font: inherit; }
 .opt-edit { border-bottom: 1.5px dotted var(--muted); border-radius: 0; padding-bottom: 1px; }
 .opt-row .mr-name { height: 40px; font-size: 16px; flex: 1; min-width: 0; }
 .title-line #lockBtn { margin-left: auto; }
+/* spacing: 10px between folders, 20px under the count bar */
+#grocery-list { gap: 0; }
+#grocery-list > .sec-box { margin-bottom: 10px; }
+#grocery-list > .sec-box:first-child:not(:last-child) { margin-bottom: 20px; }
