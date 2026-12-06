@@ -43,12 +43,21 @@ const BY_CAT = {
   "Beverages": ["1 bottle", "1 can", "1 liter", "1 gallon"]
 };
 
-/* the common serving sizes for one item (bread: 1 loaf or 8 buns, soda: 2 liter or 12 oz, meat: lb) */
+/* the unit only (the Quantity box holds the number): loaf, bun, can, lb, oz, liter ... */
+const LIQUID = ["ml", "liter", "fl oz", "pint", "quart", "gallon"];
+const MASS = ["g", "kg", "oz", "lb"];
+const LIQUID_FOLDERS = ["Beverages", "Dairy|Milk and cream", "Pantry|Oils and shortening", "Condiments and sauces|Dressings and vinegar", "Condiments and sauces|Sauces", "Canned goods|Soups and broths"];
+const unitOf = o => o.replace(/^(half\s+)?[\d./]+\s*/i, "").replace(/^half\s+/i, "").replace(/^(?:fl oz|oz|lb|ml|liter)\s+(\w+)$/i, "$1").trim();
 export function servingOptions(name, cat, sub) {
   const n = String(name || "").toLowerCase();
-  if (/\bbread\b|\bloaf\b/.test(n)) return BY_SUB["Bakery|Bread"];
-  if (/\bbuns?\b|\brolls?\b|\bbagels?\b|\btortillas?\b|english muffin/.test(n)) return BY_SUB["Bakery|Buns and rolls"];
-  return BY_SUB[cat + "|" + sub] || BY_CAT[cat] || DEFAULT;
+  let base;
+  if (/\bbread\b|\bloaf\b/.test(n)) base = BY_SUB["Bakery|Bread"];
+  else if (/\bbuns?\b|\brolls?\b|\bbagels?\b|\btortillas?\b|english muffin/.test(n)) base = BY_SUB["Bakery|Buns and rolls"];
+  else base = BY_SUB[cat + "|" + sub] || BY_CAT[cat] || DEFAULT;
+  const liquid = LIQUID_FOLDERS.some(f => (cat + "|" + sub).startsWith(f));
+  const out = [];
+  base.map(unitOf).concat(liquid ? LIQUID : MASS).forEach(u => { if (u && !out.includes(u)) out.push(u); });
+  return out;
 }
 
 /* which Grocery Menu folder a typed name belongs to: { cat, sub, name } or null */
