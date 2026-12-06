@@ -7,7 +7,8 @@ import { sortedMenu } from './grocery_menu_items.js';
 
 const MENU = sortedMenu();
 let CUSTOM = {};
-export const setCustomMenu = c => { CUSTOM = c || {}; };
+let HIDDEN = [];
+export const setCustomMenu = (c, hidden) => { CUSTOM = c || {}; HIDDEN = hidden || []; };
 export const QTY_OPTIONS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
 
 const DEFAULT = ["1 each", "1 lb", "1 package", "1 box", "1 bag", "1 bottle", "1 can", "1 jar"];
@@ -71,7 +72,7 @@ export function findMenu(typed) {
   if (t.length < 3) return null;
   const all = [];
   const add = (cat, sub, name) => all.push({ cat, sub, name, low: name.toLowerCase(), keys: new Set([...keyForms(sub.split("/").pop()), ...keyForms(cat)]) });
-  MENU.forEach(([cat, subs]) => subs.forEach(([sub, items]) => items.forEach(name => add(cat, sub, name))));
+  MENU.forEach(([cat, subs]) => subs.forEach(([sub, items]) => items.filter(n => !HIDDEN.includes(cat + "|" + sub + "|" + n)).forEach(name => add(cat, sub, name))));
   Object.entries(CUSTOM).forEach(([cat, subs]) => Object.entries(subs).forEach(([sub, items]) => items.forEach(name => add(cat, sub, name))));
   const fs = forms(t), tw = wordsOf(t), tset = new Set(tw.flatMap(w => forms(w)));
   const RANK = ["Produce", "Dairy", "Meat and fish", "Bakery", "Deli", "Pantry", "Beverages", "Snacks", "Condiments and sauces", "Spices and baking", "Canned goods", "Frozen"];
