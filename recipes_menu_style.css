@@ -59,3 +59,7 @@ main, main.main { overflow: hidden; }
 
 .step-item.titled { display: block; }
 .step-title { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+
+/* help button sits on the title line, far right */
+.title-line { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.title-line .page-title, .title-line .ta-title { margin:0; }
