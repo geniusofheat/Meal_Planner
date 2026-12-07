@@ -3,7 +3,7 @@
 // Auto-updating: always fetches fresh files, cache is backup only
 // ============================================================
 
-const CACHE_NAME = 'Meal_Planner-v247';
+const CACHE_NAME = 'Meal_Planner-v249';
 
 const FILES_TO_CACHE = [
   'index.html',
@@ -53,6 +53,7 @@ const FILES_TO_CACHE = [
   'notepad_stylesheet.css',
   'notepad_sync.js',
   'notepad_list.js',
+  'recipes_folders.js',
   'notepad_list.css',
   'favorite_recipes.html',
   'favorite_recipes.js',

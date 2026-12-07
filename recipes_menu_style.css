@@ -63,3 +63,15 @@ main, main.main { overflow: hidden; }
 /* help button sits on the title line, far right */
 .title-line { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .title-line .page-title, .title-line .ta-title { margin:0; }
+
+/* crumbs line (same as the Shopping List) */
+#slCrumbs .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 13px; margin: 8px 4px 4px; color: var(--muted); }
+#slCrumbs .crumbs button { background: none; border: 0; padding: 2px 0; font: inherit; color: var(--ink); text-decoration: underline; cursor: pointer; }
+#slCrumbs .crumbs .here { font-weight: 600; color: var(--ink); }
+#slCrumbs { margin-bottom:4px; }
+#slCrumbs .hidden { display:none; }
+#slPage .empty-note { padding:14px; color:var(--muted); }
+/* folder pages sit on the page itself (no outer box); the recipe card keeps its box */
+main.main:has(#recipe-editor-view[style*="none"]) { background: transparent !important; border: 0; border-radius: 0; padding: 0; overflow: visible; }
+#slPage { margin-top: 20px; }
+.title-line .page-title { padding: 0; }

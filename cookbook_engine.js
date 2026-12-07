@@ -84,198 +84,7 @@ function set_header_title(text) {
 
 // ── SECTION 3: LEVEL 1 — COOKBOOK TOOLS (fixed, preloaded) ─────
 
-function redraw_list() {
-  const list = document.getElementById('notes-list');
-  if (!list) return;
-
-  // The Cookbook page opens straight onto the recipe categories — the
-  // tool list (Favorites, Meal Planner, ...) lives on the Tools page.
-  const sorted_categories = [...CATEGORIES].sort((a, b) => a.label.localeCompare(b.label));
-
-  let html = '<ol class="notes-ol">';
-  sorted_categories.forEach((cat) => {
-    const is_open = expanded_categories.has(cat.id);
-    html += `
-      <li class="note-list-item">
-        <div class="row-content">
-          <span class="note-list-title" onclick="toggle_category_cb('${cat.id}')">${cat.icon} ${cat.label}</span>
-        </div>
-      </li>
-    `;
-    if (is_open) {
-      html += `<li class="sub-content-row">${render_subcats(cat.id)}</li>`;
-    }
-  });
-  html += '</ol>';
-  list.innerHTML = html;
-}
-window.redraw_list = redraw_list;
-
-function toggle_tool(id) {
-  if (expanded_tools.has(id)) expanded_tools.delete(id);
-  else expanded_tools.add(id);
-  redraw_list();
-}
-window.toggle_tool = toggle_tool;
-
-function render_tool_content(id) {
-  if (id === 'recipes') return render_recipes_tool();
-  if (id === 'favorites') {
-    return '<div class="notepad-placeholder">Favorites isn\'t built yet — this is a placeholder until that page\'s content is ready.</div>';
-  }
-  if (id === 'meal-planner') {
-    return '<div class="notepad-placeholder">Meal Planner isn\'t built yet — this is a placeholder until that page\'s content is ready.</div>';
-  }
-  if (id === 'recipe-creator') return render_recipe_creator_form();
-  if (id === 'my-recipes') return render_my_recipes_tool();
-  return '';
-}
-
-
-// ── SECTION 4: LEVEL 2 — CATEGORIES (under the Recipes tool) ───
-
-function render_recipes_tool() {
-  return `
-    <div class="notepad-row">
-      <span onclick="startVoice()" style="cursor:pointer;">🎤</span>
-      <input class="text-input" type="text" id="search_input" placeholder="Search the menu here..." onkeydown="search_on_enter(event)" autocomplete="off">
-      <span onclick="search_cookbook()" style="cursor:pointer;">🔍</span>
-    </div>
-    ${render_categories_list()}
-  `;
-}
-
-function render_categories_list() {
-  const sorted_categories = [...CATEGORIES].sort((a, b) => a.label.localeCompare(b.label));
-  let html = '<ul class="note-items-list">';
-  sorted_categories.forEach((cat) => {
-    const is_open = expanded_categories.has(cat.id);
-    html += `
-      <li class="note-item-row">
-        <div class="row-content">
-          <span class="note-list-title" onclick="toggle_category_cb('${cat.id}')">${cat.icon} ${cat.label}</span>
-        </div>
-      </li>
-    `;
-    if (is_open) {
-      html += `<li class="sub-content-row">${render_subcats(cat.id)}</li>`;
-    }
-  });
-  html += '</ul>';
-  return html;
-}
-
-function toggle_category_cb(cat_id) {
-  if (expanded_categories.has(cat_id)) expanded_categories.delete(cat_id);
-  else expanded_categories.add(cat_id);
-  redraw_list();
-}
-window.toggle_category_cb = toggle_category_cb;
-
-
-// ── SECTION 5: LEVEL 3 — SUBCATEGORIES ──────────────────────────
-
-function toggle_subcat(cat_id, key) {
-  if (open_subcat[cat_id] === key) delete open_subcat[cat_id];
-  else open_subcat[cat_id] = key;
-  redraw_list();
-}
-window.toggle_subcat = toggle_subcat;
-
-function toggle_subsub(cat_id, sub_idx, key) {
-  const k = cat_id + ':' + sub_idx;
-  if (open_subsub[k] === key) delete open_subsub[k];
-  else open_subsub[k] = key;
-  redraw_list();
-}
-window.toggle_subsub = toggle_subsub;
-
-// Third level: a subcategory that holds its own subcategories
-// (Meats > Seafood > Shrimp). Each one then lists its recipes.
-function render_subsubcats(cat_id, sub_idx, sub) {
-  const items = (sub.subcategories || [])
-    .map((s2, original_idx) => ({ s2, original_idx }))
-    .sort((a, b) => a.s2.name.localeCompare(b.s2.name));
-  const open_key = open_subsub[cat_id + ':' + sub_idx];
-  let html = '<ul class="sub-list level-3">';
-  items.forEach(({ s2, original_idx }) => {
-    html += `
-      <li class="note-item-row">
-        <div class="row-content">
-          <span class="note-list-title" onclick="toggle_subsub('${cat_id}', ${sub_idx}, ${original_idx})">${s2.name}</span>
-        </div>
-      </li>
-    `;
-    if (open_key === original_idx) {
-      html += `<li>${render_recipe_titles(cat_id, sub_idx, s2.recipes || [], original_idx)}</li>`;
-    }
-  });
-  html += '</ul>';
-  return html;
-}
-
-function render_subcats(cat_id) {
-  const subcats_raw = (typeof cookbook_data !== 'undefined' && cookbook_data[cat_id]) ? cookbook_data[cat_id] : [];
-  const subcats = subcats_raw
-    .map((sub, original_idx) => ({ sub, original_idx }))
-    .sort((a, b) => a.sub.name.localeCompare(b.sub.name));
-  const open_key = open_subcat[cat_id];
-
-  // A category whose only subcategory repeats the category's own title
-  // (Breads & Grains, Pickles & Preserves, Side Dishes): skip that extra
-  // level and list the recipes straight away.
-  const cat_def = CATEGORIES.find((c) => c.id === cat_id);
-  if (cat_def && subcats.length === 1 && !subcats[0].sub.subcategories &&
-      subcats[0].sub.name.trim().toLowerCase() === cat_def.label.trim().toLowerCase()) {
-    return render_recipe_titles(cat_id, subcats[0].original_idx, subcats[0].sub.recipes || []);
-  }
-
-  let html = '<ul class="sub-list level-2">';
-
-  if (subcats.length === 0) {
-    html += '<li class="notepad-placeholder">Coming soon.</li>';
-  } else {
-    subcats.forEach(({ sub, original_idx }) => {
-      html += `
-        <li class="note-item-row">
-          <div class="row-content">
-            <span class="note-list-title" onclick="toggle_subcat('${cat_id}', ${original_idx})">${sub.name}</span>
-          </div>
-        </li>
-      `;
-      if (open_key === original_idx) {
-        html += Array.isArray(sub.subcategories)
-          ? `<li>${render_subsubcats(cat_id, original_idx, sub)}</li>`
-          : `<li>${render_recipe_titles(cat_id, original_idx, sub.recipes || [])}</li>`;
-      }
-    });
-  }
-
-  html += '</ul>';
-  return html;
-}
-
-
-// ── SECTION 6: LEVEL 4 — RECIPE TITLES (leaf — opens full view) ─
-
-function render_recipe_titles(cat_id, sub_idx, recipes, sub2_idx) {
-  const has_sub2 = (sub2_idx !== undefined && sub2_idx !== null);
-  const sorted = recipes
-    .map((r, original_ri) => ({ r, original_ri }))
-    .sort((a, b) => a.r.name.localeCompare(b.r.name));
-  let html = `<ul class="sub-list ${has_sub2 ? 'level-4' : 'level-3'}">`;
-  sorted.forEach(({ r, original_ri }) => {
-    html += `
-      <li class="note-item-row">
-        <div class="row-content">
-          <span class="note-list-title" onclick="open_recipe_view_by_lookup('${cat_id}', ${sub_idx}, ${original_ri}, ${has_sub2 ? sub2_idx : 'null'})">${r.name}</span>
-        </div>
-      </li>
-    `;
-  });
-  html += '</ul>';
-  return html;
-}
+// (the folder pages are built in recipes_folders.js)
 
 // ── SECTION 7: RECIPE FULL VIEW (replaces the list, like Notepad's note editor) ──
 
@@ -377,32 +186,6 @@ function adjust_batches(delta) {
 }
 window.adjust_batches = adjust_batches;
 
-function back_to_list() {
-  document.getElementById('recipe-editor-view').style.display = 'none';
-  document.getElementById('notes-list-view').style.display = 'block';
-  set_header_title('Recipes Menu');
-  hide_back_btn();
-  const desc = document.getElementById('mainPageDescription');
-  if (desc) desc.style.display = '';
-  const srow = document.getElementById('search-row');
-  if (srow) srow.style.display = '';
-  window.scrollTo(0, engine_list_scroll);   // return to the spot in the list
-}
-window.back_to_list = back_to_list;
-
-// Toolbar Back button (always visible above the container):
-//   recipe open  -> back to the list you were viewing
-//   list showing -> back to the Full Version Tools page
-function toolbar_back() {
-  const recipe_view = document.getElementById('recipe-editor-view');
-  if (recipe_view && recipe_view.style.display !== 'none') {
-    back_to_list();
-  } else {
-    window.location.href = 'meal_planner_full.html';
-  }
-}
-window.toolbar_back = toolbar_back;
-
 function show_back_btn() {
   const btn = document.getElementById('headerBackBtn');
   if (btn) btn.style.display = 'inline-flex';
@@ -460,51 +243,6 @@ window.open_plan_popup_cb = open_plan_popup_cb;
 
 
 // ── SECTION 8: SEARCH ───────────────────────────────────────────
-
-function search_cookbook() {
-  const input = document.getElementById('search_input');
-  const q = input ? input.value.trim().toLowerCase() : '';
-  if (q.length < 2) return;
-
-  let found = null;
-  Object.keys(cookbook_data).some((cat_id) => {
-    const cat = cookbook_data[cat_id];
-    if (!cat) return false;
-    return cat.some((subcat, sub_idx) => {
-      if (Array.isArray(subcat.subcategories)) {
-        return subcat.subcategories.some((s2, sub2_idx) =>
-          (s2.recipes || []).some((recipe) => {
-            if (recipe.name.toLowerCase().indexOf(q) !== -1) {
-              found = { cat_id, sub_idx, sub2_idx };
-              return true;
-            }
-            return false;
-          }));
-      }
-      return (subcat.recipes || []).some((recipe) => {
-        if (recipe.name.toLowerCase().indexOf(q) !== -1) {
-          found = { cat_id, sub_idx };
-          return true;
-        }
-        return false;
-      });
-    });
-  });
-
-  if (found) {
-    expanded_tools.add('recipes');
-    expanded_categories.add(found.cat_id);
-    open_subcat[found.cat_id] = found.sub_idx;
-    if (found.sub2_idx !== undefined) open_subsub[found.cat_id + ':' + found.sub_idx] = found.sub2_idx;
-    redraw_list();
-  }
-}
-window.search_cookbook = search_cookbook;
-
-function search_on_enter(e) {
-  if (e.key === 'Enter') search_cookbook();
-}
-window.search_on_enter = search_on_enter;
 
 function startVoice() {
   const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -685,12 +423,11 @@ window.open_my_recipe_view = open_my_recipe_view;
 
 const HELP_CONTENT_MAIN = `
   <p>All the recipes we provide are researched and verified by proven chef inspired ingredients and preparation instructions.</p>
-  <p>The free version of cookbook allows you to view the items in the menu but only allows access to one recipe card until you subscribe to the full version.</p>
-  <p>Browse the menu sections below or use the search bar to search for specific recipes or ingredients.</p>
   <ul class="help-list">
-    <li>Tap a title to open or close it — titles are tappable throughout the list.</li>
-    <li>The [ + ] beside Recipes lets you add your own recipe — it's saved to My Recipes.</li>
-    <li>Recipe Creator saves a recipe straight to your favorites instead of a specific category.</li>
+    <li>Tap a folder to open it on its own page.</li>
+    <li>Tap a recipe title to open the recipe card.</li>
+    <li>Use the Back button to go up one folder, or the folder names at the top.</li>
+    <li>Use the search bar to find a recipe by name.</li>
   </ul>
 `;
 
