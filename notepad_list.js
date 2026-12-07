@@ -90,9 +90,7 @@
 
   function addKinds(node, isRoot) {
     if (isRoot) return ['list'];
-    if (node.items.length && !node.children.length) return ['item'];
-    if (node.children.length) return ['list'];
-    return ['list', 'item'];
+    return node.children.length ? ['list'] : ['item'];   // inside a folder, Add makes the folder you tap to write in
   }
   function setupHtml(node, isRoot) {
     const auto = isRoot && !node.children.length;
