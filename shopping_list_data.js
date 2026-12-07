@@ -335,7 +335,7 @@ function sectionsHtml(node, isRoot) {
   const flush = () => { if (run.length) { html += `<div class="sec-box">${listsHtml(node, run)}</div>`; run = []; } };
   node.children.forEach(c => {
     if (c.kind === "menu") { flush(); html += menuBoxHtml(node); }
-    else if (c.kind === "glist") { flush(); html += glBoxHtml(node); }
+    else if (isGL(c)) { flush(); html += glBoxHtml(node); }   // any folder named Grocery List, however it was made
     else run.push(c);
   });
   if (node.items.length) html += `<div class="sec-box">${run.length ? listsHtml(node, run) : ""}${itemsHtml(node)}</div>`;
