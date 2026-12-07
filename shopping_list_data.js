@@ -307,7 +307,7 @@ function glBoxHtml(node) {
   const btns = locked || editMode ? "" : `<button class="pill-sm ${ed ? "on" : ""}" onclick="toggleGLEdit()">Edit</button>`;
   const bar = ed ? `<div class="mvbar"><button class="pill-sm" onclick="toggleGLEdit()">Done</button><span class="mv-gap"></span><button class="arrow-btn" onclick="glMove(-1)" ${glSelId ? "" : "disabled"} aria-label="Move up">▲</button><button class="arrow-btn" onclick="glMove(1)" ${glSelId ? "" : "disabled"} aria-label="Move down">▼</button></div>` : "";
   return `<div class="sec-box"><div class="sec-head">${folderPick(g)}<button class="head-title" onclick="toggleGL()" aria-expanded="${open}"><span class="group-title">Grocery List${n ? " - " + n + (n === 1 ? " item" : " items") : ""}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${btns}</div></div>
-    ${open ? `<p class="gl-desc">The grocery list can receive items from the grocery menu or you can add items by pressing the add + button.</p>${bar}<div class="gl-total">Total Cost ${money(total)}</div>${glItemsHtml(g)}` : ""}</div>`;
+    ${open ? `<p class="gl-desc">You can add items to the grocery list by selecting them in the grocery menu or filling out the information in the box below.</p>${bar}<div class="gl-total">Total Cost ${money(total)}</div>${glItemsHtml(g)}` : ""}</div>`;
 }
 
 /* the title row inside the container: the count on the left, the buttons on the right */

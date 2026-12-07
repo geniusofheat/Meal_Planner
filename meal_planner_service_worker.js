@@ -3,7 +3,7 @@
 // Auto-updating: always fetches fresh files, cache is backup only
 // ============================================================
 
-const CACHE_NAME = 'Meal_Planner-v240';
+const CACHE_NAME = 'Meal_Planner-v241';
 
 const FILES_TO_CACHE = [
   'index.html',
