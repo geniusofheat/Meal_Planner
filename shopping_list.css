@@ -379,3 +379,4 @@ h1 .dotted { font: inherit; }
 .rename-row .mark-btn { background: none; border: 0; color: var(--muted); font: 13px 'Roboto Mono', monospace; padding: 10px 6px; }
 .cat-head .rename-row { width: auto; }
 .gl-desc { margin: 0; padding: 10px 14px; font-size: 15px; line-height: 1.45; color: var(--muted); border-bottom: 1px solid var(--line); }
+.gl-add { padding: 10px 14px 12px; border-bottom: 1px solid var(--line); } .gl-add .gl-desc { padding: 0 0 10px; border: 0; } .gl-add-in { display: flex; align-items: center; gap: 8px; }

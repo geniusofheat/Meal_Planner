@@ -20,6 +20,7 @@ let sel = new Set();      // checked in Edit mode, ready to move: "f12" (folder)
 let menuOpen = false;     // the Grocery Menu folder is expanded
 let glOpen = false;       // the Grocery List folder is expanded (everything starts collapsed)
 const glCats = new Set(); // Grocery List subfolders that are expanded
+let glAdd = false;        // the Grocery List's Add + card (description, name box, Save)
 let glEdit = false;       // the Grocery List's own Edit mode (x beside items, move row)
 let glSelId = null;       // the one Grocery List item checked to move up or down
 const menuCats = new Set(), menuSubs = new Set();
@@ -304,10 +305,11 @@ function glBoxHtml(node) {
   const n = g.items.length;
   const chk = g.items.filter(i => i.checked);
   const total = chk.reduce((t, i) => t + priceNumber(i.price) * qtyOf(i), 0);
-  const btns = locked || editMode ? "" : `<button class="pill-sm ${ed ? "on" : ""}" onclick="toggleGLEdit()">Edit</button>`;
+  const btns = locked || editMode ? "" : (ed ? "" : `<button class="pill-sm ${glAdd ? "on" : ""}" onclick="toggleGLAdd()" aria-label="Add">Add +</button>`) + `<button class="pill-sm ${ed ? "on" : ""}" onclick="toggleGLEdit()">Edit</button>`;
+  const add = glAdd && !locked && !ed ? `<div class="gl-add"><p class="gl-desc">You can add items to the grocery list by selecting them in the grocery menu or filling out the information in the box below.</p><div class="step-input gl-add-in"><input id="glName" class="text-input" aria-label="Name of your item"><button class="btn-dark" onclick="glAddSave()">Save</button><button class="remove-btn" onclick="toggleGLAdd()" aria-label="Cancel">${X_SVG}</button></div></div>` : "";
   const bar = ed ? `<div class="mvbar"><button class="pill-sm" onclick="toggleGLEdit()">Done</button><span class="mv-gap"></span><button class="arrow-btn" onclick="glMove(-1)" ${glSelId ? "" : "disabled"} aria-label="Move up">▲</button><button class="arrow-btn" onclick="glMove(1)" ${glSelId ? "" : "disabled"} aria-label="Move down">▼</button></div>` : "";
   return `<div class="sec-box"><div class="sec-head">${folderPick(g)}<button class="head-title" onclick="toggleGL()" aria-expanded="${open}"><span class="group-title">Grocery List${n ? " - " + n + (n === 1 ? " item" : " items") : ""}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${btns}</div></div>
-    ${open ? `<p class="gl-desc">You can add items to the grocery list by selecting them in the grocery menu or filling out the information in the box below.</p>${bar}<div class="gl-total">Total Cost ${money(total)}</div>${glItemsHtml(g)}` : ""}</div>`;
+    ${open ? `${add}${bar}<div class="gl-total">Total Cost ${money(total)}</div>${glItemsHtml(g)}` : ""}</div>`;
 }
 
 /* the title row inside the container: the count on the left, the buttons on the right */
@@ -395,7 +397,7 @@ function renderCrumbs() {
 }
 
 /* ---------- navigation ---------- */
-function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuTools = false; menuAddMode = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuOpenOrder = []; menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
+function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glAdd = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuTools = false; menuAddMode = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuOpenOrder = []; menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
 window.openList = id => { if (!locked) go(path.concat([id])); };
 window.openPath = k => go(path.slice(0, k));
 
@@ -445,6 +447,7 @@ window.plusConfirm = async function () {
   render();
   await save();
 };
+document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.id === "glName") { e.preventDefault(); window.glAddSave(); } });
 document.addEventListener("keydown", e => {
   if (e.key === "Enter" && e.target.closest && e.target.closest(".setup-card") && e.target.tagName === "INPUT") { e.preventDefault(); e.target.id === "maName" ? window.mAddConfirm() : window.plusConfirm(); }
 });
@@ -636,9 +639,18 @@ window.mAddConfirm = async () => {
   setCustomMenu(menuCustom, menuHidden); MENU = buildMenu();
   menuAddMode = false; menuAdd = null; render(); await saveMenuDoc();
 };
-window.toggleGL = () => { if (locked) return; glOpen = !glOpen; if (!glOpen) { glEdit = false; glSelId = null; } render(); };
+window.toggleGL = () => { if (locked) return; glOpen = !glOpen; if (!glOpen) { glAdd = false; glEdit = false; glSelId = null; } render(); };
 window.glToggleCat = c => { if (locked) return; glCats.has(c) ? glCats.delete(c) : glCats.add(c); render(); };
-window.toggleGLEdit = () => { commitPending(); glEdit = !glEdit; glSelId = null; if (glEdit) glOpen = true; editRef = null; render(); };
+window.toggleGLAdd = () => { if (locked) return; glAdd = !glAdd; if (glAdd) { glOpen = true; glEdit = false; glSelId = null; } render(); const i = $("glName"); if (i) i.focus(); };
+window.glAddSave = async () => {
+  const inp = $("glName"), name = inp ? inp.value.trim() : "";
+  if (!name) { if (inp) inp.focus(); return; }
+  const g = glNode(curNode()); if (!g) return;
+  const m = findMenu(name);      // the Grocery Menu folder names are the source of truth
+  g.items.unshift({ id: newId(), name, category: m ? m.cat : "", sub: m ? m.sub : "", checked: false, qty: "1", serving: "", price: "" });
+  glAdd = false; render(); await save();
+};
+window.toggleGLEdit = () => { commitPending(); glAdd = false; glEdit = !glEdit; glSelId = null; if (glEdit) glOpen = true; editRef = null; render(); };
 window.glSelect = id => { glSelId = glSelId === id ? null : id; render(); };
 /* move the checked Grocery List item one step up or down inside its folder */
 window.glMove = async dir => {
