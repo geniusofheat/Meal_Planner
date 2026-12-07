@@ -6,7 +6,8 @@
    ============================================================ */
 (function () {
   let path = [];   // [cat_id, sub_idx, sub2_idx] — how deep the page is
-  let lastRecipePath = null;
+  let addOpen = false, addKind = null;
+  const X_SVG = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>';
 
   const $ = (id) => document.getElementById(id);
   const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -24,18 +25,17 @@
   const infoOf = (folders, recipes) => [folders ? word(folders, 'folder', 'folders') : '', recipes ? word(recipes, 'recipe', 'recipes') : ''].filter(Boolean).join(' - ') || 'Empty';
 
   /* what the current page shows: { title, folders:[{name,path,info}], recipes:[{name,args}] } */
-  function pageFor(p) {
+  function builtPage(p) {
     if (!p.length) {
       return {
         title: 'Recipes Menu',
         folders: [...CATEGORIES].sort((a, b) => a.label.localeCompare(b.label)).map((c) => {
           const subs = data()[c.id] || [];
-          let info = '';
+          let nf = 0, nr = 0;
           if (subs.length) {
-            if (isFlat(c.id)) info = infoOf(0, (subs[0].recipes || []).length);
-            else info = infoOf(subs.length, 0);
+            if (isFlat(c.id)) { nr = (subs[0].recipes || []).length; } else nf = subs.length;
           }
-          return { name: c.label, path: [c.id], info };
+          return { name: c.label, path: [c.id], nf, nr };
         }),
         recipes: []
       };
@@ -45,19 +45,39 @@
       if (isFlat(cat_id)) return { title: cat.label, folders: [], recipes: (subs[0].recipes || []).map((r, i) => ({ name: r.name, args: [cat_id, 0, i, null] })).sort(byName) };
       return {
         title: cat.label,
-        folders: subs.map((s, i) => ({ name: s.name, path: [cat_id, i], info: Array.isArray(s.subcategories) ? infoOf(s.subcategories.length, 0) : infoOf(0, (s.recipes || []).length) })).sort(byName),
+        folders: subs.map((s, i) => ({ name: s.name, path: [cat_id, i], nf: Array.isArray(s.subcategories) ? s.subcategories.length : 0, nr: Array.isArray(s.subcategories) ? 0 : (s.recipes || []).length })).sort(byName),
         recipes: []
       };
     }
     const sub = subs[p[1]] || { name: '', recipes: [] };
     if (p.length === 2) {
       if (Array.isArray(sub.subcategories)) {
-        return { title: sub.name, folders: sub.subcategories.map((s2, j) => ({ name: s2.name, path: [cat_id, p[1], j], info: infoOf(0, (s2.recipes || []).length) })).sort(byName), recipes: [] };
+        return { title: sub.name, folders: sub.subcategories.map((s2, j) => ({ name: s2.name, path: [cat_id, p[1], j], nf: 0, nr: (s2.recipes || []).length })).sort(byName), recipes: [] };
       }
       return { title: sub.name, folders: [], recipes: (sub.recipes || []).map((r, i) => ({ name: r.name, args: [cat_id, p[1], i, null] })).sort(byName) };
     }
     const s2 = (sub.subcategories || [])[p[2]] || { name: '', recipes: [] };
     return { title: s2.name, folders: [], recipes: (s2.recipes || []).map((r, i) => ({ name: r.name, args: [cat_id, p[1], i, p[2]] })).sort(byName) };
+  }
+
+  /* the page = the built-in folders and recipes plus what the user added */
+  function pageFor(p) {
+    const M = window.MenuCustom, d = M.load(), key = M.keyOfPath(p);
+    let pg;
+    if (p.length && M.isCustom(p[p.length - 1])) {
+      const f = d.folders.find((x) => 'c' + x.id === p[p.length - 1]);
+      pg = { title: f ? f.name : '', folders: [], recipes: [] };
+    } else pg = builtPage(p);
+    d.folders.filter((f) => f.parent === key).forEach((f) => pg.folders.push({ name: f.name, path: p.concat(['c' + f.id]), nf: 0, nr: 0 }));
+    pg.folders.forEach((f) => {
+      const k = M.keyOfPath(f.path);
+      f.info = infoOf((f.nf || 0) + d.folders.filter((x) => x.parent === k).length, (f.nr || 0) + d.recipes.filter((x) => x.folder === k).length);
+    });
+    pg.folders.sort(byName);
+    d.recipes.forEach((x, i) => { if (x.folder === key) pg.recipes.push({ name: x.recipe.name, custom: i }); });
+    pg.recipes.sort(byName);
+    pg.key = key;
+    return pg;
   }
 
   /* the crumbs line: Recipes Menu › Meats › Seafood */
@@ -78,7 +98,8 @@
     const desc = $('mainPageDescription'); if (desc) desc.style.display = isRoot ? '' : 'none';
     const c = $('crumbs'); c.classList.toggle('hidden', isRoot); c.innerHTML = isRoot ? '' : crumbsHtml();
     const n = pg.folders.length;
-    $('countBar').innerHTML = `<div class="sec-box"><div class="sec-head"><h2 class="group-title">${word(n, 'folder', 'folders')}</h2></div></div>`;
+    $('countBar').innerHTML = `<div class="sec-box"><div class="sec-head"><h2 class="group-title">${word(n, 'folder', 'folders')}</h2><div class="row-btns"><button class="pill-sm ${addOpen ? 'on' : ''}" onclick="rfAddTap()" aria-label="Add">Add +</button></div></div>${addOpen ? `<div class="setup-in">${addHtml()}</div>` : ''}</div>`;
+    if (addOpen && addKind === 'folder') { const i = $('rfName'); if (i) i.focus(); }
     let html = '';
     if (n) {
       html += `<div class="sec-box"><section class="node"><div class="rows">${pg.folders.map((f) => `
@@ -86,7 +107,7 @@
     }
     if (pg.recipes.length) {
       html += `<div class="sec-box"><section class="node"><div class="rows">${pg.recipes.map((r) => `
-        <div class="row sub-row"><button class="sub-open" onclick="rfOpen(${r.args.map((a) => JSON.stringify(a)).join(',').replace(/"/g, "'")})"><span class="row-name">${esc(r.name)}</span><span class="chev" aria-hidden="true">›</span></button></div>`).join('')}</div></section></div>`;
+        <div class="row sub-row"><button class="sub-open" onclick="${r.custom !== undefined ? 'rfOpenCustom(' + r.custom + ')' : 'rfOpen(' + r.args.map((a) => JSON.stringify(a)).join(',').replace(/"/g, "'") + ')'}"><span class="row-name">${esc(r.name)}</span><span class="chev" aria-hidden="true">›</span></button></div>`).join('')}</div></section></div>`;
     }
     if (!n && !pg.recipes.length) html = `<div class="sec-box"><p class="empty-note">${isRoot ? 'Loading the menu...' : 'Coming soon.'}</p></div>`;
     list.innerHTML = html;
@@ -94,11 +115,37 @@
 
   /* a folder tapped (an array path) or a crumb tapped (a number = how many levels to keep) */
   window.rfGo = function (target) {
+    addOpen = false; addKind = null;
     path = Array.isArray(target) ? target : path.slice(0, target);
     window.redraw_list();
     window.scrollTo(0, 0);
   };
   window.rfOpen = function (cat_id, sub_idx, ri, sub2_idx) { open_recipe_view_by_lookup(cat_id, sub_idx, ri, sub2_idx); };
+
+  /* ---------- Add + : Folder or Recipe ---------- */
+  function addHtml() {
+    const cancel = `<button class="remove-btn" onclick="rfAddCancel()" aria-label="Cancel">${X_SVG}</button>`;
+    if (!addKind) {
+      return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card"><p class="step-t">Please choose what you would like to add.</p>
+        <div class="step-btns"><button class="pill-sm" onclick="rfAddPick('folder')">Folder</button><button class="pill-sm" onclick="rfAddPick('recipe')">Recipe</button>${cancel}</div></div>`;
+    }
+    return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card"><p class="step-t">Please type a name for your new folder and press save.</p>
+      <div class="step-input"><input id="rfName" class="text-input" aria-label="Name of your folder"><button class="btn-dark" onclick="rfAddSave()">Save</button>${cancel}</div></div>`;
+  }
+  window.rfAddTap = () => { addOpen = !addOpen; addKind = null; window.redraw_list(); };
+  window.rfAddCancel = () => { addOpen = false; addKind = null; window.redraw_list(); };
+  window.rfAddPick = (k) => {
+    if (k === 'recipe') { window.location.href = 'my_recipes.html?from=menu&folder=' + encodeURIComponent(window.MenuCustom.keyOfPath(path)); return; }
+    addKind = k; window.redraw_list();
+  };
+  window.rfAddSave = () => {
+    const i = $('rfName'), name = i ? i.value.trim() : '';
+    if (!name) { if (i) i.focus(); return; }
+    window.MenuCustom.addFolder(window.MenuCustom.keyOfPath(path), name);
+    addOpen = false; addKind = null; window.redraw_list();
+  };
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'rfName') { e.preventDefault(); window.rfAddSave(); } });
+  window.rfOpenCustom = (i) => { const x = window.MenuCustom.load().recipes[i]; if (x) open_recipe_view(x.recipe, '', pageFor(path).title); };
 
   window.back_to_list = function () {
     $('recipe-editor-view').style.display = 'none';

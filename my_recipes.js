@@ -60,14 +60,27 @@
       return;
     }
 
+    // which Recipes Menu folder it goes under (optional): "beef" -> Meats > Beef
+    var typedFolder = $('r_folder').value.trim(), target = null;
+    if (typedFolder) {
+      target = (presetKey && typedFolder.toLowerCase() === presetName.toLowerCase())
+        ? { key: presetKey, trail: presetTrail } : window.MenuCustom.findFolder(typedFolder);
+      if (!target) {
+        msg.className = 'msg err';
+        msg.textContent = 'I could not find a folder called "' + typedFolder + '". Type the name of a folder in the Recipes Menu, like Meats or Beef.';
+        return;
+      }
+    }
+
     var steps = prep.split(/\n+/).map(function (s) { return s.trim(); }).filter(Boolean);
     favs.push({ name: name, catName: 'My Recipes', servings: servings, ingredients: ingredients, steps: steps, prep: '', notes: notes });
     try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch (e) {
       msg.className = 'msg err'; msg.textContent = 'Could not save the recipe on this device.'; return;
     }
 
+    if (target) window.MenuCustom.addRecipe(target.key, { name: name, servings: servings, ingredients: ingredients, steps: steps, prep: '', notes: notes });
     msg.className = 'msg';
-    msg.textContent = 'Recipe saved to your favorites!';
+    msg.textContent = target ? 'Recipe saved to your favorites and added to the Recipes Menu under ' + target.trail + '.' : 'Recipe saved to your favorites!';
 
     // A day was chosen in the Meal Planner: offer to plan this recipe on it
     try {
@@ -90,4 +103,14 @@
   };
 
   $('r_ingredients').appendChild(ingredientRow());
+
+  // opened from Add + in a Recipes Menu folder: start with that folder's name in the box
+  var presetKey = '', presetName = '', presetTrail = '';
+  var q = new URLSearchParams(location.search);
+  if (q.get('folder')) {
+    window.load_cookbook_json().then(function () {
+      var f = window.MenuCustom.allFolders().find(function (x) { return x.key === q.get('folder'); });
+      if (f) { presetKey = f.key; presetName = f.name; presetTrail = f.trail; $('r_folder').value = f.name; }
+    });
+  }
 })();

@@ -27,6 +27,9 @@
   <div class="label">Recipe name</div>
   <input class="field" id="r_name" placeholder="Recipe name" autocomplete="off">
 
+  <div class="label">Which folder should this recipe go under?</div>
+  <input class="field" id="r_folder" placeholder="For example: Beef, Desserts, Salads" autocomplete="off">
+
   <div class="label">Servings</div>
   <input class="field" id="r_servings" placeholder="Serving size (e.g. Serves 4)" autocomplete="off">
 
@@ -62,7 +65,9 @@
   } catch (e) {}
 })();
 </script>
-<script src="my_recipes.js?v=3"></script>
+<script src="cookbook_json.js?v=6"></script>
+<script src="menu_custom.js?v=1"></script>
+<script src="my_recipes.js?v=4"></script>
 <script>if('serviceWorker' in navigator){ navigator.serviceWorker.register('meal_planner_service_worker.js'); }</script>
 </body>
 </html>
