@@ -50,10 +50,10 @@
   const countText = (f, n) => {
     const parts = [];
     if (f) parts.push(f + (f === 1 ? ' folder' : ' folders'));
-    if (n) parts.push(n + (n === 1 ? ' note' : ' notes'));
+    if (n) parts.push(n + (n === 1 ? ' folder' : ' folders'));
     return parts.join(' - ');
   };
-  const rowCount = (k) => countText((k.children || []).length, (k.items || []).length) || 'Empty';
+  const rowCount = (k) => countText((k.children || []).length + (k.items || []).length, 0) || 'Empty';
 
   function editBtn(kind, id, value, label, cls) {
     if (editRef && editRef.kind === kind && editRef.id === id) {
@@ -69,7 +69,7 @@
       <div class="row sub-row">
         ${ed
           ? `<button class="check-btn sel-btn ${sel.has('n' + n.id) ? 'sel-on' : ''}" onclick="toggleSel('n${n.id}')" aria-pressed="${sel.has('n' + n.id)}" aria-label="Select ${esc(n.title)} to move"><span class="box">${CHECK_SVG}</span></button>
-             <div class="sub-name">${editBtn('note', n.id, n.title, 'Note title', '')}</div>
+             <div class="sub-name">${editBtn('note', n.id, n.title, 'Folder title', '')}</div>
              <button class="remove-btn" onclick="removeNote('${n.id}')" aria-label="Remove ${esc(n.title)}">${X_SVG}</button>`
           : `<button class="sub-open" onclick="openNoteRow('${n.id}')"><span class="row-name">${esc(n.title)}</span><span class="chev" aria-hidden="true">›</span></button>`}
       </div>`).join('')}</div></section>`;
@@ -98,12 +98,12 @@
     const auto = isRoot && !node.children.length;
     const cancel = auto ? '' : `<button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button>`;
     if (!plusKind) {
-      const label = { list: 'Folder', item: 'Note' };
+      const label = { list: 'Folder', item: 'Notes folder' };
       return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
         <p class="step-t">What would you like to add?</p>
         <div class="step-btns">${addKinds(node, isRoot).map((k) => `<button class="pill-sm" onclick="plusPick('${k}')">${label[k]}</button>`).join('')}${cancel}</div></div>`;
     }
-    const word = plusKind === 'item' ? 'note' : 'folder';
+    const word = 'folder';
     return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
       <p class="step-t">Please type a name for your new ${word} and press save.</p>
       <div class="step-input"><input id="plusName" class="text-input" aria-label="Name of your ${word}">
@@ -118,7 +118,7 @@
       if (!editMode) btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;
       btns += `<button class="pill-sm ${editMode ? 'on' : ''}" id="editBtn" onclick="toggleEdit()">Edit</button>`;
     }
-    const text = node.items.length ? countText(0, node.items.length) : (countText(node.children.length, 0) || '0 folders');   // a folder of notes counts its notes
+    const text = countText(node.children.length + node.items.length, 0) || '0 folders';   // every title bar is a folder
     const hasSel = selFolderIds().size > 0;
     const bar = editMode && !locked ? `<div class="mvbar"><button class="pill-sm" onclick="toggleEdit()">Save</button><button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? ' (' + sel.size + ')' : ''}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder down">▼</button></div>` : '';
     return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>${bar}`;
@@ -247,7 +247,7 @@
   };
   window.removeNote = (id) => {
     const n = curNode(), k = n.items.find((x) => x.id === id);
-    if (!k || !confirm('Remove the note "' + k.title + '"?')) return;
+    if (!k || !confirm('Remove the folder "' + k.title + '" and the notes inside it?')) return;
     n.items.splice(n.items.indexOf(k), 1);
     stamp(n);
     renderList(); save();
@@ -268,7 +268,7 @@
   };
 
   window.openMove = () => {
-    if (!sel.size) { alert('Check the folders or notes you want to move first.'); return; }
+    if (!sel.size) { alert('Check the folders you want to move first.'); return; }
     mv = { path: [], msg: '' }; paintMove(); $('moveOverlay').style.display = 'flex';
   };
   function paintMove() {
@@ -291,9 +291,9 @@
     const moveNotes = src.items.filter((i) => sel.has('n' + i.id));
     const moveFolders = src.children.filter((c) => sel.has('f' + c.id));
     if (dest === src) { mv.msg = 'Pick a different folder.'; paintMove(); return; }
-    if (moveNotes.length && !mv.path.length) { mv.msg = 'Notes go inside a folder. Open a folder first.'; paintMove(); return; }
-    if (moveNotes.length && kids(dest).length) { mv.msg = 'That folder holds folders. Pick one for notes, or an empty one.'; paintMove(); return; }
-    if (moveFolders.length && dest.items.length) { mv.msg = 'That folder holds notes. Pick one for folders, or an empty one.'; paintMove(); return; }
+    if (moveNotes.length && !mv.path.length) { mv.msg = 'Pick a folder to put them in. Open a folder first.'; paintMove(); return; }
+    if (moveNotes.length && kids(dest).length) { mv.msg = 'Pick a different folder.'; paintMove(); return; }
+    if (moveFolders.length && dest.items.length) { mv.msg = 'Pick a different folder.'; paintMove(); return; }
     /* a folder cannot go inside itself */
     const inside = (f, target) => f === target || (f.children || []).some((c) => inside(c, target));
     if (moveFolders.some((f) => inside(f, dest))) { mv.msg = 'A folder cannot go inside itself.'; paintMove(); return; }
