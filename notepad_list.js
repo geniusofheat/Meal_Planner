@@ -118,7 +118,7 @@
       if (!editMode) btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;
       btns += `<button class="pill-sm ${editMode ? 'on' : ''}" id="editBtn" onclick="toggleEdit()">Edit</button>`;
     }
-    const text = countText(node.children.length, 0) || '0 folders';
+    const text = node.items.length ? countText(0, node.items.length) : (countText(node.children.length, 0) || '0 folders');   // a folder of notes counts its notes
     const hasSel = selFolderIds().size > 0;
     const bar = editMode && !locked ? `<div class="mvbar"><button class="pill-sm" onclick="toggleEdit()">Save</button><button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? ' (' + sel.size + ')' : ''}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder down">▼</button></div>` : '';
     return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>${bar}`;
