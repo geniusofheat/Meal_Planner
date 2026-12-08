@@ -115,7 +115,7 @@
     const total = node.children.length + node.items.length;
     const text = (isRoot || node.children.length) ? word(total, 'folder', 'folders') : word(total, 'note', 'notes');
     const hasSel = selFolderIds().size > 0;
-    const editBtns = editMode && !locked ? `<button class="pill-sm blue ${mv ? '' : 'act'}" id="saveBtn" onclick="toggleEdit()">Save</button><button class="pill-sm blue ${mv ? 'act' : ''}" id="moveBtn" onclick="openMove()">Move${sel.size ? ' (' + sel.size + ')' : ''}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder down">▼</button>` : null;
+    const editBtns = editMode && !locked ? `<button class="pill-sm blue ${mv ? '' : 'act'}" id="editSaveBtn" onclick="toggleEdit()">Save</button><button class="pill-sm blue ${mv ? 'act' : ''}" id="moveBtn" onclick="openMove()">Move${sel.size ? ' (' + sel.size + ')' : ''}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder down">▼</button>` : null;
     return `<div class="sec-head count-head"><h2 class="group-title">${text}</h2><div class="row-btns">${editBtns || btns}</div></div>`;
   }
 
@@ -284,7 +284,7 @@
   window.mvOpen = (id) => { mv.path.push(id); mv.msg = ''; paintMove(); };
   window.mvUp = () => { mv.path.pop(); mv.msg = ''; paintMove(); };
   window.mvCancel = () => { mv = null; $('moveOverlay').style.display = 'none'; setMoveActive(false); };
-function setMoveActive(on) { const m = document.getElementById('moveBtn'), v = document.getElementById('saveBtn'); if (m) m.classList.toggle('act', on); if (v) v.classList.toggle('act', !on); }
+function setMoveActive(on) { const m = document.getElementById('moveBtn'), v = document.getElementById("editSaveBtn"); if (m) m.classList.toggle('act', on); if (v) v.classList.toggle('act', !on); }
   window.mvSave = () => {
     const dest = nodeByPath(mv.path), src = curNode();
     const moveNotes = src.items.filter((i) => sel.has('n' + i.id));
