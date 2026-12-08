@@ -329,7 +329,6 @@ function sectionHead(node, isRoot) {
 function sectionsHtml(node, isRoot) {
   if (node.kind === "menu") return menuPageHtml();
   const rk = regularKids(node);
-  if (isRoot && !rk.length && !node.items.length && !plusOpen) { plusOpen = true; plusKind = "list"; }   // first folder: ask right away
   const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
   /* the count bar (the Edit move row and the setup question) sits above the rule; the folders go below it, in their saved order */
   $("countBar").innerHTML = `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
