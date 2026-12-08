@@ -39,3 +39,8 @@
 .pill-sm.lock-btn.is-locked, #slPage .pill-sm.lock-btn.is-locked { background: #d23b3b !important; border-color: #d23b3b !important; }
 .pill-sm.lock-btn.hidden, #slPage .pill-sm.lock-btn.hidden { display: none; }
 .lock-btn .lock-ic { display: block; }
+
+/* every dark button / dark display is blue now */
+.mode-btn.active, .orange-btn, .orange-btn-44, .add-btn, .add-meal-btn, .add-event-btn, .pill.dark, .btn-dark, .pill-outline.on, .pill-sm.on:not(.lock-btn), .tab-btn.active, .switch.on, #sign-out-btn, .lcd, .lcd.clock,
+#slPage .pill-outline.on, #slPage .btn-dark, #slPage .pill-sm.on:not(.lock-btn), #slPage .tab-btn.active { background: #1d6fd8 !important; border-color: #1d6fd8 !important; color: #fff !important; }
+.lcd.done { color: #fff !important; }
