@@ -19,3 +19,6 @@
 
 /* edit mode: the active button (Save, or Move while moving) is plain blue */
 .pill-sm.blue.act, #slPage .pill-sm.blue.act { background: #1d6fd8; color: #fff; border-color: #1d6fd8; }
+
+/* arrows while Move is active: blue, with a white inner border and a white triangle */
+.arrow-btn.blue.act, #slPage .arrow-btn.blue.act { background: #1d6fd8; color: #fff; border-color: #1d6fd8; box-shadow: inset 0 0 0 2px #fff; }
