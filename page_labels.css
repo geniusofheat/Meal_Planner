@@ -25,3 +25,8 @@
 
 /* Grocery List / Grocery Menu boxes: title row, rule, then the buttons */
 .head-top { display: flex; align-items: center; gap: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--line, #DDD6C8); min-width: 0; }
+
+/* help button on every tool: blue, one third smaller (46px -> 31px) */
+.help-btn, #slPage .help-btn { width: 31px !important; height: 31px !important; background: #1d6fd8 !important; border-color: #1d6fd8 !important; color: #fff !important; border-radius: 4px; }
+.help-btn .help-q, #slPage .help-btn .help-q { font-size: 12px !important; }
+.help-btn .help-word, #slPage .help-btn .help-word { font-size: 7px !important; }
