@@ -369,7 +369,7 @@ function render() {
   lk.textContent = locked ? "Unlock" : "Lock";
   lk.setAttribute("aria-pressed", locked);
   /* the description under the title: the main page's, or the Grocery Menu page's */
-  const MAIN_HELP = "The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then open the folder you created and tap the add button to create a note.";
+  const MAIN_HELP = "The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then open the folder you created and press the add button to add items to the list.";
   const MENU_HELP = "Browse the menu and put a check in the box beside the items you want to send to the grocery list. Then use the grocery list to check items off as you shop.";
   $("startHelpText").textContent = node.kind === "menu" ? MENU_HELP : MAIN_HELP;
   $("startHelp").classList.toggle("hidden", !isRoot && node.kind !== "menu");
