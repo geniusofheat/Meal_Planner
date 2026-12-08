@@ -80,3 +80,8 @@ main.main:has(#recipe-editor-view[style*="none"]) { background: transparent !imp
 #slPage .sec-head, .sec-box .sec-head { flex-wrap: wrap; }
 .sec-box .sec-head .group-title { flex: 1 1 auto; min-width: 0; }
 .sec-box .sec-head .row-btns { margin-left: auto; }
+
+/* search bar now sits inside the folder page, under the count bar */
+#slPage .search-row { margin: 12px 0 0; padding: 0 16px; border-radius: 16px; }
+#slPage .search-row .text-input { flex: 1; min-width: 0; border: 0 !important; box-shadow: none !important; background: transparent !important; padding: 0 !important; border-radius: 0; }
+#slPage #search_results:empty { display: none; }
