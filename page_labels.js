@@ -18,5 +18,5 @@ window.setLockBtn = function (btn, locked) {
   const shackle = locked ? 'M8 11V8a4 4 0 0 1 8 0v3' : 'M8 11V8a4 4 0 0 1 7.5-1.9';
   btn.classList.add('lock-btn');
   btn.classList.toggle('is-locked', !!locked);
-  btn.innerHTML = '<svg class="lock-ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + shackle + '"/><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/></svg><span>' + (locked ? 'Unlock' : 'Lock') + '</span>';
+  btn.innerHTML = '<svg class="lock-ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + shackle + '"/><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/></svg><span>' + (locked ? 'Locked' : 'Unlocked') + '</span>';
 };
