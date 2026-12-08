@@ -90,6 +90,23 @@
     return h;
   }
 
+  /* every recipe in the menu: built-in ones plus the ones the user added */
+  function totalRecipes() {
+    let t = 0;
+    CATEGORIES.forEach((c) => (data()[c.id] || []).forEach((s) => {
+      t += (s.recipes || []).length;
+      (s.subcategories || []).forEach((s2) => { t += (s2.recipes || []).length; });
+    }));
+    try { t += window.MenuCustom.load().recipes.length; } catch (e) {}
+    return t;
+  }
+  /* main page: folders and total recipes; folder pages: folders, or recipes on the last folder */
+  function countText(pg, isRoot) {
+    const n = pg.folders.length;
+    if (isRoot) return word(n, 'folder', 'folders') + ' - ' + word(totalRecipes(), 'recipe', 'recipes');
+    return n || !pg.recipes.length ? word(n, 'folder', 'folders') : word(pg.recipes.length, 'recipe', 'recipes');
+  }
+
   window.redraw_list = function () {
     const list = $('notes-list'); if (!list) return;
     const pg = pageFor(path), isRoot = !path.length;
@@ -100,7 +117,7 @@
     const desc = $('mainPageDescription'); if (desc) desc.style.display = isRoot ? '' : 'none';
     const c = $('crumbs'); c.classList.toggle('hidden', isRoot); c.innerHTML = isRoot ? '' : crumbsHtml();
     const n = pg.folders.length;
-    $('countBar').innerHTML = `<div class="sec-box"><div class="sec-head"><h2 class="group-title">${n || !pg.recipes.length ? word(n, 'folder', 'folders') : word(pg.recipes.length, 'recipe', 'recipes')}</h2><div class="row-btns"><button class="pill-sm ${addOpen ? 'on' : ''}" onclick="rfAddTap()" aria-label="Add">Add +</button></div></div>${addOpen ? `<div class="setup-in">${addHtml()}</div>` : ''}</div>`;
+    $('countBar').innerHTML = `<div class="sec-box"><div class="sec-head"><h2 class="group-title">${countText(pg, isRoot)}</h2><div class="row-btns"><button class="pill-sm ${addOpen ? 'on' : ''}" onclick="rfAddTap()" aria-label="Add">Add +</button></div></div>${addOpen ? `<div class="setup-in">${addHtml()}</div>` : ''}</div>`;
     if (addOpen && addKind === 'folder') { const i = $('rfName'); if (i) i.focus(); }
     let html = '';
     if (n) {

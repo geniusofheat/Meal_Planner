@@ -75,3 +75,8 @@ main, main.main { overflow: hidden; }
 main.main:has(#recipe-editor-view[style*="none"]) { background: transparent !important; border: 0; border-radius: 0; padding: 0; overflow: visible; }
 #slPage { margin-top: 20px; }
 .title-line .page-title { padding: 0; }
+
+/* count bar: let the buttons drop to the next row instead of overlapping a long count */
+#slPage .sec-head, .sec-box .sec-head { flex-wrap: wrap; }
+.sec-box .sec-head .group-title { flex: 1 1 auto; min-width: 0; }
+.sec-box .sec-head .row-btns { margin-left: auto; }
