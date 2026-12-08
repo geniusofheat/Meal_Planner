@@ -278,7 +278,7 @@ function menuBoxHtml(node) {
   const btns = (editMode && !locked)
     ? `<button class="remove-btn" onclick="removeMenu()" aria-label="Remove the Grocery Menu">${X_SVG}</button>`
     : "";
-  return `<div class="sec-box"><div class="sec-head">${folderPick(menuNode(node))}<button class="head-title" onclick="toggleMenu()"><span class="group-title">Grocery Menu</span><span class="chev" aria-hidden="true">›</span></button><div class="row-btns">${btns}</div></div></div>`;
+  return `<div class="sec-box"><div class="sec-head count-head"><div class="head-top">${folderPick(menuNode(node))}<button class="head-title" onclick="toggleMenu()"><span class="group-title">Grocery Menu</span><span class="chev" aria-hidden="true">›</span></button></div><div class="row-btns">${btns}</div></div></div>`;
 }
 
 /* the Grocery Menu's own page: Add + and Edit in the count bar, the subfolders below the rule */
@@ -308,7 +308,7 @@ function glBoxHtml(node) {
   const btns = locked || editMode ? "" : (ed ? "" : `<button class="pill-sm ${glAdd ? "on" : ""}" onclick="toggleGLAdd()" aria-label="Add">Add +</button>`) + `<button class="pill-sm ${ed ? "on" : ""}" onclick="toggleGLEdit()">Edit</button>`;
   const add = glAdd && !locked && !ed ? `<div class="gl-add"><p class="gl-desc">You can add items to the grocery list by selecting them in the grocery menu or filling out the information in the box below.</p><div class="step-input gl-add-in"><input id="glName" class="text-input" aria-label="Name of your item"><button class="btn-dark" onclick="glAddSave()">Save</button><button class="remove-btn" onclick="toggleGLAdd()" aria-label="Cancel">${X_SVG}</button></div></div>` : "";
   const bar = ed ? `<div class="mvbar"><button class="pill-sm" onclick="toggleGLEdit()">Done</button><span class="mv-gap"></span><button class="arrow-btn" onclick="glMove(-1)" ${glSelId ? "" : "disabled"} aria-label="Move up">▲</button><button class="arrow-btn" onclick="glMove(1)" ${glSelId ? "" : "disabled"} aria-label="Move down">▼</button></div>` : "";
-  return `<div class="sec-box"><div class="sec-head">${folderPick(g)}<button class="head-title" onclick="toggleGL()" aria-expanded="${open}"><span class="group-title">Grocery List${n ? " - " + n + (n === 1 ? " item" : " items") : ""}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button><div class="row-btns">${btns}</div></div>
+  return `<div class="sec-box"><div class="sec-head count-head"><div class="head-top">${folderPick(g)}<button class="head-title" onclick="toggleGL()" aria-expanded="${open}"><span class="group-title">Grocery List${n ? " - " + n + (n === 1 ? " item" : " items") : ""}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button></div><div class="row-btns">${btns}</div></div>
     ${open ? `${add}${bar}<div class="gl-total">Total Cost ${money(total)}</div>${glItemsHtml(g)}` : ""}</div>`;
 }
 
