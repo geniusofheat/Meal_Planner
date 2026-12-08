@@ -366,7 +366,7 @@ function render() {
   const lk = $("lockBtn");                       /* Lock sits on the title row, far right, only where there are items */
   lk.classList.toggle("hidden", !shown.length || editMode);
   lk.classList.toggle("on", locked);
-  lk.textContent = locked ? "Unlock" : "Lock";
+  setLockBtn(lk, locked);
   lk.setAttribute("aria-pressed", locked);
   /* the description under the title: the main page's, or the Grocery Menu page's */
   const MAIN_HELP = "The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then open the folder you created and press the add button to add items to the list.";

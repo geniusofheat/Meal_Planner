@@ -135,7 +135,7 @@
     const lk = $('lockBtn'), has = node.children.length || node.items.length;
     lk.classList.toggle('hidden', !has || editMode);
     lk.classList.toggle('on', locked);
-    lk.textContent = locked ? 'Unlock' : 'Lock';
+    setLockBtn(lk, locked);
     lk.setAttribute('aria-pressed', locked);
     $('helpBtn').classList.toggle('hidden', !isRoot);
     setPageLabel(isRoot ? 'Tool Name' : 'Folder Name');

@@ -33,3 +33,9 @@
 
 /* every "Back to" button: blue */
 .page-back, #slPage .page-back { background: #1d6fd8 !important; border-color: #1d6fd8 !important; color: #fff !important; }
+
+/* Lock button: green = go, red = locked; icon on top, label below, centered */
+.pill-sm.lock-btn, #slPage .pill-sm.lock-btn { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; height: auto; min-height: 46px; padding: 4px 12px; background: #2e9d55 !important; border-color: #2e9d55 !important; color: #fff !important; font-size: 13px; line-height: 1.1; }
+.pill-sm.lock-btn.is-locked, #slPage .pill-sm.lock-btn.is-locked { background: #d23b3b !important; border-color: #d23b3b !important; }
+.pill-sm.lock-btn.hidden, #slPage .pill-sm.lock-btn.hidden { display: none; }
+.lock-btn .lock-ic { display: block; }
