@@ -13,3 +13,6 @@
 .count-head .row-btns, #slPage .count-head .row-btns { margin-left: 0; width: 100%; justify-content: flex-start; flex-wrap: nowrap; }
 .count-head .mv-gap { flex: 1; }
 .count-head .arrow-btn { flex: none; }
+
+/* thin rule between the count row and the button row, same line as between the menu folders */
+.count-head > .group-title, #slPage .count-head > .group-title { padding-bottom: 8px; border-bottom: 1px solid var(--line, #e3ddd0); }
