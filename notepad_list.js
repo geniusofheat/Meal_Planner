@@ -47,13 +47,9 @@
   const stamp = (n) => { n.updated = now(); };
   const save = () => { save_notes(); };
 
-  const countText = (f, n) => {
-    const parts = [];
-    if (f) parts.push(f + (f === 1 ? ' folder' : ' folders'));
-    if (n) parts.push(n + (n === 1 ? ' folder' : ' folders'));
-    return parts.join(' - ');
-  };
-  const rowCount = (k) => countText((k.children || []).length + (k.items || []).length, 0) || 'Empty';
+  /* everything below the rule on a folder's page is a note title; on the main page the rows are folders */
+  const word = (n, one, many) => n + ' ' + (n === 1 ? one : many);
+  const rowCount = (k) => { const c = (k.children || []).length, i = (k.items || []).length; return c ? word(c, 'folder', 'folders') : i ? word(i, 'note', 'notes') : 'Empty'; };
 
   function editBtn(kind, id, value, label, cls) {
     if (editRef && editRef.kind === kind && editRef.id === id) {
@@ -69,7 +65,7 @@
       <div class="row sub-row">
         ${ed
           ? `<button class="check-btn sel-btn ${sel.has('n' + n.id) ? 'sel-on' : ''}" onclick="toggleSel('n${n.id}')" aria-pressed="${sel.has('n' + n.id)}" aria-label="Select ${esc(n.title)} to move"><span class="box">${CHECK_SVG}</span></button>
-             <div class="sub-name">${editBtn('note', n.id, n.title, 'Folder title', '')}</div>
+             <div class="sub-name">${editBtn('note', n.id, n.title, 'Note title', '')}</div>
              <button class="remove-btn" onclick="removeNote('${n.id}')" aria-label="Remove ${esc(n.title)}">${X_SVG}</button>`
           : `<button class="sub-open" onclick="openNoteRow('${n.id}')"><span class="row-name">${esc(n.title)}</span><span class="chev" aria-hidden="true">›</span></button>`}
       </div>`).join('')}</div></section>`;
@@ -101,7 +97,7 @@
         <p class="step-t">What would you like to add?</p>
         <div class="step-btns">${addKinds(node, isRoot).map((k) => `<button class="pill-sm" onclick="plusPick('${k}')">${label[k]}</button>`).join('')}${cancel}</div></div>`;
     }
-    const word = 'folder';
+    const word = plusKind === 'item' ? 'note' : 'folder';
     return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
       <p class="step-t">Please type a name for your new ${word} and press save.</p>
       <div class="step-input"><input id="plusName" class="text-input" aria-label="Name of your ${word}">
@@ -116,7 +112,8 @@
       if (!editMode) btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;
       btns += `<button class="pill-sm ${editMode ? 'on' : ''}" id="editBtn" onclick="toggleEdit()">Edit</button>`;
     }
-    const text = countText(node.children.length + node.items.length, 0) || '0 folders';   // every title bar is a folder
+    const total = node.children.length + node.items.length;
+    const text = (isRoot || node.children.length) ? word(total, 'folder', 'folders') : word(total, 'note', 'notes');
     const hasSel = selFolderIds().size > 0;
     const bar = editMode && !locked ? `<div class="mvbar"><button class="pill-sm" onclick="toggleEdit()">Save</button><button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? ' (' + sel.size + ')' : ''}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? '' : 'disabled'} aria-label="Move folder down">▼</button></div>` : '';
     return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>${bar}`;
@@ -141,6 +138,8 @@
     lk.textContent = locked ? 'Unlock' : 'Lock';
     lk.setAttribute('aria-pressed', locked);
     $('helpBtn').classList.toggle('hidden', !isRoot);
+    setPageLabel(isRoot ? 'Tool Name' : 'Folder Name');
+    setBackLabel('slBack', isRoot ? toolsName() : (path.length > 1 ? nodeByPath(path.slice(0, -1)).title : 'Notepad'));
     $('startHelp').classList.toggle('hidden', !isRoot);
     const box = $('crumbs');
     if (!path.length) box.classList.add('hidden');
@@ -195,6 +194,7 @@
     reset_history();
     document.execCommand('defaultParagraphSeparator', false, 'div');
     show_back_btn();
+    setBackLabel('navBackBtn', r.folder.title); setBackLabel('headerBackBtn', r.folder.title);
     fit_note_area();
   };
   window.open_note_ = window.open_note;
@@ -245,7 +245,7 @@
   };
   window.removeNote = (id) => {
     const n = curNode(), k = n.items.find((x) => x.id === id);
-    if (!k || !confirm('Remove the folder "' + k.title + '" and the notes inside it?')) return;
+    if (!k || !confirm('Remove the note "' + k.title + '"?')) return;
     n.items.splice(n.items.indexOf(k), 1);
     stamp(n);
     renderList(); save();
@@ -266,7 +266,7 @@
   };
 
   window.openMove = () => {
-    if (!sel.size) { alert('Check the folders you want to move first.'); return; }
+    if (!sel.size) { alert('Check what you want to move first.'); return; }
     mv = { path: [], msg: '' }; paintMove(); $('moveOverlay').style.display = 'flex';
   };
   function paintMove() {

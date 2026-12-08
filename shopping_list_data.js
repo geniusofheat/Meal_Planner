@@ -353,6 +353,8 @@ function render() {
   const node = curNode();
   const isRoot = path.length === 0;
   const editing = editMode && !locked;
+  setPageLabel(isRoot ? "Tool Name" : "Folder Name");
+  setBackLabel("backBtn", isRoot ? toolsName() : nodeAt(path.length - 1).name);
 
   $("titleSlot").innerHTML = `<h1 id="pageTitle">${editing && !isRoot ? editBtn("title", node.id, "name", node.name, "Folder title", "title") : esc(node.name)}</h1>`;
   /* the total belongs only to a folder that holds items, and adds only its own items */

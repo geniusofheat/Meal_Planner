@@ -94,6 +94,8 @@
     const list = $('notes-list'); if (!list) return;
     const pg = pageFor(path), isRoot = !path.length;
     set_header_title(pg.title);
+    setPageLabel(isRoot ? 'Tool Name' : 'Folder Name');
+    setBackLabel('toolbarBackBtn', isRoot ? toolsName() : (path.length > 1 ? pageFor(path.slice(0, -1)).title : 'Recipes Menu'));
     $('helpBtn').style.display = isRoot ? '' : 'none';
     const desc = $('mainPageDescription'); if (desc) desc.style.display = isRoot ? '' : 'none';
     const c = $('crumbs'); c.classList.toggle('hidden', isRoot); c.innerHTML = isRoot ? '' : crumbsHtml();
@@ -146,6 +148,14 @@
   };
   document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'rfName') { e.preventDefault(); window.rfAddSave(); } });
   window.rfOpenCustom = (i) => { const x = window.MenuCustom.load().recipes[i]; if (x) open_recipe_view(x.recipe, '', pageFor(path).title); };
+
+  /* opening a recipe: no folder label on the page title, Back says which folder it returns to */
+  const baseOpen = window.open_recipe_view;
+  window.open_recipe_view = function () {
+    baseOpen.apply(this, arguments);
+    setPageLabel('');
+    setBackLabel('toolbarBackBtn', pageFor(path).title);
+  };
 
   window.back_to_list = function () {
     $('recipe-editor-view').style.display = 'none';

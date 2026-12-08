@@ -14,7 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@200..900&family=Playfair+Display:wght@400;600&family=Space+Mono&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="notepad_stylesheet.css?v=28">
-  <link rel="stylesheet" href="notepad_list.css?v=6">
+  <link rel="stylesheet" href="notepad_list.css?v=7">
 
   <!-- Critical toolbar rules, kept here on purpose: even if the browser serves
        an old cached notepad_stylesheet.css, the formatting menu stays closed,
@@ -31,6 +31,8 @@
     .fmt-sub { display: none; }
     .fmt-cat.open > .fmt-sub, .fmt-group.open > .fmt-sub { display: block; }
   </style>
+<link rel="stylesheet" href="page_labels.css?v=1">
+<script src="page_labels.js?v=1"></script>
 </head>
 <!-- ═══ END DOCUMENT HEAD ═══ -->
 
@@ -38,17 +40,18 @@
 <div id="slPage">
   <div id="crumbs" class="crumbs hidden"></div>
   <nav class="nav-row">
-    <button class="nav-btn" onclick="handleBack()">← Back</button>
+    <button class="nav-btn page-back" id="slBack" onclick="handleBack()">← Back to : Tools and Features</button>
     <div class="nav-right"><div class="nav-date" id="slDate"></div></div>
   </nav>
   <div>
+    <div class="page-label" id="pageLabel">Tool Name</div>
     <div class="title-line">
       <div id="titleSlot"></div>
       <button class="pill-sm hidden" id="lockBtn" onclick="toggleLock()" aria-pressed="false">Lock</button>
       <button class="help-btn" id="helpBtn" onclick="show_help_modal()" aria-label="Help"><span class="help-q">?</span><span class="help-word">help</span></button>
     </div>
   </div>
-  <div class="start-help hidden" id="startHelp"><p id="startHelpText">The Notepad uses folders to keep your notes neat and organized. Tap the Add button to create a folder and give it a name. Then tap the title of the folder that was created to enter notes.</p></div>
+  <div class="start-help hidden" id="startHelp"><p id="startHelpText">The Notepad uses folders to keep your notes neat and organized. Tap the Add button to create a folder and give it a name. Then open the folder you made and tap the add button to add notes.</p></div>
   <div id="countBar"></div>
   <div class="progress"><div class="progress-fill"></div></div>
   <div id="notes-list"></div>
@@ -78,7 +81,7 @@
 ═══════════════════════════════════════════════════════════════════════ -->
 <header>
   <div class="top-left">
-    <button class="nav-btn" id="navBackBtn" onclick="handleBack()">← Back</button>
+    <button class="nav-btn page-back" id="navBackBtn" onclick="handleBack()">← Back</button>
   </div>
   <div class="nav-right">
     <div class="notepad-date" id="dateDisplay"></div>
@@ -131,6 +134,7 @@
        whichever note was tapped (populated by open_note() in the JS)
   ═══════════════════════════════════════════════════════════════════ -->
   <div id="note-editor-view" style="display:none;">
+  <div class="page-label" id="noteLabel">Note Name</div>
 
     <!-- ─── NOTE TITLE ROW — the note's title, on the white page right under the
          "Note :" header. It is NOT part of the button toolbar, so a long title
@@ -152,7 +156,7 @@
         </div>
 
         <button class="orange-btn" id="saveBtn" onclick="manual_save_click(this)" style="display:none;">💾 Save</button>
-        <button class="orange-btn" id="headerBackBtn" onclick="handleBack()" style="display:none;">← Back</button>
+        <button class="orange-btn page-back" id="headerBackBtn" onclick="handleBack()" style="display:none;">← Back</button>
       </div>
       <!-- ─── END NOTE HEADER ROW ─────────────────────────────────────── -->
 
@@ -1002,7 +1006,7 @@
 <script type="module" src="notepad_sync.js?v=3"></script>
 <script src="notepad_fonts.js?v=3"></script>
 <script src="notepad_engine.js?v=16"></script>
-<script src="notepad_list.js?v=4"></script>
+<script src="notepad_list.js?v=5"></script>
 <script src="notepad_photos.js?v=3"></script>
 <script src="notepad_menu.js?v=4"></script>
 

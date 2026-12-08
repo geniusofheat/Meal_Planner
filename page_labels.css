@@ -1,0 +1,9 @@
+/* shared by every tool page: the label box above the page title, and compact Back buttons */
+.page-back { min-height: 34px !important; padding: 0 14px !important; }
+.page-label, #slPage .page-label {
+  display: inline-block; background: #fff; color: #000; border: 1.5px solid #000; border-radius: 10px;
+  padding: 6px 14px; font: 700 16px/1.2 'DM Sans', sans-serif; margin: 14px 0 6px; align-self: flex-start;
+}
+#slPage .page-label { margin: 0 0 6px; }
+.page-label + .title-line, #slPage .page-label + .title-line { margin-top: 0; }
+.page-head > .page-label { margin-top: 4px; }

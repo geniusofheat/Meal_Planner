@@ -9,15 +9,18 @@
 <link rel="stylesheet" href="recipe_tools.css?v=4">
 <link rel="stylesheet" href="recipe_tools_style.css?v=1">
 <link rel="stylesheet" href="ingredient_picker.css?v=5">
+<link rel="stylesheet" href="page_labels.css?v=1">
+<script src="page_labels.js?v=1"></script>
 </head>
 <body>
 
 <nav class="nav-row">
-  <button class="orange-btn" onclick="goBack()">← Back</button>
+  <button class="orange-btn page-back" onclick="goBack()">← Back to : Tools and Features</button>
   <div class="nav-date" id="dateDisplay"></div>
 </nav>
 
 <div class="page-head">
+  <div class="page-label" id="pageLabel">Tool Name</div>
   <h3 class="page-title">Favorite Recipes</h3>
   <p class="page-desc">Keep the recipes you love together in one place.</p>
 </div>

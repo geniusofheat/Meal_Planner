@@ -8,6 +8,8 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Space+Mono&family=Geologica:wght@400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="shopping_list.css?v=79">
+<link rel="stylesheet" href="page_labels.css?v=1">
+<script src="page_labels.js?v=1"></script>
 </head>
 
 <body>
@@ -15,13 +17,14 @@
   <div id="crumbs" class="crumbs hidden"></div>
 
   <nav class="nav-row">
-    <button class="nav-btn" onclick="handleBack()">← Back</button>
+    <button class="nav-btn page-back" id="backBtn" onclick="handleBack()">← Back to : Tools and Features</button>
     <div class="nav-right">
       <div class="nav-date" id="dateDisplay"></div>
     </div>
   </nav>
 
   <div>
+    <div class="page-label" id="pageLabel">Tool Name</div>
     <div class="title-line">
       <div id="titleSlot"></div>
       <button class="pill-sm hidden" id="lockBtn" onclick="toggleLock()" aria-pressed="false">Lock</button>
@@ -86,7 +89,7 @@ if ('serviceWorker' in navigator) {
 document.getElementById('dateDisplay').textContent =
   new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
 </script>
-<script type="module" src="shopping_list_data.js?v=89"></script>
+<script type="module" src="shopping_list_data.js?v=90"></script>
 <script type="module" src="firebase_login_auth.js"></script>
 </body>
 </html>
