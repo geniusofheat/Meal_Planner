@@ -30,3 +30,6 @@
 .help-btn, #slPage .help-btn { width: 31px !important; height: 31px !important; background: #1d6fd8 !important; border-color: #1d6fd8 !important; color: #fff !important; border-radius: 4px; }
 .help-btn .help-q, #slPage .help-btn .help-q { font-size: 12px !important; }
 .help-btn .help-word, #slPage .help-btn .help-word { font-size: 7px !important; }
+
+/* every "Back to" button: blue */
+.page-back, #slPage .page-back { background: #1d6fd8 !important; border-color: #1d6fd8 !important; color: #fff !important; }
