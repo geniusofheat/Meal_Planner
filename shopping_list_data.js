@@ -290,7 +290,7 @@ function menuPageCount() {
       ? `<button class="pill-sm on" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm" onclick="menuSaveMode()">Save</button>`
       : `<button class="pill-sm" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm" onclick="toggleMenuTools()">Edit</button>`;
   const n = MENU.length;
-  return `<div class="sec-box"><div class="sec-head"><h2 class="group-title">${n} ${n === 1 ? "folder" : "folders"}</h2><div class="row-btns">${btns}</div></div></div>`;
+  return `<div class="sec-box"><div class="sec-head count-head"><h2 class="group-title">${n} ${n === 1 ? "folder" : "folders"}</h2><div class="row-btns">${btns}</div></div></div>`;
 }
 function menuPageHtml() {
   $("countBar").innerHTML = menuPageCount();
@@ -321,8 +321,8 @@ function sectionHead(node, isRoot) {
   }
   const text = countText(node.children.length, 0) || "0 folders";   // the count bar counts folders only
   const hasSel = selFolderIds().size > 0;
-  const bar = editMode && !locked ? `<div class="mvbar"><button class="pill-sm" onclick="toggleEdit()">Save</button><button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? "" : "disabled"} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? "" : "disabled"} aria-label="Move folder down">▼</button></div>` : "";
-  return `<div class="sec-head"><h2 class="group-title">${text}</h2><div class="row-btns">${btns}</div></div>${bar}`;
+  const editBtns = editMode && !locked ? `<button class="pill-sm" onclick="toggleEdit()">Save</button><button class="pill-sm" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button><span class="mv-gap"></span><button class="arrow-btn" onclick="fMove(-1)" ${hasSel ? "" : "disabled"} aria-label="Move folder up">▲</button><button class="arrow-btn" onclick="fMove(1)" ${hasSel ? "" : "disabled"} aria-label="Move folder down">▼</button>` : null;
+  return `<div class="sec-head count-head"><h2 class="group-title">${text}</h2><div class="row-btns">${editBtns || btns}</div></div>`;
 }
 
 /* a folder's page: Grocery Menu and Grocery List (when it has them), then its own folders and items */

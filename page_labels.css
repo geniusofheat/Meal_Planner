@@ -7,3 +7,9 @@
 #slPage .page-label { margin: 0 0 6px; }
 .page-label + .title-line, #slPage .page-label + .title-line { margin-top: 0; }
 .page-head > .page-label { margin-top: 4px; }
+
+/* count bar on every tool: the count on its own row, the tool buttons on one row below, left-aligned */
+.count-head, #slPage .count-head { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+.count-head .row-btns, #slPage .count-head .row-btns { margin-left: 0; width: 100%; justify-content: flex-start; flex-wrap: nowrap; }
+.count-head .mv-gap { flex: 1; }
+.count-head .arrow-btn { flex: none; }

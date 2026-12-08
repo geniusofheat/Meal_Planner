@@ -117,7 +117,7 @@
     const desc = $('mainPageDescription'); if (desc) desc.style.display = isRoot ? '' : 'none';
     const c = $('crumbs'); c.classList.toggle('hidden', isRoot); c.innerHTML = isRoot ? '' : crumbsHtml();
     const n = pg.folders.length;
-    $('countBar').innerHTML = `<div class="sec-box"><div class="sec-head"><h2 class="group-title">${countText(pg, isRoot)}</h2><div class="row-btns"><button class="pill-sm ${addOpen ? 'on' : ''}" onclick="rfAddTap()" aria-label="Add">Add +</button></div></div>${addOpen ? `<div class="setup-in">${addHtml()}</div>` : ''}</div>`;
+    $('countBar').innerHTML = `<div class="sec-box"><div class="sec-head count-head"><h2 class="group-title">${countText(pg, isRoot)}</h2><div class="row-btns"><button class="pill-sm ${addOpen ? 'on' : ''}" onclick="rfAddTap()" aria-label="Add">Add +</button></div></div>${addOpen ? `<div class="setup-in">${addHtml()}</div>` : ''}</div>`;
     if (addOpen && addKind === 'folder') { const i = $('rfName'); if (i) i.focus(); }
     let html = '';
     if (n) {
