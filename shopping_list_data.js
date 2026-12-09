@@ -298,9 +298,9 @@ function folderBarHtml(c) {
   const editing = editMode && !locked;
   const isMenu = c.kind === "menu", gl = isGL(c);
   const count = isMenu ? menuCount() : barCount(c.children.length, c.items.length);
-  const desc = isMenu ? "Check the items you need here and send them to your grocery list."
-    : gl ? "The items you plan to buy. Check them off as you shop."
-    : "Open this folder to add items or more folders.";
+  const desc = isMenu ? "This module lets you browse foods by category and send the ones you need to your grocery list."
+    : gl ? "This module keeps the items you plan to buy, so you can add them and check them off as you shop."
+    : "This module holds your own items and subfolders so you can organize things your way.";
   const pick = editing && !isMenu && !gl ? folderPick(c) : "";
   const title = editing && !isMenu && !gl
     ? `<div class="sub-name">${editBtn("list", c.id, "name", c.name, "Folder title", "")}</div>`
