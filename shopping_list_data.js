@@ -78,12 +78,13 @@ function nodeAt(k) {
 }
 const curNode = () => nodeAt(path.length);
 const isGL = c => c.kind === "glist" || (!c.kind && c.name.trim().toLowerCase() === "grocery list");
-const regularKids = n => n.children.filter(c => c.kind !== "menu" && !isGL(c));
+const isItems = c => c.kind === "ilist";                 // an Items folder: a page of individual items
+const regularKids = n => n.children.filter(c => c.kind !== "menu" && !isGL(c) && !isItems(c));
 const menuNode = n => n.children.find(c => c.kind === "menu");
 const glNode = n => n.children.find(isGL);
 /* the item lists shown on this page: the folder's own, and its Grocery List's */
 const itemArrays = n => [n.items];
-const curGL = () => { const n = curNode(); return isGL(n) ? n : glNode(n); };
+const curGL = () => { const n = curNode(); return isGL(n) || isItems(n) ? n : glNode(n); };
 const allItems = n => itemArrays(n).flat();
 
 async function save() { try { await saveRoot(root); } catch (e) { console.error(e); } }
@@ -177,6 +178,7 @@ function addKinds(node, isRoot) {
   const k = [];
   if (!menuNode(node)) k.push("menu");
   if (!glNode(node)) k.push("gl");
+  if (!node.children.some(isItems)) k.push("items");
   return path.length === 1 ? k.concat(["list"]) : k.concat(["item", "list"]);   // a main folder holds folders, no loose items
 }
 
@@ -185,7 +187,7 @@ function setupHtml(node, isRoot) {
   const auto = isRoot && !regularKids(node).length && !node.items.length;   // first folder: nothing to cancel
   const cancel = auto ? "" : `<button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button>`;
   if (!plusKind) {
-    const label = { list: "Folder", item: "Item", menu: "Grocery Menu", gl: "Grocery List" };
+    const label = { list: "Folder", item: "Item", menu: "Grocery Menu", gl: "Grocery List", items: "Items" };
     return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
       <p class="step-t">What would you like to add?</p>
       <div class="step-btns">${addKinds(node, isRoot).map(k => `<button class="pill-sm" onclick="plusPick('${k}')">${label[k]}</button>`).join("")}${cancel}</div></div>`;
@@ -301,15 +303,16 @@ function newFolderBarHtml() {
 /* one folder bar: the title (tap to open) with the count row under a rule */
 function folderBarHtml(c) {
   const editing = editMode && !locked;
-  const isMenu = c.kind === "menu", gl = isGL(c);
+  const isMenu = c.kind === "menu", gl = isGL(c) || isItems(c);
   const count = isMenu ? menuCount() : barCount(c.children.length, c.items.length);
   const desc = isMenu ? "This module lets you browse foods by category and send the ones you need to your grocery list."
+    : isItems(c) ? "This module stores individual items you want to remember, such as things you buy now and then."
     : gl ? "This module keeps the items you plan to buy, so you can add them and check them off as you shop."
     : "This module holds your own items and subfolders so you can organize things your way.";
   const pick = editing && !isMenu && !gl ? folderPick(c) : "";
   const title = editing && !isMenu && !gl
     ? `<div class="sub-name">${editBtn("list", c.id, "name", c.name, "Folder title", "")}</div>`
-    : `<button class="head-title" onclick="openList(${c.id})"><span class="group-title">${esc(isMenu ? "Grocery Menu" : gl ? "Grocery List" : c.name)}</span><span class="chev" aria-hidden="true">›</span></button>`;
+    : `<button class="head-title" onclick="openList(${c.id})"><span class="group-title">${esc(isMenu ? "Grocery Menu" : isGL(c) ? "Grocery List" : c.name)}</span><span class="chev" aria-hidden="true">›</span></button>`;
   const x = editing ? `<button class="remove-btn" onclick="${isMenu ? "removeMenu()" : `removeList(${c.id})`}" aria-label="Remove ${esc(c.name)}">${X_SVG}</button>` : "";
   return `<div class="sec-box fbar"><div class="sec-head count-head"><div class="head-top">${pick}${title}${x}</div><div class="bar-count">${count}</div><p class="bar-desc">${desc}</p></div></div>`;
 }
@@ -330,11 +333,11 @@ function sectionHead(node, isRoot) {
 /* a folder's page: one bar per folder (Grocery Menu, Grocery List and ordinary folders), then its own items */
 function sectionsHtml(node, isRoot) {
   if (node.kind === "menu") return menuPageHtml();
-  if (isGL(node)) return glPageHtml(node);
+  if (isGL(node) || isItems(node)) return glPageHtml(node);
   const newBar = plusOpen && !locked && plusKind === "list";   // a new folder: its bar appears right away, with the name box inside
   const setup = plusOpen && !locked && !newBar ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
   $("countBar").innerHTML = `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
-  const kids = node.children.filter(c => !isRoot || (c.kind !== "menu" && !isGL(c)));
+  const kids = node.children.filter(c => !isRoot || (c.kind !== "menu" && !isGL(c) && !isItems(c)));
   let html = "", placed = !newBar;
   kids.forEach(c => {
     if (!placed && !c.kind) { html += newFolderBarHtml(); placed = true; }
@@ -420,9 +423,10 @@ window.plusTap = function () {
   render();
 };
 window.plusPick = async function (k) {
-  if (k === "menu" || k === "gl") {
+  if (k === "menu" || k === "gl" || k === "items") {
     const node = curNode();
     if (k === "menu" && !menuNode(node)) { const m = newNode("Grocery Menu"); m.kind = "menu"; node.children.unshift(m); }
+    if (k === "items" && !node.children.some(isItems)) { const it = newNode("Items"); it.kind = "ilist"; node.children.unshift(it); }
     if (k === "gl" && !glNode(node)) { const g = newNode("Grocery List"); g.kind = "glist"; node.children.unshift(g); }
     plusOpen = false; plusKind = null; menuOpen = false;
     render(); await save(); return;
@@ -770,7 +774,7 @@ if (window.visualViewport) window.visualViewport.addEventListener("resize", () =
 function moveRootExtras() {
   const extras = root.children.filter(c => c.kind === "menu" || isGL(c));
   if (!extras.length) return false;
-  let host = root.children.find(c => c.kind !== "menu" && !isGL(c));
+  let host = root.children.find(c => c.kind !== "menu" && !isGL(c) && !isItems(c));
   if (!host) { host = newNode("My Folder"); root.children.push(host); }
   extras.forEach(x => {
     root.children = root.children.filter(c => c !== x);
