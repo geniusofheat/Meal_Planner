@@ -305,16 +305,12 @@ function folderBarHtml(c) {
   const editing = editMode && !locked;
   const isMenu = c.kind === "menu", gl = isGL(c) || isItems(c);
   const count = isMenu ? menuCount() : barCount(c.children.length, c.items.length);
-  const desc = isMenu ? "This module lets you browse foods by category and send the ones you need to your grocery list."
-    : isItems(c) ? "This module stores individual items you want to remember, such as things you buy now and then."
-    : gl ? "This module keeps the items you plan to buy, so you can add them and check them off as you shop."
-    : "This module holds your own items and subfolders so you can organize things your way.";
   const pick = editing && !isMenu && !gl ? folderPick(c) : "";
   const title = editing && !isMenu && !gl
     ? `<div class="sub-name">${editBtn("list", c.id, "name", c.name, "Folder title", "")}</div>`
     : `<button class="head-title" onclick="openList(${c.id})"><span class="group-title">${esc(isMenu ? "Grocery Menu" : isGL(c) ? "Grocery List" : c.name)}</span><span class="chev" aria-hidden="true">›</span></button>`;
   const x = editing ? `<button class="remove-btn" onclick="${isMenu ? "removeMenu()" : `removeList(${c.id})`}" aria-label="Remove ${esc(c.name)}">${X_SVG}</button>` : "";
-  return `<div class="sec-box fbar"><div class="sec-head count-head"><div class="head-top">${pick}${title}${x}</div><div class="bar-count">${count}</div><p class="bar-desc">${desc}</p></div></div>`;
+  return `<div class="sec-box fbar"><div class="sec-head count-head"><div class="head-top">${pick}${title}${x}</div><div class="bar-count">${count}</div></div></div>`;
 }
 
 /* the title row inside the container: the count on the left, the buttons on the right */
@@ -376,9 +372,12 @@ function render() {
   const MAIN_HELP = "The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then open the folder you created and press the add button to add items to the list.";
   const MENU_HELP = "Browse the menu and put a check in the box beside the items you want to send to the grocery list. Then use the grocery list to check items off as you shop.";
   const FOLDER_HELP = "Press the add button and select the module that you would like to add to the folder view.";
-  const mainFolder = path.length === 1 && node.kind !== "menu" && !isGL(node);   // a folder opened from the main page
-  $("startHelpText").textContent = node.kind === "menu" ? MENU_HELP : mainFolder ? FOLDER_HELP : MAIN_HELP;
-  $("startHelp").classList.toggle("hidden", !isRoot && node.kind !== "menu" && !mainFolder);
+  const GL_HELP = "This module keeps the food and grocery items you plan to buy, so you can add them and check them off as you shop.";
+  const ITEMS_HELP = "This module keeps items that are not food, such as clothes, toys, boxed products, and so on.";
+  const mainFolder = path.length === 1 && node.kind !== "menu" && !isGL(node) && !isItems(node);   // a folder opened from the main page
+  const pageHelp = node.kind === "menu" ? MENU_HELP : isGL(node) ? GL_HELP : isItems(node) ? ITEMS_HELP : mainFolder ? FOLDER_HELP : isRoot ? MAIN_HELP : "";
+  $("startHelpText").textContent = pageHelp;
+  $("startHelp").classList.toggle("hidden", !pageHelp);
   const done = shown.filter(i => i.checked).length;
   $("progressFill").style.width = (shown.length ? Math.round(done / shown.length * 100) : 0) + "%";
 
