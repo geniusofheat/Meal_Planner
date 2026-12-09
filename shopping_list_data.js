@@ -325,7 +325,7 @@ function sectionsHtml(node, isRoot) {
   if (isGL(node)) return glPageHtml(node);
   const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
   $("countBar").innerHTML = `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
-  let html = node.children.map(folderBarHtml).join("");
+  let html = node.children.filter(c => !isRoot || (c.kind !== "menu" && !isGL(c))).map(folderBarHtml).join("");
   if (node.items.length) html += `<div class="sec-box">${itemsHtml(node)}</div>`;
   return html;
 }
@@ -749,11 +749,27 @@ function keepInView() {
 document.addEventListener("focusin", () => { setTimeout(keepInView, 350); });
 if (window.visualViewport) window.visualViewport.addEventListener("resize", () => { setTimeout(keepInView, 100); });
 
+/* the main page holds only folders: a Grocery List or Grocery Menu found there moves into the first folder (made if there is none) */
+function moveRootExtras() {
+  const extras = root.children.filter(c => c.kind === "menu" || isGL(c));
+  if (!extras.length) return false;
+  let host = root.children.find(c => c.kind !== "menu" && !isGL(c));
+  if (!host) { host = newNode("My Folder"); root.children.push(host); }
+  extras.forEach(x => {
+    root.children = root.children.filter(c => c !== x);
+    const same = host.children.find(c => x.kind === "menu" ? c.kind === "menu" : isGL(c));
+    if (!same) host.children.unshift(x);
+    else if (x.kind !== "menu") same.items = same.items.concat(x.items);
+  });
+  return true;
+}
+
 /* ---------- start ---------- */
 render();
 (async () => {
   try {
     root = await loadRoot();
+    if (root && moveRootExtras()) await save();
     if (!root) loadMsg = "Please sign in to use your Shopping List.";
     try {
       const user = await waitForUser();
