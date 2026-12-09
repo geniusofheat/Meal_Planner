@@ -179,7 +179,7 @@ function addKinds(node, isRoot) {
   if (!menuNode(node)) k.push("menu");
   if (!glNode(node)) k.push("gl");
   if (!node.children.some(isItems)) k.push("items");
-  return path.length === 1 ? k.concat(["list"]) : k.concat(["item", "list"]);   // a main folder holds folders, no loose items
+  return k.concat(["list"]);   // no loose items: they go in an Items folder
 }
 
 /* the Setup instructions container: one question, the box and Save */
