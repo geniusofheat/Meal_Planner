@@ -82,7 +82,8 @@ const regularKids = n => n.children.filter(c => c.kind !== "menu" && !isGL(c));
 const menuNode = n => n.children.find(c => c.kind === "menu");
 const glNode = n => n.children.find(isGL);
 /* the item lists shown on this page: the folder's own, and its Grocery List's */
-const itemArrays = n => { const g = glNode(n); return g ? [n.items, g.items] : [n.items]; };
+const itemArrays = n => [n.items];
+const curGL = () => { const n = curNode(); return isGL(n) ? n : glNode(n); };
 const allItems = n => itemArrays(n).flat();
 
 async function save() { try { await saveRoot(root); } catch (e) { console.error(e); } }
@@ -96,6 +97,10 @@ function countText(f, n) {
   return parts.join(" - ");
 }
 function rowCount(k) { return countText(k.children.length, allItems(k).length) || "Empty"; }
+/* the count row under a folder bar title: always both numbers, "0 folders, 0 items" */
+const barFolders = f => f + (f === 1 ? " folder" : " folders");
+const barCount = (f, n) => f + (f === 1 ? " folder" : " folders") + ", " + n + (n === 1 ? " item" : " items");
+const menuCount = () => barCount(MENU.length, MENU.reduce((t, c) => t + c[1].reduce((u, sb) => u + sb[1].length, 0), 0));
 
 function editBtn(kind, id, field, value, label, cls, shownText) {
   if (editRef && editRef.kind === kind && editRef.id === id && editRef.field === field) {
@@ -168,12 +173,11 @@ function listsHtml(node, kids = regularKids(node)) {
 
 /* what the Add + button can add here */
 function addKinds(node, isRoot) {
-  const rk = regularKids(node);
   if (isRoot) return ["list"];
-  const menu = menuNode(node) ? [] : ["menu"];
-  if (node.items.length && !rk.length) return ["item"];
-  if (rk.length) return ["list"].concat(menu);
-  return ["list", "item"].concat(menu);
+  const k = [];
+  if (!menuNode(node)) k.push("menu");
+  if (!glNode(node)) k.push("gl");
+  return k.concat(["item", "list"]);
 }
 
 /* the Setup instructions container: one question, the box and Save */
@@ -181,7 +185,7 @@ function setupHtml(node, isRoot) {
   const auto = isRoot && !regularKids(node).length && !node.items.length;   // first folder: nothing to cancel
   const cancel = auto ? "" : `<button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button>`;
   if (!plusKind) {
-    const label = { list: "Folder", item: "Item", menu: "Grocery Menu" };
+    const label = { list: "Folder", item: "Item", menu: "Grocery Menu", gl: "Grocery List" };
     return `<h2 class="setup-title">Setup instructions:</h2><div class="card setup-card">
       <p class="step-t">What would you like to add?</p>
       <div class="step-btns">${addKinds(node, isRoot).map(k => `<button class="pill-sm" onclick="plusPick('${k}')">${label[k]}</button>`).join("")}${cancel}</div></div>`;
@@ -274,42 +278,32 @@ function folderPick(k) {
   return `<button class="check-btn sel-btn ${on ? "sel-on" : ""}" onclick="toggleSel('f${k.id}')" aria-pressed="${on}" aria-label="Select ${esc(k.name)} to move"><span class="box">${CHECK_SVG}</span></button>`;
 }
 
-function menuBoxHtml(node) {
-  const btns = (editMode && !locked)
-    ? `<button class="remove-btn" onclick="removeMenu()" aria-label="Remove the Grocery Menu">${X_SVG}</button>`
-    : "";
-  return `<div class="sec-box"><div class="sec-head count-head"><div class="head-top">${folderPick(menuNode(node))}<button class="head-title" onclick="toggleMenu()"><span class="group-title">Grocery Menu</span><span class="chev" aria-hidden="true">›</span></button></div><div class="row-btns">${btns}</div></div></div>`;
-}
-
-/* the Grocery Menu's own page: Add + and Edit in the count bar, the subfolders below the rule */
-function menuPageCount() {
-  const on = !locked;
-  const btns = !on ? "" : menuTools
-    ? `<button class="pill-sm on" onclick="toggleMenuTools()">Edit</button><button class="pill-sm" onclick="menuSaveMode()">Save</button>`
-    : menuAddMode
-      ? `<button class="pill-sm on" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm" onclick="menuSaveMode()">Save</button>`
-      : `<button class="pill-sm" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm" onclick="toggleMenuTools()">Edit</button>`;
-  const n = MENU.length;
-  return `<div class="sec-box"><div class="sec-head count-head"><h2 class="group-title">${n} ${n === 1 ? "folder" : "folders"}</h2><div class="row-btns">${btns}</div></div></div>`;
-}
-function menuPageHtml() {
-  $("countBar").innerHTML = menuPageCount();
-  return `<div class="sec-box menu-page">${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${menuBodyHtml()}</div>`;
-}
 /* the store folder the Grocery Menu belongs to (its Grocery List lives there) */
 const menuStore = () => { const n = curNode(); return n.kind === "menu" ? nodeByPath(path.slice(0, -1)) : n; };
 
-function glBoxHtml(node) {
-  const g = glNode(node);
-  const open = glOpen, ed = glEdit && !locked;
+/* the Grocery List's own page: the count row with Add/Edit under it, then the items */
+function glPageHtml(g) {
+  const ed = glEdit && !locked;
   const n = g.items.length;
-  const chk = g.items.filter(i => i.checked);
-  const total = chk.reduce((t, i) => t + priceNumber(i.price) * qtyOf(i), 0);
-  const btns = locked || editMode ? "" : (ed ? "" : `<button class="pill-sm ${glAdd ? "on" : ""}" onclick="toggleGLAdd()" aria-label="Add">Add +</button>`) + `<button class="pill-sm ${ed ? "on" : ""}" onclick="toggleGLEdit()">Edit</button>`;
-  const add = glAdd && !locked && !ed ? `<div class="gl-add"><p class="gl-desc">You can add items to the grocery list by selecting them in the grocery menu or filling out the information in the box below.</p><div class="step-input gl-add-in"><input id="glName" class="text-input" aria-label="Name of your item"><button class="btn-dark" onclick="glAddSave()">Save</button><button class="remove-btn" onclick="toggleGLAdd()" aria-label="Cancel">${X_SVG}</button></div></div>` : "";
-  const bar = ed ? `<div class="mvbar"><button class="pill-sm" onclick="toggleGLEdit()">Done</button><span class="mv-gap"></span><button class="arrow-btn" onclick="glMove(-1)" ${glSelId ? "" : "disabled"} aria-label="Move up">▲</button><button class="arrow-btn" onclick="glMove(1)" ${glSelId ? "" : "disabled"} aria-label="Move down">▼</button></div>` : "";
-  return `<div class="sec-box"><div class="sec-head count-head"><div class="head-top">${folderPick(g)}<button class="head-title" onclick="toggleGL()" aria-expanded="${open}"><span class="group-title">Grocery List${n ? " - " + n + (n === 1 ? " item" : " items") : ""}</span><span class="cat-mark">${open ? "[–]" : "[+]"}</span></button></div><div class="row-btns">${btns}</div></div>
-    ${open ? `${add}${bar}<div class="gl-total">Total Cost ${money(total)}</div>${glItemsHtml(g)}` : ""}</div>`;
+  const btns = locked ? "" : ed
+    ? `<button class="pill-sm blue act" onclick="toggleGLEdit()">Done</button><span class="mv-gap"></span><button class="arrow-btn blue" onclick="glMove(-1)" ${glSelId ? "" : "disabled"} aria-label="Move up">▲</button><button class="arrow-btn blue" onclick="glMove(1)" ${glSelId ? "" : "disabled"} aria-label="Move down">▼</button>`
+    : `<button class="pill-sm ${glAdd ? "on" : ""}" onclick="toggleGLAdd()" aria-label="Add">Add +</button><button class="pill-sm" onclick="toggleGLEdit()">Edit</button>`;
+  const add = glAdd && !locked && !ed ? `<div class="setup-in"><div class="gl-add"><p class="gl-desc">You can add items to the grocery list by selecting them in the grocery menu or filling out the information in the box below.</p><div class="step-input gl-add-in"><input id="glName" class="text-input" aria-label="Name of your item"><button class="btn-dark" onclick="glAddSave()">Save</button><button class="remove-btn" onclick="toggleGLAdd()" aria-label="Cancel">${X_SVG}</button></div></div></div>` : "";
+  $("countBar").innerHTML = `<div class="sec-box"><div class="sec-head count-head"><h2 class="group-title">${n} ${n === 1 ? "item" : "items"}</h2><div class="row-btns">${btns}</div></div>${add}</div>`;
+  return n ? `<div class="sec-box">${glItemsHtml(g)}</div>` : "";
+}
+
+/* one folder bar: the title (tap to open) with the count row under a rule */
+function folderBarHtml(c) {
+  const editing = editMode && !locked;
+  const isMenu = c.kind === "menu", gl = isGL(c);
+  const count = isMenu ? menuCount() : barCount(c.children.length, c.items.length);
+  const pick = editing && !isMenu && !gl ? folderPick(c) : "";
+  const title = editing && !isMenu && !gl
+    ? `<div class="sub-name">${editBtn("list", c.id, "name", c.name, "Folder title", "")}</div>`
+    : `<button class="head-title" onclick="openList(${c.id})"><span class="group-title">${esc(isMenu ? "Grocery Menu" : gl ? "Grocery List" : c.name)}</span><span class="chev" aria-hidden="true">›</span></button>`;
+  const x = editing ? `<button class="remove-btn" onclick="${isMenu ? "removeMenu()" : `removeList(${c.id})`}" aria-label="Remove ${esc(c.name)}">${X_SVG}</button>` : "";
+  return `<div class="sec-box fbar"><div class="sec-head count-head"><div class="head-top">${pick}${title}${x}</div><div class="bar-count">${count}</div></div></div>`;
 }
 
 /* the title row inside the container: the count on the left, the buttons on the right */
@@ -319,28 +313,20 @@ function sectionHead(node, isRoot) {
     if (!editMode) btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;   // in Edit, only the active button shows
     btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">Edit</button>`;
   }
-  const text = countText(node.children.length, 0) || "0 folders";   // the count bar counts folders only
+  const text = isRoot ? barFolders(node.children.length) : barCount(node.children.length, node.items.length);   // main page: folders only; inside a folder: folders and items
   const hasSel = selFolderIds().size > 0;
   const editBtns = editMode && !locked ? `<button class="pill-sm blue ${mv ? '' : 'act'}" id="editSaveBtn" onclick="toggleEdit()">Save</button><button class="pill-sm blue ${mv ? 'act' : ''}" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button><span class="mv-gap"></span><button class="arrow-btn blue ${mv ? 'act' : ''}" onclick="fMove(-1)" ${hasSel ? "" : "disabled"} aria-label="Move folder up">▲</button><button class="arrow-btn blue ${mv ? 'act' : ''}" onclick="fMove(1)" ${hasSel ? "" : "disabled"} aria-label="Move folder down">▼</button>` : null;
   return `<div class="sec-head count-head"><h2 class="group-title">${text}</h2><div class="row-btns">${editBtns || btns}</div></div>`;
 }
 
-/* a folder's page: Grocery Menu and Grocery List (when it has them), then its own folders and items */
+/* a folder's page: one bar per folder (Grocery Menu, Grocery List and ordinary folders), then its own items */
 function sectionsHtml(node, isRoot) {
   if (node.kind === "menu") return menuPageHtml();
-  const rk = regularKids(node);
+  if (isGL(node)) return glPageHtml(node);
   const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
-  /* the count bar (the Edit move row and the setup question) sits above the rule; the folders go below it, in their saved order */
   $("countBar").innerHTML = `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
-  let html = "", run = [];
-  const flush = () => { if (run.length) { html += `<div class="sec-box">${listsHtml(node, run)}</div>`; run = []; } };
-  node.children.forEach(c => {
-    if (c.kind === "menu") { flush(); html += menuBoxHtml(node); }
-    else if (isGL(c)) { flush(); html += glBoxHtml(node); }   // any folder named Grocery List, however it was made
-    else run.push(c);
-  });
-  if (node.items.length) html += `<div class="sec-box">${run.length ? listsHtml(node, run) : ""}${itemsHtml(node)}</div>`;
-  else flush();
+  let html = node.children.map(folderBarHtml).join("");
+  if (node.items.length) html += `<div class="sec-box">${itemsHtml(node)}</div>`;
   return html;
 }
 
@@ -358,7 +344,7 @@ function render() {
   $("titleSlot").innerHTML = `<h1 id="pageTitle">${editing && !isRoot ? editBtn("title", node.id, "name", node.name, "Folder title", "title") : esc(node.name)}</h1>`;
   /* the total belongs only to a folder that holds items, and adds only its own items */
   const shown = allItems(node);
-  const hasCost = shown.length > 0 && !glNode(node);     // a folder with a Grocery List shows its total inside it
+  const hasCost = shown.length > 0 && node.kind !== "menu";
   $("totalCost").textContent = "Total Cost " + money(shown.filter(i => i.checked).reduce((t, i) => t + priceNumber(i.price) * qtyOf(i), 0));
   $("totalCost").classList.toggle("hidden", !hasCost);
   document.querySelector(".lists-row").classList.toggle("hidden", !hasCost);
@@ -417,10 +403,10 @@ window.plusTap = function () {
   render();
 };
 window.plusPick = async function (k) {
-  if (k === "menu") {
+  if (k === "menu" || k === "gl") {
     const node = curNode();
-    if (!glNode(node)) { const g = newNode("Grocery List"); g.kind = "glist"; node.children.unshift(g); }
-    if (!menuNode(node)) { const m = newNode("Grocery Menu"); m.kind = "menu"; node.children.unshift(m); }
+    if (k === "menu" && !menuNode(node)) { const m = newNode("Grocery Menu"); m.kind = "menu"; node.children.unshift(m); }
+    if (k === "gl" && !glNode(node)) { const g = newNode("Grocery List"); g.kind = "glist"; node.children.unshift(g); }
     plusOpen = false; plusKind = null; menuOpen = false;
     render(); await save(); return;
   }
@@ -441,8 +427,8 @@ window.plusConfirm = async function () {
     node.children.splice(at < 0 ? node.children.length : at, 0, newNode(name));
   }
   else {
-    const m = findMenu(name), g = glNode(node);      // the Grocery Menu folder names are the source of truth
-    (g ? g.items : node.items).unshift({ id: newId(), name, category: m ? m.cat : "", sub: m ? m.sub : "", checked: false, qty: $("plusQty").value || "1", serving: $("plusServing").value || "", price: fmtPrice($("plusPrice").value) });
+    const m = findMenu(name);      // the Grocery Menu folder names are the source of truth
+    node.items.unshift({ id: newId(), name, category: m ? m.cat : "", sub: m ? m.sub : "", checked: false, qty: $("plusQty").value || "1", serving: $("plusServing").value || "", price: fmtPrice($("plusPrice").value) });
   }
   plusOpen = false; plusKind = null;
   render();
@@ -647,7 +633,7 @@ window.toggleGLAdd = () => { if (locked) return; glAdd = !glAdd; if (glAdd) { gl
 window.glAddSave = async () => {
   const inp = $("glName"), name = inp ? inp.value.trim() : "";
   if (!name) { if (inp) inp.focus(); return; }
-  const g = glNode(curNode()); if (!g) return;
+  const g = curGL(); if (!g) return;
   const m = findMenu(name);      // the Grocery Menu folder names are the source of truth
   g.items.unshift({ id: newId(), name, category: m ? m.cat : "", sub: m ? m.sub : "", checked: false, qty: "1", serving: "", price: "" });
   glAdd = false; render(); await save();
@@ -656,7 +642,7 @@ window.toggleGLEdit = () => { commitPending(); glAdd = false; glEdit = !glEdit; 
 window.glSelect = id => { glSelId = glSelId === id ? null : id; render(); };
 /* move the checked Grocery List item one step up or down inside its folder */
 window.glMove = async dir => {
-  const g = glNode(curNode()), it = g && g.items.find(i => i.id === glSelId);
+  const g = curGL(), it = g && g.items.find(i => i.id === glSelId);
   if (!it) return;
   const group = groupedItems(g.items).find(([c]) => c === (it.category || ""))[1];
   const at = group.indexOf(it), to = at + dir;

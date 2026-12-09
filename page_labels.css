@@ -44,3 +44,8 @@
 .mode-btn.active, .orange-btn, .orange-btn-44, .add-btn, .add-meal-btn, .add-event-btn, .pill.dark, .btn-dark, .pill-outline.on, .pill-sm.on:not(.lock-btn), .tab-btn.active, .switch.on, #sign-out-btn, .lcd, .lcd.clock,
 #slPage .pill-outline.on, #slPage .btn-dark, #slPage .pill-sm.on:not(.lock-btn), #slPage .tab-btn.active { background: #1d6fd8 !important; border-color: #1d6fd8 !important; color: #fff !important; }
 .lcd.done { color: #fff !important; }
+
+/* Shopping List folder bars: title row, rule, count row */
+.fbar .bar-count { font: 500 15px 'DM Sans', sans-serif; color: var(--muted, #5B655F); }
+.fbar .head-top .head-title { flex: 1; min-width: 0; }
+.fbar .head-top .group-title { font-size: 20px; }
