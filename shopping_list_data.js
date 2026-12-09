@@ -177,7 +177,7 @@ function addKinds(node, isRoot) {
   const k = [];
   if (!menuNode(node)) k.push("menu");
   if (!glNode(node)) k.push("gl");
-  return k.concat(["item", "list"]);
+  return path.length === 1 ? k.concat(["list"]) : k.concat(["item", "list"]);   // a main folder holds folders, no loose items
 }
 
 /* the Setup instructions container: one question, the box and Save */
@@ -321,7 +321,7 @@ function sectionHead(node, isRoot) {
     if (!editMode) btns += `<button class="pill-sm" onclick="plusTap()" aria-label="Add">Add +</button>`;   // in Edit, only the active button shows
     btns += `<button class="pill-sm ${editMode ? "on" : ""}" id="editBtn" onclick="toggleEdit()">Edit</button>`;
   }
-  const text = isRoot ? barFolders(node.children.length) : barCount(node.children.length, node.items.length);   // main page: folders only; inside a folder: folders and items
+  const text = isRoot || path.length === 1 ? barFolders(node.children.length) : barCount(node.children.length, node.items.length);   // main page: folders only; inside a folder: folders and items
   const hasSel = selFolderIds().size > 0;
   const editBtns = editMode && !locked ? `<button class="pill-sm blue ${mv ? '' : 'act'}" id="editSaveBtn" onclick="toggleEdit()">Save</button><button class="pill-sm blue ${mv ? 'act' : ''}" id="moveBtn" onclick="openMove()">Move${sel.size ? " (" + sel.size + ")" : ""}</button><span class="mv-gap"></span><button class="arrow-btn blue ${mv ? 'act' : ''}" onclick="fMove(-1)" ${hasSel ? "" : "disabled"} aria-label="Move folder up">▲</button><button class="arrow-btn blue ${mv ? 'act' : ''}" onclick="fMove(1)" ${hasSel ? "" : "disabled"} aria-label="Move folder down">▼</button>` : null;
   return `<div class="sec-head count-head"><h2 class="group-title">${text}</h2><div class="row-btns">${editBtns || btns}</div></div>`;
