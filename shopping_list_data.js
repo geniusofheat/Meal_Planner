@@ -357,8 +357,10 @@ function render() {
   /* the description under the title: the main page's, or the Grocery Menu page's */
   const MAIN_HELP = "The shopping list uses folders to keep a group of notes organized. Press the Add button to create a folder and give it a name. Then open the folder you created and press the add button to add items to the list.";
   const MENU_HELP = "Browse the menu and put a check in the box beside the items you want to send to the grocery list. Then use the grocery list to check items off as you shop.";
-  $("startHelpText").textContent = node.kind === "menu" ? MENU_HELP : MAIN_HELP;
-  $("startHelp").classList.toggle("hidden", !isRoot && node.kind !== "menu");
+  const FOLDER_HELP = "Press the add button and select the module that you would like to add to the folder view.";
+  const mainFolder = path.length === 1 && node.kind !== "menu" && !isGL(node);   // a folder opened from the main page
+  $("startHelpText").textContent = node.kind === "menu" ? MENU_HELP : mainFolder ? FOLDER_HELP : MAIN_HELP;
+  $("startHelp").classList.toggle("hidden", !isRoot && node.kind !== "menu" && !mainFolder);
   const done = shown.filter(i => i.checked).length;
   $("progressFill").style.width = (shown.length ? Math.round(done / shown.length * 100) : 0) + "%";
 
