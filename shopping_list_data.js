@@ -293,6 +293,11 @@ function glPageHtml(g) {
   return n ? `<div class="sec-box">${glItemsHtml(g)}</div>` : "";
 }
 
+/* the bar of a folder that is being created: a message, then the name box with Save beside it */
+function newFolderBarHtml() {
+  return `<div class="sec-box fbar new-bar"><p class="bar-msg">Type a name for your new folder into the box below.</p><div class="step-input"><input id="plusName" class="text-input" aria-label="Name of your new folder"><button class="btn-dark" onclick="plusConfirm()">Save</button><button class="remove-btn" onclick="plusCancel()" aria-label="Cancel">${X_SVG}</button></div></div>`;
+}
+
 /* one folder bar: the title (tap to open) with the count row under a rule */
 function folderBarHtml(c) {
   const editing = editMode && !locked;
@@ -326,9 +331,16 @@ function sectionHead(node, isRoot) {
 function sectionsHtml(node, isRoot) {
   if (node.kind === "menu") return menuPageHtml();
   if (isGL(node)) return glPageHtml(node);
-  const setup = plusOpen && !locked ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
+  const newBar = plusOpen && !locked && plusKind === "list";   // a new folder: its bar appears right away, with the name box inside
+  const setup = plusOpen && !locked && !newBar ? `<div class="setup-in">${setupHtml(node, isRoot)}</div>` : "";
   $("countBar").innerHTML = `<div class="sec-box">${sectionHead(node, isRoot)}${setup}</div>`;
-  let html = node.children.filter(c => !isRoot || (c.kind !== "menu" && !isGL(c))).map(folderBarHtml).join("");
+  const kids = node.children.filter(c => !isRoot || (c.kind !== "menu" && !isGL(c)));
+  let html = "", placed = !newBar;
+  kids.forEach(c => {
+    if (!placed && !c.kind) { html += newFolderBarHtml(); placed = true; }
+    html += folderBarHtml(c);
+  });
+  if (!placed) html += newFolderBarHtml();
   if (node.items.length) html += `<div class="sec-box">${itemsHtml(node)}</div>`;
   return html;
 }
@@ -441,7 +453,7 @@ window.plusConfirm = async function () {
 };
 document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.id === "glName") { e.preventDefault(); window.glAddSave(); } });
 document.addEventListener("keydown", e => {
-  if (e.key === "Enter" && e.target.closest && e.target.closest(".setup-card") && e.target.tagName === "INPUT") { e.preventDefault(); e.target.id === "maName" ? window.mAddConfirm() : window.plusConfirm(); }
+  if (e.key === "Enter" && e.target.closest && (e.target.closest(".setup-card") || e.target.closest(".new-bar")) && e.target.tagName === "INPUT") { e.preventDefault(); e.target.id === "maName" ? window.mAddConfirm() : window.plusConfirm(); }
 });
 
 /* ---------- items ---------- */
