@@ -298,12 +298,15 @@ function folderBarHtml(c) {
   const editing = editMode && !locked;
   const isMenu = c.kind === "menu", gl = isGL(c);
   const count = isMenu ? menuCount() : barCount(c.children.length, c.items.length);
+  const desc = isMenu ? "Check the items you need here and send them to your grocery list."
+    : gl ? "The items you plan to buy. Check them off as you shop."
+    : "Open this folder to add items or more folders.";
   const pick = editing && !isMenu && !gl ? folderPick(c) : "";
   const title = editing && !isMenu && !gl
     ? `<div class="sub-name">${editBtn("list", c.id, "name", c.name, "Folder title", "")}</div>`
     : `<button class="head-title" onclick="openList(${c.id})"><span class="group-title">${esc(isMenu ? "Grocery Menu" : gl ? "Grocery List" : c.name)}</span><span class="chev" aria-hidden="true">›</span></button>`;
   const x = editing ? `<button class="remove-btn" onclick="${isMenu ? "removeMenu()" : `removeList(${c.id})`}" aria-label="Remove ${esc(c.name)}">${X_SVG}</button>` : "";
-  return `<div class="sec-box fbar"><div class="sec-head count-head"><div class="head-top">${pick}${title}${x}</div><div class="bar-count">${count}</div></div></div>`;
+  return `<div class="sec-box fbar"><div class="sec-head count-head"><div class="head-top">${pick}${title}${x}</div><div class="bar-count">${count}</div><p class="bar-desc">${desc}</p></div></div>`;
 }
 
 /* the title row inside the container: the count on the left, the buttons on the right */

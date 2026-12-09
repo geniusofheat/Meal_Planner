@@ -49,3 +49,4 @@
 .fbar .bar-count { font: 500 15px 'DM Sans', sans-serif; color: var(--muted, #5B655F); }
 .fbar .head-top .head-title { flex: 1; min-width: 0; }
 .fbar .head-top .group-title { font-size: 20px; }
+.fbar .bar-desc { margin: 4px 0 0; font: 400 14px/1.35 'DM Sans', sans-serif; color: var(--muted, #5B655F); }
