@@ -78,3 +78,10 @@
 .pending-box { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
 .pending-box .pending-msg { margin: 0; flex: 1; font: 500 16px/1.35 'DM Sans', sans-serif; color: #1F2A24; }
 .pending-box.done { background: #e8f3ff; border-color: #1d6fd8; }
+
+/* Grocery Menu search bar and its results */
+.menu-search { margin: 0 0 12px; padding: 0 16px; background: #fff; border: 1.5px solid #1F2A24; border-radius: 16px; }
+.menu-search .text-input { width: 100%; border: 0 !important; box-shadow: none !important; background: transparent !important; padding: 12px 0 !important; border-radius: 0; font-size: 16px; }
+.found-box { padding: 12px; }
+.found-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 8px; margin-bottom: 4px; border-bottom: 1px solid var(--line, #DDD6C8); }
+.menu-none { margin: 0; padding: 14px; font: 500 15px/1.35 'DM Sans', sans-serif; color: #5B655F; }

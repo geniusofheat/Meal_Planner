@@ -292,7 +292,7 @@ function menuPageCount() {
 }
 function menuPageHtml() {
   $("countBar").innerHTML = menuPageCount();
-  return `<div class="menu-page">${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${menuBodyHtml()}</div>`;
+  return `<div class="menu-page">${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}<div class="menu-search"><input id="menuSearch" class="text-input" type="search" placeholder="Search the grocery menu" aria-label="Search the grocery menu" value="${esc(menuQuery)}" oninput="menuSearchInput(this.value)"></div><div id="menuBody">${menuShownHtml()}</div></div>`;
 }
 /* the store folder the Grocery Menu belongs to (its Grocery List lives there) */
 const menuStore = () => { const n = curNode(); return n.kind === "menu" ? nodeByPath(path.slice(0, -1)) : n; };
@@ -735,11 +735,16 @@ window.mSave = async (ci, si) => {
   const cat = MENU[ci][0], sub = MENU[ci][1][si][0];
   const picked = [...menuChecked.entries()].filter(([k]) => k.startsWith(cat + "|" + sub + "|"));
   if (!picked.length) { menuMsg = "Check the groceries you want in " + sub + ", then press Save."; render(); return; }
+  await sendPicked(picked);
+};
+/* sends checked menu items to the Grocery List (the folder the menu sits in) */
+async function sendPicked(picked) {
   const node = menuStore();
   let g = glNode(node);
   if (!g) { g = newNode("Grocery List"); g.kind = "glist"; node.children.push(g); }
   let added = 0;
   picked.forEach(([k, { name, category }]) => {
+    const sub = k.split("|")[1];
     menuChecked.delete(k);
     const origKey = Object.keys(menuRenames).find(r => r.startsWith(category + "|" + sub + "|") && menuRenames[r] === name);
     const origName = origKey ? origKey.split("|")[2] : name;
@@ -752,6 +757,37 @@ window.mSave = async (ci, si) => {
   });
   menuMsg = added + (added === 1 ? " item was" : " items were") + " added to the Grocery List.";
   render(); await save();
+}
+/* search: matching groceries from every folder, in one list */
+let menuQuery = "";
+function menuMatches() {
+  const q = menuQuery.trim().toLowerCase(), out = [];
+  if (!q) return out;
+  MENU.forEach(([cat, subs], ci) => subs.forEach(([sub, items], si) => items.forEach((n, ni) => {
+    if ((n + " " + fullName(cat, sub, n) + " " + sub + " " + cat).toLowerCase().includes(q)) out.push({ ci, si, ni, cat, sub, n });
+  })));
+  return out;
+}
+function menuFoundHtml() {
+  const hits = menuMatches().slice(0, 80);
+  if (!hits.length) return `<div class="sec-box"><p class="menu-none">Nothing in the menu matches "${esc(menuQuery.trim())}".</p></div>`;
+  const n = hits.filter(h => menuChecked.has(mKey(h.cat, h.sub, h.n))).length;
+  return `<div class="sec-box found-box"><div class="found-head"><span class="bar-count">${hits.length} found</span><button class="pill-sm" id="mfound-save" onclick="mSaveFound()">${n ? "Save (" + n + ")" : "Save"}</button></div>${hits.map(h => `<div class="opt-row">
+    <input type="checkbox" class="opt-check" aria-label="Select ${esc(h.n)}" ${menuChecked.has(mKey(h.cat, h.sub, h.n)) ? "checked" : ""} onchange="mCheckFound(${h.ci},${h.si},${h.ni})">
+    <span class="opt-name">${esc(fullName(h.cat, h.sub, h.n))}</span><span class="opt-info">${esc(dispCat(h.cat))}${h.sub ? " › " + esc(dispSub(h.cat, h.sub)) : ""}</span></div>`).join("")}</div>`;
+}
+const menuShownHtml = () => menuQuery.trim() ? menuFoundHtml() : menuBodyHtml();
+window.menuSearchInput = v => { menuQuery = v; const b = $("menuBody"); if (b) b.innerHTML = menuShownHtml(); };
+window.mCheckFound = (ci, si, ni) => {
+  window.mCheck(ci, si, ni);
+  const n = menuMatches().filter(h => menuChecked.has(mKey(h.cat, h.sub, h.n))).length, b = $("mfound-save");
+  if (b) b.textContent = n ? "Save (" + n + ")" : "Save";
+};
+window.mSaveFound = async () => {
+  const keys = new Set(menuMatches().map(h => mKey(h.cat, h.sub, h.n)));
+  const picked = [...menuChecked.entries()].filter(([k]) => keys.has(k));
+  if (!picked.length) { menuMsg = "Check the groceries you want, then press Save."; render(); return; }
+  await sendPicked(picked);
 };
 window.removeMenu = async () => {
   const node = curNode(), m = menuNode(node);
