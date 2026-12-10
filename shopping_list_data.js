@@ -493,6 +493,7 @@ window.plusConfirm = async function () {
   if (plusKind === "list") {
     const at = node.children.findIndex(c => !c.kind);
     const made = newNode(name);
+    if (!made.kind && name.toLowerCase() === "grocery list") made.kind = "folder";   // a folder the user named Grocery List stays an ordinary folder
     node.children.splice(at < 0 ? node.children.length : at, 0, made);
     if (pendingAdd && path.length === 0) {      // ingredients are waiting and this is a new main folder: put them in its Grocery List and open it
       plusOpen = false; plusKind = null;
@@ -792,7 +793,7 @@ function apply(inp) {
   const kind = inp.dataset.kind, id = Number(inp.dataset.id), field = inp.dataset.field, val = inp.value.trim();
   const node = curNode();
   if (kind === "title") { if (val) node.name = val; }
-  else if (kind === "list") { const k = node.children.find(x => x.id === id); if (k && val) k.name = val; }
+  else if (kind === "list") { const k = node.children.find(x => x.id === id); if (k && val) { k.name = val; if (!k.kind && val.trim().toLowerCase() === "grocery list") k.kind = "folder"; } }
   else { const it = allItems(node).find(x => x.id === id); if (it) { if (field === "name") { if (val) it.name = val; } else it[field] = field === "price" ? fmtPrice(val) : val; } }
 }
 function commitPending() {
