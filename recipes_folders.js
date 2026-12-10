@@ -194,6 +194,28 @@
     const input = $('search_input'), q = input ? input.value.trim().toLowerCase() : '';
     if (q.length < 2) return;
     const d = data();
+    /* a recipe whose name is exactly what was typed opens its recipe card right away */
+    const norm = (t) => String(t).toLowerCase().replace(/\s+/g, ' ').trim();
+    for (const cat_id of Object.keys(d)) {
+      const subs = d[cat_id] || [];
+      for (let i = 0; i < subs.length; i++) {
+        const s = subs[i];
+        if (Array.isArray(s.subcategories)) {
+          for (let j = 0; j < s.subcategories.length; j++) {
+            const ri = (s.subcategories[j].recipes || []).findIndex((r) => norm(r.name) === q);
+            if (ri >= 0) { window.rfGo([cat_id, i, j]); window.rfOpen(cat_id, i, ri, j); return; }
+          }
+        } else {
+          const ri = (s.recipes || []).findIndex((r) => norm(r.name) === q);
+          if (ri >= 0) { window.rfGo(isFlat(cat_id) ? [cat_id] : [cat_id, i]); window.rfOpen(cat_id, i, ri, null); return; }
+        }
+      }
+    }
+    try {
+      const mine = window.MenuCustom.load().recipes;
+      const k = mine.findIndex((x) => norm(x.recipe.name) === q);
+      if (k >= 0) { const fk = mine[k].folder; window.rfGo(window.MenuCustom.pathOfKey(fk) || []); window.rfOpenCustom(k); return; }
+    } catch (e) { /* no saved recipes */ }
     for (const cat_id of Object.keys(d)) {
       const subs = d[cat_id] || [];
       for (let i = 0; i < subs.length; i++) {
