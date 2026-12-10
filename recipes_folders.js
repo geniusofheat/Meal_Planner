@@ -107,8 +107,22 @@
     return n || !pg.recipes.length ? word(n, 'folder', 'folders') : word(pg.recipes.length, 'recipe', 'recipes');
   }
 
+  let searchMode = null;      // { q, hits } while the Search Results page is showing
+  function searchPage(list) {
+    const hits = searchMode.hits;
+    set_header_title('Search Results');
+    setPageLabel('Folder Name');
+    setBackLabel('toolbarBackBtn', 'Recipes Menu');
+    $('helpBtn').style.display = 'none';
+    const desc = $('mainPageDescription'); if (desc) desc.style.display = 'none';
+    const c = $('crumbs'); c.classList.add('hidden'); c.innerHTML = '';
+    $('countBar').innerHTML = `<div class="sec-box"><div class="sec-head count-head"><h2 class="group-title">${word(hits.length, 'recipe', 'recipes')} found</h2></div></div>`;
+    list.innerHTML = `<div class="sec-box"><section class="node"><div class="rows">${hits.map((h, k) => `<div class="row sub-row"><button class="sub-open" onclick="rfSearchOpen(${k})"><span class="row-name">${esc(h.name)}<small class="row-where">${esc(h.where)}</small></span><span class="chev" aria-hidden="true">›</span></button></div>`).join('')}</div></section></div>`;
+  }
+
   window.redraw_list = function () {
     const list = $('notes-list'); if (!list) return;
+    if (searchMode) { searchPage(list); return; }
     const pg = pageFor(path), isRoot = !path.length;
     set_header_title(pg.title);
     setPageLabel(isRoot ? 'Tool Name' : 'Folder Name');
@@ -133,7 +147,7 @@
 
   /* a folder tapped (an array path) or a crumb tapped (a number = how many levels to keep) */
   window.rfGo = function (target) {
-    addOpen = false; addKind = null;
+    addOpen = false; addKind = null; searchMode = null;
     path = Array.isArray(target) ? target : path.slice(0, target);
     window.redraw_list();
     window.scrollTo(0, 0);
@@ -170,7 +184,7 @@
   window.open_recipe_view = function () {
     baseOpen.apply(this, arguments);
     setPageLabel('');
-    setBackLabel('toolbarBackBtn', pageFor(path).title);
+    setBackLabel('toolbarBackBtn', searchMode ? 'Search Results' : pageFor(path).title);
   };
 
   window.back_to_list = function () {
@@ -185,49 +199,43 @@
   window.toolbar_back = function () {
     const rv = $('recipe-editor-view');
     if (rv && rv.style.display !== 'none') { window.back_to_list(); return; }
+    if (searchMode) { window.rfGo(path); return; }
     if (path.length) { window.rfGo(path.slice(0, -1)); return; }
     window.location.href = 'meal_planner_full.html';
   };
 
-  /* search: jump to the folder page of the first recipe that matches */
+  /* search: an exact name opens that recipe, one match opens it, several matches get a Search Results page */
+  const labelOf = (cat_id) => ((CATEGORIES.find((c) => c.id === cat_id) || {}).label) || cat_id;
   window.search_cookbook = function () {
-    const input = $('search_input'), q = input ? input.value.trim().toLowerCase() : '';
+    const input = $('search_input'), q = input ? input.value.trim().toLowerCase().replace(/\s+/g, ' ') : '';
     if (q.length < 2) return;
-    const d = data();
-    /* a recipe whose name is exactly what was typed opens its recipe card right away */
     const norm = (t) => String(t).toLowerCase().replace(/\s+/g, ' ').trim();
-    for (const cat_id of Object.keys(d)) {
-      const subs = d[cat_id] || [];
-      for (let i = 0; i < subs.length; i++) {
-        const s = subs[i];
-        if (Array.isArray(s.subcategories)) {
-          for (let j = 0; j < s.subcategories.length; j++) {
-            const ri = (s.subcategories[j].recipes || []).findIndex((r) => norm(r.name) === q);
-            if (ri >= 0) { window.rfGo([cat_id, i, j]); window.rfOpen(cat_id, i, ri, j); return; }
-          }
-        } else {
-          const ri = (s.recipes || []).findIndex((r) => norm(r.name) === q);
-          if (ri >= 0) { window.rfGo(isFlat(cat_id) ? [cat_id] : [cat_id, i]); window.rfOpen(cat_id, i, ri, null); return; }
-        }
+    const hits = [], d = data();
+    Object.keys(d).forEach((cat_id) => (d[cat_id] || []).forEach((s, i) => {
+      if (Array.isArray(s.subcategories)) {
+        s.subcategories.forEach((s2, j) => (s2.recipes || []).forEach((r, ri) => {
+          if (norm(r.name).includes(q)) hits.push({ name: r.name, where: s2.name, folder: [cat_id, i, j], args: [cat_id, i, ri, j] });
+        }));
+      } else {
+        (s.recipes || []).forEach((r, ri) => {
+          if (norm(r.name).includes(q)) hits.push({ name: r.name, where: isFlat(cat_id) ? labelOf(cat_id) : s.name, folder: isFlat(cat_id) ? [cat_id] : [cat_id, i], args: [cat_id, i, ri, null] });
+        });
       }
-    }
+    }));
     try {
-      const mine = window.MenuCustom.load().recipes;
-      const k = mine.findIndex((x) => norm(x.recipe.name) === q);
-      if (k >= 0) { const fk = mine[k].folder; window.rfGo(window.MenuCustom.pathOfKey(fk) || []); window.rfOpenCustom(k); return; }
+      window.MenuCustom.load().recipes.forEach((x, k) => {
+        if (norm(x.recipe.name).includes(q)) { const fp = window.MenuCustom.pathOfKey(x.folder) || []; hits.push({ name: x.recipe.name, where: pageFor(fp).title, folder: fp, custom: k }); }
+      });
     } catch (e) { /* no saved recipes */ }
-    for (const cat_id of Object.keys(d)) {
-      const subs = d[cat_id] || [];
-      for (let i = 0; i < subs.length; i++) {
-        const s = subs[i];
-        if (Array.isArray(s.subcategories)) {
-          for (let j = 0; j < s.subcategories.length; j++) {
-            if ((s.subcategories[j].recipes || []).some((r) => r.name.toLowerCase().includes(q))) { window.rfGo([cat_id, i, j]); return; }
-          }
-        } else if ((s.recipes || []).some((r) => r.name.toLowerCase().includes(q))) { window.rfGo(isFlat(cat_id) ? [cat_id] : [cat_id, i]); return; }
-      }
-    }
-    const m = $('search_results'); if (m) { m.textContent = 'No recipe found.'; setTimeout(() => { m.textContent = ''; }, 2500); }
+    const openHit = (h) => { window.rfGo(h.folder); if (h.custom !== undefined) window.rfOpenCustom(h.custom); else window.rfOpen.apply(null, h.args); };
+    const exact = hits.find((h) => norm(h.name) === q);
+    if (exact) { openHit(exact); return; }
+    if (hits.length === 1) { openHit(hits[0]); return; }
+    if (!hits.length) { const m = $('search_results'); if (m) { m.textContent = 'No recipe found.'; setTimeout(() => { m.textContent = ''; }, 2500); } return; }
+    searchMode = { q: input.value.trim(), hits };
+    addOpen = false; addKind = null;
+    window.redraw_list(); window.scrollTo(0, 0);
   };
+  window.rfSearchOpen = (k) => { const h = searchMode && searchMode.hits[k]; if (!h) return; if (h.custom !== undefined) window.rfOpenCustom(h.custom); else window.rfOpen.apply(null, h.args); };
   window.search_on_enter = (e) => { if (e.key === 'Enter') window.search_cookbook(); };
 })();
