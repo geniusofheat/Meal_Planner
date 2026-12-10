@@ -122,6 +122,7 @@
 
   window.redraw_list = function () {
     const list = $('notes-list'); if (!list) return;
+    const tl0 = document.querySelector('.title-line'); if (tl0) tl0.style.display = '';
     if (searchMode) { searchPage(list); return; }
     const pg = pageFor(path), isRoot = !path.length;
     set_header_title(pg.title);
@@ -183,6 +184,7 @@
   const baseOpen = window.open_recipe_view;
   window.open_recipe_view = function () {
     baseOpen.apply(this, arguments);
+    const tl = document.querySelector('.title-line'); if (tl) tl.style.display = 'none';   // no big page title on a recipe card
     setPageLabel('');
     setBackLabel('toolbarBackBtn', searchMode ? 'Search Results' : pageFor(path).title);
   };
