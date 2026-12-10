@@ -85,3 +85,7 @@ main.main:has(#recipe-editor-view[style*="none"]) { background: transparent !imp
 #slPage .search-row { margin: -10px 0 -15px; padding: 0 16px; border-radius: 16px; }
 #slPage .search-row .text-input { flex: 1; min-width: 0; border: 0 !important; box-shadow: none !important; background: transparent !important; padding: 0 !important; border-radius: 0; }
 #slPage #search_results:empty { display: none; }
+
+/* recipe card: one card only. The box around the title goes; the title is plain text above the card */
+main.main { background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 !important; overflow: visible !important; }
+#recipe-editor-view #recipe-title-display { padding: 6px 4px 0; }
