@@ -73,3 +73,8 @@
 /* the open arrow on every folder bar and row: a bold solid triangle instead of a thin chevron */
 .chev, #slPage .chev { font-size: 0 !important; line-height: 0; display: inline-flex; align-items: center; flex: none; width: 14px; }
 .chev::before { content: ""; display: block; border-left: 11px solid #1d6fd8; border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
+
+/* ingredients waiting for a folder on the Shopping List */
+.pending-box { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+.pending-box .pending-msg { margin: 0; flex: 1; font: 500 16px/1.35 'DM Sans', sans-serif; color: #1F2A24; }
+.pending-box.done { background: #e8f3ff; border-color: #1d6fd8; }

@@ -343,8 +343,39 @@ function sectionHead(node, isRoot) {
   return `<div class="sec-head count-head"><h2 class="group-title">${text}</h2><div class="row-btns">${editBtns || btns}</div></div>`;
 }
 
+/* ingredients sent from a recipe wait here until the user taps the folder they belong in */
+const PENDING_KEY = "mealplanner_pending_add";
+let pendingAdd = null, pendMsg = "";
+function readPending() { try { const p = JSON.parse(localStorage.getItem(PENDING_KEY) || "null"); pendingAdd = Array.isArray(p) && p.length ? p : null; } catch (e) { pendingAdd = null; } }
+const ingKey = t => String(t).toLowerCase().split(",")[0].replace(/\(.*?\)/g, " ").replace(/[\d\u00bc-\u00be\u2150-\u215e\/.\-]+/g, " ").replace(/\s+/g, " ").trim();
+function applyPending(node) {
+  let g = glNode(node);
+  if (!g) { g = newNode("Grocery List"); g.kind = "glist"; node.children.unshift(g); }
+  let added = 0, dups = 0;
+  pendingAdd.forEach(n => {
+    if (g.items.some(i => ingKey(i.name) === ingKey(n))) { dups++; return; }
+    g.items.unshift({ id: newId(), name: n, category: "", checked: false, serving: "", price: "" });
+    added++;
+  });
+  pendMsg = "Added " + added + (added === 1 ? " ingredient" : " ingredients") + " to the Grocery List in " + node.name + "." + (dups ? " " + dups + " already there." : "");
+  pendingAdd = null; localStorage.removeItem(PENDING_KEY);
+  save();
+}
+window.cancelPending = () => { pendingAdd = null; pendMsg = ""; localStorage.removeItem(PENDING_KEY); render(); };
+function pendingBannerHtml() {
+  if (pendingAdd) {
+    const n = pendingAdd.length;
+    return `<div class="sec-box pending-box"><p class="pending-msg">${path.length === 0 && !root.children.length ? "Create a folder first, then tap it to put" : "Tap the folder you want to put"} your ${n} ${n === 1 ? "ingredient" : "ingredients"} in.</p><button class="pill-sm" onclick="cancelPending()">Cancel</button></div>`;
+  }
+  return pendMsg ? `<div class="sec-box pending-box done"><p class="pending-msg">${esc(pendMsg)}</p></div>` : "";
+}
+
 /* a folder's page: one bar per folder (Grocery Menu, Grocery List and ordinary folders), then its own items */
 function sectionsHtml(node, isRoot) {
+  const banner = pendingBannerHtml();
+  return banner + sectionsInner(node, isRoot);
+}
+function sectionsInner(node, isRoot) {
   if (node.kind === "menu") return menuPageHtml();
   if (isGL(node) || isItems(node)) return glPageHtml(node);
   const newBar = plusOpen && !locked && plusKind === "list";   // a new folder: its bar appears right away, with the name box inside
@@ -420,7 +451,7 @@ function renderCrumbs() {
 }
 
 /* ---------- navigation ---------- */
-function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glAdd = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuTools = false; menuAddMode = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuOpenOrder = []; menuChecked.clear(); menuMsg = ""; menuItemOpen = null; path = newPath; plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
+function go(newPath) { commitPending(); locked = false; sel = new Set(); menuOpen = false; glOpen = false; glAdd = false; glCats.clear(); glEdit = false; glSelId = null; menuEdit = false; menuTools = false; menuAddMode = false; menuAdd = null; menuCats.clear(); menuSubs.clear(); menuOpenOrder = []; menuChecked.clear(); menuMsg = ""; menuItemOpen = null; pendMsg = ""; path = newPath; if (pendingAdd && newPath.length === 1) { const n = nodeByPath(newPath); if (n && n.kind !== "menu" && !isGL(n) && !isItems(n)) applyPending(n); } plusOpen = false; plusKind = null; editRef = null; render(); window.scrollTo(0, 0); }
 window.openList = id => { if (!locked) go(path.concat([id])); };
 window.openPath = k => go(path.slice(0, k));
 
@@ -807,6 +838,7 @@ render();
   try {
     root = await loadRoot();
     if (root && moveRootExtras()) await save();
+    readPending();
     if (!root) loadMsg = "Please sign in to use your Shopping List.";
     try {
       const user = await waitForUser();
