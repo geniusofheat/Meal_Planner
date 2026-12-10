@@ -365,7 +365,7 @@ window.cancelPending = () => { pendingAdd = null; pendMsg = ""; localStorage.rem
 function pendingBannerHtml() {
   if (pendingAdd) {
     const n = pendingAdd.length;
-    return `<div class="sec-box pending-box"><p class="pending-msg">${path.length === 0 && !root.children.length ? "Create a folder first, then tap it to put" : "Tap the folder you want to put"} your ${n} ${n === 1 ? "ingredient" : "ingredients"} in.</p><button class="pill-sm" onclick="cancelPending()">Cancel</button></div>`;
+    return `<div class="sec-box pending-box"><p class="pending-msg">${path.length === 0 && !regularKids(root).length ? "You have no folders yet. Press Add +, name your first folder and press Save. A Grocery List is made inside it for" : "Tap the folder you want to put"} your ${n} ${n === 1 ? "ingredient" : "ingredients"}${path.length === 0 && !regularKids(root).length ? "" : " in"}.</p><button class="pill-sm" onclick="cancelPending()">Cancel</button></div>`;
   }
   return pendMsg ? `<div class="sec-box pending-box done"><p class="pending-msg">${esc(pendMsg)}</p></div>` : "";
 }
@@ -492,7 +492,12 @@ window.plusConfirm = async function () {
   const node = curNode();
   if (plusKind === "list") {
     const at = node.children.findIndex(c => !c.kind);
-    node.children.splice(at < 0 ? node.children.length : at, 0, newNode(name));
+    const made = newNode(name);
+    node.children.splice(at < 0 ? node.children.length : at, 0, made);
+    if (pendingAdd && path.length === 0) {      // ingredients are waiting and this is a new main folder: put them in its Grocery List and open it
+      plusOpen = false; plusKind = null;
+      go([made.id]); await save(); return;
+    }
   }
   else {
     const m = findMenu(name);      // the Grocery Menu folder names are the source of truth
