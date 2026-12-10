@@ -280,6 +280,21 @@ function folderPick(k) {
   return `<button class="check-btn sel-btn ${on ? "sel-on" : ""}" onclick="toggleSel('f${k.id}')" aria-pressed="${on}" aria-label="Select ${esc(k.name)} to move"><span class="box">${CHECK_SVG}</span></button>`;
 }
 
+/* the Grocery Menu's own page: Add + and Edit in the count bar, the subfolders below the rule */
+function menuPageCount() {
+  const on = !locked;
+  const btns = !on ? "" : menuTools
+    ? `<button class="pill-sm on" onclick="toggleMenuTools()">Edit</button><button class="pill-sm" onclick="menuSaveMode()">Save</button>`
+    : menuAddMode
+      ? `<button class="pill-sm on" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm" onclick="menuSaveMode()">Save</button>`
+      : `<button class="pill-sm" onclick="toggleMenuAdd()">Add +</button><button class="pill-sm" onclick="toggleMenuTools()">Edit</button>`;
+  const n = MENU.length;
+  return `<div class="sec-box"><div class="sec-head count-head"><h2 class="group-title">${n} ${n === 1 ? "folder" : "folders"}</h2><div class="row-btns">${btns}</div></div></div>`;
+}
+function menuPageHtml() {
+  $("countBar").innerHTML = menuPageCount();
+  return `<div class="sec-box menu-page">${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${menuBodyHtml()}</div>`;
+}
 /* the store folder the Grocery Menu belongs to (its Grocery List lives there) */
 const menuStore = () => { const n = curNode(); return n.kind === "menu" ? nodeByPath(path.slice(0, -1)) : n; };
 
