@@ -69,3 +69,7 @@
 .fbar .head-top { padding-bottom: 10px; }
 .fbar .bar-count { padding-top: 2px; }
 .fbar .head-top .head-title { padding: 0 0 6px !important; }
+
+/* the open arrow on every folder bar and row: a bold solid triangle instead of a thin chevron */
+.chev, #slPage .chev { font-size: 0 !important; line-height: 0; display: inline-flex; align-items: center; flex: none; width: 14px; }
+.chev::before { content: ""; display: block; border-left: 11px solid #1F2A24; border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
