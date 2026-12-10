@@ -22,7 +22,7 @@
   }
   const countOf = (n) => (n.folders ? n.folders.length : 0);
   const word = (n, one, many) => n + ' ' + (n === 1 ? one : many);
-  const infoOf = (folders, recipes) => [folders ? word(folders, 'folder', 'folders') : '', recipes ? word(recipes, 'recipe', 'recipes') : ''].filter(Boolean).join(' - ') || 'Empty';
+  const infoOf = (folders, recipes) => word(folders, 'folder', 'folders') + ', ' + word(recipes, 'recipe', 'recipes');   // always both: "0 folders, 0 recipes"
 
   /* what the current page shows: { title, folders:[{name,path,info}], recipes:[{name,args}] } */
   function builtPage(p) {
@@ -121,8 +121,7 @@
     if (addOpen && addKind === 'folder') { const i = $('rfName'); if (i) i.focus(); }
     let html = '';
     if (n) {
-      html += `<div class="sec-box"><section class="node"><div class="rows">${pg.folders.map((f) => `
-        <div class="row sub-row"><button class="sub-open" onclick="rfGo(${JSON.stringify(f.path).replace(/"/g, '&quot;')})"><span class="row-name">${esc(f.name)}</span><span class="row-info">${f.info}</span><span class="chev" aria-hidden="true">›</span></button></div>`).join('')}</div></section></div>`;
+      html += pg.folders.map((f) => `<div class="sec-box fbar"><div class="sec-head count-head"><div class="head-top"><button class="head-title" onclick="rfGo(${JSON.stringify(f.path).replace(/"/g, '&quot;')})"><span class="group-title">${esc(f.name)}</span><span class="chev" aria-hidden="true">›</span></button></div><div class="bar-count">${f.info}</div></div></div>`).join('');
     }
     if (pg.recipes.length) {
       html += `<div class="sec-box"><section class="node"><div class="rows">${pg.recipes.map((r) => `

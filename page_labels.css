@@ -62,3 +62,10 @@
 .menu-cat > .cat-head { padding-bottom: 8px; border-bottom: 1px solid var(--line, #DDD6C8); }
 .menu-cat > .bar-count { margin-top: 8px; }
 .menu-cat > .cat-head + .bar-count + * { margin-top: 8px; }
+
+/* folder bars look the same on every tool */
+.fbar .group-title, #slPage .fbar .group-title { text-transform: none !important; letter-spacing: 0 !important; color: #1F2A24 !important; font: 700 20px/1.2 "DM Sans", sans-serif !important; }
+.fbar .sec-head.count-head { padding: 12px; }
+.fbar .head-top { padding-bottom: 10px; }
+.fbar .bar-count { padding-top: 2px; }
+.fbar .head-top .head-title { padding: 0 0 6px !important; }
