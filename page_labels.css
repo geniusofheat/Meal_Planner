@@ -56,3 +56,9 @@
 .new-bar .step-input .text-input { flex: 1 1 auto; width: auto; min-width: 0; height: 46px; }
 .new-bar .step-input .btn-dark { flex: none; height: 46px; padding: 0 18px; }
 .new-bar .step-input .remove-btn { flex: none; }
+
+/* Grocery Menu categories: one folder bar each, title row, rule, count row */
+.menu-cat { padding: 12px; }
+.menu-cat > .cat-head { padding-bottom: 8px; border-bottom: 1px solid var(--line, #DDD6C8); }
+.menu-cat > .bar-count { margin-top: 8px; }
+.menu-cat > .cat-head + .bar-count + * { margin-top: 8px; }

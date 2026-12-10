@@ -261,12 +261,14 @@ function menuSubHtml(ci, path) {
 }
 
 function menuBodyHtml() {
-  return `<div class="menu-card">${menuAddMode && menuAdd && menuAdd.cat === null ? menuSetupHtml() : ""}${MENU.map(([cat, subs], ci) => {
+  return `<div class="menu-cards">${menuAddMode && menuAdd && menuAdd.cat === null ? `<div class="sec-box">${menuSetupHtml()}</div>` : ""}${MENU.map(([cat, subs], ci) => {
     const open = menuCats.has(cat);
     const direct = subs.find(x => x[0] === "");            // items added straight into the category
     const top = subs.filter(([n]) => n && !n.includes("/")).map(([n]) => n);
-    return `<div class="menu-cat">
+    const cnt = barCount(top.length, subs.reduce((t, x) => t + x[1].length, 0));
+    return `<div class="sec-box fbar menu-cat">
       <div class="sub-head cat-head">${folderTitle("cat-row", dispCat(cat), ci, -1, open, `mToggleCat(${ci})`, menuTools)}${!menuTools && open && direct ? `<button class="pill-sm" id="msave-${ci}-${subs.indexOf(direct)}" onclick="mSave(${ci},${subs.indexOf(direct)})">${subChecked(cat, "") ? "Save (" + subChecked(cat, "") + ")" : "Save"}</button>` : ""}</div>
+      <div class="bar-count">${cnt}</div>
       ${menuAdd && menuAdd.cat === cat && menuAdd.sub === null ? menuSetupHtml() : ""}
       ${open ? (direct ? menuItemsHtml(cat, "", direct[1], ci) : "") + top.map(n => menuSubHtml(ci, n)).join("") : ""}
     </div>`;
@@ -293,7 +295,7 @@ function menuPageCount() {
 }
 function menuPageHtml() {
   $("countBar").innerHTML = menuPageCount();
-  return `<div class="sec-box menu-page">${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${menuBodyHtml()}</div>`;
+  return `<div class="menu-page">${menuMsg ? `<div class="menu-msg">${esc(menuMsg)}</div>` : ""}${menuBodyHtml()}</div>`;
 }
 /* the store folder the Grocery Menu belongs to (its Grocery List lives there) */
 const menuStore = () => { const n = curNode(); return n.kind === "menu" ? nodeByPath(path.slice(0, -1)) : n; };
